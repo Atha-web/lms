@@ -2,39 +2,37 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-## Repository status
+## Overview
 
-Pre-implementation. The only file is `SL AL Commerce LMS platform.md`, a research and blueprint report for an AI-powered, trilingual (Sinhala/Tamil/English) LMS for Sri Lanka's A/L Commerce stream (Accounting, Business Studies, Economics; O/L bridge content). There is no source code, build system, tests, git repo or lint config yet, so there are no build or test commands. Update this file once scaffolding exists. Treat the blueprint as the source of truth for design decisions until then.
+AI-powered, trilingual (Sinhala/Tamil/English) LMS for Sri Lanka's A/L Commerce stream (Accounting, Business Studies, Economics, plus O/L bridge). `SL AL Commerce LMS platform.md` is the blueprint and source of truth for design decisions; `README.md` lists what is built versus not built.
 
-## Planned architecture (from the blueprint)
+Monorepo: `backend/` (FastAPI, SQLAlchemy 2, SQLite by default, PostgreSQL via `LMS_DATABASE_URL`) and `frontend/` (Next.js 16 App Router, all pages client-rendered). Note `frontend/AGENTS.md`: this Next.js version has breaking changes, so read `frontend/node_modules/next/dist/docs/` before using unfamiliar Next APIs.
 
-- **Modular monolith + separate AI service.** One FastAPI backend with modules for Auth/User, Content/Curriculum, Assessment, Analytics/Progress and Notifications. The AI tutoring pipeline (agents, RAG, vector store) is a separate service from day one because its scaling profile is API/GPU-bound rather than CRUD-bound.
-- **Stack:** Next.js 14+ App Router PWA frontend, FastAPI, PostgreSQL 16 + pgvector, Redis, LangChain/LangGraph, Cloudflare R2, NextAuth.js with custom RBAC. LLMs are Gemini Flash for routine tutoring and Claude/GPT-4o for complex assessment grading. Payments are PayHere (including carrier billing and LankaQR) plus Stripe.
-- **Multi-agent tutor (spoke-and-wheel, split by domain, not by task):**
-  - Accounting agent (temp ~0.2)
-  - Economics agent (~0.3)
-  - Business Studies agent (~0.4)
-  - Assessment agent (~0.2, kept separate from subject agents for integrity)
-  - Content agent (RAG retrieval service, not an LLM)
-  - Synthesizer (~0.5)
-  - A lightweight routing classifier picks which agents to call.
-  - Inter-agent messages are short Pydantic schemas of 3-4 fields.
-- **RAG:**
-  - Ingest textbooks as chapter-structured Markdown, never raw PDF text.
-  - Chunk on structural boundaries, and never split a journal entry, T-account or statement.
-  - Use multilingual embeddings.
-  - Retrieve by filtering on subject, grade and chapter metadata first, then semantic search, then cross-encoder re-rank.
-  - Chunk metadata: `subject`, `grade`, `chapter_number`, `topic`, `content_type`, `source`, `syllabus_reference` (NIE competency code).
-  - When retrieval is weak, the system must admit low confidence rather than fabricate.
-- **Knowledge graph:** Postgres adjacency list with recursive CTEs and JSONB (no Neo4j). Bayesian Knowledge Tracing mastery thresholds: <0.4 revisit prerequisites, 0.4–0.7 stay, >0.7 advance. Accounting uses mastery gating (e.g. 3 consecutive correct), while theory subjects use SM-2 spaced repetition.
-- **Data model:** progress is event-sourced (`progress_events`, `xp_events` are immutable append-only). Multi-tenant (school) scoping must be in the schema from day one. Roles: Student, Teacher, Parent (phone OTP), Admin, School Admin.
-- **Offline/low-bandwidth:** PWA with service workers, quizzes queued in IndexedDB, progress events batch-synced, WebP images under 100KB, design for 2G–3G. AI tutor calls require connectivity.
-- **Standards:** xAPI event tracking and LTI provider support.
+## Commands
 
-## Domain constraints to respect
+Backend (run from `backend/`, venv at `.venv`; on Windows use `.venv/Scripts/python`):
+- Install: `python -m venv .venv && .venv/Scripts/python -m pip install -r requirements.txt`
+- Seed demo data (idempotent): `python -m app.seed`
+- Run: `python -m uvicorn app.main:app --reload --port 8000`
+- Tests: `python -m pytest -q`; single test: `python -m pytest tests/test_api.py::test_forum -q`
 
-- Content must be modular because the NIE syllabi (revised 2017) are due a revision. Content maps to syllabus competencies (Accounting 16, Business Studies 18, Economics 12).
-- Content licensing: EPD/government textbooks are free to download but not freely reusable. OpenStax (CC BY 4.0, English only) is the only clearly legal content. Reference past papers by link rather than redistributing them. Sinhala/Tamil content depends on an MoE partnership.
-- Accounting answers (ledger balances, trial balance totals, ratios) should be verified numerically and deterministically, not left to LLM judgment.
-- Gamification: XP is tied to evidence of learning, not time spent. Leaderboards are peer-group scoped with an opt-out personal mode. Virtual currency never gates essential content.
-- Phase 1 MVP anchors on the Digital Accounting Workbook and Past Paper Practice. The Business Simulator and Stock Market Simulator come in later phases.
+Frontend (run from `frontend/`): `npm run dev`, `npm run build` (also type-checks), `npm run lint`. API base URL comes from `NEXT_PUBLIC_API_URL` (default `http://localhost:8000`).
+
+## Backend architecture
+
+- `app/models.py`: the whole schema. `ProgressEvent` and `XpEvent` are append-only event logs; never update or delete them. `school_id` is the multi-tenant scope.
+- `app/routers/*`: HTTP layer, `/api/...`. `auth` (JWT, roles, parent OTP), `courses` (curriculum, lesson completion, mastery), `assessments` (past papers, quizzes, mocks, grading, past-paper link catalog), `workbook`, `engagement` (stats, SM-2 cards, forum, tutor chat), `people` (parent/teacher dashboards, notification outbox, admin content tools). Role checks go through `security.require_roles`.
+- `app/services/*`: domain logic, kept free of HTTP.
+  - `accounting.py`: deterministic Decimal engine. Never route accounting numbers through an LLM.
+  - `learning.py`: BKT, SM-2, mastery gating (3 consecutive correct), prerequisite chain via a recursive CTE (works on SQLite and PostgreSQL).
+  - `gamification.py`: XP is awarded only for evidence of learning (first lesson completion, quiz score), never for time spent.
+  - `rag.py`: metadata-filtered retrieval with a hashed bag-of-words embedder (offline default; swap for a multilingual embedder and pgvector in production). Requires lexical overlap so hash collisions cannot create false confidence.
+  - `tutor.py` plus `llm.py`: keyword/intent router, per-domain agents with the blueprint temperatures, a synthesizer, and a refusal when retrieval confidence is low. `llm.generate` returns `None` with no provider or on error, and callers must fall back deterministically so the app works offline.
+- The platform is intentionally not monetized: no plans, payments, premium tiers or usage limits. Do not add them, and ignore the blueprint's monetization sections. Answers and explanations are stripped from questions until submission (`public_question`).
+- Tests use an in-memory SQLite engine with `StaticPool` and `dependency_overrides[get_db]` (`tests/conftest.py`); every test starts from freshly seeded data.
+
+## Content and licensing constraints
+
+- Seed content is original sample text. Do not paste textbook or past-paper content into the repo: EPD textbooks and DoE past papers are government copyright and not freely reusable.
+- Past papers are served as a link-out catalog (`app/past_papers.py`, `/api/past-papers`) built from govdoc.lk listings. Keep it link-only unless the user confirms permission.
+- `syllabus_code` on modules is intentionally empty until curriculum experts map official NIE competency codes.

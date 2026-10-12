@@ -1,0 +1,9 @@
+{
+  "name": "Commerce LMS",
+  "short_name": "Commerce LMS",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#f7f8fa",
+  "theme_color": "#0b5d4b",
+  "icons": []
+}

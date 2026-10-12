@@ -1,0 +1,157 @@
+from tests.conftest import register
+
+
+def test_auth_flow_and_role_restrictions(client):
+    h, user = register(client)
+    assert client.get("/api/auth/me", headers=h).json()["email"] == "stu@example.com"
+    assert client.post("/api/auth/register", json={"name": "x", "email": "stu@example.com",
+                                                   "password": "password123"}).status_code == 409
+    assert client.post("/api/auth/register", json={"name": "x", "email": "adm@example.com", "password": "password123",
+                                                   "role": "admin"}).status_code == 400
+    r = client.post("/api/auth/login", data={"username": "stu@example.com", "password": "password123"})
+    assert r.status_code == 200
+    assert client.post("/api/auth/login", data={"username": "stu@example.com", "password": "wrong"}).status_code == 401
+    assert client.get("/api/auth/me").status_code == 401
+    assert client.post("/api/admin/chunks", headers=h, json={}).status_code == 403
+
+
+def test_lesson_completion_awards_xp_once(client):
+    h, _ = register(client)
+    mods = client.get("/api/subjects/accounting/modules").json()
+    topic = client.get(f"/api/topics/{mods[0]['topics'][0]['id']}", headers=h).json()
+    lid = topic["lessons"][0]["id"]
+    first = client.post(f"/api/lessons/{lid}/complete", headers=h, json={"time_spent_seconds": 300}).json()
+    again = client.post(f"/api/lessons/{lid}/complete", headers=h, json={}).json()
+    assert first["xp_awarded"] == 10 and "first_lesson" in first["new_badges"]
+    assert again["xp_awarded"] == 0
+    stats = client.get("/api/me/stats", headers=h).json()
+    assert stats["xp"] == 10 and stats["streak"] == 1
+
+
+def test_past_paper_grading_and_answer_secrecy(client):
+    h, _ = register(client)
+    papers = client.get("/api/assessments?subject=accounting&type=past_paper", headers=h).json()
+    started = client.post(f"/api/assessments/{papers[0]['id']}/start", headers=h, json={"timed": False}).json()
+    for q in started["questions"]:
+        assert "answer" not in q and "explanation" not in q
+    answers = {}
+    for q in started["questions"]:
+        if q["type"] == "mcq":
+            answers[q["id"]] = 1
+        elif q["type"] == "numeric":
+            answers[q["id"]] = 1600 if "difference" in q["text"] else 20000 if "depreciation" in q["text"] else 2
+    res = client.post(f"/api/attempts/{started['attempt_id']}/submit", headers=h, json={"answers": answers}).json()
+    assert res["max_score"] == 16 and res["score"] > 0 and res["xp_awarded"] >= 0
+    assert client.post(f"/api/attempts/{started['attempt_id']}/submit", headers=h,
+                       json={"answers": {}}).status_code == 409
+    # everything is free: the same paper can be retaken
+    assert client.post(f"/api/assessments/{papers[0]['id']}/start", headers=h).status_code == 200
+
+
+def test_other_users_cannot_submit_my_attempt(client):
+    h1, _ = register(client, "a@example.com")
+    h2, _ = register(client, "b@example.com")
+    papers = client.get("/api/assessments", headers=h1).json()
+    att = client.post(f"/api/assessments/{papers[0]['id']}/start", headers=h1).json()["attempt_id"]
+    assert client.post(f"/api/attempts/{att}/submit", headers=h2, json={"answers": {}}).status_code == 404
+
+
+def test_quizzes_and_mock_exams_are_unlimited(client):
+    h, _ = register(client)
+    for _ in range(8):
+        assert client.post("/api/quizzes/generate", headers=h,
+                           json={"subject_slug": "accounting", "count": 3}).status_code == 200
+    assert client.post("/api/mock-exams?subject_slug=economics", headers=h).status_code == 200
+    assert "is_premium" not in client.get("/api/auth/me", headers=h).json()
+    assert client.get("/api/billing/plans", headers=h).status_code == 404
+
+
+def test_mastery_updates_after_submission(client):
+    h, _ = register(client)
+    quiz = client.post("/api/quizzes/generate", headers=h, json={"subject_slug": "economics", "count": 4}).json()
+    client.post(f"/api/attempts/{quiz['attempt_id']}/submit", headers=h,
+                json={"answers": {q["id"]: 0 for q in quiz["questions"] if q["type"] == "mcq"}})
+    assert client.get("/api/mastery", headers=h).json()
+
+
+def test_workbook_endpoints(client):
+    h, _ = register(client)
+    entry = {"lines": [{"account": "Cash", "debit": 100}, {"account": "Capital", "credit": 90}]}
+    r = client.post("/api/workbook/journal/validate", headers=h, json=entry).json()
+    assert not r["valid"] and r["hints"]
+    good = {"entries": [{"lines": [{"account": "Cash", "debit": 100}, {"account": "Capital", "credit": 100}]}]}
+    tb = client.post("/api/workbook/trial-balance", headers=h, json=good).json()
+    assert tb["balanced"]
+    assert "balanced_books" in [b["code"] for b in client.get("/api/me/stats", headers=h).json()["badges"]]
+    bad = {"entries": [entry]}
+    assert client.post("/api/workbook/ledger", headers=h, json=bad).status_code == 422
+    rt = client.post("/api/workbook/ratios", headers=h, json={
+        "current_assets": 300, "current_liabilities": 150, "net_profit": 20, "revenue": 200,
+        "gross_profit": 80, "total_assets": 400, "equity": 250}).json()
+    assert rt["current_ratio"] == "2.00" and rt["net_profit_margin_pct"] == "10.00"
+
+
+def test_spaced_repetition_cards(client):
+    h, _ = register(client)
+    cid = client.post("/api/cards", headers=h, json={"front": "GDP?", "back": "Total output"}).json()["id"]
+    assert len(client.get("/api/cards/due", headers=h).json()) == 1
+    r = client.post(f"/api/cards/{cid}/review", headers=h, json={"quality": 5}).json()
+    assert r["interval_days"] == 1
+    assert client.get("/api/cards/due", headers=h).json() == []
+
+
+def test_tutor_chat_persists_session(client):
+    h, _ = register(client)
+    r = client.post("/api/tutor/chat", headers=h, json={"message": "How does depreciation work?"}).json()
+    assert r["agent"] == "accounting" and r["session_id"]
+    r2 = client.post("/api/tutor/chat", headers=h, json={"message": "and elasticity of demand?",
+                                                          "session_id": r["session_id"]})
+    assert r2.status_code == 200 and r2.json()["agent"] == "economics"
+
+
+def test_parent_otp_and_dashboard(client):
+    h, student = register(client)
+    assert client.post("/api/auth/otp/request", json={"phone": "+94771234567"}).status_code == 404
+    assert client.post("/api/auth/link-parent", headers=h, json={"phone": "+94771234567"}).json()["linked"]
+    code = client.post("/api/auth/otp/request", json={"phone": "+94771234567"}).json()["dev_code"]
+    assert client.post("/api/auth/otp/verify", json={"phone": "+94771234567", "code": "000000x"}).status_code == 401
+    tok = client.post("/api/auth/otp/verify", json={"phone": "+94771234567", "code": code}).json()["access_token"]
+    ph = {"Authorization": f"Bearer {tok}"}
+    kids = client.get("/api/parent/children", headers=ph).json()
+    assert kids[0]["student_id"] == student["id"]
+    assert client.post("/api/tutor/chat", headers=ph, json={"message": "hi"}).status_code == 403
+    assert client.get("/api/parent/children", headers=h).status_code == 403
+
+
+def test_teacher_class_view_and_leaderboard_privacy(client, db_session):
+    from app.models import School
+    with db_session() as db:
+        db.add(School(name="Test College"))
+        db.commit()
+    th, _ = register(client, "t@example.com", role="teacher", school_id=1)
+    h1, _ = register(client, "s1@example.com", school_id=1)
+    h2, _ = register(client, "s2@example.com", school_id=1)
+    klass = client.get("/api/teacher/class", headers=th).json()
+    assert len(klass["students"]) == 2 and klass["at_risk_count"] == 2
+    assert client.get("/api/teacher/class", headers=h1).status_code == 403
+    assert len(client.get("/api/leaderboard", headers=h1).json()["entries"]) == 2
+    client.patch("/api/auth/me", headers=h2, json={"private_mode": True})
+    assert len(client.get("/api/leaderboard", headers=h1).json()["entries"]) == 1
+    assert client.get("/api/leaderboard", headers=h2).json()["entries"] == []
+
+
+def test_forum(client):
+    h, _ = register(client)
+    assert client.post("/api/forum/accounting", headers=h, json={"title": "Q", "body": "Help?"}).status_code == 200
+    assert client.get("/api/forum/accounting", headers=h).json()[0]["title"] == "Q"
+
+
+def test_past_paper_link_catalog(client):
+    r = client.get("/api/past-papers?subject=accounting&level=AL&kind=paper").json()
+    assert {i["year"] for i in r["items"]} == set(range(2015, 2027)) | {2013, 2012, 2011, 2010}
+    assert all(i["media"] == ["si", "ta", "en"] for i in r["items"])
+    assert all(i["url"].startswith("https://govdoc.lk/") for i in r["items"]) and r["notice"]
+    ol = client.get("/api/past-papers?level=OL").json()["items"]
+    assert ol and all(i["subject"] == "ol-business-accounting" for i in ol)
+    assert len({i["url"] for i in client.get("/api/past-papers").json()["items"]}) == len(
+        client.get("/api/past-papers").json()["items"])
