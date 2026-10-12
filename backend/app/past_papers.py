@@ -1,6 +1,6 @@
-"""Past-paper link catalog for govdoc.lk (checked 2026-10-12). Each A/L paper page was probed with an HTTP
-request and only pages that returned 200 are listed. Each paper page offers Sinhala, Tamil and English buttons
-(per the site); the files behind those buttons were not opened or verified."""
+"""Past-paper link catalog for govdoc.lk (checked 2026-10-12). Each paper page was fetched and only pages that
+exist are listed. `media` records which medium buttons (si = Sinhala, ta = Tamil, en = English) the page actually
+offers; availability differs per year and many years are Sinhala-only. The files themselves are not stored here."""
 from sqlalchemy.orm import Session
 
 from .models import PastPaperLink
@@ -8,45 +8,76 @@ from .models import PastPaperLink
 BASE = "https://govdoc.lk"
 AL = "G.C.E. Advance Level Exam"
 
-# specific paper listings: subject -> years
+# subject slug -> (display name, {year: media offered on the paper page})
 AL_PAPERS = {
-    "accounting": ("Accounting", [*range(2026, 2014, -1), *range(2013, 2009, -1)]),
-    "business-studies": ("Business Studies", list(range(2026, 2011, -1)) + [2010]),
-    "economics": ("Economics", list(range(2026, 2011, -1)) + [2010]),
+    "accounting": ("Accounting", {
+        2026: "si", 2025: "si", 2024: "si,ta", 2023: "si,ta,en", 2022: "si,ta,en", 2021: "si,ta,en",
+        2020: "si,ta,en", 2019: "si,ta", 2018: "si,ta,en", 2017: "si", 2016: "si,en", 2015: "si,ta",
+        2013: "si", 2012: "si", 2011: "si", 2010: "si"}),
+    "business-studies": ("Business Studies", {
+        2026: "si", 2025: "si", 2024: "si,ta", 2023: "si,en", 2022: "si,ta,en", 2021: "si,ta,en",
+        2020: "si,ta,en", 2019: "si,ta,en", 2018: "si,ta,en", 2017: "si,ta,en", 2016: "si,ta,en",
+        2015: "si,ta,en", 2014: "si", 2013: "si", 2012: "si", 2010: "si"}),
+    "economics": ("Economics", {
+        2026: "si", 2025: "si", 2024: "si,en", 2023: "si", 2022: "si,en", 2021: "si", 2020: "si,en",
+        2019: "si,ta,en", 2018: "si,ta,en", 2017: "si", 2016: "si,en", 2015: "si", 2014: "si", 2013: "si",
+        2012: "si", 2010: "si"}),
 }
-# per-year category pages shown on the listings
+# per-year category (archive) pages shown on the listings
 AL_ARCHIVES = {
     "accounting": [2010, 2011, 2012, 2013, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026],
     "business-studies": [2010, *range(2012, 2027)],
     "economics": [2010, *range(2012, 2027)],
 }
-OL_PAPER_YEARS = [2025, 2024, 2023, 2022, 2021, 2020, 2019, 2018, 2017, 2016, 2015, 2013, 2010]
 OL_SLUG = "ol-business-accounting"
+# (url year suffix, display year, media)
+OL_PAPERS = [("2025", 2025, "si,ta,en"), ("2024-2025", 2025, "si"), ("2023", 2023, "si,ta,en"), ("2022", 2022, "si"),
+             ("2021", 2021, "si"), ("2020", 2020, "si"), ("2019", 2019, "si,ta,en"), ("2018", 2018, "si,ta,en"),
+             ("2017", 2017, "si,ta,en"), ("2016", 2016, "si,ta,en"), ("2015", 2015, "si,ta,en"), ("2014", 2014, "si"),
+             ("2013", 2013, "si"), ("2010", 2010, "si")]
+OL_TEXTBOOK = f"{BASE}/page/business-accounting-studies-text-book-english"
+# NIE teacher guides (Grade 12/13); every guide page offers Sinhala, Tamil and English
+TEACHER_GUIDES = [(g, slug, name) for g in (12, 13) for slug, name in
+                  (("accounting", "Accounting"), ("business-studies", "Business Studies"), ("economics", "Economics"))]
 
 
 def catalog() -> list[dict]:
     rows = []
     for slug, (name, years) in AL_PAPERS.items():
-        for y in years:
-            rows.append(dict(subject_slug=slug, level="AL", year=y, kind="paper", media="si,ta,en",
+        for y, media in years.items():
+            rows.append(dict(subject_slug=slug, level="AL", year=y, kind="paper", media=media,
                              title=f"{AL} {y} {name} Past Papers",
-                             url=f"{BASE}/gce-advance-level-exam-{y}-{name.lower().replace(' ', '-')}-past-papers"))
+                             url=f"{BASE}/gce-advance-level-exam-{y}-{slug}-past-papers"))
     for slug, years in AL_ARCHIVES.items():
         name = AL_PAPERS[slug][0]
         for y in years:
-            rows.append(dict(subject_slug=slug, level="AL", year=y, kind="year_archive",
+            rows.append(dict(subject_slug=slug, level="AL", year=y, kind="year_archive", media="",
                              title=f"{y} {AL} {name} Past Papers (archive)",
                              url=f"{BASE}/category/past-papers/gce-advance-level-exam/{slug}/{y}"))
-    for y in OL_PAPER_YEARS:
-        suffix = "2024-2025" if y == 2024 else str(y)
-        rows.append(dict(subject_slug=OL_SLUG, level="OL", year=2025 if y == 2024 else y, kind="paper", media="si,ta,en",
-                         title=f"G.C.E. Ordinary Level Exam {'2024 (2025)' if y == 2024 else y} Business & Accounting Studies Past Papers",
+    for suffix, year, media in OL_PAPERS:
+        label = "2024 (2025)" if suffix == "2024-2025" else suffix
+        rows.append(dict(subject_slug=OL_SLUG, level="OL", year=year, kind="paper", media=media,
+                         title=f"G.C.E. Ordinary Level Exam {label} Business & Accounting Studies Past Papers",
                          url=f"{BASE}/gce-ordinary-level-exam-{suffix}-business-accounting-studies-past-papers"))
+    rows.append(dict(subject_slug=OL_SLUG, level="OL", year=0, kind="textbook", media="en",
+                     title="O/L Business & Accounting Studies textbook (English medium), link only",
+                     url=OL_TEXTBOOK))
+    for grade, slug, name in TEACHER_GUIDES:
+        rows.append(dict(subject_slug=slug, level="AL", year=0, kind="teacher_guide", media="si,ta,en",
+                         title=f"Grade {grade} {name} Teacher Guide (link only)",
+                         url=f"{BASE}/grade-{grade}-{slug}-teacher-guide"))
     return rows
 
 
 def seed_links(db: Session) -> int:
-    have = {u for (u,) in db.query(PastPaperLink.url)}
-    new = [PastPaperLink(**r) for r in catalog() if r["url"] not in have]
-    db.add_all(new)
-    return len(new)
+    """Insert new links and refresh title/media of existing ones."""
+    existing = {r.url: r for r in db.query(PastPaperLink)}
+    added = 0
+    for r in catalog():
+        row = existing.get(r["url"])
+        if row:
+            row.title, row.media = r["title"], r["media"]
+        else:
+            db.add(PastPaperLink(**r))
+            added += 1
+    return added

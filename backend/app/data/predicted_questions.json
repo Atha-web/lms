@@ -1,0 +1,3228 @@
+{
+ "accounting": [
+  {
+   "topic": "Marginal costing & CVP",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Tharindu Crafts sells a wooden stool for Rs. 250. The variable cost is Rs. 150 per stool and fixed costs are Rs. 480,000 per year. What is the break-even point in units?",
+    "options": [
+     "4,800 units",
+     "3,200 units",
+     "1,920 units",
+     "1,200,000 units",
+     "2,400 units"
+    ],
+    "answer": 0,
+    "explanation": "Contribution per unit = 250 - 150 = Rs. 100. Break-even units = 480,000 / 100 = 4,800."
+   }
+  },
+  {
+   "topic": "Marginal costing & CVP",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "In a month, a manufacturer produced more units than it sold, and there was no opening inventory. Which statement about the profit under absorption costing and marginal costing is correct?",
+    "options": [
+     "Marginal costing profit is higher, because fixed overheads are charged to inventory.",
+     "Both methods give the same profit because total costs are the same.",
+     "Absorption costing profit is higher, because part of the fixed production overhead is carried forward in closing inventory.",
+     "Absorption costing profit is lower, because closing inventory is valued at variable cost.",
+     "The difference depends only on the variable cost per unit."
+    ],
+    "answer": 2,
+    "explanation": "When production exceeds sales, closing inventory increases. Absorption costing includes fixed production overhead in inventory value, deferring part of it to the next period, so profit is higher. Marginal costing charges all fixed cost to the period."
+   }
+  },
+  {
+   "topic": "Marginal costing & CVP",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "A business sells its product at Rs. 40 per unit. It sold 9,000 units this year and its break-even point is 6,000 units. What is the margin of safety in rupees?",
+    "options": [
+     "Rs. 240,000",
+     "Rs. 360,000",
+     "Rs. 80,000",
+     "3,000 units",
+     "Rs. 120,000"
+    ],
+    "answer": 4,
+    "explanation": "Margin of safety = (9,000 - 6,000) x Rs. 40 = Rs. 120,000. Rs. 240,000 is break-even sales and Rs. 360,000 is total sales."
+   }
+  },
+  {
+   "topic": "Marginal costing & CVP",
+   "paper": "II",
+   "type": "numeric",
+   "difficulty": 2,
+   "marks": 5,
+   "content": {
+    "text": "Lanka Bottlers recorded total costs of Rs. 620,000 when it produced 4,000 bottle packs and Rs. 795,000 when it produced 6,500 packs in another month (same cost structure, all produced units sold). The selling price is Rs. 120 per pack. Using the high-low method, calculate the break-even point in packs.",
+    "answer": 6800.0,
+    "tolerance": 0.01,
+    "explanation": "Variable cost per pack = (795,000 - 620,000) / (6,500 - 4,000) = 175,000 / 2,500 = Rs. 70. Fixed cost = 620,000 - (4,000 x 70) = Rs. 340,000. Contribution per pack = 120 - 70 = Rs. 50. Break-even = 340,000 / 50 = 6,800 packs."
+   }
+  },
+  {
+   "topic": "Marginal costing & CVP",
+   "paper": "II",
+   "type": "numeric",
+   "difficulty": 2,
+   "marks": 5,
+   "content": {
+    "text": "Mahaweli Fabrics sells a garment at Rs. 500. Variable cost is Rs. 320 per garment and annual fixed cost is Rs. 900,000. Next year an advertising campaign costing Rs. 180,000 will be added to fixed costs. How many garments must be sold next year to earn a profit of Rs. 360,000?",
+    "answer": 8000.0,
+    "tolerance": 0.01,
+    "explanation": "Contribution per garment = 500 - 320 = Rs. 180. Total fixed cost = 900,000 + 180,000 = Rs. 1,080,000. Required units = (1,080,000 + 360,000) / 180 = 8,000 garments."
+   }
+  },
+  {
+   "topic": "Marginal costing & CVP",
+   "paper": "II",
+   "type": "structured",
+   "difficulty": 3,
+   "marks": 15,
+   "content": {
+    "text": "Ceylon Gift Packs sells two products, X and Y, always in the sales mix 3 units of X to 2 units of Y.\nX: selling price Rs. 80, variable cost Rs. 50 per unit.\nY: selling price Rs. 120, variable cost Rs. 70 per unit.\nFixed costs are Rs. 1,330,000 per year.\n(a) Calculate the contribution per unit of X and Y.\n(b) Calculate the weighted contribution of one sales-mix package (3X + 2Y).\n(c) Calculate the break-even point in packages and in units of each product.\n(d) Calculate the profit if 9,000 packages are sold.\n(e) State two limitations of break-even analysis.",
+    "model_answer": "(a) X: 80 - 50 = Rs. 30. Y: 120 - 70 = Rs. 50.\n(b) One package = 3 x 30 + 2 x 50 = 90 + 100 = Rs. 190.\n(c) Break-even packages = 1,330,000 / 190 = 7,000 packages. Units: X = 3 x 7,000 = 21,000; Y = 2 x 7,000 = 14,000.\n(d) Contribution = 9,000 x 190 = Rs. 1,710,000; less fixed cost 1,330,000 = profit Rs. 380,000.\n(e) Any two: assumes constant selling price and variable cost per unit; assumes costs can be split exactly into fixed and variable; assumes the sales mix stays constant; assumes production equals sales; valid only within the relevant range."
+   }
+  },
+  {
+   "topic": "Ratio & financial statement analysis",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "A trader has current assets of Rs. 500,000 (including inventory of Rs. 200,000) and current liabilities of Rs. 250,000. The trader pays Rs. 50,000 in cash to a trade payable. What happens to the current ratio and the quick ratio?",
+    "options": [
+     "Both ratios decrease.",
+     "The current ratio increases but the quick ratio decreases.",
+     "The current ratio decreases but the quick ratio is unchanged.",
+     "Both the current ratio and the quick ratio increase.",
+     "Neither ratio changes."
+    ],
+    "answer": 3,
+    "explanation": "Before: current ratio 500/250 = 2.00; quick ratio 300/250 = 1.20. After paying Rs. 50,000: current assets 450,000 and current liabilities 200,000, so current ratio = 2.25 and quick ratio = 250/200 = 1.25. Both rise."
+   }
+  },
+  {
+   "topic": "Ratio & financial statement analysis",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Sunethra Ltd has long-term debt of Rs. 1,200,000 and equity of Rs. 1,800,000. Using gearing = debt / (debt + equity), what is the gearing ratio?",
+    "options": [
+     "40%",
+     "66.7%",
+     "60%",
+     "150%",
+     "33.3%"
+    ],
+    "answer": 0,
+    "explanation": "Gearing = 1,200,000 / (1,200,000 + 1,800,000) = 40%. 66.7% is debt/equity."
+   }
+  },
+  {
+   "topic": "Ratio & financial statement analysis",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "Cost of sales for the year was Rs. 1,460,000. Opening inventory was Rs. 190,000 and closing inventory Rs. 210,000. Using average inventory and 365 days, what is the inventory holding period?",
+    "options": [
+     "52.5 days",
+     "47.5 days",
+     "50 days",
+     "7.3 times",
+     "365 days"
+    ],
+    "answer": 2,
+    "explanation": "Average inventory = (190,000 + 210,000)/2 = 200,000. Holding period = 200,000 / 1,460,000 x 365 = 50 days."
+   }
+  },
+  {
+   "topic": "Ratio & financial statement analysis",
+   "paper": "II",
+   "type": "numeric",
+   "difficulty": 2,
+   "marks": 5,
+   "content": {
+    "text": "Dilini Foods Ltd: gross profit Rs. 2,400,000; operating expenses Rs. 1,050,000; other operating income Rs. 90,000; interest expense Rs. 200,000. Equity Rs. 5,400,000 and non-current liabilities Rs. 3,600,000. Calculate the return on capital employed (%) = profit before interest and tax / (equity + non-current liabilities) x 100.",
+    "answer": 16.0,
+    "tolerance": 0.01,
+    "explanation": "PBIT = 2,400,000 - 1,050,000 + 90,000 = Rs. 1,440,000 (interest is excluded). Capital employed = 5,400,000 + 3,600,000 = Rs. 9,000,000. ROCE = 1,440,000/9,000,000 x 100 = 16%."
+   }
+  },
+  {
+   "topic": "Ratio & financial statement analysis",
+   "paper": "II",
+   "type": "numeric",
+   "difficulty": 2,
+   "marks": 5,
+   "content": {
+    "text": "Kandy Hardware had revenue of Rs. 9,125,000 for the year, of which 20% were cash sales. Trade receivables were Rs. 700,000 at the start and Rs. 900,000 at the end of the year. Calculate the trade receivables collection period in days (average receivables, credit sales, 365 days).",
+    "answer": 40.0,
+    "tolerance": 0.01,
+    "explanation": "Credit sales = 9,125,000 x 80% = Rs. 7,300,000. Average receivables = (700,000 + 900,000)/2 = 800,000. Period = 800,000 / 7,300,000 x 365 = 40 days."
+   }
+  },
+  {
+   "topic": "Ratio & financial statement analysis",
+   "paper": "II",
+   "type": "structured",
+   "difficulty": 3,
+   "marks": 20,
+   "content": {
+    "text": "Pearl Beverages (Pvt) Ltd summarised financial information:\nYear 1 and Year 2 (Rs. '000):\nRevenue: Year 1 12,000; Year 2 14,000\nCost of sales: Year 1 8,400; Year 2 10,360\nNet profit after tax: Year 1 900; Year 2 700\nNon-current assets: Year 1 6,000; Year 2 6,800\nInventory: Year 1 1,300; Year 2 1,900\nTrade receivables: Year 1 1,000; Year 2 1,600\nCash: Year 1 700; Year 2 300\nCurrent liabilities: Year 1 1,200; Year 2 1,900\nNon-current liabilities: Year 1 2,000; Year 2 2,800\nEquity is the balancing figure in each year (total assets less all liabilities).\n(a) Calculate for both years: gross profit margin, net profit margin, current ratio, quick ratio, inventory holding period (closing inventory, 365 days), gearing (non-current liabilities / (non-current liabilities + equity)) and return on equity (net profit / closing equity).\n(b) Comment on the profitability, liquidity and financial structure of the company.\n(c) Suggest two actions management could take to improve the position.",
+    "model_answer": "(a) Year 1 / Year 2:\nGross profit margin: 30.0% / 26.0%\nNet profit margin: 7.5% / 5.0%\nCurrent ratio: 2.50 / 2.00\nQuick ratio: 1.42 / 1.00\nInventory holding period: 56.5 days / 66.9 days\nGearing: 25.6% / 32.2% (equity 5,800 / 5,900)\nReturn on equity: 15.5% / 11.9%\n(b) Profitability fell: revenue grew about 16.7% but gross margin dropped from 30% to 26% (cost of sales rose faster than prices) and net margin fell sharply; return on equity dropped. Liquidity deteriorated: the current ratio fell from 2.5 to 2.0 and the quick ratio from 1.42 to 1.00, with cash falling and inventory and receivables building up (inventory days rose). Financial structure became riskier: gearing rose as more long-term debt was raised, increasing fixed finance cost.\n(c) Any two: review pricing and supplier costs to restore gross margin; control inventory (reduce slow stock, tighter purchasing); speed up collection from customers; control operating expenses; finance growth through equity rather than more debt."
+   }
+  },
+  {
+   "topic": "Cost - overheads & absorption",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "A factory budgets overheads of Rs. 1,260,000 and 18,000 machine hours for the year. What is the overhead absorption rate per machine hour?",
+    "options": [
+     "Rs. 68.11",
+     "Rs. 70.00",
+     "Rs. 74.44",
+     "Rs. 72.43",
+     "Rs. 63.00"
+    ],
+    "answer": 1,
+    "explanation": "OAR = budgeted overhead / budgeted machine hours = 1,260,000 / 18,000 = Rs. 70 per hour. The other values use actual figures."
+   }
+  },
+  {
+   "topic": "Cost - overheads & absorption",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "Using the rate of Rs. 70 per machine hour, the factory actually worked 18,500 machine hours and incurred actual overheads of Rs. 1,340,000. What is the result?",
+    "options": [
+     "Overhead over-absorbed by Rs. 45,000",
+     "Overhead under-absorbed by Rs. 80,000",
+     "Overhead over-absorbed by Rs. 80,000",
+     "Overhead under-absorbed by Rs. 45,000",
+     "Overhead fully absorbed"
+    ],
+    "answer": 3,
+    "explanation": "Absorbed = 18,500 x 70 = Rs. 1,295,000. Actual 1,340,000 exceeds absorbed by 45,000, so overhead is under-absorbed by Rs. 45,000 (charged to income statement)."
+   }
+  },
+  {
+   "topic": "Cost - overheads & absorption",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Which of the following correctly matches an overhead with its most suitable basis of apportionment to departments?",
+    "options": [
+     "Factory rent - floor area",
+     "Insurance of machinery - number of employees",
+     "Canteen cost - floor area",
+     "Power cost - direct labour cost",
+     "Supervisors' salaries - value of machinery"
+    ],
+    "answer": 0,
+    "explanation": "Rent relates to the space used, so floor area is the logical basis. Machinery insurance follows machinery value, canteen follows employees, power follows kWh or machine hours, supervision follows employees or labour hours."
+   }
+  },
+  {
+   "topic": "Cost - overheads & absorption",
+   "paper": "II",
+   "type": "numeric",
+   "difficulty": 2,
+   "marks": 4,
+   "content": {
+    "text": "Galle Plastics produced 10,000 units and sold 8,500 units in a month. There was no opening inventory. Fixed production overhead was Rs. 600,000 for the month. By how much (Rs.) is the profit under absorption costing higher than under marginal costing?",
+    "answer": 90000.0,
+    "tolerance": 0.01,
+    "explanation": "Fixed overhead per unit = 600,000 / 10,000 = Rs. 60. Closing inventory = 1,500 units carries 1,500 x 60 = Rs. 90,000 of fixed overhead forward under absorption costing, so profit is Rs. 90,000 higher."
+   }
+  },
+  {
+   "topic": "Cost - overheads & absorption",
+   "paper": "II",
+   "type": "numeric",
+   "difficulty": 3,
+   "marks": 5,
+   "content": {
+    "text": "A factory has two production departments and a stores service department. Overheads allocated: Cutting Rs. 400,000; Assembly Rs. 300,000; Stores Rs. 120,000. Stores cost is apportioned to Cutting and Assembly in the ratio of material requisitions, 60:40. Cutting department works 5,900 machine hours. Calculate Cutting department's overhead absorption rate per machine hour (Rs.).",
+    "answer": 80.0,
+    "tolerance": 0.01,
+    "explanation": "Stores share to Cutting = 120,000 x 60% = Rs. 72,000. Cutting total = 400,000 + 72,000 = Rs. 472,000. Rate = 472,000 / 5,900 = Rs. 80 per machine hour."
+   }
+  },
+  {
+   "topic": "Cost - overheads & absorption",
+   "paper": "II",
+   "type": "structured",
+   "difficulty": 3,
+   "marks": 20,
+   "content": {
+    "text": "Colombo Engineering has two production departments (Machining and Finishing) and one service department (Maintenance). Annual overheads and data:\nFactory rent Rs. 240,000 - floor area: Machining 500 sq m, Finishing 300 sq m, Maintenance 200 sq m.\nPower Rs. 180,000 - kWh used: Machining 6,000, Finishing 3,000, Maintenance 1,000.\nDepreciation of machinery Rs. 150,000 - machinery value: Machining Rs. 6,000,000, Finishing Rs. 3,000,000, Maintenance Rs. 1,000,000.\nSupervisors' pay Rs. 120,000 - employees: Machining 20, Finishing 12, Maintenance 8.\nMaintenance cost is reapportioned to Machining and Finishing 70:30. Machining works 9,030 machine hours and Finishing 5,300 direct labour hours.\n(a) Prepare an overhead analysis sheet showing apportionment of the overheads and reapportionment of Maintenance.\n(b) Calculate the absorption rate for each production department (Machining per machine hour, Finishing per labour hour).\n(c) Job J-45 uses direct materials Rs. 6,500, direct labour Rs. 3,000, 40 machine hours in Machining and 25 labour hours in Finishing. Calculate its total cost and the selling price if a mark-up of 20% on cost is added.",
+    "model_answer": "(a) Apportionment (Rs.): Rent 120,000 / 72,000 / 48,000; Power 108,000 / 54,000 / 18,000; Depreciation 90,000 / 45,000 / 15,000; Supervisors 60,000 / 36,000 / 24,000 (Machining / Finishing / Maintenance). Totals: 378,000 / 207,000 / 105,000.\nReapportion Maintenance 105,000: Machining 73,500 and Finishing 31,500. Final overheads: Machining Rs. 451,500; Finishing Rs. 238,500.\n(b) Machining rate = 451,500 / 9,030 = Rs. 50 per machine hour. Finishing rate = 238,500 / 5,300 = Rs. 45 per labour hour.\n(c) Overhead: Machining 40 x 50 = 2,000; Finishing 25 x 45 = 1,125. Total cost = 6,500 + 3,000 + 2,000 + 1,125 = Rs. 12,625. Selling price = 12,625 x 120% = Rs. 15,150."
+   }
+  },
+  {
+   "topic": "Partnership - operation & appropriation",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Anura (capital Rs. 3,000,000) and Binoy (capital Rs. 1,000,000) are partners with no partnership agreement. The profit for the year is Rs. 200,000. Under the Partnership Ordinance, how is the profit shared?",
+    "options": [
+     "Anura Rs. 150,000 and Binoy Rs. 50,000",
+     "Anura Rs. 120,000 and Binoy Rs. 80,000",
+     "Anura Rs. 200,000 and Binoy nil",
+     "Anura Rs. 50,000 and Binoy Rs. 150,000",
+     "Anura Rs. 100,000 and Binoy Rs. 100,000"
+    ],
+    "answer": 4,
+    "explanation": "Where there is no agreement, partners share profits equally irrespective of capital contributed."
+   }
+  },
+  {
+   "topic": "Partnership - operation & appropriation",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "A partner's current account had a credit balance of Rs. 40,000 at the start of the year. For the year: salary Rs. 120,000; interest on capital Rs. 60,000; share of residual profit Rs. 90,000; drawings Rs. 200,000; interest charged on drawings Rs. 8,000. What is the closing balance?",
+    "options": [
+     "Rs. 118,000 credit",
+     "Rs. 102,000 credit",
+     "Rs. 110,000 credit",
+     "Rs. 22,000 credit",
+     "Rs. 302,000 credit"
+    ],
+    "answer": 1,
+    "explanation": "40,000 + 120,000 + 60,000 + 90,000 = 310,000 credits; less drawings 200,000 and interest on drawings 8,000 = Rs. 102,000 credit."
+   }
+  },
+  {
+   "topic": "Partnership - operation & appropriation",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 3,
+   "marks": 1,
+   "content": {
+    "text": "Net profit before appropriation is Rs. 600,000. Partner Bimal is entitled to a salary of Rs. 120,000. Interest on capital is 5% p.a.: Amal's capital Rs. 2,000,000 and Bimal's Rs. 1,000,000. The balance is shared Amal : Bimal = 3 : 2. What is Amal's total appropriation (interest plus profit share)?",
+    "options": [
+     "Rs. 360,000",
+     "Rs. 198,000",
+     "Rs. 330,000",
+     "Rs. 298,000",
+     "Rs. 400,000"
+    ],
+    "answer": 3,
+    "explanation": "Interest: Amal 100,000, Bimal 50,000. Residual = 600,000 - 120,000 - 150,000 = 330,000. Amal's share 3/5 = 198,000. Total for Amal = 100,000 + 198,000 = Rs. 298,000."
+   }
+  },
+  {
+   "topic": "Partnership - operation & appropriation",
+   "paper": "II",
+   "type": "numeric",
+   "difficulty": 3,
+   "marks": 6,
+   "content": {
+    "text": "The draft profit of Rathna and Sarath for the year was Rs. 540,000. Later it was found that (1) accrued expenses of Rs. 30,000 were omitted, (2) depreciation of Rs. 45,000 was not charged, and (3) insurance prepaid of Rs. 12,000 was treated as an expense. The agreement: interest on capital Rathna Rs. 80,000 and Sarath Rs. 40,000; salary to Sarath Rs. 60,000; balance shared Rathna : Sarath = 2 : 1. Calculate the total amount credited to Rathna through the appropriation account (Rs.).",
+    "answer": 278000.0,
+    "tolerance": 0.01,
+    "explanation": "Adjusted profit = 540,000 - 30,000 - 45,000 + 12,000 = Rs. 477,000. Residual = 477,000 - 80,000 - 40,000 - 60,000 = Rs. 297,000. Rathna's share = 2/3 x 297,000 = 198,000. Total = 80,000 + 198,000 = Rs. 278,000."
+   }
+  },
+  {
+   "topic": "Partnership - operation & appropriation",
+   "paper": "II",
+   "type": "numeric",
+   "difficulty": 2,
+   "marks": 4,
+   "content": {
+    "text": "Partner Chaminda withdraws Rs. 12,000 on the first day of every month throughout the year. Interest on drawings is charged at 6% per annum. Calculate the interest on drawings for the year (Rs.).",
+    "answer": 4680.0,
+    "tolerance": 0.01,
+    "explanation": "Withdrawal in January is outstanding 12 months, February 11 months ... December 1 month: total months = 78. Interest = 12,000 x 6% x 78/12 = Rs. 4,680."
+   }
+  },
+  {
+   "topic": "Partnership - operation & appropriation",
+   "paper": "II",
+   "type": "structured",
+   "difficulty": 3,
+   "marks": 20,
+   "content": {
+    "text": "Kamal and Nimal are partners. Capital accounts: Kamal Rs. 3,000,000; Nimal Rs. 2,000,000 (fixed). Partnership agreement: interest on capital 8% p.a.; Nimal salary Rs. 180,000 p.a.; residual profit shared Kamal : Nimal = 3 : 2; interest on partner loans 10% p.a.\nNimal also lent the firm Rs. 500,000 as a loan during the whole year. The profit for the year before charging this loan interest was Rs. 720,000. Drawings: Kamal Rs. 200,000; Nimal Rs. 150,000. Opening current accounts: Kamal Rs. 25,000 credit; Nimal Rs. 10,000 debit.\n(a) Calculate the loan interest and the profit available for appropriation.\n(b) Prepare the appropriation account.\n(c) Prepare the partners' current accounts (columnar) and state the closing balances.\n(d) Explain why loan interest is not an appropriation of profit.",
+    "model_answer": "(a) Loan interest = 500,000 x 10% = Rs. 50,000 (expense). Profit for appropriation = 720,000 - 50,000 = Rs. 670,000.\n(b) Appropriation: Interest on capital Kamal 240,000, Nimal 160,000 (total 400,000); salary Nimal 180,000; residual 670,000 - 400,000 - 180,000 = 90,000 shared Kamal 54,000, Nimal 36,000.\n(c) Kamal current account: credit b/f 25,000; interest 240,000; share 54,000; debit drawings 200,000; closing balance Rs. 119,000 credit. Nimal current account: debit b/f 10,000; credit interest 160,000; salary 180,000; share 36,000; debit drawings 150,000; closing balance Rs. 216,000 credit.\n(d) A loan is a liability and the lender (even if a partner) is entitled to interest as a business expense whether or not the firm makes profit, so it is charged before arriving at profit; appropriations are distributions of profit among partners as owners."
+   }
+  },
+  {
+   "topic": "Capital investment appraisal",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "A project costs Rs. 900,000 and generates net cash inflows of Rs. 300,000, Rs. 350,000, Rs. 400,000 and Rs. 400,000 in years 1 to 4 (assume received evenly through each year). What is the payback period?",
+    "options": [
+     "2.375 years",
+     "3.000 years",
+     "2.625 years",
+     "3.625 years",
+     "2.250 years"
+    ],
+    "answer": 2,
+    "explanation": "Cumulative inflow after 2 years = 650,000; remaining 250,000 / 400,000 = 0.625. Payback = 2.625 years."
+   }
+  },
+  {
+   "topic": "Capital investment appraisal",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Which of the following should NOT be included in the cash flows when calculating the NPV of a new machine project?",
+    "options": [
+     "The purchase cost of the new machine",
+     "Sale proceeds of the old machine",
+     "Additional working capital needed",
+     "Annual savings in labour cost",
+     "Market survey fees of Rs. 50,000 paid last year before the project was considered"
+    ],
+    "answer": 4,
+    "explanation": "Costs already incurred (sunk costs) are not relevant because they will not change whatever decision is made. The others are future incremental cash flows."
+   }
+  },
+  {
+   "topic": "Capital investment appraisal",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "A machine costs Rs. 1,000,000 and has a residual value of Rs. 200,000 after 5 years. Total accounting profit over the 5 years is Rs. 1,000,000. Using ARR = average annual profit / average investment, where average investment = (cost + residual value) / 2, what is the ARR?",
+    "options": [
+     "20.0%",
+     "33.3%",
+     "40.0%",
+     "16.7%",
+     "28.6%"
+    ],
+    "answer": 1,
+    "explanation": "Average profit = 1,000,000 / 5 = 200,000. Average investment = (1,000,000 + 200,000)/2 = 600,000. ARR = 200,000 / 600,000 = 33.3%."
+   }
+  },
+  {
+   "topic": "Capital investment appraisal",
+   "paper": "II",
+   "type": "numeric",
+   "difficulty": 2,
+   "marks": 5,
+   "content": {
+    "text": "Dambulla Mills is considering a machine costing Rs. 1,500,000. Net cash inflows: year 1 Rs. 600,000, year 2 Rs. 700,000, year 3 Rs. 800,000. The cost of capital is 10%. Discount factors at 10%: year 1 0.909, year 2 0.826, year 3 0.751. Calculate the net present value (Rs.).",
+    "answer": 224400.0,
+    "tolerance": 0.01,
+    "explanation": "PV = 600,000 x 0.909 + 700,000 x 0.826 + 800,000 x 0.751 = 545,400 + 578,200 + 600,800 = 1,724,400. NPV = 1,724,400 - 1,500,000 = Rs. 224,400."
+   }
+  },
+  {
+   "topic": "Capital investment appraisal",
+   "paper": "II",
+   "type": "numeric",
+   "difficulty": 3,
+   "marks": 6,
+   "content": {
+    "text": "A company plans to replace an old machine with a new one costing Rs. 2,400,000. The old machine will be sold now for Rs. 400,000 (book value Rs. 700,000). Each year for 4 years the new machine will produce: extra sales receipts Rs. 500,000; operating cost savings Rs. 180,000; extra maintenance cost Rs. 60,000; depreciation of the new machine Rs. 600,000 per year. Cost of capital 12%; the 4-year annuity discount factor at 12% is 3.037. Calculate the NPV of the replacement (Rs.). A negative answer should be given with a minus sign.",
+    "answer": -117060.0,
+    "tolerance": 0.01,
+    "explanation": "Relevant annual net cash flow = 500,000 + 180,000 - 60,000 = Rs. 620,000 (depreciation and the book loss on the old machine are non-cash and ignored). PV = 620,000 x 3.037 = 1,882,940. Net initial outlay = 2,400,000 - 400,000 = 2,000,000. NPV = 1,882,940 - 2,000,000 = Rs. -117,060 (negative)."
+   }
+  },
+  {
+   "topic": "Capital investment appraisal",
+   "paper": "II",
+   "type": "structured",
+   "difficulty": 3,
+   "marks": 20,
+   "content": {
+    "text": "Southern Logistics must choose one of two mutually exclusive projects. Each costs Rs. 2,000,000 now and has no residual value. Net cash inflows (Rs. '000):\nYear 1 / 2 / 3 / 4: Project X 800 / 900 / 1,000 / 600; Project Y 1,100 / 900 / 500 / 500.\nThe cost of capital is 10% (discount factors: 0.909, 0.826, 0.751, 0.683). Cash flows arise evenly during each year.\n(a) Calculate the payback period of each project.\n(b) Calculate the NPV of each project.\n(c) Calculate the ARR of each project, based on average investment = cost / 2 and average annual profit = (total inflows - cost) / 4.\n(d) Recommend a project with reasons and mention one weakness of payback.",
+    "model_answer": "(a) X: after 2 years 1,700; remaining 300/1,000 = 0.3, payback 2.3 years. Y: 1,100 + 900 = 2,000, payback 2.0 years.\n(b) PV of X = 727.2 + 743.4 + 751.0 + 409.8 = 2,631.4, NPV = Rs. 631,400. PV of Y = 999.9 + 743.4 + 375.5 + 341.5 = 2,460.3, NPV = Rs. 460,300.\n(c) X: average profit (3,300 - 2,000)/4 = 325; ARR = 325/1,000 = 32.5%. Y: (3,000 - 2,000)/4 = 250; ARR = 25.0%.\n(d) Recommend X: higher NPV (adds more shareholder wealth, uses time value of money) and higher ARR; Y only has the quicker payback. Payback ignores cash flows after the payback date and ignores the time value of money."
+   }
+  },
+  {
+   "topic": "Accounting equation & transaction analysis",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "The owner of a business takes goods that cost Rs. 15,000 for personal use. What is the effect on the accounting equation?",
+    "options": [
+     "Assets decrease by Rs. 15,000 and owner's equity decreases by Rs. 15,000",
+     "Assets increase by Rs. 15,000 and liabilities increase by Rs. 15,000",
+     "Assets decrease by Rs. 15,000 and liabilities decrease by Rs. 15,000",
+     "Owner's equity increases by Rs. 15,000 and assets increase by Rs. 15,000",
+     "No effect, because one asset is exchanged for another"
+    ],
+    "answer": 0,
+    "explanation": "Inventory (an asset) falls and drawings reduce capital by the same amount; liabilities are unaffected."
+   }
+  },
+  {
+   "topic": "Accounting equation & transaction analysis",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "At the start of the year a trader's assets were Rs. 1,500,000 and liabilities Rs. 400,000. During the year profit was Rs. 350,000, drawings Rs. 120,000 and additional capital of Rs. 200,000 was introduced. What is the closing owner's equity?",
+    "options": [
+     "Rs. 1,770,000",
+     "Rs. 1,330,000",
+     "Rs. 1,530,000",
+     "Rs. 1,930,000",
+     "Rs. 1,650,000"
+    ],
+    "answer": 2,
+    "explanation": "Opening equity = 1,500,000 - 400,000 = 1,100,000. Closing = 1,100,000 + 350,000 - 120,000 + 200,000 = Rs. 1,530,000."
+   }
+  },
+  {
+   "topic": "Accounting equation & transaction analysis",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 3,
+   "marks": 1,
+   "content": {
+    "text": "At the year end a business had assets of Rs. 2,400,000 and liabilities of Rs. 900,000. Opening capital was Rs. 1,000,000, drawings during the year Rs. 180,000 and additional capital introduced Rs. 300,000. What was the profit for the year?",
+    "options": [
+     "Rs. 500,000",
+     "Rs. 680,000",
+     "Rs. 320,000",
+     "Rs. 200,000",
+     "Rs. 380,000"
+    ],
+    "answer": 4,
+    "explanation": "Closing equity = 2,400,000 - 900,000 = 1,500,000. Profit = closing equity - opening equity + drawings - capital introduced = 500,000 + 180,000 - 300,000 = Rs. 380,000."
+   }
+  },
+  {
+   "topic": "Accounting equation & transaction analysis",
+   "paper": "II",
+   "type": "numeric",
+   "difficulty": 2,
+   "marks": 5,
+   "content": {
+    "text": "A trader started with Rs. 500,000 cash capital. Then: bought equipment for cash Rs. 150,000; bought goods on credit Rs. 200,000; sold goods for cash Rs. 260,000 (cost of those goods Rs. 160,000); paid Rs. 120,000 to the supplier; paid rent Rs. 20,000 in cash. Calculate total assets (Rs.) after these transactions.",
+    "answer": 660000,
+    "tolerance": 0.01,
+    "explanation": "Cash = 500 - 150 + 260 - 120 - 20 = 470; equipment 150; inventory 200 - 160 = 40; total assets = Rs. 660,000. Check: liabilities 80 + equity (500 + 100 gross profit - 20 rent = 580) = 660."
+   }
+  },
+  {
+   "topic": "Accounting equation & transaction analysis",
+   "paper": "II",
+   "type": "numeric",
+   "difficulty": 2,
+   "marks": 4,
+   "content": {
+    "text": "A shop's cash sales were Rs. 900,000. Cost of goods sold Rs. 600,000; expenses paid Rs. 110,000; an expense of Rs. 15,000 is accrued; depreciation Rs. 40,000. The owner withdrew Rs. 50,000 cash. Calculate the net increase in owner's equity (Rs.).",
+    "answer": 85000,
+    "tolerance": 0.01,
+    "explanation": "Profit = 900 - 600 - 110 - 15 - 40 = 135 (Rs. '000) = Rs. 135,000. Less drawings 50,000 = Rs. 85,000 increase in equity."
+   }
+  },
+  {
+   "topic": "Accounting equation & transaction analysis",
+   "paper": "II",
+   "type": "structured",
+   "difficulty": 3,
+   "marks": 15,
+   "content": {
+    "text": "Kumari opens a retail shop. Transactions (Rs.):\n1 Owner invests cash 800,000. 2 Bank loan received 400,000. 3 Equipment bought by cheque 300,000. 4 Goods bought on credit 500,000. 5 Goods sold on credit 450,000 (cost 300,000). 6 Goods sold for cash 200,000 (cost 120,000). 7 Rent paid in cash 40,000. 8 Received from credit customers 250,000. 9 Paid suppliers 350,000. 10 Owner withdrew cash 60,000.\n(a) Show the effect of each transaction on the accounting equation (Assets = Liabilities + Owner's equity).\n(b) Calculate the profit for the period.\n(c) Prepare the statement of financial position at the end.",
+    "model_answer": "(a) 1: cash +800, capital +800. 2: cash +400, loan +400. 3: cash -300, equipment +300. 4: inventory +500, payables +500. 5: receivables +450, inventory -300, equity +150. 6: cash +200, inventory -120, equity +80. 7: cash -40, equity -40. 8: cash +250, receivables -250. 9: cash -350, payables -350. 10: cash -60, equity -60.\n(b) Profit = (450 - 300) + (200 - 120) - 40 = Rs. 190,000.\n(c) Assets: equipment 300,000; inventory 80,000; receivables 200,000; cash and bank 900,000 = Rs. 1,480,000. Equity: capital 800,000 + profit 190,000 - drawings 60,000 = 930,000. Liabilities: bank loan 400,000; payables 150,000. Total equity and liabilities = Rs. 1,480,000, agreeing with total assets."
+   }
+  },
+  {
+   "topic": "Company - financial statements",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "A company reports profit for the year of Rs. 640,000, a revaluation gain on land of Rs. 250,000 (recognised in other comprehensive income) and paid dividends of Rs. 100,000. What is the total comprehensive income for the year?",
+    "options": [
+     "Rs. 790,000",
+     "Rs. 990,000",
+     "Rs. 640,000",
+     "Rs. 890,000",
+     "Rs. 390,000"
+    ],
+    "answer": 3,
+    "explanation": "TCI = profit + other comprehensive income = 640,000 + 250,000 = Rs. 890,000. Dividends are a distribution shown in the statement of changes in equity, not an expense."
+   }
+  },
+  {
+   "topic": "Company - financial statements",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "Opening retained earnings Rs. 1,200,000; profit for the year Rs. 450,000; dividends declared and paid Rs. 180,000; transfer to general reserve Rs. 100,000. What are the closing retained earnings?",
+    "options": [
+     "Rs. 1,370,000",
+     "Rs. 1,650,000",
+     "Rs. 1,470,000",
+     "Rs. 1,570,000",
+     "Rs. 1,550,000"
+    ],
+    "answer": 0,
+    "explanation": "1,200,000 + 450,000 - 180,000 - 100,000 = Rs. 1,370,000."
+   }
+  },
+  {
+   "topic": "Company - financial statements",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Which of the following is presented under other comprehensive income in the statement of comprehensive income of a company applying LKAS 16 (revaluation model)?",
+    "options": [
+     "Dividends paid to shareholders",
+     "Loss on disposal of a vehicle",
+     "Revaluation surplus on land and buildings",
+     "Income tax expense for the year",
+     "Finance cost on debentures"
+    ],
+    "answer": 2,
+    "explanation": "A revaluation gain on property, plant and equipment is recognised in other comprehensive income. The other items are either distributions or items of profit or loss."
+   }
+  },
+  {
+   "topic": "Company - financial statements",
+   "paper": "II",
+   "type": "numeric",
+   "difficulty": 2,
+   "marks": 4,
+   "content": {
+    "text": "A company's gross profit is Rs. 2,500,000; distribution costs Rs. 400,000; administrative expenses Rs. 520,000; other income Rs. 80,000; finance cost Rs. 150,000. Income tax is 30% of profit before tax. Calculate the profit for the year (Rs.).",
+    "answer": 1057000.0,
+    "tolerance": 0.01,
+    "explanation": "PBT = 2,500 - 400 - 520 + 80 - 150 = 1510 (Rs. '000). Tax 30% = 453. Profit for the year = 1,510 - 453 = Rs. 1,057,000."
+   }
+  },
+  {
+   "topic": "Company - financial statements",
+   "paper": "II",
+   "type": "numeric",
+   "difficulty": 2,
+   "marks": 4,
+   "content": {
+    "text": "A company at the start of the year had stated capital Rs. 3,800,000 and retained earnings Rs. 900,000. During the year: profit Rs. 700,000; dividends paid Rs. 250,000; a bonus issue of Rs. 200,000 was made out of retained earnings; a revaluation reserve of Rs. 600,000 was created on revaluing land. Calculate total equity at the end of the year (Rs.).",
+    "answer": 5750000,
+    "tolerance": 0.01,
+    "explanation": "Stated capital = 3,800,000 + 200,000 = 4,000,000. Retained earnings = 900,000 + 700,000 - 250,000 - 200,000 = 1,150,000. Revaluation reserve 600,000. Total equity = Rs. 5,750,000. (A bonus issue only moves amounts between components.)"
+   }
+  },
+  {
+   "topic": "Company - financial statements",
+   "paper": "II",
+   "type": "structured",
+   "difficulty": 3,
+   "marks": 20,
+   "content": {
+    "text": "Rajarata Industries PLC trial balance at 31 March (Rs. '000):\nDebit: Land and buildings (cost) 6,000; Plant (cost) 3,000; Inventory at 1 April 600; Trade receivables 750; Bank 400; Purchases 4,000; Distribution costs 520; Administrative expenses 680; Debenture interest paid 60; Interim dividend paid 100.\nCredit: Stated capital 5,000; Revenue 8,000; Trade payables 520; 12% Debentures 1,000; Accumulated depreciation - buildings 600; Accumulated depreciation - plant 800; Retained earnings at 1 April 190.\nAdjustments: (1) Closing inventory Rs. 700. (2) Land and buildings includes land Rs. 2,000; depreciate buildings at 3% on cost. (3) Depreciate plant at 10% on cost. (4) Debenture interest for the second half-year Rs. 60 is unpaid. (5) Income tax is 30% of profit before tax. (6) A final dividend proposed after the reporting date is not recognised as a liability (LKAS 10).\n(a) Prepare the statement of profit or loss for the year.\n(b) Prepare the statement of financial position at 31 March.\n(c) Explain why the proposed final dividend is not a liability.",
+    "model_answer": "(a) Revenue 8,000; cost of sales 600 + 4,000 - 700 = 3,900; gross profit 4,100; distribution 520; administrative 680; depreciation buildings 120 and plant 300; finance cost 120 (60 paid + 60 accrued). Profit before tax = 4,100 - 520 - 680 - 420 - 120 = 2360. Tax 30% = 708. Profit for the year = 1652.\n(b) Non-current assets: land and buildings 6,000 - 720 = 5,280; plant 3,000 - 1,100 = 1,900. Current assets: inventory 700, receivables 750, bank 400. Total assets = 9,030. Equity: stated capital 5,000; retained earnings 190 + 1652 - 100 = 1,742; total equity 6,742. Non-current liability: debentures 1,000. Current liabilities: payables 520, accrued interest 60, tax payable 708. Total equity and liabilities = 9,030, which equals total assets.\n(c) A liability exists only when there is a present obligation at the reporting date. A dividend proposed or declared after that date creates no obligation at the date, so under LKAS 10 it is disclosed in a note, not recognised."
+   }
+  },
+  {
+   "topic": "Non-profit organisations",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "A society received subscriptions of Rs. 640,000 during the year. Subscriptions in arrears: opening Rs. 40,000, closing Rs. 55,000. Subscriptions received in advance: opening Rs. 25,000, closing Rs. 30,000. What is the subscription income for the year?",
+    "options": [
+     "Rs. 640,000",
+     "Rs. 650,000",
+     "Rs. 630,000",
+     "Rs. 660,000",
+     "Rs. 620,000"
+    ],
+    "answer": 1,
+    "explanation": "Subscription account: credits - advance b/f 25,000, cash 640,000, arrears c/f 55,000; debits - arrears b/f 40,000, advance c/f 30,000. Income (balancing figure) = 25,000 + 640,000 + 55,000 - 40,000 - 30,000 = Rs. 650,000."
+   }
+  },
+  {
+   "topic": "Non-profit organisations",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Which of the following appears in the receipts and payments account of a club but NOT in its income and expenditure account?",
+    "options": [
+     "Payment of electricity bill",
+     "Receipt of annual subscriptions",
+     "Salary paid to the groundsman",
+     "Purchase of furniture for the clubhouse",
+     "Interest received on a fixed deposit"
+    ],
+    "answer": 3,
+    "explanation": "The purchase of furniture is a capital payment; it is added to the assets in the statement of financial position. Revenue receipts and payments appear in both statements (after adjustments)."
+   }
+  },
+  {
+   "topic": "Non-profit organisations",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "A club credits life membership fees to a Life Membership Fund and transfers 10% of the fund balance (including fees received during the year) to income each year. The fund at the start of the year was Rs. 360,000 and Rs. 240,000 was received from new life members during the year. How much is credited to income and expenditure for the year?",
+    "options": [
+     "Rs. 60,000",
+     "Rs. 36,000",
+     "Rs. 24,000",
+     "Rs. 600,000",
+     "Rs. 240,000"
+    ],
+    "answer": 0,
+    "explanation": "Fund including new fees = 360,000 + 240,000 = 600,000. Income = 10% x 600,000 = Rs. 60,000; the fund carries Rs. 540,000 to the liabilities/equity section."
+   }
+  },
+  {
+   "topic": "Non-profit organisations",
+   "paper": "II",
+   "type": "numeric",
+   "difficulty": 2,
+   "marks": 4,
+   "content": {
+    "text": "A sports club runs a canteen. Canteen sales Rs. 480,000; opening inventory Rs. 30,000; purchases Rs. 340,000; closing inventory Rs. 50,000; canteen wages Rs. 60,000. Calculate the canteen profit (Rs.).",
+    "answer": 100000,
+    "tolerance": 0.01,
+    "explanation": "Cost of goods sold = 30,000 + 340,000 - 50,000 = 320,000. Gross profit = 480,000 - 320,000 = 160,000. Less wages 60,000 = Rs. 100,000."
+   }
+  },
+  {
+   "topic": "Non-profit organisations",
+   "paper": "II",
+   "type": "numeric",
+   "difficulty": 2,
+   "marks": 5,
+   "content": {
+    "text": "At 1 January an association's assets were: building Rs. 2,500,000; equipment Rs. 600,000; investments Rs. 400,000; cash Rs. 150,000; subscriptions in arrears Rs. 40,000. Liabilities: creditors Rs. 90,000; subscriptions received in advance Rs. 25,000. Calculate the accumulated fund at 1 January (Rs.).",
+    "answer": 3575000,
+    "tolerance": 0.01,
+    "explanation": "Assets = 2,500 + 600 + 400 + 150 + 40 = 3,690 (Rs. '000). Liabilities = 90 + 25 = 115. Accumulated fund = 3,690 - 115 = Rs. 3,575,000."
+   }
+  },
+  {
+   "topic": "Non-profit organisations",
+   "paper": "II",
+   "type": "structured",
+   "difficulty": 3,
+   "marks": 20,
+   "content": {
+    "text": "Galle Youth Sports Club - receipts and payments account for the year (Rs.):\nReceipts: Balance b/f 85,000; subscriptions 540,000; donations 120,000; entrance fees 30,000; tournament entry fees 150,000; bank interest 24,000.\nPayments: salaries 180,000; tournament expenses 110,000; sports equipment purchased 200,000; electricity 62,000; printing 18,000.\nAdditional information: Subscriptions in arrears: opening 30,000, closing 45,000. Subscriptions in advance: opening 10,000, closing 20,000. Salaries outstanding at year end 15,000. Of the donations, Rs. 50,000 was received for the building fund (to be capitalised). Sports equipment at cost at the start was Rs. 900,000; depreciation is 10% on the cost of equipment held at year end.\n(a) Calculate the closing cash balance.\n(b) Calculate the subscription income for the year.\n(c) Prepare the income and expenditure account (show the tournament as a net surplus).\n(d) State how the building fund donation and the equipment purchase are treated.",
+    "model_answer": "(a) Receipts for the year total 864,000) ; payments 570,000. Closing cash = 85,000 + 864,000 - 570,000 = Rs. 379,000.\n(b) Subscription income = 540,000 - 30,000 + 45,000 + 10,000 - 20,000 = Rs. 545,000.\n(c) Income: subscriptions 545,000; donations (120,000 - 50,000) 70,000; entrance fees 30,000; tournament surplus (150,000 - 110,000) 40,000; interest 24,000; total 709,000. Expenditure: salaries (180,000 + 15,000) 195,000; electricity 62,000; printing 18,000; depreciation of equipment (10% x 1,100,000) 110,000; total 385,000. Surplus for the year = Rs. 324,000.\n(d) The Rs. 50,000 building fund donation is a capital receipt added directly to the accumulated fund/building fund in the statement of financial position, not income. The equipment purchase is a capital payment, recorded as a non-current asset and depreciated, not expenditure."
+   }
+  },
+  {
+   "topic": "Statement of cash flows",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "Under LKAS 7, which of the following is classified as cash and cash equivalents?",
+    "options": [
+     "A fixed deposit with an original maturity of one year",
+     "Investment in the shares of another listed company",
+     "A loan receivable from a director",
+     "Inventory of goods held for sale",
+     "A treasury bill with an original maturity of two months"
+    ],
+    "answer": 4,
+    "explanation": "Cash equivalents are short-term highly liquid investments (original maturity of three months or less) readily convertible to known amounts of cash with insignificant risk of change in value."
+   }
+  },
+  {
+   "topic": "Statement of cash flows",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 3,
+   "marks": 1,
+   "content": {
+    "text": "Profit before tax Rs. 900,000 after charging depreciation Rs. 150,000, interest expense Rs. 80,000 and crediting profit on sale of equipment Rs. 30,000. Inventory increased by Rs. 70,000, receivables increased by Rs. 50,000, payables decreased by Rs. 40,000. Interest paid was Rs. 80,000 and income tax paid Rs. 120,000 (interest paid is classified as operating). What is net cash from operating activities?",
+    "options": [
+     "Rs. 940,000",
+     "Rs. 740,000",
+     "Rs. 820,000",
+     "Rs. 780,000",
+     "Rs. 660,000"
+    ],
+    "answer": 1,
+    "explanation": "Cash generated before interest and tax = 900 + 150 + 80 - 30 - 70 - 50 - 40 = 940 (Rs. '000). Less interest paid 80 and tax paid 120 = Rs. 740,000."
+   }
+  },
+  {
+   "topic": "Statement of cash flows",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Which of the following is a financing activity cash flow?",
+    "options": [
+     "Cash received from customers",
+     "Purchase of land",
+     "Proceeds from sale of machinery",
+     "Proceeds from issuing debentures",
+     "Income tax paid"
+    ],
+    "answer": 3,
+    "explanation": "Financing activities change the size and composition of contributed equity and borrowings. Customer receipts and tax are operating; land and machinery are investing."
+   }
+  },
+  {
+   "topic": "Statement of cash flows",
+   "paper": "II",
+   "type": "numeric",
+   "difficulty": 2,
+   "marks": 4,
+   "content": {
+    "text": "Cost of sales Rs. 2,400,000. Inventory: opening Rs. 300,000, closing Rs. 360,000. Trade payables for goods: opening Rs. 220,000, closing Rs. 250,000. Calculate the cash paid to suppliers (Rs.).",
+    "answer": 2430000,
+    "tolerance": 0.01,
+    "explanation": "Purchases = 2,400,000 + 360,000 - 300,000 = 2,460,000. Payables increased by 30,000, so cash paid = 2,460,000 - 30,000 = Rs. 2,430,000."
+   }
+  },
+  {
+   "topic": "Statement of cash flows",
+   "paper": "II",
+   "type": "numeric",
+   "difficulty": 3,
+   "marks": 5,
+   "content": {
+    "text": "Property, plant and equipment: opening carrying amount Rs. 3,200,000; additions at cost Rs. 1,200,000; depreciation charged Rs. 600,000; closing carrying amount Rs. 3,500,000. The only disposal gave a profit on disposal of Rs. 50,000. Calculate the cash proceeds from the disposal (Rs.).",
+    "answer": 350000,
+    "tolerance": 0.01,
+    "explanation": "Carrying amount disposed = 3,200 + 1,200 - 600 - 3,500 = 300 (Rs. '000). Proceeds = carrying amount + profit = 300,000 + 50,000 = Rs. 350,000."
+   }
+  },
+  {
+   "topic": "Statement of cash flows",
+   "paper": "II",
+   "type": "structured",
+   "difficulty": 3,
+   "marks": 20,
+   "content": {
+    "text": "Uva Traders PLC (Rs. '000):\nStatement of financial position: Year 0 / Year 1 -\nProperty, plant and equipment (net) 4,000 / 4,300; Inventory 600 / 750; Trade receivables 450 / 520; Cash and cash equivalents 200 / 240;\nTrade payables 380 / 330; Income tax payable 120 / 150; Long-term loan 1,500 / 1,200; Stated capital 3,000 / 3,500; Retained earnings 250 / 630.\nAdditional information for Year 1: profit before tax 900; income tax expense 240; finance cost 100 (all paid in cash); depreciation 500; PPE with carrying amount 200 was sold at a profit of 30; PPE additions were purchased for cash; shares issued for cash 500; part of the loan was repaid; dividends paid 280.\n(a) Prepare the statement of cash flows for Year 1 using the indirect method (interest paid in operating activities).\n(b) Show that the net change agrees with the change in cash and cash equivalents.\n(c) State why depreciation is added back.",
+    "model_answer": "(a) Operating: profit before tax 900 + depreciation 500 + finance cost 100 - profit on disposal 30 = 1,470; increase in inventory (150); increase in receivables (70); decrease in payables (50) = cash generated 1,200; interest paid (100); tax paid (120 + 240 - 150 = 210) -> net cash from operating activities 890.\nInvesting: purchase of PPE (1,000) [4,000 + additions - 500 - 200 = 4,300]; proceeds from disposal 230 [200 + 30] -> net (770).\nFinancing: shares issued 500; loan repaid (300); dividends paid (280) -> net (80).\n(b) Net increase = 890 - 770 - 80 = 40. Opening cash 200 + 40 = 240, equal to closing cash in the statement of financial position.\n(c) Depreciation is a non-cash expense that reduced profit but did not involve any cash outflow, so it is added back to arrive at cash flow from operations."
+   }
+  },
+  {
+   "topic": "Source documents & books of prime entry",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "A trader returns defective goods to a supplier and sends a document to the supplier showing the value of goods returned and requesting a reduction in the amount owed. What is this document?",
+    "options": [
+     "Credit note",
+     "Invoice",
+     "Debit note",
+     "Receipt",
+     "Goods received note"
+    ],
+    "answer": 2,
+    "explanation": "The buyer returning goods issues a debit note (it reduces the buyer's payable). The supplier, in reply, issues a credit note."
+   }
+  },
+  {
+   "topic": "Source documents & books of prime entry",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "Which one of the following transactions is first recorded in the journal proper (general journal)?",
+    "options": [
+     "Sale of goods on credit to a customer",
+     "Purchase of goods on credit from a supplier",
+     "Payment of wages by cheque",
+     "Return of goods by a customer",
+     "Purchase of a motor vehicle on credit from a dealer"
+    ],
+    "answer": 4,
+    "explanation": "Credit sale goes to the sales day book, credit purchase of goods to the purchases day book, wages by cheque to the cash book, returns to the returns books. Credit purchase of a non-trading asset has no special book, so the journal is used."
+   }
+  },
+  {
+   "topic": "Source documents & books of prime entry",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "A VAT-registered trader made these sales (amounts exclude VAT): credit sales to Nimal Rs. 50,000, credit sales to Fernando Rs. 120,000, a cash sale Rs. 30,000, and credit sales to Hassan Rs. 80,000. VAT is 18%. What total VAT will be recorded in the sales day book?",
+    "options": [
+     "Rs. 50,400",
+     "Rs. 45,000",
+     "Rs. 54,000",
+     "Rs. 250,000",
+     "Rs. 27,000"
+    ],
+    "answer": 1,
+    "explanation": "Only credit sales are entered in the sales day book: (50,000 + 120,000 + 80,000) x 18% = Rs. 45,000. The cash sale goes to the cash book. 54,000 includes the cash sale."
+   }
+  },
+  {
+   "topic": "Source documents & books of prime entry",
+   "paper": "II",
+   "type": "numeric",
+   "difficulty": 2,
+   "marks": 5,
+   "content": {
+    "text": "A trader's purchases day book contains three invoices (VAT 18% is calculated on the amount after trade discount): (1) list price Rs. 40,000, trade discount 10%; (2) list price Rs. 25,000, trade discount 20%; (3) list price Rs. 60,000, trade discount 5%. What is the total amount credited to the trade payables control account (Rs.)?",
+    "answer": 133340.0,
+    "tolerance": 0.01,
+    "explanation": "Net amounts: 36,000; 20,000; 57,000 = 113,000. VAT 18% = 20,340. Total = 113,000 + 20,340 = Rs. 133,340 (invoice totals 42,480 + 23,600 + 67,260)."
+   }
+  },
+  {
+   "topic": "Source documents & books of prime entry",
+   "paper": "II",
+   "type": "numeric",
+   "difficulty": 2,
+   "marks": 5,
+   "content": {
+    "text": "In a month a trader made credit sales of Rs. 150,000 (excluding VAT) and cash sales of Rs. 177,000 (including VAT). VAT rate is 18%. Calculate the total output VAT for the month (Rs.).",
+    "answer": 54000.0,
+    "tolerance": 0.01,
+    "explanation": "VAT on credit sales = 150,000 x 18% = 27,000. VAT in cash sales = 177,000 x 18/118 = 27,000. Total output VAT = Rs. 54,000."
+   }
+  },
+  {
+   "topic": "Source documents & books of prime entry",
+   "paper": "II",
+   "type": "structured",
+   "difficulty": 3,
+   "marks": 20,
+   "content": {
+    "text": "Nelum Stores is VAT registered (18%). Transactions in March:\n1. Bought goods on credit from Ruwan Traders Rs. 140,000 plus VAT.\n2. Sold goods on credit to Perera & Sons Rs. 150,000 plus VAT.\n3. Returned goods costing Rs. 20,000 (excluding VAT) to Ruwan Traders.\n4. Perera & Sons returned goods Rs. 10,000 (excluding VAT).\n5. Paid shop rent Rs. 45,000 by cheque.\n6. Bought an office computer on credit from Tech World Rs. 180,000 (no VAT to be considered).\n7. The owner took goods costing Rs. 12,000 for personal use.\n8. Reimbursed the petty cash imprest with a cheque for Rs. 8,500.\n(a) For each transaction name the source document and the book of prime entry.\n(b) Give the journal entries for transactions 6 and 7.\n(c) Calculate the net VAT payable for transactions 1 to 4.",
+    "model_answer": "(a) 1: supplier's invoice (purchase invoice) - purchases day book (total 165,200). 2: sales invoice (copy) - sales day book (total 177,000). 3: debit note issued - purchases returns day book (23,600 including VAT). 4: credit note issued - sales returns day book (11,800 including VAT). 5: cheque counterfoil/rent receipt - cash book (bank column). 6: supplier invoice - journal proper. 7: internal memo/owner's authority - journal proper. 8: petty cash vouchers and cheque counterfoil - cash book and petty cash book (reimbursement).\n(b) 6: Dr Office equipment 180,000; Cr Tech World (payable) 180,000 (narration: computer bought on credit). 7: Dr Drawings 12,000; Cr Purchases (or Inventory) 12,000.\n(c) Output VAT = (150,000 - 10,000) x 18% = 25,200. Input VAT = (140,000 - 20,000) x 18% = 21,600. Net VAT payable to the Department of Inland Revenue = 25,200 - 21,600 = Rs. 3,600."
+   }
+  }
+ ],
+ "business-studies": [
+  {
+   "topic": "Financial institutions, banking & money",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Which of the following is a function of a country's central bank rather than of a commercial bank?",
+    "options": [
+     "Issuing currency notes and coins",
+     "Accepting savings deposits from the public",
+     "Granting overdraft facilities to traders",
+     "Providing safe deposit lockers to customers",
+     "Collecting cheques on behalf of customers"
+    ],
+    "answer": 0,
+    "explanation": "Issuing currency is a central bank function (in Sri Lanka, the Central Bank of Sri Lanka). The other activities are normal commercial bank services."
+   }
+  },
+  {
+   "topic": "Financial institutions, banking & money",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "A cheque bearing two parallel lines across its face with the words 'Account Payee Only' is a cheque with a ...",
+    "options": [
+     "general crossing only, so cash can be drawn at the counter",
+     "restrictive crossing, so the proceeds must be credited to the payee's account",
+     "blank endorsement, so anyone may cash it",
+     "stale date, so it cannot be honoured",
+     "bearer status, so it is payable to the holder"
+    ],
+    "answer": 1,
+    "explanation": "Adding 'Account Payee Only' restricts payment to the account of the named payee, which protects against fraud."
+   }
+  },
+  {
+   "topic": "Financial institutions, banking & money",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "A trader says, 'Rs 250,000 is the price of this machine.' Which function of money is mainly being used?",
+    "options": [
+     "Store of value",
+     "Medium of exchange",
+     "Unit of account (measure of value)",
+     "Standard of deferred payment",
+     "Legal protection of savings"
+    ],
+    "answer": 2,
+    "explanation": "Expressing the worth of a good in money terms is the measure of value (unit of account) function."
+   }
+  },
+  {
+   "topic": "Financial institutions, banking & money",
+   "paper": "I",
+   "type": "fill_blank",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "The institution that acts as banker to the government and to the commercial banks of Sri Lanka is the ______ .",
+    "answers": [
+     "Central Bank of Sri Lanka",
+     "Central Bank",
+     "CBSL"
+    ],
+    "explanation": "The Central Bank acts as banker to the government and as the bankers' bank."
+   }
+  },
+  {
+   "topic": "Financial institutions, banking & money",
+   "paper": "II",
+   "type": "structured",
+   "difficulty": 2,
+   "marks": 12,
+   "content": {
+    "text": "Lanka Heritage Bank, a licensed commercial bank, has opened a new branch in Kurunegala. Several small garment and agro-processing firms in the area have approached the branch.\n(a) Identify four services the bank can offer these small firms. (4 marks)\n(b) Distinguish between a savings account and a fixed deposit account. (4 marks)\n(c) Explain why the bank may ask a small firm for security (collateral) before granting a loan, and name two types of security. (4 marks)\n(Total 12 marks)",
+    "model_answer": "(a) Current account with cheque facilities; term loans and overdrafts for working capital; collection and payment services such as fund transfers and standing orders; trade services such as letters of credit; leasing; internet/mobile banking and card payment (merchant) facilities. Any four.\n(b) A savings account is withdrawable on demand or with few restrictions, pays a lower rate of interest and is meant for accumulating small funds. A fixed deposit is placed for an agreed period, cannot normally be withdrawn before maturity without penalty and earns a higher interest rate.\n(c) Lending involves the risk of non-repayment, and the money belongs to depositors, so the bank secures itself with an asset it can sell to recover the loan if the borrower defaults. Security also makes the borrower more committed to repay. Examples: mortgage of land or buildings, pledge of machinery or stock, guarantee by a third party, lien on fixed deposits, assignment of a life policy."
+   }
+  },
+  {
+   "topic": "International trade",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "In a year a country exported goods worth Rs 8,400 million and imported goods worth Rs 11,250 million. The balance of trade is ...",
+    "options": [
+     "a surplus of Rs 2,850 million",
+     "a deficit of Rs 19,650 million",
+     "a surplus of Rs 3,000 million",
+     "a deficit of Rs 2,850 million",
+     "a deficit of Rs 1,425 million"
+    ],
+    "answer": 3,
+    "explanation": "Balance of trade = exports - imports = 8,400 - 11,250 = -2,850, a deficit of Rs 2,850 million."
+   }
+  },
+  {
+   "topic": "International trade",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Which of the following is an invisible export?",
+    "options": [
+     "Black tea sent to Dubai",
+     "Coconut oil shipped to Europe",
+     "Garments sent to the USA",
+     "Rubber gloves sent to Japan",
+     "Earnings from foreign tourists staying in Sri Lankan hotels"
+    ],
+    "answer": 4,
+    "explanation": "Services such as tourism are intangible and are called invisible trade; the others are physical goods (visible trade)."
+   }
+  },
+  {
+   "topic": "International trade",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "The main purpose of a letter of credit in international trade is to ...",
+    "options": [
+     "assure the exporter of payment by substituting the bank's promise for the importer's",
+     "fix the rate of import duty on goods",
+     "describe the quality of the goods shipped",
+     "transfer ownership of goods to the carrier",
+     "give insurance cover during sea transport"
+    ],
+    "answer": 0,
+    "explanation": "A letter of credit issued by the importer's bank guarantees payment to the exporter when the stated documents are presented, reducing the risk of non-payment."
+   }
+  },
+  {
+   "topic": "International trade",
+   "paper": "I",
+   "type": "true_false",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Imposing a tariff on imported goods generally raises the price of those goods in the domestic market.",
+    "answer": true,
+    "explanation": "A tariff is a tax on imports; it adds to the cost, and normally the domestic selling price rises, which protects local producers."
+   }
+  },
+  {
+   "topic": "International trade",
+   "paper": "II",
+   "type": "structured",
+   "difficulty": 2,
+   "marks": 12,
+   "content": {
+    "text": "Ceylon Leaf Exports (Pvt) Ltd, a tea exporter in Colombo, receives its first order from a buyer in the Middle East. The managing director is unsure about the steps to follow.\n(a) Name four documents commonly used in this export transaction and state the purpose of each. (4 marks)\n(b) Explain two benefits of exporting to the company. (4 marks)\n(c) Explain two risks the company faces when trading with an overseas buyer and how each can be reduced. (4 marks)\n(Total 12 marks)",
+    "model_answer": "(a) Commercial invoice - states goods, quantity and price and is the basis of the bill; packing list - details of the packed contents for customs and the buyer; bill of lading - receipt and title document issued by the shipping line; certificate of origin - shows the country where goods were produced, for preferential duty; insurance certificate; customs export declaration for clearance. Any four with purposes.\n(b) Larger market and higher sales volume beyond the limited domestic market; earns foreign exchange; spreads risk across markets; economies of scale and lower unit cost; improved brand image. Any two explained.\n(c) Non-payment by the buyer - reduced by a letter of credit, advance payment or credit checks. Loss or damage in transit - reduced by marine insurance and proper packing. Exchange rate fluctuation - reduced by pricing in a stable currency or forward contracts. Any two with remedies."
+   }
+  },
+  {
+   "topic": "Marketing mix (product, price, promotion, brand)",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "A new herbal toothpaste is launched at a very low price to win a large market share quickly. This is ...",
+    "options": [
+     "skimming pricing",
+     "penetration pricing",
+     "cost-plus pricing only",
+     "prestige pricing",
+     "price discrimination"
+    ],
+    "answer": 1,
+    "explanation": "Penetration pricing sets a low entry price to gain share rapidly; skimming sets a high initial price."
+   }
+  },
+  {
+   "topic": "Marketing mix (product, price, promotion, brand)",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "A product's sales are falling, profits are declining and the firm is withdrawing it from several outlets. Which stage of the product life cycle is this?",
+    "options": [
+     "Introduction",
+     "Growth",
+     "Decline",
+     "Maturity",
+     "Development"
+    ],
+    "answer": 2,
+    "explanation": "Falling sales and profits and withdrawal from outlets are typical of the decline stage."
+   }
+  },
+  {
+   "topic": "Marketing mix (product, price, promotion, brand)",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "A supermarket distributes free tasting samples of a new biscuit in its stores. This is mainly an example of ...",
+    "options": [
+     "personal selling",
+     "public relations",
+     "direct distribution",
+     "sales promotion",
+     "product positioning"
+    ],
+    "answer": 3,
+    "explanation": "Short-term incentives such as free samples to encourage trial are sales promotion tools."
+   }
+  },
+  {
+   "topic": "Marketing mix (product, price, promotion, brand)",
+   "paper": "I",
+   "type": "fill_blank",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "Setting a high price initially for a new innovative product in order to recover development costs from early buyers is called ______ pricing.",
+    "answers": [
+     "skimming",
+     "price skimming",
+     "market skimming"
+    ],
+    "explanation": "Skimming sets a high initial price, later lowered as the product becomes common."
+   }
+  },
+  {
+   "topic": "Marketing mix (product, price, promotion, brand)",
+   "paper": "II",
+   "type": "structured",
+   "difficulty": 2,
+   "marks": 14,
+   "content": {
+    "text": "Ruhuna Herbal Foods, a medium-sized firm in Matara, plans to launch a new herbal tea in tea bags targeted at health-conscious office workers in Colombo.\n(a) State the four elements of the marketing mix. (2 marks)\n(b) Suggest one decision the firm should take under each element for this launch. (8 marks)\n(c) Explain two benefits of building a strong brand for the herbal tea. (4 marks)\n(Total 14 marks)",
+    "model_answer": "(a) Product, price, place (distribution), promotion.\n(b) Product: attractive biodegradable packaging, clear labelling of ingredients, quality assurance and a distinct flavour range. Price: a competitive or slightly premium price reflecting herbal quality and the target group's income; consider introductory discounts. Place: supply through supermarkets, pharmacies and online sales near offices and through distributors in Colombo. Promotion: social media advertising, in-store samples, health-related sponsorships. Any suitable decision per element.\n(c) Brand recognition helps customers identify and repeat-buy, giving loyalty; a strong brand allows a premium price; eases launching new products under the same name; differentiates from competitors. Any two explained."
+   }
+  },
+  {
+   "topic": "Information systems & ICT",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Which of the following is an example of a transaction processing system?",
+    "options": [
+     "A system that predicts sales for the next five years",
+     "A report of quarterly profits for the board",
+     "A system that helps design a new strategy",
+     "A word processor used to write letters",
+     "A supermarket point-of-sale system recording each sale"
+    ],
+    "answer": 4,
+    "explanation": "A TPS records the routine, day-to-day transactions such as sales at the checkout."
+   }
+  },
+  {
+   "topic": "Information systems & ICT",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "Management information systems mainly provide ...",
+    "options": [
+     "summarised periodic reports to help middle managers control operations",
+     "raw daily transactions to clerks",
+     "unstructured strategic forecasts to the board only",
+     "software for graphic design",
+     "network connections between computers"
+    ],
+    "answer": 0,
+    "explanation": "MIS draws on TPS data to produce summary and exception reports for middle management."
+   }
+  },
+  {
+   "topic": "Information systems & ICT",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "Which of the following is a secondary (auxiliary) storage device?",
+    "options": [
+     "RAM",
+     "Hard disk drive",
+     "Cache memory",
+     "CPU register",
+     "ALU"
+    ],
+    "answer": 1,
+    "explanation": "A hard disk stores data permanently; RAM and cache are primary memory and are volatile."
+   }
+  },
+  {
+   "topic": "Information systems & ICT",
+   "paper": "I",
+   "type": "true_false",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Data stored in RAM is lost when the computer is switched off.",
+    "answer": true,
+    "explanation": "RAM is volatile primary memory; data is held only while the power is on."
+   }
+  },
+  {
+   "topic": "Information systems & ICT",
+   "paper": "II",
+   "type": "structured",
+   "difficulty": 2,
+   "marks": 11,
+   "content": {
+    "text": "Island Mart, a supermarket chain with 20 outlets in Sri Lanka, uses a point-of-sale system at the checkouts and a central computer at head office. Management wants better stock control and customer data security.\n(a) Distinguish between a transaction processing system and a decision support system using examples from Island Mart. (4 marks)\n(b) Explain two threats to the security of customer data. (4 marks)\n(c) Suggest three measures to protect the data. (3 marks)\n(Total 11 marks)",
+    "model_answer": "(a) A TPS records routine transactions such as each sale, stock received and payments; it is structured, repetitive and used by operational staff. A DSS uses internal and external data and models to help managers make semi-structured decisions, for example deciding where to open a new outlet or how much stock to hold at festival seasons using sales trends.\n(b) Unauthorised access or hacking could lead to theft or misuse of customer information; malware attack could corrupt or lock files; employee misuse or accidental deletion; hardware failure or power loss causing loss of data. Any two explained.\n(c) Passwords and user access levels; firewalls and antivirus software; encryption of data; regular backups stored off-site; staff training; physical security of servers. Any three."
+   }
+  },
+  {
+   "topic": "Business concepts, needs & wants, classification",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "A commercial bank is classified as part of which sector of business activity?",
+    "options": [
+     "Primary sector",
+     "Secondary sector",
+     "Tertiary (service) sector",
+     "Extractive sector",
+     "Construction sector"
+    ],
+    "answer": 2,
+    "explanation": "Banks provide services; they are tertiary or service-sector businesses."
+   }
+  },
+  {
+   "topic": "Business concepts, needs & wants, classification",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "A bus service that carries goods and passengers from Kandy to Colombo mainly creates ...",
+    "options": [
+     "form utility",
+     "time utility",
+     "possession utility",
+     "place utility",
+     "ownership utility"
+    ],
+    "answer": 3,
+    "explanation": "Moving goods or people to where they are needed adds place utility."
+   }
+  },
+  {
+   "topic": "Business concepts, needs & wants, classification",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "Which of the following is best described as a human NEED rather than a WANT?",
+    "options": [
+     "An imported branded smartphone",
+     "A luxury holiday abroad",
+     "A designer watch",
+     "A new sports car",
+     "Safe drinking water"
+    ],
+    "answer": 4,
+    "explanation": "Water is essential for survival; the other items are wants that depend on tastes and income."
+   }
+  },
+  {
+   "topic": "Business concepts, needs & wants, classification",
+   "paper": "I",
+   "type": "fill_blank",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "A business that converts raw materials into finished goods, such as a garment factory, belongs to the ______ sector.",
+    "answers": [
+     "secondary",
+     "manufacturing",
+     "secondary sector"
+    ],
+    "explanation": "Manufacturing and construction are secondary activities."
+   }
+  },
+  {
+   "topic": "Business concepts, needs & wants, classification",
+   "paper": "II",
+   "type": "structured",
+   "difficulty": 1,
+   "marks": 11,
+   "content": {
+    "text": "Mr. Perera operates the following businesses: a prawn farm in Puttalam, a furniture factory in Moratuwa, a hotel in Galle and a firm that repairs mobile phones in Jaffna.\n(a) Classify each business as primary, secondary or tertiary. (4 marks)\n(b) Define 'business' and state two reasons why people start businesses. (4 marks)\n(c) Explain how businesses satisfy human wants. (3 marks)\n(Total 11 marks)",
+    "model_answer": "(a) Prawn farm - primary (production using natural resources). Furniture factory - secondary (manufacturing). Hotel - tertiary (service). Phone repair - tertiary (service).\n(b) A business is an organisation or activity that produces and/or distributes goods and services to satisfy human wants, normally to earn a profit. Reasons: to earn profit and income; to use own skills or resources; to meet needs of a community; independence; to create employment.\n(c) Businesses use resources to produce goods and services that people want, deliver them at suitable place and time, and sell them at a price consumers can pay, thus creating utility and raising living standards."
+   }
+  },
+  {
+   "topic": "Financial management & ratios",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "A firm has current assets of Rs 480,000 and current liabilities of Rs 300,000. Its current ratio is ...",
+    "options": [
+     "1.6 : 1",
+     "0.63 : 1",
+     "1.2 : 1",
+     "2.0 : 1",
+     "180,000 : 1"
+    ],
+    "answer": 0,
+    "explanation": "Current ratio = 480,000 / 300,000 = 1.6 : 1."
+   }
+  },
+  {
+   "topic": "Financial management & ratios",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "A firm's sales are Rs 1,600,000 and its net profit is Rs 144,000. Its net profit margin is ...",
+    "options": [
+     "8%",
+     "9%",
+     "11.1%",
+     "14.4%",
+     "90%"
+    ],
+    "answer": 1,
+    "explanation": "Net profit margin = 144,000 / 1,600,000 x 100 = 9%."
+   }
+  },
+  {
+   "topic": "Financial management & ratios",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 3,
+   "marks": 1,
+   "content": {
+    "text": "Current assets are Rs 450,000 including inventory of Rs 150,000. Current liabilities are Rs 200,000. The quick (acid test) ratio is ...",
+    "options": [
+     "2.25 : 1",
+     "0.75 : 1",
+     "1.5 : 1",
+     "3.0 : 1",
+     "1.0 : 1"
+    ],
+    "answer": 2,
+    "explanation": "Quick ratio = (450,000 - 150,000) / 200,000 = 1.5 : 1."
+   }
+  },
+  {
+   "topic": "Financial management & ratios",
+   "paper": "I",
+   "type": "fill_blank",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "Cost of goods sold for the year was Rs 900,000 and average inventory was Rs 150,000. The inventory turnover is ______ times.",
+    "answers": [
+     "6",
+     "6 times",
+     "six"
+    ],
+    "explanation": "Inventory turnover = 900,000 / 150,000 = 6 times."
+   }
+  },
+  {
+   "topic": "Financial management & ratios",
+   "paper": "II",
+   "type": "structured",
+   "difficulty": 3,
+   "marks": 16,
+   "content": {
+    "text": "Pearl Isle Traders reports the following for the year: sales Rs 3,600,000; cost of sales Rs 2,340,000; net profit Rs 288,000; current assets Rs 540,000 (including inventory Rs 180,000); current liabilities Rs 360,000; owners' equity Rs 1,200,000; long-term loans Rs 600,000.\n(a) Calculate the gross profit margin, net profit margin, current ratio, quick ratio and the ratio of long-term loans to equity. (10 marks)\n(b) Comment on the firm's liquidity. (3 marks)\n(c) Suggest two ways the firm could improve its profitability. (3 marks)\n(Total 16 marks)",
+    "model_answer": "(a) Gross profit = 3,600,000 - 2,340,000 = 1,260,000; gross margin = 35%. Net profit margin = 288,000 / 3,600,000 = 8%. Current ratio = 540,000 / 360,000 = 1.5 : 1. Quick ratio = (540,000 - 180,000) / 360,000 = 1.0 : 1. Loans to equity = 600,000 / 1,200,000 = 0.5 : 1 (50%).\n(b) A current ratio of 1.5 : 1 and quick ratio of 1 : 1 show the firm can meet short-term obligations, since liquid assets just cover current liabilities. It depends on inventory being sold, so liquidity is acceptable but not strong; compare with industry norms and past years.\n(c) Increase gross margin by negotiating cheaper purchases or raising prices; reduce operating expenses such as administration and distribution costs; increase sales through promotion; improve inventory turnover. Any two with explanation."
+   }
+  },
+  {
+   "topic": "Forms of business organisations",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "A major disadvantage of a sole proprietorship is that ...",
+    "options": [
+     "it has a separate legal personality",
+     "it cannot be started without a government licence",
+     "profits must be shared with shareholders",
+     "the owner has unlimited liability for the debts of the business",
+     "it must publish audited accounts"
+    ],
+    "answer": 3,
+    "explanation": "The sole proprietor and the business are the same in law, so personal assets can be used to settle business debts."
+   }
+  },
+  {
+   "topic": "Forms of business organisations",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "Which of the following best describes a private limited company?",
+    "options": [
+     "A business owned by the government",
+     "A business with unlimited liability",
+     "A business whose shares are freely traded on the stock exchange",
+     "A business owned by one person only",
+     "A company whose shares cannot be offered to the general public"
+    ],
+    "answer": 4,
+    "explanation": "A private company restricts the transfer of shares and does not invite the public to subscribe; liability of members is limited."
+   }
+  },
+  {
+   "topic": "Forms of business organisations",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "Which principle is a key feature of co-operative societies?",
+    "options": [
+     "One member, one vote",
+     "One share, one vote",
+     "Voting rights according to capital invested",
+     "The largest investor controls the society",
+     "Profits are kept entirely by the managers"
+    ],
+    "answer": 0,
+    "explanation": "Co-operatives are democratically controlled by members, irrespective of the number of shares held."
+   }
+  },
+  {
+   "topic": "Forms of business organisations",
+   "paper": "I",
+   "type": "true_false",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "In a company limited by shares, a shareholder's liability is limited to any amount unpaid on the shares he or she holds.",
+    "answer": true,
+    "explanation": "Limited liability protects members' personal assets beyond the unpaid amount on their shares."
+   }
+  },
+  {
+   "topic": "Forms of business organisations",
+   "paper": "II",
+   "type": "structured",
+   "difficulty": 2,
+   "marks": 11,
+   "content": {
+    "text": "Three university friends, Nimali, Kasun and Dilshan, plan to start a catering and event-decoration business in Colombo. They are considering forming a partnership or a private limited company.\n(a) State two features of a partnership. (2 marks)\n(b) Compare the two forms in terms of liability, legal status and continuity. (6 marks)\n(c) Which form would you recommend? Justify. (3 marks)\n(Total 11 marks)",
+    "model_answer": "(a) Two or more persons carry on business together with a view to profit; profits and losses shared as agreed; usually unlimited liability; mutual agency among partners.\n(b) Liability: partners normally have unlimited liability, shareholders of a company have limited liability. Legal status: a partnership generally has no separate legal personality from its partners, while a company is a separate legal person that can own property and sue in its own name. Continuity: a partnership may end on death or withdrawal of a partner; a company continues regardless of changes in members.\n(c) A private limited company is recommended since the business involves contracts and equipment and limited liability protects personal assets; it can attract further investors and has continuity. Acceptable alternative: partnership if they want a simple, low-cost setup with fewer legal formalities, provided the risk is accepted and a written agreement exists."
+   }
+  },
+  {
+   "topic": "Human resource management",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "The outcomes of job analysis are ...",
+    "options": [
+     "a payroll and a budget",
+     "a job description and a job specification",
+     "a job offer and a contract",
+     "a trial balance and a ledger",
+     "an organisation chart and a mission statement"
+    ],
+    "answer": 1,
+    "explanation": "Job analysis studies the tasks and requirements of a job and yields the job description (duties) and job specification (qualifications needed)."
+   }
+  },
+  {
+   "topic": "Human resource management",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "The main purpose of an induction programme is to ...",
+    "options": [
+     "terminate poorly performing staff",
+     "calculate salaries of new employees",
+     "help new employees settle in and understand the organisation",
+     "advertise vacancies",
+     "assess promotions"
+    ],
+    "answer": 2,
+    "explanation": "Induction introduces new employees to colleagues, rules, culture and their job."
+   }
+  },
+  {
+   "topic": "Human resource management",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "Moving employees between different tasks or departments in turn so that they gain broader skills is called ...",
+    "options": [
+     "downsizing",
+     "outsourcing",
+     "job evaluation",
+     "job rotation",
+     "retrenchment"
+    ],
+    "answer": 3,
+    "explanation": "Job rotation is a training and motivation technique where employees move between jobs."
+   }
+  },
+  {
+   "topic": "Human resource management",
+   "paper": "I",
+   "type": "fill_blank",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "A document listing the qualifications, skills and experience required of the person who will do a job is called a job ______ .",
+    "answers": [
+     "specification",
+     "person specification"
+    ],
+    "explanation": "The job specification lists the human requirements of the job."
+   }
+  },
+  {
+   "topic": "Human resource management",
+   "paper": "II",
+   "type": "structured",
+   "difficulty": 2,
+   "marks": 12,
+   "content": {
+    "text": "Sunrise Apparel, a garment factory in Biyagama, faces high labour turnover and frequent absenteeism among machine operators. Management has also noticed low productivity.\n(a) Identify three possible causes of high labour turnover. (3 marks)\n(b) Explain three actions the HR manager can take to retain employees. (6 marks)\n(c) Describe how training can improve productivity. (3 marks)\n(Total 12 marks)",
+    "model_answer": "(a) Low pay compared with competitors; poor working conditions or long hours; lack of career growth; poor supervision; transport and welfare problems; ineffective recruitment so the wrong people are hired. Any three.\n(b) Offer competitive pay and incentives linked to performance; improve working conditions and welfare such as canteen, transport and health facilities; provide career paths and promotion opportunities; involve employees through suggestion schemes and recognition; improve recruitment and induction. Any three explained.\n(c) Training gives operators new skills, which cut errors and wastage and speed up work; it raises confidence and motivation; allows flexible multi-skilling; reduces accidents and supports quality standards, thus higher output per worker."
+   }
+  },
+  {
+   "topic": "E-business & e-commerce",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "A Sri Lankan garment manufacturer orders buttons from a supplier through a web portal. This is an example of ...",
+    "options": [
+     "B2C e-commerce",
+     "C2C e-commerce",
+     "G2C e-government",
+     "M-commerce only",
+     "B2B e-commerce"
+    ],
+    "answer": 4,
+    "explanation": "Transactions between two businesses are B2B."
+   }
+  },
+  {
+   "topic": "E-business & e-commerce",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "Which of the following shows that a web page uses a secure, encrypted connection?",
+    "options": [
+     "The address begins with https and a padlock icon is displayed",
+     "The address begins with www",
+     "The page has many advertisements",
+     "The page loads quickly",
+     "The website uses a .lk domain"
+    ],
+    "answer": 0,
+    "explanation": "HTTPS indicates data is encrypted using SSL/TLS between browser and server."
+   }
+  },
+  {
+   "topic": "E-business & e-commerce",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "A key advantage of e-commerce for a small business is that it ...",
+    "options": [
+     "removes the need for any competition",
+     "allows customers to buy at any time and from any location",
+     "guarantees profits",
+     "eliminates all delivery costs",
+     "removes security risks"
+    ],
+    "answer": 1,
+    "explanation": "Online selling gives 24-hour access and a wider market, though delivery and security still need management."
+   }
+  },
+  {
+   "topic": "E-business & e-commerce",
+   "paper": "I",
+   "type": "true_false",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "E-commerce is a broader concept than e-business, covering all internal business processes such as online HR and inventory systems.",
+    "answer": false,
+    "explanation": "E-business is the broader term; e-commerce is the buying and selling part of e-business."
+   }
+  },
+  {
+   "topic": "E-business & e-commerce",
+   "paper": "II",
+   "type": "structured",
+   "difficulty": 2,
+   "marks": 13,
+   "content": {
+    "text": "Kalpana runs a small batik clothing business in Kandy selling only from her shop. She wishes to open an online store to reach customers in Colombo and overseas.\n(a) Explain two benefits to Kalpana of selling online. (4 marks)\n(b) Identify three challenges she may face. (3 marks)\n(c) Suggest three methods by which customers can pay online and one precaution for each. (6 marks)\n(Total 13 marks)",
+    "model_answer": "(a) Wider market reach beyond Kandy, including exporting, thus higher sales; lower operating costs than expanding showrooms; open 24 hours; can gather customer data for targeted promotion. Any two explained.\n(b) Cyber security and fraud; delivery logistics and returns; customers cannot touch fabric so trust problems; internet and technical skills; competition from large sellers; payment gateway fees.\n(c) Credit/debit card - use secure encrypted gateway; bank transfer/online banking - verify payment before dispatch; mobile wallet/QR payments - use verified merchant accounts; cash on delivery - confirm order by phone to reduce fake orders. Any three with precautions."
+   }
+  },
+  {
+   "topic": "Business ethics, CSR & sustainability",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Which of the following is an example of corporate social responsibility?",
+    "options": [
+     "A company reduces tax by hiding income",
+     "A company raises prices during a shortage",
+     "A company funds a clean-water project for villages near its factory",
+     "A company advertises falsely",
+     "A company pays lower wages than the legal minimum"
+    ],
+    "answer": 2,
+    "explanation": "CSR means voluntary contributions to society beyond legal and economic duties."
+   }
+  },
+  {
+   "topic": "Business ethics, CSR & sustainability",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "The 'triple bottom line' refers to ...",
+    "options": [
+     "price, product and place",
+     "plan, organise and control",
+     "purchase, production and promotion",
+     "people, planet and profit",
+     "profit, loss and capital"
+    ],
+    "answer": 3,
+    "explanation": "It measures a firm's performance on social, environmental and economic dimensions."
+   }
+  },
+  {
+   "topic": "Business ethics, CSR & sustainability",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Which action is an unethical business practice?",
+    "options": [
+     "Recycling packaging materials",
+     "Giving employees fair wages",
+     "Disclosing risks to customers honestly",
+     "Paying suppliers on time",
+     "Stating false claims about a product's ingredients on its label"
+    ],
+    "answer": 4,
+    "explanation": "Misleading labelling deceives consumers and breaches ethical and legal standards."
+   }
+  },
+  {
+   "topic": "Business ethics, CSR & sustainability",
+   "paper": "I",
+   "type": "fill_blank",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Development that meets the needs of the present without compromising the ability of future generations to meet their own needs is called ______ development.",
+    "answers": [
+     "sustainable",
+     "sustainable development"
+    ],
+    "explanation": "This is the widely accepted definition of sustainable development."
+   }
+  },
+  {
+   "topic": "Business ethics, CSR & sustainability",
+   "paper": "II",
+   "type": "structured",
+   "difficulty": 2,
+   "marks": 13,
+   "content": {
+    "text": "A rubber glove factory in Kalutara discharges untreated waste water into a nearby stream. Villagers complain of health problems, and a customer overseas threatens to cancel orders unless the firm shows environmental responsibility.\n(a) Explain two ethical issues involved. (4 marks)\n(b) Describe three actions the company can take to become more sustainable. (6 marks)\n(c) How can socially responsible behaviour benefit the company? (3 marks)\n(Total 13 marks)",
+    "model_answer": "(a) Harm to community health and the environment shows disregard for stakeholders' rights; violation of environmental regulations - an ethical and legal duty; dishonesty if the firm hides the problem from authorities or buyers.\n(b) Install an effluent treatment plant; adopt cleaner production, recycling and reduced chemical use; monitor and report environmental performance with independent audits; engage the community through consultation and compensation; train staff in environmental management. Any three explained.\n(c) Retains international customers and gains access to markets with ethical sourcing demands; better reputation and brand image; avoids fines and legal action; good community relations; motivated employees and long-term survival."
+   }
+  },
+  {
+   "topic": "Business environment (PESTLE/SWOT/stakeholders)",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "An increase in interest rates by the central bank, which makes business loans more expensive, is an example of a ...",
+    "options": [
+     "economic factor",
+     "political factor",
+     "social factor",
+     "technological factor",
+     "legal factor"
+    ],
+    "answer": 0,
+    "explanation": "Interest rates affect cost of borrowing and demand, so they belong to the economic environment."
+   }
+  },
+  {
+   "topic": "Business environment (PESTLE/SWOT/stakeholders)",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "In a SWOT analysis, which of the following is an internal factor?",
+    "options": [
+     "Opportunity",
+     "Weakness",
+     "Threat",
+     "A new government regulation",
+     "A rival's price cut"
+    ],
+    "answer": 1,
+    "explanation": "Strengths and weaknesses are internal; opportunities and threats are external."
+   }
+  },
+  {
+   "topic": "Business environment (PESTLE/SWOT/stakeholders)",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "A new law requiring food packages to carry nutritional labels most directly affects a manufacturer through the ...",
+    "options": [
+     "social environment",
+     "natural environment",
+     "legal environment",
+     "technological environment",
+     "cultural environment only"
+    ],
+    "answer": 2,
+    "explanation": "Legislation falls under the legal element of PESTLE."
+   }
+  },
+  {
+   "topic": "Business environment (PESTLE/SWOT/stakeholders)",
+   "paper": "I",
+   "type": "true_false",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "Opportunities and threats in a SWOT analysis are factors inside the organisation.",
+    "answer": false,
+    "explanation": "They are external; strengths and weaknesses are the internal factors."
+   }
+  },
+  {
+   "topic": "Business environment (PESTLE/SWOT/stakeholders)",
+   "paper": "II",
+   "type": "structured",
+   "difficulty": 2,
+   "marks": 14,
+   "content": {
+    "text": "Green Valley Teas, a family-owned tea exporter, has a well-known brand and skilled blenders, but it has an old packing plant, low online presence and relies on two large buyers. Recently, demand for organic tea abroad has increased, while a stronger rupee and rising wage costs may reduce margins.\n(a) Prepare a SWOT analysis for the firm from the information. (8 marks)\n(b) Identify two stakeholders of the firm and explain what each expects. (4 marks)\n(c) Suggest one strategy based on the analysis. (2 marks)\n(Total 14 marks)",
+    "model_answer": "(a) Strengths: well-known brand; skilled blenders. Weaknesses: old packing plant (inefficiency); weak online presence; dependence on two large buyers. Opportunities: growing global demand for organic tea. Threats: appreciation of the rupee reducing export earnings; rising wage costs squeezing margins. Marks awarded for correct classification.\n(b) Employees - fair wages, safe conditions, job security; customers/buyers - consistent quality, timely delivery; shareholders/owners - return on investment; suppliers (growers) - fair prices and prompt payment; government - tax and law compliance. Any two with expectations.\n(c) Use the brand and blending skills to launch an organic tea range, replace the packing plant gradually and use online marketing to find additional buyers, reducing dependence."
+   }
+  },
+  {
+   "topic": "Operations & production management",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "A shipyard that builds one specially designed ferry for a client is using ...",
+    "options": [
+     "batch production",
+     "flow (mass) production",
+     "continuous process production",
+     "job production",
+     "cell production only"
+    ],
+    "answer": 3,
+    "explanation": "One-off, customised items are produced by job production."
+   }
+  },
+  {
+   "topic": "Operations & production management",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "A factory can produce a maximum of 6,000 units a month but actually produced 4,200 units. Its capacity utilisation is ...",
+    "options": [
+     "30%",
+     "58.3%",
+     "142.9%",
+     "86%",
+     "70%"
+    ],
+    "answer": 4,
+    "explanation": "Capacity utilisation = 4,200 / 6,000 x 100 = 70%."
+   }
+  },
+  {
+   "topic": "Operations & production management",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "The main aim of just-in-time (JIT) production is to ...",
+    "options": [
+     "reduce inventory by receiving materials only as needed",
+     "maximise raw material stock",
+     "increase production by overtime",
+     "hold safety stocks at all stages",
+     "use job production for all goods"
+    ],
+    "answer": 0,
+    "explanation": "JIT minimises holding costs and waste by timing deliveries to production needs."
+   }
+  },
+  {
+   "topic": "Operations & production management",
+   "paper": "I",
+   "type": "fill_blank",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "Producing large volumes of standardised products in a continuous line, such as bottled water, is known as ______ production.",
+    "answers": [
+     "flow",
+     "mass",
+     "flow production",
+     "mass production"
+    ],
+    "explanation": "Flow (mass) production is used for high-volume standardised items."
+   }
+  },
+  {
+   "topic": "Operations & production management",
+   "paper": "II",
+   "type": "structured",
+   "difficulty": 2,
+   "marks": 10,
+   "content": {
+    "text": "Rathna Furniture Works in Panadura produces dining tables in standard designs and also builds custom-designed cabinets for hotels. The owner wants to improve quality and reduce wastage.\n(a) Identify the production method suited to the standard tables and the one suited to the custom cabinets, giving reasons. (4 marks)\n(b) Explain two methods of ensuring quality in the factory. (4 marks)\n(c) State two factors considered when choosing a factory location. (2 marks)\n(Total 10 marks)",
+    "model_answer": "(a) Standard tables - batch or flow production, because demand is regular and a set design allows division of labour and lower unit cost. Custom cabinets - job production because each is unique and made to the customer's specification.\n(b) Inspection at each stage (quality control) to detect defects early; quality assurance by standard procedures and supplier checks; training workers; using standards such as SLS marks; proper materials and machine maintenance. Any two explained.\n(c) Nearness to raw materials/suppliers, market, labour availability, transport and utilities, cost of land, government incentives. Any two."
+   }
+  },
+  {
+   "topic": "Insurance",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "A shop's stock is worth Rs 900,000 but is insured for only Rs 600,000. A fire destroys goods worth Rs 300,000. If the policy has an average clause, the insurer will pay ...",
+    "options": [
+     "Rs 300,000",
+     "Rs 200,000",
+     "Rs 150,000",
+     "Rs 600,000",
+     "Rs 100,000"
+    ],
+    "answer": 1,
+    "explanation": "Payment = (sum insured / value) x loss = 600,000 / 900,000 x 300,000 = Rs 200,000."
+   }
+  },
+  {
+   "topic": "Insurance",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "Insurable interest means that the insured ...",
+    "options": [
+     "has the right to sell the item to others",
+     "has paid the premium in advance",
+     "would suffer a financial loss if the insured item were damaged",
+     "is a relative of the insurer",
+     "must be younger than 60"
+    ],
+    "answer": 2,
+    "explanation": "Insurable interest is a legal relationship with the subject matter, such that its loss would cause a financial loss."
+   }
+  },
+  {
+   "topic": "Insurance",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 3,
+   "marks": 1,
+   "content": {
+    "text": "After paying a claim for a damaged car caused by a negligent third party, the insurer takes over the insured's right to claim from that party. This is the principle of ...",
+    "options": [
+     "contribution",
+     "utmost good faith",
+     "proximate cause",
+     "subrogation",
+     "insurable interest"
+    ],
+    "answer": 3,
+    "explanation": "Subrogation allows the insurer to step into the shoes of the insured to recover the loss from the wrongdoer."
+   }
+  },
+  {
+   "topic": "Insurance",
+   "paper": "I",
+   "type": "fill_blank",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "The periodic amount paid by the insured to the insurer in return for insurance cover is called the ______ .",
+    "answers": [
+     "premium",
+     "insurance premium"
+    ],
+    "explanation": "A premium is the price of insurance cover."
+   }
+  },
+  {
+   "topic": "Insurance",
+   "paper": "II",
+   "type": "structured",
+   "difficulty": 3,
+   "marks": 12,
+   "content": {
+    "text": "Sampath Hardware in Anuradhapura insured its stock for Rs 900,000 against fire. At the time of a fire the stock was worth Rs 1,200,000 and the loss was Rs 400,000. The policy includes an average clause.\n(a) Calculate the amount the insurer will pay and the amount borne by the owner. (4 marks)\n(b) Explain the principle of indemnity. (3 marks)\n(c) Explain the principle of utmost good faith with an example. (3 marks)\n(d) State two differences between life and general insurance. (2 marks)\n(Total 12 marks)",
+    "model_answer": "(a) Compensation = (900,000 / 1,200,000) x 400,000 = Rs 300,000. Owner bears Rs 100,000 because of under-insurance.\n(b) Indemnity means the insured should be restored to the same financial position as before the loss, but not be better off. Payment is limited to the actual loss or sum insured, whichever is lower.\n(c) Both parties must disclose all material facts honestly. Example: the owner must tell the insurer that flammable chemicals are stored in the shop; failure to disclose allows the insurer to refuse a claim or cancel the policy.\n(d) Life insurance covers a certain event (death/maturity), often has a savings element and the indemnity principle does not strictly apply, whereas general insurance covers uncertain losses for a short period (usually a year) on an indemnity basis."
+   }
+  },
+  {
+   "topic": "Logistics & transport",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "Which mode of transport is most suitable for sending a small consignment of high-value fresh flowers to Europe?",
+    "options": [
+     "Sea transport",
+     "Road transport only",
+     "Pipeline",
+     "Rail transport",
+     "Air transport"
+    ],
+    "answer": 4,
+    "explanation": "Air freight is fast, which suits perishable high-value goods."
+   }
+  },
+  {
+   "topic": "Logistics & transport",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "In sea transport, the document issued by the shipping company acknowledging receipt of goods and acting as a document of title is the ...",
+    "options": [
+     "bill of lading",
+     "bill of exchange",
+     "invoice",
+     "debit note",
+     "delivery order only"
+    ],
+    "answer": 0,
+    "explanation": "The bill of lading is a receipt, a contract of carriage and a title document."
+   }
+  },
+  {
+   "topic": "Logistics & transport",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "Which of the following is a primary function of a warehouse?",
+    "options": [
+     "Printing invoices",
+     "Storing goods until they are needed by customers",
+     "Setting prices",
+     "Collecting taxes",
+     "Hiring staff"
+    ],
+    "answer": 1,
+    "explanation": "Warehouses store, protect and sometimes grade or pack goods, bridging time gaps between production and demand."
+   }
+  },
+  {
+   "topic": "Logistics & transport",
+   "paper": "I",
+   "type": "true_false",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Using standard containers reduces handling and the risk of damage and theft of goods in transit.",
+    "answer": true,
+    "explanation": "Containerisation protects goods and speeds up loading and unloading."
+   }
+  },
+  {
+   "topic": "Logistics & transport",
+   "paper": "II",
+   "type": "structured",
+   "difficulty": 2,
+   "marks": 12,
+   "content": {
+    "text": "Fresh Lanka Exports in Colombo exports spices and fresh vegetables to the Middle East and Europe. Management wants to improve its logistics.\n(a) Distinguish between sea and air transport for these products. (4 marks)\n(b) Explain three functions of logistics management. (6 marks)\n(c) Suggest two ways the firm can reduce transport costs. (2 marks)\n(Total 12 marks)",
+    "model_answer": "(a) Sea transport: cheaper per unit for bulk goods, slower, suitable for dried spices in containers (refrigerated containers for some produce). Air transport: fast, higher cost, suited to fresh vegetables that spoil quickly; limited weight.\n(b) Transportation: moving goods between points efficiently; warehousing and storage: holding stock in proper conditions; inventory management: maintaining levels that meet demand without excess; packaging and handling: protecting goods; order processing and information flow. Any three explained.\n(c) Consolidate shipments to fill containers; compare freight rates from carriers; plan routes and schedules; use appropriate packaging to reduce damage; use own vehicles for short hauls. Any two."
+   }
+  }
+ ],
+ "economics": [
+  {
+   "topic": "Demand & supply / equilibrium",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "In a market for a vegetable, quantity demanded is Qd = 120 - 4P and quantity supplied is Qs = 20 + 6P (P in rupees per kg, Q in tonnes). What is the equilibrium quantity?",
+    "options": [
+     "80 tonnes",
+     "60 tonnes",
+     "70 tonnes",
+     "90 tonnes",
+     "100 tonnes"
+    ],
+    "answer": 0,
+    "explanation": "Set Qd = Qs: 120 - 4P = 20 + 6P, so P = 10. Then Q = 120 - 40 = 80 (and 20 + 60 = 80)."
+   }
+  },
+  {
+   "topic": "Demand & supply / equilibrium",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "The price of imported wheat flour falls sharply. What is the most likely effect on the market for locally produced rice, a substitute?",
+    "options": [
+     "The demand curve for rice shifts right, raising the equilibrium price",
+     "The demand curve for rice shifts left, lowering the equilibrium price and quantity",
+     "The supply curve for rice shifts right, lowering the equilibrium price and raising quantity",
+     "There is a movement down along the demand curve for rice",
+     "The demand curve for rice is unchanged because the two goods are different"
+    ],
+    "answer": 1,
+    "explanation": "A fall in the price of a substitute reduces demand for rice at every price (leftward shift of demand), so equilibrium price and quantity both fall. It is a shift, not a movement along the curve, because the cause is a change in the price of another good."
+   }
+  },
+  {
+   "topic": "Demand & supply / equilibrium",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "Demand is Qd = 200 - 10P and supply is Qs = 50 + 5P. If the government fixes the price at Rs 8, what is the result?",
+    "options": [
+     "A shortage of 20 units",
+     "A surplus of 30 units",
+     "A shortage of 30 units",
+     "A surplus of 20 units",
+     "A shortage of 60 units"
+    ],
+    "answer": 2,
+    "explanation": "Equilibrium price is Rs 10 (Q = 100). At P = 8: Qd = 120 and Qs = 90, so excess demand (shortage) = 30."
+   }
+  },
+  {
+   "topic": "Demand & supply / equilibrium",
+   "paper": "I",
+   "type": "numeric",
+   "difficulty": 2,
+   "marks": 2,
+   "content": {
+    "text": "In a market, Qd = 500 - 20P and Qs = -100 + 40P. A rise in consumer incomes increases quantity demanded by 60 units at every price (the new demand is Qd = 560 - 20P). Calculate the new equilibrium price in rupees.",
+    "answer": 11,
+    "tolerance": 0.01,
+    "explanation": "New equilibrium: 560 - 20P = -100 + 40P, so 660 = 60P and P = 11. (The old equilibrium price was 10 with Q = 300; the new quantity is 340.)"
+   }
+  },
+  {
+   "topic": "Demand & supply / equilibrium",
+   "paper": "II",
+   "type": "structured",
+   "difficulty": 2,
+   "marks": 10,
+   "content": {
+    "text": "Hypothetical market for fertiliser (price per 50 kg bag in Rs 100s; quantities in thousand bags):\nPrice: 10, 20, 30, 40, 50\nQuantity demanded: 90, 70, 50, 30, 10\nQuantity supplied: 10, 30, 50, 70, 90\n(a) Distinguish between a change in quantity demanded and a change in demand, giving one cause of each. (4 marks)\n(b) Find the equilibrium price and quantity. A shortage of imports reduces supply by 40 thousand bags at every price (quantity supplied cannot be negative). Find the new equilibrium. (3 marks)\n(c) Using a diagram described in words, explain how the market moves from the old to the new equilibrium and who is affected. (3 marks)",
+    "model_answer": "(a) A change in quantity demanded is a movement along the same demand curve caused only by a change in the good's own price. A change in demand is a shift of the whole curve caused by other factors such as income, prices of related goods, tastes, expectations or number of buyers. (b) Initial equilibrium: price 30, quantity 50 (Qd = Qs). New supply at prices 10-50: 0, 0, 10, 30, 50. Qd = Qs = 30 at price 40, so the new equilibrium is price 40, quantity 30. (c) Draw price on the vertical axis and quantity on the horizontal axis with a downward sloping demand curve D and an upward sloping supply curve S1 crossing at (quantity 50, price 30). The supply shock shifts the curve to S2 (left/up). At the old price 30 there would be a shortage (Qd 50 against Qs 10), so price is bid up along D until it reaches 40 and quantity falls to 30. Farmers pay more and use less fertiliser, so yields may suffer. Government might respond with subsidies or by arranging imports."
+   }
+  },
+  {
+   "topic": "National income accounting",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "In an economy, consumption is Rs 600 bn, gross investment Rs 150 bn, government spending Rs 200 bn, exports Rs 120 bn and imports Rs 170 bn. What is GDP at market prices (expenditure approach)?",
+    "options": [
+     "Rs 800 bn",
+     "Rs 900 bn",
+     "Rs 950 bn",
+     "Rs 1,070 bn",
+     "Rs 1,240 bn"
+    ],
+    "answer": 1,
+    "explanation": "GDP = C + I + G + (X - M) = 600 + 150 + 200 + (120 - 170) = 900."
+   }
+  },
+  {
+   "topic": "National income accounting",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "GDP is Rs 1,000 bn, net primary income from abroad is -Rs 50 bn (outflow exceeds inflow) and depreciation is Rs 80 bn. What is net national product (NNP) at market prices?",
+    "options": [
+     "Rs 920 bn",
+     "Rs 950 bn",
+     "Rs 1,030 bn",
+     "Rs 1,130 bn",
+     "Rs 870 bn"
+    ],
+    "answer": 4,
+    "explanation": "GNP = GDP + net primary income from abroad = 1,000 - 50 = 950. NNP = GNP - depreciation = 950 - 80 = 870."
+   }
+  },
+  {
+   "topic": "National income accounting",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Which of the following is NOT included in GDP?",
+    "options": [
+     "The wages of a school teacher",
+     "Value added by a rice mill",
+     "A cash allowance paid by the government to a poor family",
+     "The profit of a hotel",
+     "Rent earned by a landlord on a leased shop"
+    ],
+    "answer": 2,
+    "explanation": "Cash allowances are transfer payments: they do not reflect current production of goods and services, so they are excluded. Wages, value added, profits and rent are factor incomes from production."
+   }
+  },
+  {
+   "topic": "National income accounting",
+   "paper": "I",
+   "type": "numeric",
+   "difficulty": 2,
+   "marks": 2,
+   "content": {
+    "text": "Nominal GDP in Year 1 (base year, deflator 100) was Rs 1,000 bn. In Year 2 nominal GDP is Rs 1,155 bn and the GDP deflator is 110. Calculate the growth rate of real GDP between Year 1 and Year 2 (in per cent).",
+    "answer": 5,
+    "tolerance": 0.05,
+    "explanation": "Real GDP in Year 2 = 1,155 / 1.10 = 1,050. Growth = (1,050 - 1,000)/1,000 x 100 = 5%. Nominal GDP grew 15.5% but about 10 percentage points of that was price increase."
+   }
+  },
+  {
+   "topic": "National income accounting",
+   "paper": "II",
+   "type": "structured",
+   "difficulty": 2,
+   "marks": 10,
+   "content": {
+    "text": "A rice supply chain (Rs thousand): a farmer sells paddy worth 40 to a miller; the miller sells rice worth 70 to a wholesaler; the wholesaler sells it for 85 to a retailer; the retailer sells it to consumers for 100.\n(a) Define value added and GDP. (3 marks)\n(b) Calculate the value added at each stage and the contribution of this chain to GDP. Explain why the sum of all sales (295) is not used. (4 marks)\n(c) State three limitations of GDP as a measure of the standard of living. (3 marks)",
+    "model_answer": "(a) Value added is the value of a firm's output minus the value of intermediate inputs bought from other firms; it equals the income (wages, rent, interest, profit) generated at that stage. GDP is the total market value of final goods and services produced within a country in a period, equal to the sum of value added by all producers. (b) Farmer 40; miller 70 - 40 = 30; wholesaler 85 - 70 = 15; retailer 100 - 85 = 15. Total = 100, equal to the final sale price. Adding all sales (295) double counts intermediate goods (paddy, rice sold to wholesaler and retailer). (c) GDP ignores income distribution; excludes unpaid household work and much informal activity; ignores environmental damage and depletion; does not capture leisure, health, education quality or happiness; counts harmful or defensive spending as output; nominal GDP is distorted by price changes."
+   }
+  },
+  {
+   "topic": "Balance of payments & exchange rates",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "Data (Rs bn): merchandise exports 800, merchandise imports 1,100, net services +150, net primary income -120, net secondary income (including workers' remittances) +400. What is the current account balance?",
+    "options": [
+     "A deficit of Rs 270 bn",
+     "A deficit of Rs 150 bn",
+     "A surplus of Rs 30 bn",
+     "A surplus of Rs 130 bn",
+     "A surplus of Rs 430 bn"
+    ],
+    "answer": 3,
+    "explanation": "Trade balance = 800 - 1,100 = -300. Add services +150 = -150; primary income -120 = -270; secondary income +400 = +130."
+   }
+  },
+  {
+   "topic": "Balance of payments & exchange rates",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "The exchange rate moves from Rs 300 to Rs 360 per US dollar. By how much does the rupee price of an imported good priced at US$20 change (other things equal)?",
+    "options": [
+     "It rises by Rs 1,200",
+     "It rises by Rs 600",
+     "It falls by Rs 1,200",
+     "It rises by Rs 3,600",
+     "It is unchanged"
+    ],
+    "answer": 0,
+    "explanation": "Before: 20 x 300 = 6,000. After: 20 x 360 = 7,200. The rupee has depreciated, so imports become more expensive in rupees by 1,200."
+   }
+  },
+  {
+   "topic": "Balance of payments & exchange rates",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "A Sri Lankan worker abroad sends US$ 500 through a licensed bank, which adds it to its foreign currency holdings. How is this recorded in the balance of payments?",
+    "options": [
+     "A debit under secondary income and a credit in the financial account",
+     "A credit under merchandise exports in the current account only",
+     "A credit under secondary income in the current account and a matching entry for the increase in foreign assets in the financial account",
+     "A debit in the capital account for a migrant transfer",
+     "It is not recorded because it is a private transaction"
+    ],
+    "answer": 2,
+    "explanation": "Remittances are current transfers received from abroad (credit, secondary income). The foreign exchange received increases the bank's external assets, recorded as the counter-entry in the financial account, so the BOP balances by double entry."
+   }
+  },
+  {
+   "topic": "Balance of payments & exchange rates",
+   "paper": "I",
+   "type": "true_false",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "Under a floating exchange rate with no central bank intervention, an excess demand for foreign currency at the current rate will cause the domestic currency to depreciate.",
+    "answer": true,
+    "explanation": "Excess demand for foreign currency bids up its price in rupees, i.e. the rupee depreciates until the foreign exchange market clears."
+   }
+  },
+  {
+   "topic": "Balance of payments & exchange rates",
+   "paper": "II",
+   "type": "structured",
+   "difficulty": 3,
+   "marks": 10,
+   "content": {
+    "text": "After a period of severe shortage of foreign exchange, a country moves from a tightly managed exchange rate towards a more flexible one, as Sri Lanka did in its recent reform programme. Suppose, hypothetically, that the rate moves from Rs 200 to Rs 320 per US dollar.\n(a) Explain how a flexible exchange rate adjusts a balance of payments deficit, with a diagram described in words. (4 marks)\n(b) Calculate by what percentage the rupee price of the dollar rises, and by what percentage the rupee has lost value in dollar terms. (3 marks)\n(c) Discuss two effects of the depreciation on the economy. (3 marks)",
+    "model_answer": "(a) Draw rupees per dollar on the vertical axis and quantity of dollars on the horizontal axis, with downward sloping demand for dollars (imports, debt service, outward investment) and upward sloping supply (exports, remittances, tourism, inflows). If the rate is held below the market-clearing level, demand exceeds supply (a deficit, shown as a gap between the curves). Allowing the rate to rise (rupee depreciates) makes imports dearer, so demand for dollars falls, and exports and remittances through official channels become more attractive, so supply rises, closing the gap and restoring equilibrium without losing reserves. (b) Rupee price of the dollar rises (320 - 200)/200 = 60%. The rupee's dollar value falls from 1/200 = 0.0050 to 1/320 = 0.003125, a fall of 37.5%. (c) Imports and imported inputs (fuel, medicines, raw materials) cost more, adding to cost-push inflation; the rupee value of foreign debt service rises, burdening government finances; exporters gain competitiveness and earn more rupees per dollar; households dependent on imports lose purchasing power. The net effect on the trade balance depends on elasticities (Marshall-Lerner condition)."
+   }
+  },
+  {
+   "topic": "Government intervention in markets (taxes, subsidies, price controls)",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "In a market, Qd = 100 - 5P and Qs = -20 + 5P. The government imposes a tax of Rs 6 per unit on sellers. What is the government's tax revenue?",
+    "options": [
+     "Rs 90",
+     "Rs 120",
+     "Rs 180",
+     "Rs 240",
+     "Rs 150"
+    ],
+    "answer": 4,
+    "explanation": "Original equilibrium: P = 12, Q = 40. With the tax, supply becomes Qs = -20 + 5(P - 6) = -50 + 5P. Setting equal to 100 - 5P gives P = 15, Q = 25. Revenue = 6 x 25 = 150."
+   }
+  },
+  {
+   "topic": "Government intervention in markets (taxes, subsidies, price controls)",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "The government sets a maximum price for rice below the equilibrium price. Which is the most likely result?",
+    "options": [
+     "Excess demand, with the likelihood of rationing and black market trading",
+     "A surplus of rice which the government must buy",
+     "Higher output because producers receive a guaranteed price",
+     "A fall in demand because the price is lower",
+     "No effect, because the ceiling is not binding"
+    ],
+    "answer": 0,
+    "explanation": "A binding price ceiling below equilibrium sets quantity demanded above quantity supplied, producing shortage; allocation by queues, rationing or illegal sales above the ceiling follows."
+   }
+  },
+  {
+   "topic": "Government intervention in markets (taxes, subsidies, price controls)",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 3,
+   "marks": 1,
+   "content": {
+    "text": "Using Qd = 100 - 5P and Qs = -20 + 5P, the government pays producers a subsidy of Rs 4 per unit. What is the total cost of the subsidy to the government?",
+    "options": [
+     "Rs 160",
+     "Rs 200",
+     "Rs 120",
+     "Rs 240",
+     "Rs 400"
+    ],
+    "answer": 1,
+    "explanation": "With the subsidy, Qs = -20 + 5(P + 4) = 5P. Equilibrium: 100 - 5P = 5P, P = 10, Q = 50. Cost = 4 x 50 = Rs 200. (Consumers pay Rs 10 instead of Rs 12; producers receive Rs 14.)"
+   }
+  },
+  {
+   "topic": "Government intervention in markets (taxes, subsidies, price controls)",
+   "paper": "I",
+   "type": "numeric",
+   "difficulty": 3,
+   "marks": 2,
+   "content": {
+    "text": "Using the market Qd = 100 - 5P and Qs = -20 + 5P (price in Rs), a per-unit tax of Rs 6 reduces quantity from 40 to 25. Calculate the deadweight loss (excess burden) of the tax in rupees.",
+    "answer": 45,
+    "tolerance": 0.01,
+    "explanation": "Deadweight loss = 1/2 x tax x fall in quantity = 1/2 x 6 x (40 - 25) = 45."
+   }
+  },
+  {
+   "topic": "Government intervention in markets (taxes, subsidies, price controls)",
+   "paper": "II",
+   "type": "structured",
+   "difficulty": 2,
+   "marks": 10,
+   "content": {
+    "text": "Hypothetical paddy market (price Rs per kg; quantity in thousand tonnes): demand Qd = 200 - 2P, supply Qs = -40 + 2P. The government introduces a guaranteed minimum price of Rs 80.\n(a) Find the free-market equilibrium and explain what a price floor is. (3 marks)\n(b) Calculate the quantity demanded, supplied and the surplus at the floor. If the government buys all the surplus at the floor price, what is the cost? (4 marks)\n(c) Evaluate the policy and suggest one alternative way of supporting farmers. (3 marks)",
+    "model_answer": "(a) Equilibrium: 200 - 2P = -40 + 2P, so P = 60, Q = 80. A price floor is a legally set minimum price above equilibrium, intended to protect producers' incomes. (b) At P = 80: Qd = 200 - 160 = 40; Qs = -40 + 160 = 120; surplus = 80. Government purchase cost = 80 x 80 = 6,400 (in the units of the data). Farmers' revenue rises from 60 x 80 = 4,800 to 120 x 80 = 9,600. (c) Gains: higher and more stable farm income, encourages production and food security. Costs: surplus must be bought and stored (waste, fiscal burden), consumers pay more and buy less (40 instead of 80), resources are over-allocated to paddy, and there is a deadweight loss. Alternatives: direct income support or fertiliser/input subsidies, crop insurance, improving productivity, marketing and storage, and crop diversification."
+   }
+  },
+  {
+   "topic": "Money & banking",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "The statutory reserve requirement is 25% and banks hold no excess reserves. A customer deposits Rs 20,000 in cash that was previously held outside the banking system. What is the maximum total increase in deposits in the banking system?",
+    "options": [
+     "Rs 20,000",
+     "Rs 60,000",
+     "Rs 80,000",
+     "Rs 100,000",
+     "Rs 5,000"
+    ],
+    "answer": 2,
+    "explanation": "Deposit multiplier = 1/0.25 = 4, so total deposits can increase by 4 x 20,000 = 80,000 (of which 60,000 is new credit created)."
+   }
+  },
+  {
+   "topic": "Money & banking",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "In the equation of exchange MV = PQ, the money supply is Rs 400 bn, velocity is 5 and real output (Q) is 1,000 units. What is the price level P?",
+    "options": [
+     "Rs 0.5",
+     "Rs 1",
+     "Rs 5",
+     "Rs 2",
+     "Rs 20"
+    ],
+    "answer": 3,
+    "explanation": "P = MV/Q = (400 x 5)/1,000 = 2."
+   }
+  },
+  {
+   "topic": "Money & banking",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "Which action by a central bank would tend to reduce the money supply?",
+    "options": [
+     "Lowering the statutory reserve ratio",
+     "Selling government securities in the open market",
+     "Buying government securities from banks",
+     "Reducing its policy interest rate",
+     "Lending freely to the government by creating money"
+    ],
+    "answer": 1,
+    "explanation": "Selling securities takes cash/reserves out of banks, reducing their ability to create credit, so money supply falls. The other actions expand reserves or credit."
+   }
+  },
+  {
+   "topic": "Money & banking",
+   "paper": "I",
+   "type": "numeric",
+   "difficulty": 3,
+   "marks": 2,
+   "content": {
+    "text": "Currency held by the public is 20% of deposits and banks hold reserves of 10% of deposits. The monetary base rises by Rs 50 bn. Using the money multiplier m = (1 + c)/(c + r), calculate the increase in money supply (Rs bn).",
+    "answer": 200,
+    "tolerance": 0.01,
+    "explanation": "m = (1 + 0.2)/(0.2 + 0.1) = 4. Change in money supply = 4 x 50 = Rs 200 bn."
+   }
+  },
+  {
+   "topic": "Money & banking",
+   "paper": "II",
+   "type": "structured",
+   "difficulty": 3,
+   "marks": 10,
+   "content": {
+    "text": "Many countries that financed budget deficits by money creation experienced high inflation. Sri Lanka's reform programme has stressed price stability and central bank independence.\n(a) State three functions of a central bank. (3 marks)\n(b) In an economy, the money supply rises by 30% and real output by 5% while velocity is constant. Using the quantity theory, calculate the change in the price level and explain the link with deficit financing. (4 marks)\n(c) Explain why central bank independence, including a ban on financing the government directly, supports macroeconomic stability. (3 marks)",
+    "model_answer": "(a) Issue currency; banker to the government and to commercial banks (lender of last resort); conduct monetary policy and control credit; manage foreign reserves and exchange rate policy; supervise the financial system. (b) With V constant, P rises in proportion to M/Q: 1.30/1.05 = 1.238, so prices rise about 23.8%. If government deficits are financed by the central bank creating money, M rises faster than real output, which raises prices (demand-pull inflation). (c) An independent central bank, with a clear price stability objective and a rule against monetary financing, is insulated from short-term political pressure to print money for deficits or cheap credit. This anchors inflation expectations, protects the purchasing power of savings and the exchange rate, builds credibility with investors and lenders, and forces the government to finance deficits through taxes or genuine borrowing, supporting fiscal discipline."
+   }
+  },
+  {
+   "topic": "Market failure, externalities & public goods",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "A factory's marginal private cost is MPC = 30 + Q and the market demand (marginal social benefit) is P = 120 - 2Q. Pollution imposes a constant marginal external cost of Rs 12 per unit. What is the socially optimal output?",
+    "options": [
+     "26 units",
+     "30 units",
+     "22 units",
+     "28 units",
+     "12 units"
+    ],
+    "answer": 0,
+    "explanation": "Private equilibrium: 120 - 2Q = 30 + Q gives Q = 30. Social: MSC = 42 + Q, so 120 - 2Q = 42 + Q gives Q = 26. The market overproduces by 4 units."
+   }
+  },
+  {
+   "topic": "Market failure, externalities & public goods",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Which of the following is closest to a pure public good?",
+    "options": [
+     "A toll expressway",
+     "Bottled drinking water",
+     "Private tuition classes",
+     "National defence",
+     "A privately owned bus service"
+    ],
+    "answer": 3,
+    "explanation": "National defence is non-rival (one person's protection does not reduce another's) and non-excludable, so it is the standard example of a pure public good; the others can be charged for and are rival."
+   }
+  },
+  {
+   "topic": "Market failure, externalities & public goods",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "Vaccination gives benefits to others who are not vaccinated. Why will a free market produce too little vaccination?",
+    "options": [
+     "Marginal social cost exceeds marginal private cost",
+     "Vaccines are pure public goods",
+     "Consumers have perfect information",
+     "Producers are price takers",
+     "Marginal social benefit exceeds marginal private benefit, so individuals ignore the external benefit"
+    ],
+    "answer": 4,
+    "explanation": "A positive externality means MSB > MPB. Consumers decide on private benefit only, so the market quantity is below the social optimum; subsidies or public provision can correct this."
+   }
+  },
+  {
+   "topic": "Market failure, externalities & public goods",
+   "paper": "I",
+   "type": "true_false",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Because of the free rider problem, a private market tends to provide the socially optimal quantity of a pure public good.",
+    "answer": false,
+    "explanation": "With non-excludability, people can use the good without paying, so private firms cannot cover costs and the good is under-provided or not provided; government provision financed by taxes is usually required."
+   }
+  },
+  {
+   "topic": "Market failure, externalities & public goods",
+   "paper": "II",
+   "type": "structured",
+   "difficulty": 2,
+   "marks": 10,
+   "content": {
+    "text": "A factory dumping waste into a river has marginal private cost MPC = 20 + Q (Rs) and faces demand P = 100 - Q. The damage to downstream fishers is Rs 10 per unit of output (marginal external cost).\n(a) Define a negative externality and give two examples from Sri Lanka. (3 marks)\n(b) Calculate the market output and price, the socially optimal output and price, and the deadweight loss of the market outcome. (4 marks)\n(c) Explain two policies to correct the problem. (3 marks)",
+    "model_answer": "(a) A negative externality is a cost imposed on third parties that is not reflected in the market price (cost borne by someone outside the transaction). Examples: industrial effluent into rivers, vehicle emissions and traffic congestion in Colombo, plastic or quarry dust pollution. (b) Market: 100 - Q = 20 + Q, so Q = 40, P = 60. Social: MSC = 30 + Q, so 100 - Q = 30 + Q, Q = 35, P = 65. Deadweight loss = 1/2 x 10 x (40 - 35) = 25. (c) A Pigouvian tax of Rs 10 per unit (or pollution charge) raises private marginal cost to MSC so the firm produces 35; regulation such as emission standards or effluent limits, or tradable permits; property rights and compensation; subsidising clean technology. Taxes use the price mechanism but require measurement of damage; regulation is easier to enforce but less flexible."
+   }
+  },
+  {
+   "topic": "Multiplier / aggregate demand & income determination",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "In a closed economy with no taxes, C = 100 + 0.8Y, I = 150 and G = 100 (all Rs bn). What is the equilibrium national income?",
+    "options": [
+     "Rs 1,250 bn",
+     "Rs 1,500 bn",
+     "Rs 1,750 bn",
+     "Rs 1,900 bn",
+     "Rs 2,000 bn"
+    ],
+    "answer": 2,
+    "explanation": "Y = 100 + 0.8Y + 150 + 100, so 0.2Y = 350 and Y = 1,750."
+   }
+  },
+  {
+   "topic": "Multiplier / aggregate demand & income determination",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "The marginal propensity to consume out of disposable income is 0.8 and the government taxes 25% of income (proportional tax). There are no imports. What is the investment multiplier?",
+    "options": [
+     "2.5",
+     "1.25",
+     "4",
+     "5",
+     "2.0"
+    ],
+    "answer": 0,
+    "explanation": "Marginal leakage rate = 1 - MPC(1 - t) = 1 - 0.8 x 0.75 = 0.4. Multiplier = 1/0.4 = 2.5."
+   }
+  },
+  {
+   "topic": "Multiplier / aggregate demand & income determination",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "Equilibrium income is Rs 1,800 bn, below full-employment income of Rs 2,000 bn. The multiplier is 4. By how much must government spending increase to reach full employment?",
+    "options": [
+     "Rs 200 bn",
+     "Rs 800 bn",
+     "Rs 100 bn",
+     "Rs 50 bn",
+     "Rs 25 bn"
+    ],
+    "answer": 3,
+    "explanation": "Required change in income = 200. Change in G = 200/4 = 50."
+   }
+  },
+  {
+   "topic": "Multiplier / aggregate demand & income determination",
+   "paper": "I",
+   "type": "numeric",
+   "difficulty": 3,
+   "marks": 2,
+   "content": {
+    "text": "An open economy has C = 80 + 0.75(Y - T), T = 40 (lump sum), I = 120, G = 60, X = 50 and M = 30 + 0.15Y (all Rs bn). Calculate equilibrium national income (Rs bn).",
+    "answer": 625,
+    "tolerance": 0.5,
+    "explanation": "Y = 80 + 0.75(Y - 40) + 120 + 60 + 50 - (30 + 0.15Y). Autonomous terms: 80 - 30 + 120 + 60 + 50 - 30 = 250. Induced terms: Y(1 - 0.75 + 0.15) = 0.4Y. So 0.4Y = 250 and Y = 625."
+   }
+  },
+  {
+   "topic": "Multiplier / aggregate demand & income determination",
+   "paper": "II",
+   "type": "structured",
+   "difficulty": 3,
+   "marks": 10,
+   "content": {
+    "text": "A hypothetical closed economy has C = 100 + 0.8(Y - T), T = 100 (lump sum), I = 200 and G = 300 (Rs bn). Full-employment income is Rs 2,800 bn.\n(a) Find equilibrium income and the multiplier. (4 marks)\n(b) Identify the type of gap and calculate the change in government spending needed to close it. (3 marks)\n(c) Why might such fiscal expansion be difficult for a country with high public debt, as in Sri Lanka's recent crisis? (3 marks)",
+    "model_answer": "(a) Y = 100 + 0.8Y - 80 + 200 + 300, so 0.2Y = 520 and Y = 2,600. Multiplier = 1/(1 - MPC) = 1/0.2 = 5. (b) Equilibrium is below full employment by 200: a recessionary (deflationary) gap in income terms, with unemployment. Required rise in G = 200/5 = 40 (check: G = 340 gives 0.2Y = 560 and Y = 2,800). (c) Financing extra spending needs higher taxes or borrowing; with high debt and weak revenue, the government may be unable to borrow at affordable rates and reform programmes demand fiscal consolidation, not expansion. Deficit financing by money creation risks inflation and pressure on the exchange rate; extra interest costs and crowding out of private investment may reduce the net multiplier; import leakages and uncertainty also reduce effectiveness. Supply-side constraints (shortage of imported inputs) may turn extra demand into higher prices rather than output."
+   }
+  },
+  {
+   "topic": "Fiscal policy & public finance",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "A person with an income of Rs 100,000 pays Rs 10,000 in tax; a person with Rs 200,000 pays Rs 30,000. This tax system is",
+    "options": [
+     "regressive",
+     "proportional",
+     "a lump-sum tax",
+     "an indirect tax",
+     "progressive"
+    ],
+    "answer": 4,
+    "explanation": "Average tax rates are 10% and 15%: the average rate rises with income, which defines a progressive tax."
+   }
+  },
+  {
+   "topic": "Fiscal policy & public finance",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "Government data (Rs bn): revenue and grants 1,800; recurrent expenditure 1,900 (including interest payments of 800); capital expenditure and net lending 600. What is the primary balance?",
+    "options": [
+     "A deficit of Rs 700 bn",
+     "A surplus of Rs 100 bn",
+     "A deficit of Rs 100 bn",
+     "A surplus of Rs 700 bn",
+     "A balance of zero"
+    ],
+    "answer": 1,
+    "explanation": "Total expenditure = 2,500; overall deficit = 700. Primary expenditure = 2,500 - 800 = 1,700; primary balance = 1,800 - 1,700 = +100 (surplus)."
+   }
+  },
+  {
+   "topic": "Fiscal policy & public finance",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "Which method of financing a budget deficit is most likely to be inflationary?",
+    "options": [
+     "Selling Treasury bills to the public from existing savings",
+     "Increasing income taxes",
+     "Borrowing directly from the central bank by creating new money",
+     "Selling government-owned assets to domestic investors",
+     "Borrowing from international development banks"
+    ],
+    "answer": 2,
+    "explanation": "Central bank financing adds to the monetary base without withdrawing purchasing power elsewhere, so it expands money supply and spending, raising inflation risk."
+   }
+  },
+  {
+   "topic": "Fiscal policy & public finance",
+   "paper": "I",
+   "type": "numeric",
+   "difficulty": 1,
+   "marks": 2,
+   "content": {
+    "text": "The government's budget deficit is Rs 560 bn and GDP is Rs 8,000 bn. Calculate the deficit as a percentage of GDP.",
+    "answer": 7,
+    "tolerance": 0.01,
+    "explanation": "560/8,000 x 100 = 7%."
+   }
+  },
+  {
+   "topic": "Fiscal policy & public finance",
+   "paper": "II",
+   "type": "structured",
+   "difficulty": 3,
+   "marks": 10,
+   "content": {
+    "text": "Hypothetical fiscal data as a percentage of GDP: revenue and grants 9; recurrent expenditure 14, of which interest payments 6; capital expenditure 3. After a debt crisis, the country is seeking a debt restructuring and an IMF-supported reform programme.\n(a) Distinguish between recurrent and capital expenditure and between direct and indirect taxes, with one example each. (4 marks)\n(b) Calculate the overall budget deficit and the primary deficit, and interpret them. (3 marks)\n(c) Explain what debt restructuring means and two fiscal reforms such a programme may include. (3 marks)",
+    "model_answer": "(a) Recurrent expenditure is day-to-day spending that does not create lasting assets (salaries, pensions, interest, welfare transfers); capital expenditure creates durable assets (roads, ports, irrigation). Direct taxes are levied on income or wealth and paid by the person who bears them (income tax); indirect taxes are levied on spending/goods and passed on to consumers (VAT, excise). (b) Total expenditure = 14 + 3 = 17; overall deficit = 17 - 9 = 8% of GDP. Primary deficit = 8 - 6 = 2% of GDP. Interpretation: most of the deficit arises from interest payments on past debt; even without interest, spending exceeds revenue, and revenue is very low relative to the spending commitments. (c) Debt restructuring is renegotiation with creditors of the terms of existing debt (lower interest, longer maturity or reduced principal) when the debt cannot be serviced, to restore sustainability. Reforms typically include raising revenue (broader tax base, better tax administration, removal of exemptions), restraining or reprioritising expenditure and loss-making state enterprise subsidies, protecting social safety nets, and improving public financial management."
+   }
+  },
+  {
+   "topic": "Economic development & indicators",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Which is the correct set of dimensions of the Human Development Index (HDI)?",
+    "options": [
+     "Health, education and standard of living",
+     "Income, employment and inflation",
+     "Poverty, inequality and population",
+     "Exports, investment and savings",
+     "Life expectancy, literacy and unemployment"
+    ],
+    "answer": 0,
+    "explanation": "HDI combines a long and healthy life (life expectancy), knowledge (years of schooling) and a decent standard of living (GNI per capita)."
+   }
+  },
+  {
+   "topic": "Economic development & indicators",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "A country's real GNI grows by 6% in a year while its population grows by 2%. Approximately, what is the growth of real GNI per capita?",
+    "options": [
+     "2.0%",
+     "3.9%",
+     "6.0%",
+     "8.0%",
+     "12.0%"
+    ],
+    "answer": 1,
+    "explanation": "Per capita growth = 1.06/1.02 - 1 = 3.9% (approximately 6 - 2 = 4)."
+   }
+  },
+  {
+   "topic": "Economic development & indicators",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "Which is a limitation of GNI per capita as a measure of development?",
+    "options": [
+     "It includes only the income of the rich",
+     "It cannot be calculated for developing countries",
+     "It does not show how income is distributed among people",
+     "It excludes all exports",
+     "It measures life expectancy only"
+    ],
+    "answer": 2,
+    "explanation": "GNI per capita is an average; it hides inequality, ignores non-market activities, environmental costs and non-income dimensions such as health and education."
+   }
+  },
+  {
+   "topic": "Economic development & indicators",
+   "paper": "I",
+   "type": "true_false",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "A country with a higher GNI per capita must have a higher HDI than a country with a lower GNI per capita.",
+    "answer": false,
+    "explanation": "HDI also depends on health and education; a country with lower income per head may achieve better life expectancy and schooling and so have a higher HDI."
+   }
+  },
+  {
+   "topic": "Economic development & indicators",
+   "paper": "II",
+   "type": "structured",
+   "difficulty": 3,
+   "marks": 10,
+   "content": {
+    "text": "Hypothetical data. Country A: life expectancy 75 years, education index 0.70, income index 0.60. Country B: life expectancy 70 years, education index 0.65, income index 0.80. Life expectancy index = (LE - 20)/(85 - 20). HDI is the geometric mean (cube root of the product) of the three indices.\n(a) Calculate the life expectancy index and HDI for each country (to 3 decimal places). (5 marks)\n(b) Which country has the higher HDI? Explain which dimensions drive the difference. (2 marks)\n(c) Name two other indicators of development or poverty and say why they supplement GDP. (3 marks)",
+    "model_answer": "(a) A: life expectancy index = 55/65 = 0.846; HDI = (0.846 x 0.70 x 0.60)^(1/3) = 0.708. B: life expectancy index = 50/65 = 0.769; HDI = (0.769 x 0.65 x 0.80)^(1/3) = 0.737. (b) Country B has the higher HDI (0.737 against 0.708). Its income advantage (0.80 against 0.60) outweighs A's advantages in health (0.846 against 0.769) and education (0.70 against 0.65), because the three dimensions are weighted equally. (c) Examples: Multidimensional Poverty Index (deprivations in health, education, living standards); Gini coefficient or inequality-adjusted HDI (distribution); Physical Quality of Life Index; Gender Inequality Index; environmental indicators. They capture non-income wellbeing, distribution and sustainability, which GDP per capita ignores."
+   }
+  },
+  {
+   "topic": "Perfect competition & firm equilibrium",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "A perfectly competitive firm faces a market price of Rs 40. Its marginal cost is Rs 20 at 10 units, Rs 30 at 20 units, Rs 40 at 30 units, Rs 55 at 40 units and Rs 70 at 50 units. How much will it produce to maximise profit?",
+    "options": [
+     "10 units",
+     "20 units",
+     "40 units",
+     "30 units",
+     "50 units"
+    ],
+    "answer": 3,
+    "explanation": "Profit is maximised where P = MC (with MC rising): at 30 units MC = Rs 40 = price."
+   }
+  },
+  {
+   "topic": "Perfect competition & firm equilibrium",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "In the short run, a perfectly competitive firm's output at which P = MC is 100 units. At this output, price is Rs 12, average variable cost is Rs 15 and average total cost is Rs 22. The firm should",
+    "options": [
+     "continue to produce, because P = MC",
+     "produce more, because MC is rising",
+     "produce and expect to make normal profit",
+     "continue to produce because price is above average fixed cost",
+     "shut down, because price is below average variable cost"
+    ],
+    "answer": 4,
+    "explanation": "Price (12) is below AVC (15): each unit sold loses 3 even before fixed cost, so losses are minimised by producing nothing (loss = fixed cost only)."
+   }
+  },
+  {
+   "topic": "Perfect competition & firm equilibrium",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Which pair of conditions holds for a firm in long-run equilibrium in perfect competition?",
+    "options": [
+     "P = MC = minimum long-run average cost, and zero economic profit",
+     "P > MC and positive economic profit",
+     "P = MC and economic profit is positive but constant",
+     "MR > MC and normal profit",
+     "P above the minimum of ATC and normal profit"
+    ],
+    "answer": 0,
+    "explanation": "Free entry and exit remove supernormal profit so price falls to minimum LRAC, giving both productive efficiency and, since P = MC, allocative efficiency."
+   }
+  },
+  {
+   "topic": "Perfect competition & firm equilibrium",
+   "paper": "I",
+   "type": "numeric",
+   "difficulty": 2,
+   "marks": 2,
+   "content": {
+    "text": "A competitive firm sells 120 units at Rs 50 each. Its fixed cost is Rs 2,000 and average variable cost at this output is Rs 30. Calculate its economic profit in rupees.",
+    "answer": 400,
+    "tolerance": 0.01,
+    "explanation": "TR = 50 x 120 = 6,000; TC = 2,000 + 30 x 120 = 5,600; profit = 400."
+   }
+  },
+  {
+   "topic": "Perfect competition & firm equilibrium",
+   "paper": "II",
+   "type": "structured",
+   "difficulty": 2,
+   "marks": 10,
+   "content": {
+    "text": "Paddy farming in a region is often described as close to perfect competition. A representative farm has output 100 units at which P = MC; the market price is Rs 60 and average total cost is Rs 40 (the minimum of its ATC).\n(a) State four features of perfect competition. (3 marks)\n(b) Using a diagram described in words, show the firm's short-run equilibrium and calculate its profit. (4 marks)\n(c) Explain the long-run adjustment of the industry. (3 marks)",
+    "model_answer": "(a) Many buyers and sellers, each too small to affect price (price takers); homogeneous product; free entry and exit; perfect information and mobility of resources. (b) Diagram: horizontal demand/MR/AR line at price 60; upward sloping MC cuts MR at Q = 100; U-shaped ATC passes at 40 at Q = 100; rectangle between price 60 and ATC 40 over 100 units shows supernormal profit = (60 - 40) x 100 = 2,000. (c) Supernormal profit attracts new entrants; industry supply shifts right, market price falls; each firm's horizontal demand curve shifts down until price equals minimum ATC (40), where profit is normal only (zero economic profit). Entry stops. In the long run price equals MC and minimum average cost, so firms are productively and allocatively efficient; if losses occurred, exit would raise price back to this level."
+   }
+  },
+  {
+   "topic": "Production & costs",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Total product with 1 to 5 workers is 10, 24, 36, 44 and 48 units. Diminishing marginal returns first appear with which worker?",
+    "options": [
+     "The 3rd worker",
+     "The 2nd worker",
+     "The 4th worker",
+     "The 5th worker",
+     "The 1st worker"
+    ],
+    "answer": 0,
+    "explanation": "Marginal products are 10, 14, 12, 8, 4. MP rises until the 2nd worker and first falls with the 3rd worker (12 < 14)."
+   }
+  },
+  {
+   "topic": "Production & costs",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "At 50 units of output, total fixed cost is Rs 500 and total variable cost is Rs 1,500. What is average total cost?",
+    "options": [
+     "Rs 10",
+     "Rs 30",
+     "Rs 40",
+     "Rs 50",
+     "Rs 20"
+    ],
+    "answer": 2,
+    "explanation": "AFC = 500/50 = 10; AVC = 1,500/50 = 30; ATC = 40 (= 2,000/50)."
+   }
+  },
+  {
+   "topic": "Production & costs",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "A firm doubles all inputs and output rises from 100 to 250 units. The firm experiences",
+    "options": [
+     "diminishing marginal returns",
+     "increasing returns to scale",
+     "constant returns to scale",
+     "decreasing returns to scale",
+     "negative returns to scale"
+    ],
+    "answer": 1,
+    "explanation": "Output increased by 150%, more than the 100% increase in inputs, so there are increasing returns to scale (falling long-run average cost, economies of scale)."
+   }
+  },
+  {
+   "topic": "Production & costs",
+   "paper": "I",
+   "type": "numeric",
+   "difficulty": 2,
+   "marks": 2,
+   "content": {
+    "text": "A firm's total cost is TC = 200 + 10Q + Q^2. Calculate the marginal cost of producing the 10th unit (i.e. the change in total cost when output rises from 9 to 10).",
+    "answer": 29,
+    "tolerance": 0.01,
+    "explanation": "TC(10) = 200 + 100 + 100 = 400; TC(9) = 200 + 90 + 81 = 371; MC = 29. (Calculus gives MC = 10 + 2Q = 30 at Q = 10, which approximates the same.)"
+   }
+  },
+  {
+   "topic": "Production & costs",
+   "paper": "II",
+   "type": "structured",
+   "difficulty": 3,
+   "marks": 10,
+   "content": {
+    "text": "Hypothetical short-run cost schedule of a small garment workshop:\nOutput (Q): 0, 1, 2, 3, 4, 5, 6\nTotal cost (Rs 000): 120, 170, 210, 240, 280, 340, 430\n(a) Distinguish fixed and variable costs with two examples of each. State the fixed cost here. (3 marks)\n(b) Calculate marginal cost and average total cost for Q = 1 to 6. At which output is average cost lowest? (4 marks)\n(c) Explain why the short-run average cost curve is U-shaped and how it relates to marginal cost. (3 marks)",
+    "model_answer": "(a) Fixed costs do not vary with output in the short run (factory rent, machinery depreciation, salaried manager); variable costs change with output (raw material, hourly labour, electricity used in production). Fixed cost = total cost at Q = 0 = 120. (b) MC: 50, 40, 30, 40, 60, 90. ATC: 170, 105, 80, 70, 68, 71.7. Average cost is lowest at Q = 5 (68). (c) Initially AFC falls sharply as it is spread over more output and specialisation raises productivity, so ATC falls; later diminishing marginal returns raise MC and AVC and eventually ATC rises. MC cuts ATC at its minimum: while MC < ATC, ATC falls (MC of 60 < 68 up to Q = 5); once MC > ATC, ATC rises (MC of 90 > 68 at Q = 6, ATC rises to 71.7)."
+   }
+  },
+  {
+   "topic": "Poverty, inequality & welfare",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "If the Lorenz curve of country X lies closer to the line of equality than that of country Y, then",
+    "options": [
+     "income is more equally distributed in Y",
+     "income is more equally distributed in X",
+     "X has a higher Gini coefficient than Y",
+     "X has a higher GDP per capita than Y",
+     "X has fewer poor people than Y"
+    ],
+    "answer": 1,
+    "explanation": "The nearer the Lorenz curve is to the 45-degree line, the smaller the area between them, the lower the Gini coefficient and the more equal the distribution. It says nothing about the level of income or poverty."
+   }
+  },
+  {
+   "topic": "Poverty, inequality & welfare",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "In a district, 300,000 people live and 45,000 of them have consumption below the official poverty line. What is the poverty headcount ratio?",
+    "options": [
+     "1.5%",
+     "6.7%",
+     "15%",
+     "45%",
+     "85%"
+    ],
+    "answer": 2,
+    "explanation": "Headcount ratio = 45,000/300,000 x 100 = 15%."
+   }
+  },
+  {
+   "topic": "Poverty, inequality & welfare",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "Why does a sharp rise in food prices usually hurt poor households more than rich households?",
+    "options": [
+     "Poor households eat more food in absolute terms",
+     "Food prices only rise in poor areas",
+     "Rich households cannot afford food",
+     "Food is a luxury good for the poor",
+     "Poor households spend a larger share of their income on food"
+    ],
+    "answer": 4,
+    "explanation": "Because food accounts for a larger fraction of low-income budgets and has few substitutes, a given price rise reduces the real income of the poor proportionally more."
+   }
+  },
+  {
+   "topic": "Poverty, inequality & welfare",
+   "paper": "I",
+   "type": "numeric",
+   "difficulty": 2,
+   "marks": 2,
+   "content": {
+    "text": "On a Lorenz diagram, the area between the line of equality and the Lorenz curve is 0.12 and the area under the Lorenz curve is 0.38. Calculate the Gini coefficient.",
+    "answer": 0.24,
+    "tolerance": 0.005,
+    "explanation": "Gini = area between / total area under line of equality = 0.12/(0.12 + 0.38) = 0.24."
+   }
+  },
+  {
+   "topic": "Poverty, inequality & welfare",
+   "paper": "II",
+   "type": "structured",
+   "difficulty": 3,
+   "marks": 10,
+   "content": {
+    "text": "After an economic crisis, a hypothetical survey shows the share of national income received by each quintile of households (poorest to richest): 6%, 10%, 15%, 22%, 47%.\n(a) Calculate the cumulative income shares and describe how the Lorenz curve would be drawn. (3 marks)\n(b) Estimate the Gini coefficient using the trapezium method, and the ratio of the richest to the poorest quintile share. (4 marks)\n(c) Explain two policies, such as better-targeted social safety nets, that could reduce poverty and inequality. (3 marks)",
+    "model_answer": "(a) Cumulative shares of income at 20%, 40%, 60%, 80%, 100% of households: 6, 16, 31, 53, 100. Plot cumulative population share on the horizontal axis and cumulative income share on the vertical axis, join points from the origin to (100, 100); the curve lies below the 45-degree line of perfect equality. (b) Area under the Lorenz curve = 0.2 x [(0+0.06)/2 + (0.06+0.16)/2 + (0.16+0.31)/2 + (0.31+0.53)/2 + (0.53+1)/2] = 0.2 x 1.56 = 0.312. Gini = 1 - 2 x 0.312 = 0.376 (approx). The richest quintile earns 47/6 = about 7.8 times the poorest quintile's share. (c) Targeted cash transfers or welfare benefits to the most vulnerable, with transparent selection to avoid leakages and exclusion errors; progressive taxation with a broader revenue base to finance social spending; investment in education, health and skills; support for small farmers, SMEs and rural employment; price stabilisation for essentials. Growth alone may not reduce poverty if its benefits are concentrated, and high inflation hurts the poor most."
+   }
+  },
+  {
+   "topic": "International trade theory & policy",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "Labour hours needed per unit: Country A - rice 4, tea 2; Country B - rice 6, tea 5. Which statement is correct?",
+    "options": [
+     "Country A has an absolute advantage in both goods; B has a comparative advantage in rice and A in tea",
+     "A has a comparative advantage in both goods",
+     "B has an absolute advantage in rice",
+     "Trade is not beneficial because B is less efficient in both goods",
+     "A has a comparative advantage in rice and B in tea"
+    ],
+    "answer": 0,
+    "explanation": "Opportunity cost of rice: A = 4/2 = 2 tea; B = 6/5 = 1.2 tea. B has the lower opportunity cost of rice (comparative advantage); A has the lower opportunity cost of tea (0.5 rice vs 0.83). A needs fewer hours for both, so it has absolute advantage in both. Trade remains beneficial."
+   }
+  },
+  {
+   "topic": "International trade theory & policy",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "A country can produce at most 60 tonnes of rice or 90 tonnes of tea using all its resources (straight-line PPF). What is the opportunity cost of one tonne of rice?",
+    "options": [
+     "0.67 tonnes of tea",
+     "150 tonnes of tea",
+     "1.5 tonnes of tea",
+     "30 tonnes of tea",
+     "1 tonne of tea"
+    ],
+    "answer": 2,
+    "explanation": "Opportunity cost of rice = 90/60 = 1.5 tonnes of tea (and 1 tonne of tea costs 0.67 tonnes of rice)."
+   }
+  },
+  {
+   "topic": "International trade theory & policy",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "The world price of a good is Rs 50. A country imposes a tariff of Rs 10 per unit and still imports 200 units. What is the tariff revenue?",
+    "options": [
+     "Rs 500",
+     "Rs 1,000",
+     "Rs 2,000",
+     "Rs 10,000",
+     "Rs 12,000"
+    ],
+    "answer": 2,
+    "explanation": "Revenue = tariff per unit x quantity imported = 10 x 200 = 2,000. The domestic price rises to Rs 60."
+   }
+  },
+  {
+   "topic": "International trade theory & policy",
+   "paper": "I",
+   "type": "numeric",
+   "difficulty": 2,
+   "marks": 2,
+   "content": {
+    "text": "A country's export price index is 108 and its import price index is 135 (same base year). Calculate the net barter terms of trade index.",
+    "answer": 80,
+    "tolerance": 0.01,
+    "explanation": "Terms of trade = (export price index / import price index) x 100 = 108/135 x 100 = 80, a deterioration: exports buy 20% less imports than in the base year."
+   }
+  },
+  {
+   "topic": "International trade theory & policy",
+   "paper": "II",
+   "type": "structured",
+   "difficulty": 3,
+   "marks": 10,
+   "content": {
+    "text": "Hypothetical output per worker-day: Country P - garments 8 units, tea 4 kg; Country Q - garments 5 units, tea 5 kg.\n(a) Calculate the opportunity cost of one garment in each country and state who has the comparative advantage in each good. (4 marks)\n(b) Give the range of terms of trade (tea per garment) at which both gain. (2 marks)\n(c) Discuss how import restrictions and export diversification policies affect a developing country such as Sri Lanka. (4 marks)",
+    "model_answer": "(a) P: 1 garment costs 4/8 = 0.5 kg of tea; Q: 1 garment costs 5/5 = 1 kg of tea. P has the comparative advantage in garments (lower opportunity cost); Q has the comparative advantage in tea (1 kg of tea costs 1 garment in Q, but 2 garments in P). (b) Mutually beneficial terms of trade lie between 0.5 and 1 kg of tea per garment (e.g. 0.75): P obtains more tea per garment than at home and Q gives up less than 1 garment's worth of tea per kg. (c) Import restrictions (tariffs, quotas, exchange controls) can protect domestic industries and save foreign exchange in the short run, but raise consumer prices, reduce competition, harm export industries dependent on imported inputs and invite retaliation. Export diversification into new products and markets (services, manufactures, IT) reduces dependence on a few exports and shocks and raises foreign exchange earnings; reforms to trade policy, logistics and competitiveness are needed, and trade agreements can widen markets. Gradual trade liberalisation improves efficiency but requires support for adjusting workers."
+   }
+  },
+  {
+   "topic": "Production possibilities & factors of production",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "The production possibility frontier is usually concave to the origin because",
+    "options": [
+     "resources are unlimited",
+     "opportunity cost is constant",
+     "technology is falling",
+     "resources are not equally suited to producing all goods, so opportunity cost rises",
+     "all resources are equally productive in all uses"
+    ],
+    "answer": 3,
+    "explanation": "As more of one good is produced, resources less suited to it must be moved, so more of the other good is given up for each extra unit: increasing opportunity cost, shown by concavity."
+   }
+  },
+  {
+   "topic": "Production possibilities & factors of production",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "PPF combinations of (food, cloth): A (0, 100), B (20, 90), C (40, 70), D (60, 40), E (80, 0). What is the opportunity cost per unit of food in moving from D to E?",
+    "options": [
+     "0.5 units of cloth",
+     "1 unit of cloth",
+     "1.5 units of cloth",
+     "4 units of cloth",
+     "2 units of cloth"
+    ],
+    "answer": 4,
+    "explanation": "Moving D to E: food rises by 20, cloth falls by 40; opportunity cost = 40/20 = 2 cloth per unit of food. It rises along the PPF (0.5, 1, 1.5, 2)."
+   }
+  },
+  {
+   "topic": "Production possibilities & factors of production",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "A point inside the production possibility frontier indicates that",
+    "options": [
+     "the economy is growing",
+     "resources are unemployed or inefficiently used",
+     "the combination is unattainable",
+     "the economy has reached full employment",
+     "technology has improved"
+    ],
+    "answer": 1,
+    "explanation": "Points inside the PPF are attainable but waste resources (unemployment, inefficiency); points outside are unattainable with current resources and technology."
+   }
+  },
+  {
+   "topic": "Production possibilities & factors of production",
+   "paper": "I",
+   "type": "true_false",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "In economics, money held by a firm is a capital resource.",
+    "answer": false,
+    "explanation": "Capital as a factor of production means man-made productive assets such as machinery and buildings (real capital). Money is only a claim to buy resources and does not directly produce goods."
+   }
+  },
+  {
+   "topic": "Production possibilities & factors of production",
+   "paper": "II",
+   "type": "structured",
+   "difficulty": 2,
+   "marks": 10,
+   "content": {
+    "text": "An economy produces rice (hundred tonnes) and garments (thousand units). Its feasible combinations are A (0, 600), B (100, 540), C (200, 420), D (300, 240) and E (400, 0).\n(a) Define the production possibility frontier and state two assumptions. (3 marks)\n(b) Calculate the opportunity cost of an extra hundred tonnes of rice between each pair of neighbouring points and explain the pattern. (3 marks)\n(c) Using diagrams described in words, show the effect on the PPF of (i) floods destroying farmland, (ii) a technological improvement in garments only, and (iii) emigration of many skilled workers. (4 marks)",
+    "model_answer": "(a) The PPF shows the maximum combinations of two goods an economy can produce with all resources fully and efficiently employed and given technology. Assumptions: fixed quantity and quality of resources; fixed technology; full employment and efficient use; only two goods. (b) Per extra 100 tonnes of rice, garments given up: A to B 60 thousand; B to C 120 thousand; C to D 180 thousand; D to E 240 thousand. Opportunity cost rises because resources are not equally suited to both goods: the more rice produced, the more resources suited to garments must be transferred, giving a concave frontier. (c) (i) Floods reduce land: the rice intercept shifts inward (PPF pivots in on the rice axis), garment intercept unchanged. (ii) Technology in garments only shifts the garment intercept outward, rice intercept unchanged (pivot outward on garment axis). (iii) Emigration of skilled workers reduces the labour force and human capital, shifting the whole PPF inward, particularly for skill-intensive goods; an inward shift represents lower potential output and long-run growth."
+   }
+  }
+ ]
+}

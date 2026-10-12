@@ -1,0 +1,46 @@
+{
+ "accounting": [
+  "Marginal costing & CVP",
+  "Ratio & financial statement analysis",
+  "Cost - overheads & absorption",
+  "Partnership - operation & appropriation",
+  "Capital investment appraisal",
+  "Accounting equation & transaction analysis",
+  "Company - financial statements",
+  "Non-profit organisations",
+  "Statement of cash flows",
+  "Source documents & books of prime entry"
+ ],
+ "business-studies": [
+  "Financial institutions, banking & money",
+  "International trade",
+  "Marketing mix (product, price, promotion, brand)",
+  "Information systems & ICT",
+  "Business concepts, needs & wants, classification",
+  "Financial management & ratios",
+  "Forms of business organisations",
+  "Human resource management",
+  "E-business & e-commerce",
+  "Business ethics, CSR & sustainability",
+  "Business environment (PESTLE/SWOT/stakeholders)",
+  "Operations & production management",
+  "Insurance",
+  "Logistics & transport"
+ ],
+ "economics": [
+  "Demand & supply / equilibrium",
+  "National income accounting",
+  "Balance of payments & exchange rates",
+  "Government intervention in markets (taxes, subsidies, price controls)",
+  "Money & banking",
+  "Market failure, externalities & public goods",
+  "Multiplier / aggregate demand & income determination",
+  "Fiscal policy & public finance",
+  "Economic development & indicators",
+  "Perfect competition & firm equilibrium",
+  "Production & costs",
+  "Poverty, inequality & welfare",
+  "International trade theory & policy",
+  "Production possibilities & factors of production"
+ ]
+}

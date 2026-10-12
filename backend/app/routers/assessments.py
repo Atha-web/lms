@@ -134,7 +134,7 @@ def generate_quiz(body: QuizIn, user: User = Depends(current_user), db: Session 
     subject = db.query(Subject).filter_by(slug=body.subject_slug).first()
     if not subject:
         raise HTTPException(404, "Subject not found")
-    q = db.query(Question).filter_by(subject_id=subject.id)
+    q = db.query(Question).filter(Question.subject_id == subject.id, Question.source != "predicted")
     if body.types:
         q = q.filter(Question.question_type.in_(body.types))
     pool = q.filter(Question.question_type != "structured").all()
@@ -161,7 +161,8 @@ def create_mock(subject_slug: str, user: User = Depends(current_user), db: Sessi
     subject = db.query(Subject).filter_by(slug=subject_slug).first()
     if not subject:
         raise HTTPException(404, "Subject not found")
-    qs = db.query(Question).filter_by(subject_id=subject.id, question_type="mcq").all()
+    qs = db.query(Question).filter(Question.subject_id == subject.id, Question.question_type == "mcq",
+                                   Question.source != "predicted").all()
     random.shuffle(qs)
     qs = qs[:50]
     a = Assessment(title=f"{subject.name} mock Paper I", subject_id=subject.id, assessment_type="mock",

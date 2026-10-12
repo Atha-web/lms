@@ -8,7 +8,7 @@ const Ctx = createContext<User | null>(null);
 export const useUser = () => useContext(Ctx)!;
 
 const NAV = [
-  ["/dashboard", "Dashboard"], ["/courses", "Courses"], ["/practice", "Practice"], ["/workbook", "Workbook"],
+  ["/dashboard", "Dashboard"], ["/courses", "Courses"], ["/practice", "Practice"], ["/predictions", "Exam forecast"], ["/workbook", "Workbook"],
   ["/cards", "Flashcards"], ["/tutor", "AI Tutor"],
 ];
 

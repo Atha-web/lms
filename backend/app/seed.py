@@ -7,6 +7,7 @@ from sqlalchemy.orm import Session
 from .db import Base, SessionLocal, engine
 from .models import (Assessment, Badge, Concept, ConceptPrerequisite, Lesson, Module, Question, Subject, Topic)
 from .past_papers import seed_links
+from .predictions import seed_predictions
 from .services import gamification, rag
 
 # subject slug -> [(module, grade, [(topic, [(concept, description)])])]
@@ -131,6 +132,7 @@ def seed(db: Session) -> None:
     seed_links(db)  # idempotent; also backfills existing databases
     if db.query(Subject).first():
         db.commit()
+        seed_predictions(db)
         return
     concepts: dict[str, Concept] = {}
     subjects: dict[str, Subject] = {}
@@ -174,6 +176,7 @@ def seed(db: Session) -> None:
         db.add(Assessment(title=f"{subjects[slug].name} sample practice paper", subject_id=subjects[slug].id,
                           assessment_type="past_paper", time_limit_minutes=60, question_ids=ids))
     db.commit()
+    seed_predictions(db)
 
 
 if __name__ == "__main__":

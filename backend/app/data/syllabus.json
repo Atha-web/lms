@@ -1,0 +1,1718 @@
+{
+ "accounting": {
+  "12": [
+   {
+    "competency": "1.0",
+    "title": "Analyses accounting and its purpose",
+    "periods": 5,
+    "levels": [
+     {
+      "level": "1.1",
+      "title": "Evaluates importance of providing accounting information to decision makers",
+      "periods": 2
+     },
+     {
+      "level": "1.2",
+      "title": "Analyses changes and trends in accounting environmental factors",
+      "periods": 2
+     },
+     {
+      "level": "1.3",
+      "title": "Analyses accounting as a process",
+      "periods": 1
+     }
+    ]
+   },
+   {
+    "competency": "2.0",
+    "title": "Presents transactions and events of a business through accounting equation",
+    "periods": 15,
+    "levels": [
+     {
+      "level": "2.1",
+      "title": "Evaluates how total assets agree with liabilities and equity",
+      "periods": 10
+     },
+     {
+      "level": "2.2",
+      "title": "Discloses changes in equity through transactions and events",
+      "periods": 3
+     },
+     {
+      "level": "2.3",
+      "title": "Prepares income statement and statement of financial position using accounting equation",
+      "periods": 2
+     }
+    ]
+   },
+   {
+    "competency": "3.0",
+    "title": "Records business transactions and events based on double entry system",
+    "periods": 12,
+    "levels": [
+     {
+      "level": "3.1",
+      "title": "Discloses importance of double entry principle in recording transactions",
+      "periods": null
+     },
+     {
+      "level": "3.2",
+      "title": "Records transactions and events of a business",
+      "periods": null
+     }
+    ]
+   },
+   {
+    "competency": "4.0",
+    "title": "Posts transactions to the ledger using prime entry books",
+    "periods": 93,
+    "levels": [
+     {
+      "level": "4.1",
+      "title": "Evaluates importance of maintaining prime entry books",
+      "periods": 4
+     },
+     {
+      "level": "4.2",
+      "title": "Records cash transactions of a business",
+      "periods": 15
+     },
+     {
+      "level": "4.3",
+      "title": "Maintains petty cash book to record petty cash expenses",
+      "periods": 12
+     },
+     {
+      "level": "4.4",
+      "title": "Prepares bank reconciliation statement",
+      "periods": 12
+     },
+     {
+      "level": "4.5",
+      "title": "Maintains records of trading goods purchased on credit",
+      "periods": 6
+     },
+     {
+      "level": "4.6",
+      "title": "Maintains information related to trade stocks sold on credit",
+      "periods": 6
+     },
+     {
+      "level": "4.7",
+      "title": "Records transactions in the General Journal",
+      "periods": 6
+     },
+     {
+      "level": "4.8",
+      "title": "Indicates relationship between control accounts and subsidiary ledgers",
+      "periods": 7
+     },
+     {
+      "level": "4.9",
+      "title": "Prepares financial statements after balancing ledger accounts",
+      "periods": 13
+     },
+     {
+      "level": "4.10",
+      "title": "Rectifies errors occurring in recording transactions",
+      "periods": 12
+     }
+    ]
+   },
+   {
+    "competency": "5.0",
+    "title": "Uses accounting concepts by analyzing the basis of financial accounting",
+    "periods": 36,
+    "levels": [
+     {
+      "level": "5.1",
+      "title": "Analyses accounting concepts",
+      "periods": 2
+     },
+     {
+      "level": "5.2",
+      "title": "Analyses business/accounting entity and entity concept",
+      "periods": 2
+     },
+     {
+      "level": "5.3",
+      "title": "Applies going concern concept",
+      "periods": 4
+     },
+     {
+      "level": "5.4",
+      "title": "Applies money measurement concept",
+      "periods": 2
+     },
+     {
+      "level": "5.5",
+      "title": "Applies periodic concept",
+      "periods": 2
+     },
+     {
+      "level": "5.6",
+      "title": "Applies accrual concept",
+      "periods": 5
+     },
+     {
+      "level": "5.7",
+      "title": "Applies realization concept",
+      "periods": 2
+     },
+     {
+      "level": "5.8",
+      "title": "Applies matching concept",
+      "periods": 3
+     },
+     {
+      "level": "5.9",
+      "title": "Applies historical cost concept",
+      "periods": 2
+     },
+     {
+      "level": "5.10",
+      "title": "Applies prudence concept",
+      "periods": 4
+     },
+     {
+      "level": "5.11",
+      "title": "Applies materiality concept",
+      "periods": 2
+     },
+     {
+      "level": "5.12",
+      "title": "Applies substance over form concept",
+      "periods": 2
+     },
+     {
+      "level": "5.13",
+      "title": "Applies disclosure concept",
+      "periods": 2
+     },
+     {
+      "level": "5.14",
+      "title": "Applies consistency concept",
+      "periods": 2
+     }
+    ]
+   },
+   {
+    "competency": "6.0",
+    "title": "Prepares financial statements of a sole proprietorship",
+    "periods": 40,
+    "levels": [
+     {
+      "level": "6.1",
+      "title": "Explains importance of financial statements of a sole trader business",
+      "periods": null
+     },
+     {
+      "level": "6.2",
+      "title": "Prepares income statement and statement of financial position of a sole proprietorship",
+      "periods": null
+     }
+    ]
+   },
+   {
+    "competency": "7.0",
+    "title": "Prepares financial statements of a manufacturing business",
+    "periods": 10,
+    "levels": [
+     {
+      "level": "7.1",
+      "title": "Calculates cost of production of a manufacturing business",
+      "periods": null
+     },
+     {
+      "level": "7.2",
+      "title": "Takes decisions in accordance with financial statements of a manufacturing business",
+      "periods": null
+     }
+    ]
+   },
+   {
+    "competency": "8.0",
+    "title": "Prepares financial statements of a not-for-profit making organization",
+    "periods": 16,
+    "levels": [
+     {
+      "level": "8.1",
+      "title": "Clarifies need for maintenance of accounts in a not-for-profit organization",
+      "periods": null
+     },
+     {
+      "level": "8.2",
+      "title": "Reveals financial position and performance of a not-for-profit organization",
+      "periods": null
+     }
+    ]
+   },
+   {
+    "competency": "9.0",
+    "title": "Financial statements prepared where organization has incomplete records",
+    "periods": 14,
+    "levels": [
+     {
+      "level": "9.1",
+      "title": "Explains incomplete records and presents reasons for it",
+      "periods": null
+     },
+     {
+      "level": "9.2",
+      "title": "Prepares financial statements by converting incomplete records to double entries",
+      "periods": null
+     }
+    ]
+   },
+   {
+    "competency": "10.0",
+    "title": "Prepares financial statements of a partnership business",
+    "periods": 55,
+    "levels": [
+     {
+      "level": "10.1",
+      "title": "Explains legal environment of a partnership business",
+      "periods": 5
+     },
+     {
+      "level": "10.2",
+      "title": "Evaluates special transactions of partnership businesses",
+      "periods": 5
+     },
+     {
+      "level": "10.3",
+      "title": "Reveals the partners' equity",
+      "periods": 5
+     },
+     {
+      "level": "10.4",
+      "title": "Prepares income statement of partnership and appropriates profits among partners",
+      "periods": 20
+     },
+     {
+      "level": "10.5",
+      "title": "Accounts for admission and retirement of partners",
+      "periods": 20
+     }
+    ]
+   }
+  ],
+  "13": [
+   {
+    "competency": "11.0",
+    "title": "Uses Sri Lanka Accounting Standards for preparation and presentation of financial statements",
+    "periods": null,
+    "levels": [
+     {
+      "level": "11.1",
+      "title": "Analyses legal background of Sri Lanka Accounting Standards",
+      "periods": null
+     },
+     {
+      "level": "11.2",
+      "title": "Analyses conceptual framework for financial reporting",
+      "periods": null
+     },
+     {
+      "level": "11.3",
+      "title": "Accounts and discloses changes in accounting estimates, policies and errors",
+      "periods": 5
+     },
+     {
+      "level": "11.4",
+      "title": "Main concepts relating to inventory and accounting for inventory",
+      "periods": 5
+     },
+     {
+      "level": "11.5",
+      "title": "Basic concepts and accounting for property, plant and equipment",
+      "periods": 5
+     },
+     {
+      "level": "11.6",
+      "title": "Provisions, contingent liabilities and contingent assets",
+      "periods": 5
+     },
+     {
+      "level": "11.7",
+      "title": "Accounting for right to use of lease property",
+      "periods": 5
+     },
+     {
+      "level": "11.8",
+      "title": "Disclosure and accounting for events after reporting period",
+      "periods": 5
+     },
+     {
+      "level": "11.9",
+      "title": "Keeps accounts and discloses revenues",
+      "periods": 2
+     }
+    ]
+   },
+   {
+    "competency": "12.0",
+    "title": "Prepares financial statements for a limited company",
+    "periods": 90,
+    "levels": [
+     {
+      "level": "12.1",
+      "title": "Analyses legal background relating to limited liability companies",
+      "periods": 6
+     },
+     {
+      "level": "12.2",
+      "title": "Accounting records for issuing shares by collecting consideration at once",
+      "periods": 8
+     },
+     {
+      "level": "12.3",
+      "title": "Accounting for reserve capitalization and right issue",
+      "periods": 4
+     },
+     {
+      "level": "12.4.1",
+      "title": "Prepares financial statements of limited liability company applying Sri Lanka Accounting Standards",
+      "periods": 60
+     },
+     {
+      "level": "12.4.2",
+      "title": "Prepares statement of cash flows of a limited liability company",
+      "periods": 12
+     }
+    ]
+   },
+   {
+    "competency": "13.0",
+    "title": "Presents information for management decisions by analyzing and interpreting financial statements using ratios",
+    "periods": 40,
+    "levels": [
+     {
+      "level": "13.1",
+      "title": "Requirement and importance of interpreting financial statements",
+      "periods": 10
+     },
+     {
+      "level": "13.2",
+      "title": "Calculates and interprets liquidity ratios",
+      "periods": 6
+     },
+     {
+      "level": "13.3",
+      "title": "Calculates and interprets leverage ratios",
+      "periods": 6
+     },
+     {
+      "level": "13.4",
+      "title": "Calculates and interprets profitability ratios",
+      "periods": 6
+     },
+     {
+      "level": "13.5",
+      "title": "Calculates and interprets efficiency ratios",
+      "periods": 6
+     },
+     {
+      "level": "13.6",
+      "title": "Calculates and interprets investors' ratios",
+      "periods": 6
+     }
+    ]
+   },
+   {
+    "competency": "14.0",
+    "title": "Evaluation of basic concepts of management accounting",
+    "periods": 90,
+    "levels": [
+     {
+      "level": "14.1",
+      "title": "Makes use of management accounting for decision making",
+      "periods": 6
+     },
+     {
+      "level": "14.2",
+      "title": "Analyses basic concepts of management accounting",
+      "periods": 14
+     },
+     {
+      "level": "14.3",
+      "title": "Process of material control",
+      "periods": 10
+     },
+     {
+      "level": "14.4",
+      "title": "Records the labour cost",
+      "periods": 5
+     },
+     {
+      "level": "14.5",
+      "title": "Calculates labour cost based on time and output",
+      "periods": 5
+     },
+     {
+      "level": "14.6",
+      "title": "Prepares pay sheet",
+      "periods": 20
+     },
+     {
+      "level": "14.7",
+      "title": "Absorbs overhead cost to a product (header printed as 14.6)",
+      "periods": 30
+     }
+    ]
+   },
+   {
+    "competency": "15.0",
+    "title": "Supports managerial decision making through cost behaviour and cost-volume-profit analysis",
+    "periods": 20,
+    "levels": [
+     {
+      "level": "15.1",
+      "title": "Analyses the behaviour of cost",
+      "periods": 2
+     },
+     {
+      "level": "15.2",
+      "title": "Supports decision making using cost volume profit analysis",
+      "periods": 18
+     }
+    ]
+   },
+   {
+    "competency": "16.0",
+    "title": "Supports the capital investment decision making",
+    "periods": 20,
+    "levels": [
+     {
+      "level": "16.1",
+      "title": "Plans the process of long term decision making",
+      "periods": 4
+     },
+     {
+      "level": "16.2",
+      "title": "Supports investment decisions using capital evaluation methods",
+      "periods": 16
+     }
+    ]
+   }
+  ]
+ },
+ "business-studies": {
+  "12": [
+   {
+    "competency": "1.0",
+    "title": "Inquires the basis of business and the environment in which it operates",
+    "periods": 50,
+    "levels": [
+     {
+      "level": "1.1",
+      "title": "Analyses the concept of business",
+      "periods": 8
+     },
+     {
+      "level": "1.2",
+      "title": "Studies evolution of business and trends in business",
+      "periods": 6
+     },
+     {
+      "level": "1.3",
+      "title": "Classifies businesses in terms of different criteria",
+      "periods": 6
+     },
+     {
+      "level": "1.4",
+      "title": "Analyses business as a process of inputs and outputs",
+      "periods": 6
+     },
+     {
+      "level": "1.5",
+      "title": "Examines reasons for interest of stakeholders in businesses",
+      "periods": 6
+     },
+     {
+      "level": "1.6",
+      "title": "Classifies the business environment",
+      "periods": 2
+     },
+     {
+      "level": "1.7",
+      "title": "Analyses influences of internal environmental forces on businesses",
+      "periods": 6
+     },
+     {
+      "level": "1.8",
+      "title": "Analyses influences of task environmental forces on businesses",
+      "periods": 4
+     },
+     {
+      "level": "1.9",
+      "title": "Analyses influences of macro environmental forces on businesses",
+      "periods": 6
+     }
+    ]
+   },
+   {
+    "competency": "2.0",
+    "title": "Inquires how businesses consider social responsibilities and business ethics to adapt to the business environment",
+    "periods": 20,
+    "levels": [
+     {
+      "level": "2.1",
+      "title": "Evaluates importance of fulfilling social responsibilities",
+      "periods": 8
+     },
+     {
+      "level": "2.2",
+      "title": "Contributes to sustainable development by acting environment friendly",
+      "periods": 6
+     },
+     {
+      "level": "2.3",
+      "title": "Confirms necessity of a code of ethics for success of businesses",
+      "periods": 6
+     }
+    ]
+   },
+   {
+    "competency": "3.0",
+    "title": "Confirms necessity of maintaining businesses having relationship with the government",
+    "periods": 30,
+    "levels": [
+     {
+      "level": "3.1",
+      "title": "Investigates how government intervenes in businesses",
+      "periods": 4
+     },
+     {
+      "level": "3.2",
+      "title": "Shows how businesses contribute to economic aims of government",
+      "periods": 4
+     },
+     {
+      "level": "3.3",
+      "title": "Evaluates importance of conducting businesses according to fiscal policy",
+      "periods": 6
+     },
+     {
+      "level": "3.4",
+      "title": "Evaluates importance of conducting businesses according to monetary policy",
+      "periods": 6
+     },
+     {
+      "level": "3.5",
+      "title": "Conducting businesses adapting to procedures for consumer protection",
+      "periods": 5
+     },
+     {
+      "level": "3.6",
+      "title": "Role of government institutions working for consumer protection",
+      "periods": 5
+     }
+    ]
+   },
+   {
+    "competency": "4.0",
+    "title": "Ascertains need of establishing and maintaining different types of business organisations formally",
+    "periods": 40,
+    "levels": [
+     {
+      "level": "4.1",
+      "title": "Introduces the organisation concept; classifies by ownership",
+      "periods": 2
+     },
+     {
+      "level": "4.2",
+      "title": "Characteristics, advantages and limitations of sole proprietorship",
+      "periods": 4
+     },
+     {
+      "level": "4.3",
+      "title": "Characteristics of partnership; advantages and limitations",
+      "periods": 8
+     },
+     {
+      "level": "4.4",
+      "title": "Compares types of incorporated companies and their characteristics",
+      "periods": 10
+     },
+     {
+      "level": "4.5",
+      "title": "Analyses modern trends of the co-operative business sector",
+      "periods": 4
+     },
+     {
+      "level": "4.6",
+      "title": "Significant characteristics of specific businesses; benefits and limitations",
+      "periods": 8
+     },
+     {
+      "level": "4.7",
+      "title": "Importance and characteristics of public sector business organisations",
+      "periods": 4
+     }
+    ]
+   },
+   {
+    "competency": "5.0",
+    "title": "Evaluates contribution of entrepreneurship in social, economic and personal development",
+    "periods": 20,
+    "levels": [
+     {
+      "level": "5.1",
+      "title": "Exhibits interest in being an entrepreneur; importance and benefits of entrepreneurship",
+      "periods": 6
+     },
+     {
+      "level": "5.2",
+      "title": "Studies the process of entrepreneurship",
+      "periods": 6
+     },
+     {
+      "level": "5.3",
+      "title": "Develops entrepreneurial characteristics and competencies",
+      "periods": 8
+     }
+    ]
+   },
+   {
+    "competency": "6.0",
+    "title": "Appreciates contribution of small and medium scale businesses in economic development",
+    "periods": 15,
+    "levels": [
+     {
+      "level": "6.1",
+      "title": "Importance and characteristics of small and medium scale businesses",
+      "periods": 8
+     },
+     {
+      "level": "6.2",
+      "title": "Incentives available to make small and medium scale businesses successful",
+      "periods": 7
+     }
+    ]
+   },
+   {
+    "competency": "7.0",
+    "title": "Evaluates contribution of money and financial institutions for existence and growth of businesses",
+    "periods": 40,
+    "levels": [
+     {
+      "level": "7.1",
+      "title": "Importance of using money to facilitate transactions",
+      "periods": 4
+     },
+     {
+      "level": "7.2",
+      "title": "Financial bodies supporting enhancement of businesses in Sri Lanka",
+      "periods": 8
+     },
+     {
+      "level": "7.3",
+      "title": "Role of the Central Bank of Sri Lanka",
+      "periods": 2
+     },
+     {
+      "level": "7.4",
+      "title": "Deposits and loans of commercial banks for operation and growth of businesses",
+      "periods": 6
+     },
+     {
+      "level": "7.5",
+      "title": "Impact of services rendered by commercial banks on business operations",
+      "periods": 6
+     },
+     {
+      "level": "7.6",
+      "title": "How transactions can be made easy by using cheques",
+      "periods": 8
+     },
+     {
+      "level": "7.7",
+      "title": "How transactions can be made convenient using e-money",
+      "periods": 6
+     }
+    ]
+   },
+   {
+    "competency": "8.0",
+    "title": "Confirms necessity of insurance for existence of businesses",
+    "periods": 15,
+    "levels": [
+     {
+      "level": "8.1",
+      "title": "Importance of insurance which supports existence of businesses",
+      "periods": 4
+     },
+     {
+      "level": "8.2",
+      "title": "Principles of insurance and their practical use",
+      "periods": 6
+     },
+     {
+      "level": "8.3",
+      "title": "Types of insurance policies covering various risks in business",
+      "periods": 5
+     }
+    ]
+   },
+   {
+    "competency": "9.0",
+    "title": "Confirms necessity of using communication effectively for success of business activities",
+    "periods": 10,
+    "levels": [
+     {
+      "level": "9.1",
+      "title": "Factors that enhance success of the communication process",
+      "periods": 5
+     },
+     {
+      "level": "9.2",
+      "title": "Engages in effective communication by various communication methods",
+      "periods": 5
+     }
+    ]
+   },
+   {
+    "competency": "10.0",
+    "title": "Investigates contribution of logistics for success of businesses",
+    "periods": 20,
+    "levels": [
+     {
+      "level": "10.1",
+      "title": "Contribution of transportation effectively for success of businesses",
+      "periods": 4
+     },
+     {
+      "level": "10.2",
+      "title": "Selects a suitable mode and method of transportation",
+      "periods": 4
+     },
+     {
+      "level": "10.3",
+      "title": "How warehousing is used effectively for success of business",
+      "periods": 8
+     },
+     {
+      "level": "10.4",
+      "title": "Studies about logistics",
+      "periods": 4
+     }
+    ]
+   },
+   {
+    "competency": "11.0",
+    "title": "Inquires contribution of trade in distributing the products",
+    "periods": 40,
+    "levels": [
+     {
+      "level": "11.1",
+      "title": "Inquires the types of trade",
+      "periods": 6
+     },
+     {
+      "level": "11.2",
+      "title": "How retail trade takes place",
+      "periods": 4
+     },
+     {
+      "level": "11.3",
+      "title": "How wholesale trade takes place",
+      "periods": 4
+     },
+     {
+      "level": "11.4",
+      "title": "Foreign trade, its benefits and obstacles",
+      "periods": 6
+     },
+     {
+      "level": "11.5",
+      "title": "Readiness to engage in foreign trade (import and export procedures)",
+      "periods": 6
+     },
+     {
+      "level": "11.6",
+      "title": "Functions of international unions, trade agreements and organisations in foreign trade",
+      "periods": 8
+     },
+     {
+      "level": "11.7",
+      "title": "How e-commerce contributes to uplift of trade",
+      "periods": 6
+     }
+    ]
+   }
+  ],
+  "13": [
+   {
+    "competency": "12.0",
+    "title": "Shows necessity and importance of management in achieving objectives and goals of individuals and organizations",
+    "periods": 45,
+    "levels": [
+     {
+      "level": "12.1",
+      "title": "Confirms the necessity and importance of management",
+      "periods": 3
+     },
+     {
+      "level": "12.2",
+      "title": "Examines the management process",
+      "periods": 3
+     },
+     {
+      "level": "12.3",
+      "title": "Inquires various management roles of a manager",
+      "periods": 4
+     },
+     {
+      "level": "12.4",
+      "title": "Explains relationship between management levels and management skills",
+      "periods": 4
+     },
+     {
+      "level": "12.5",
+      "title": "Follows a formal method in making decisions",
+      "periods": 4
+     },
+     {
+      "level": "12.6",
+      "title": "Prepares plans to achieve objectives effectively",
+      "periods": 4
+     },
+     {
+      "level": "12.7",
+      "title": "Confirms necessity of organizing for a successful management",
+      "periods": 4
+     },
+     {
+      "level": "12.8",
+      "title": "Analyses concepts to be considered at a successful organizing",
+      "periods": 4
+     },
+     {
+      "level": "12.9",
+      "title": "Analyses characteristics of leadership while inquiring about the leading process",
+      "periods": 4
+     },
+     {
+      "level": "12.10",
+      "title": "Shows how motivation helps success of the leading process",
+      "periods": 4
+     },
+     {
+      "level": "12.11",
+      "title": "Shows how communication helps make the leading process successful",
+      "periods": 3
+     },
+     {
+      "level": "12.12",
+      "title": "Examines necessity and importance of controlling to achieve expected goals",
+      "periods": 4
+     }
+    ]
+   },
+   {
+    "competency": "13.0",
+    "title": "Evaluates contribution of operations management for success of businesses",
+    "periods": 45,
+    "levels": [
+     {
+      "level": "13.1",
+      "title": "Examines importance and functions of operations management",
+      "periods": 3
+     },
+     {
+      "level": "13.2",
+      "title": "Suggests a suitable method of production by examining goods production methods",
+      "periods": 8
+     },
+     {
+      "level": "13.3",
+      "title": "Calculates the break even point comparison to total revenue and total cost",
+      "periods": 6
+     },
+     {
+      "level": "13.4",
+      "title": "Shows facts to be considered for successful purchase of materials",
+      "periods": 5
+     },
+     {
+      "level": "13.5",
+      "title": "Examines suitable methods for stock controlling",
+      "periods": 5
+     },
+     {
+      "level": "13.6",
+      "title": "Decides necessary stock levels to maintain an optimum stock",
+      "periods": 5
+     },
+     {
+      "level": "13.7",
+      "title": "Calculates the Economic Order Quantity considering the costs of stock",
+      "periods": 5
+     },
+     {
+      "level": "13.8",
+      "title": "Examines quality control methods to assure quality of products",
+      "periods": 4
+     },
+     {
+      "level": "13.9",
+      "title": "Examines approaches to increase productivity",
+      "periods": 4
+     }
+    ]
+   },
+   {
+    "competency": "14.0",
+    "title": "Evaluates contribution of marketing management for success of businesses",
+    "periods": 45,
+    "levels": [
+     {
+      "level": "14.1",
+      "title": "Examines basic concepts on which marketing is based",
+      "periods": 6
+     },
+     {
+      "level": "14.2",
+      "title": "Compares various marketing concepts examining their evolution",
+      "periods": 4
+     },
+     {
+      "level": "14.3",
+      "title": "Examines the target marketing process",
+      "periods": 4
+     },
+     {
+      "level": "14.4",
+      "title": "Examines the marketing mix and its variables",
+      "periods": 6
+     },
+     {
+      "level": "14.5",
+      "title": "Shows there are various marketable products",
+      "periods": 4
+     },
+     {
+      "level": "14.6",
+      "title": "Creates a suitable brand for a product",
+      "periods": 4
+     },
+     {
+      "level": "14.7",
+      "title": "Designs an attractive package and a label for a product",
+      "periods": 6
+     },
+     {
+      "level": "14.8",
+      "title": "Examines how to set a suitable price for a product",
+      "periods": 3
+     },
+     {
+      "level": "14.9",
+      "title": "Suggests suitable distribution channels to distribute products",
+      "periods": 4
+     },
+     {
+      "level": "14.10",
+      "title": "Suggests appropriate promotion strategies to market the products",
+      "periods": 4
+     }
+    ]
+   },
+   {
+    "competency": "15.0",
+    "title": "Examines ways of using financial management for success of businesses",
+    "periods": 45,
+    "levels": [
+     {
+      "level": "15.1",
+      "title": "Examines the role of financial management in a business",
+      "periods": 5
+     },
+     {
+      "level": "15.2",
+      "title": "Evaluates alternative sources of finance for financial requirements",
+      "periods": 5
+     },
+     {
+      "level": "15.3",
+      "title": "Studies the alternative sources of investments",
+      "periods": 6
+     },
+     {
+      "level": "15.4",
+      "title": "Analyses financial position of a business using financial ratios",
+      "periods": 5
+     },
+     {
+      "level": "15.5",
+      "title": "Studies participation of financial market in relation to financial management",
+      "periods": 6
+     },
+     {
+      "level": "15.6",
+      "title": "Studies the performance of the financial market in Sri Lanka",
+      "periods": 4
+     },
+     {
+      "level": "15.7",
+      "title": "Examines the activities of Colombo Stock Exchange",
+      "periods": 5
+     },
+     {
+      "level": "15.8",
+      "title": "Studies the securities exchange in the share market and its benefits",
+      "periods": 6
+     },
+     {
+      "level": "15.9",
+      "title": "Evaluates the performance of the Colombo Stock Exchange",
+      "periods": 4
+     }
+    ]
+   },
+   {
+    "competency": "16.0",
+    "title": "Examines the way of using human resource efficiently for success of business",
+    "periods": 45,
+    "levels": [
+     {
+      "level": "16.1",
+      "title": "Examines importance and functions of human resource management",
+      "periods": 4
+     },
+     {
+      "level": "16.2",
+      "title": "Evaluates necessity of job designing and job analysis",
+      "periods": 6
+     },
+     {
+      "level": "16.3",
+      "title": "Prepares the human resource plan",
+      "periods": 5
+     },
+     {
+      "level": "16.4",
+      "title": "Studies ways of attracting suitable people for employment",
+      "periods": 5
+     },
+     {
+      "level": "16.5",
+      "title": "Prepares the job advertisement to recruit employees",
+      "periods": 5
+     },
+     {
+      "level": "16.6",
+      "title": "Suggests methods to select suitable applicants",
+      "periods": 5
+     },
+     {
+      "level": "16.7",
+      "title": "Studies the procedure of hiring",
+      "periods": 5
+     },
+     {
+      "level": "16.8",
+      "title": "Suggests procedures to develop and retain human resource",
+      "periods": 5
+     },
+     {
+      "level": "16.9",
+      "title": "Examines criteria for evaluating success of human resource management",
+      "periods": 5
+     }
+    ]
+   },
+   {
+    "competency": "17.0",
+    "title": "Inquires how information systems contribute for success of businesses",
+    "periods": 35,
+    "levels": [
+     {
+      "level": "17.1",
+      "title": "Classifies information examining the data processing",
+      "periods": 5
+     },
+     {
+      "level": "17.2",
+      "title": "Importance and role of the information system of a business",
+      "periods": 5
+     },
+     {
+      "level": "17.3",
+      "title": "Classifies information systems according to their level of usage",
+      "periods": 5
+     },
+     {
+      "level": "17.4",
+      "title": "Classifies information systems according to usage",
+      "periods": 5
+     },
+     {
+      "level": "17.5",
+      "title": "Classifies information systems according to management functions",
+      "periods": 5
+     },
+     {
+      "level": "17.6",
+      "title": "Reveals benefits of information technology",
+      "periods": 5
+     },
+     {
+      "level": "17.7",
+      "title": "Uses internet to communicate information",
+      "periods": 5
+     }
+    ]
+   },
+   {
+    "competency": "18.0",
+    "title": "Prepares a business plan to start and expand a business",
+    "periods": 40,
+    "levels": [
+     {
+      "level": "18.1",
+      "title": "Readiness to prepare a business plan; components of a business plan",
+      "periods": 4
+     },
+     {
+      "level": "18.2",
+      "title": "Prepares the marketing plan",
+      "periods": 6
+     },
+     {
+      "level": "18.3",
+      "title": "Prepares the operational plan",
+      "periods": 6
+     },
+     {
+      "level": "18.4",
+      "title": "Prepares the human resources plan",
+      "periods": 6
+     },
+     {
+      "level": "18.5",
+      "title": "Prepares the financial plan",
+      "periods": 8
+     },
+     {
+      "level": "18.6",
+      "title": "Evaluates feasibility of the business idea according to business plan",
+      "periods": 5
+     },
+     {
+      "level": "18.7",
+      "title": "Prepares the executive summary",
+      "periods": 5
+     }
+    ]
+   }
+  ]
+ },
+ "economics": {
+  "12": [
+   {
+    "competency": "1.0",
+    "title": "Comparatively analyses basic economic problems and alternative ways of solving them in an economic system",
+    "periods": 52,
+    "levels": [
+     {
+      "level": "1.1",
+      "title": "Investigates the subject field of Economics",
+      "periods": 6
+     },
+     {
+      "level": "1.2",
+      "title": "Presents fulfilling human needs and wants through consumption of goods and services",
+      "periods": 6
+     },
+     {
+      "level": "1.3",
+      "title": "Analyses determinants of factor productivity via characteristics of factors of production",
+      "periods": 6
+     },
+     {
+      "level": "1.4",
+      "title": "Analyses the central problem of economics, logically",
+      "periods": 6
+     },
+     {
+      "level": "1.5",
+      "title": "Inquires the basic economic problems",
+      "periods": 4
+     },
+     {
+      "level": "1.6",
+      "title": "Analyses ways of organizing to solve basic economic problems",
+      "periods": 4
+     },
+     {
+      "level": "1.7",
+      "title": "Classifies economic systems using various criteria",
+      "periods": 6
+     },
+     {
+      "level": "1.8",
+      "title": "Analyses behaviour of opportunity cost using Production Possibility Frontier",
+      "periods": 6
+     },
+     {
+      "level": "1.9",
+      "title": "Represents basic concepts of economics and change of production capacity using PPF",
+      "periods": 8
+     }
+    ]
+   },
+   {
+    "competency": "2.0",
+    "title": "Analyses demand, supply, elasticity and market equilibrium",
+    "periods": 78,
+    "levels": [
+     {
+      "level": "2.1",
+      "title": "Analyses the theory of demand and law of demand according to determinants",
+      "periods": 8
+     },
+     {
+      "level": "2.2",
+      "title": "Compares changes of quantity demanded and change in demand",
+      "periods": 6
+     },
+     {
+      "level": "2.3",
+      "title": "Defines and analyses the elasticity of demand",
+      "periods": 8
+     },
+     {
+      "level": "2.4",
+      "title": "Examines rational decision making based on price elasticity of demand",
+      "periods": 6
+     },
+     {
+      "level": "2.5",
+      "title": "Examines rational decision making according to cross price elasticity of demand",
+      "periods": 6
+     },
+     {
+      "level": "2.6",
+      "title": "Rational decisions according to income elasticity of demand",
+      "periods": 6
+     },
+     {
+      "level": "2.7",
+      "title": "Analyses the theory of supply and law of supply based on determinants",
+      "periods": 8
+     },
+     {
+      "level": "2.8",
+      "title": "Compares change in quantity supplied and change in supply",
+      "periods": 6
+     },
+     {
+      "level": "2.9",
+      "title": "Analyses importance of price elasticity of supply and estimates its value",
+      "periods": 6
+     },
+     {
+      "level": "2.10",
+      "title": "Analysis the market",
+      "periods": 6
+     },
+     {
+      "level": "2.11",
+      "title": "Examines how market equilibrium is determined",
+      "periods": 6
+     },
+     {
+      "level": "2.12",
+      "title": "Analyses change in market equilibrium",
+      "periods": 6
+     }
+    ]
+   },
+   {
+    "competency": "3.0",
+    "title": "Investigates the government intervention to the market",
+    "periods": 30,
+    "levels": [
+     {
+      "level": "3.1",
+      "title": "Analyses the ways the government intervenes to a market",
+      "periods": 2
+     },
+     {
+      "level": "3.2",
+      "title": "Analyses government intervention in free market through a unit tax",
+      "periods": 8
+     },
+     {
+      "level": "3.3",
+      "title": "Analyses distribution of incidence of tax after unit tax imposed on supplier",
+      "periods": 4
+     },
+     {
+      "level": "3.4",
+      "title": "Analyses government intervention with providing a unit subsidy to supplier",
+      "periods": 8
+     },
+     {
+      "level": "3.5",
+      "title": "Investigates effects of price control on market operations",
+      "periods": 8
+     }
+    ]
+   },
+   {
+    "competency": "4.0",
+    "title": "Explores rational behaviour of production firms within the market and behaviour of factor market",
+    "periods": 50,
+    "levels": [
+     {
+      "level": "4.1",
+      "title": "Analyses behaviour of short term and long term production process of a firm",
+      "periods": 8
+     },
+     {
+      "level": "4.2",
+      "title": "Comparatively analyses basic concepts related to cost of production",
+      "periods": 8
+     },
+     {
+      "level": "4.3",
+      "title": "Analyses behaviour of cost of production within a production process",
+      "periods": 8
+     },
+     {
+      "level": "4.4",
+      "title": "Compares basic features of market structures",
+      "periods": 8
+     },
+     {
+      "level": "4.5",
+      "title": "Investigates short run behaviour of a perfectly competitive firm and industry",
+      "periods": 10
+     },
+     {
+      "level": "4.6",
+      "title": "Describes the behaviour of the factor market",
+      "periods": 8
+     }
+    ]
+   },
+   {
+    "competency": "5.0",
+    "title": "Demonstrates readiness of preparing national accounts by considering macroeconomic operations",
+    "periods": 55,
+    "levels": [
+     {
+      "level": "5.1",
+      "title": "Investigates macroeconomic objectives, problems and policies",
+      "periods": 6
+     },
+     {
+      "level": "5.2",
+      "title": "Analyses approaches of national income accounting using a circular flow",
+      "periods": 5
+     },
+     {
+      "level": "5.3",
+      "title": "Exhibits preparedness to compile national accounts following output approach",
+      "periods": 8
+     },
+     {
+      "level": "5.4",
+      "title": "Analyses concepts and estimation of GDP following product approach",
+      "periods": 10
+     },
+     {
+      "level": "5.5",
+      "title": "Investigates concepts for calculating GDP using income approach",
+      "periods": 10
+     },
+     {
+      "level": "5.6",
+      "title": "Investigates concepts and calculating GDP using expenditure approach",
+      "periods": 8
+     },
+     {
+      "level": "5.7",
+      "title": "Importance and limitations of national income accounting",
+      "periods": 8
+     }
+    ]
+   },
+   {
+    "competency": "6.0",
+    "title": "Analyses the determination of macroeconomic equilibrium",
+    "periods": 35,
+    "levels": [
+     {
+      "level": "6.1",
+      "title": "Analyses macroeconomic equilibrium and macroeconomic dis-equilibrium",
+      "periods": 5
+     },
+     {
+      "level": "6.2",
+      "title": "Analyses the components of aggregate expenditure",
+      "periods": 10
+     },
+     {
+      "level": "6.3",
+      "title": "Analyses macroeconomic equilibrium through different approaches",
+      "periods": 10
+     },
+     {
+      "level": "6.4",
+      "title": "Demonstrates changes in macroeconomic equilibrium through the multiplier process",
+      "periods": 10
+     }
+    ]
+   }
+  ],
+  "13": [
+   {
+    "competency": "7.0",
+    "title": "Investigates contribution of the banking system to economic activities by identifying behaviour of money and general price level",
+    "periods": null,
+    "levels": [
+     {
+      "level": "7.1",
+      "title": "Inquires money, types of money and functions of money",
+      "periods": null
+     },
+     {
+      "level": "7.2",
+      "title": "Inquires reasons for money demand and factors affecting it",
+      "periods": null
+     },
+     {
+      "level": "7.3",
+      "title": "Presents money supply analytically",
+      "periods": null
+     },
+     {
+      "level": "7.4",
+      "title": "Analyses concepts, theory and measures related to price level",
+      "periods": null
+     },
+     {
+      "level": "7.5",
+      "title": "Inquires the functions of financial system in Sri Lanka",
+      "periods": null
+     },
+     {
+      "level": "7.6",
+      "title": "Inquires objectives and functions of the Central Bank of Sri Lanka",
+      "periods": null
+     },
+     {
+      "level": "7.7",
+      "title": "Inquires the functions of the commercial bank",
+      "periods": null
+     }
+    ]
+   },
+   {
+    "competency": "8.0",
+    "title": "Analyses government intervention towards achieving macroeconomic objectives",
+    "periods": 64,
+    "levels": [
+     {
+      "level": "8.1",
+      "title": "Investigates the reasons for market failures",
+      "periods": 8
+     },
+     {
+      "level": "8.2",
+      "title": "Examines effects of externalities for market failure",
+      "periods": 7
+     },
+     {
+      "level": "8.3",
+      "title": "Investigates the role of government within a market economy",
+      "periods": 7
+     },
+     {
+      "level": "8.4",
+      "title": "Analyses Sri Lanka's government revenue; classification and principles of taxes",
+      "periods": 10
+     },
+     {
+      "level": "8.5",
+      "title": "Analyses composition of government expenditure and its recent trends",
+      "periods": 8
+     },
+     {
+      "level": "8.6",
+      "title": "Analyses nature of Government Budget and budgetary policies",
+      "periods": 8
+     },
+     {
+      "level": "8.7",
+      "title": "Inquires financing budget deficit and composition of government debt",
+      "periods": 8
+     },
+     {
+      "level": "8.8",
+      "title": "Inquires supply promotion policies and procedures related to Sri Lanka",
+      "periods": 8
+     }
+    ]
+   },
+   {
+    "competency": "9.0",
+    "title": "Explores how international trade influences Sri Lankan economy by analysing theoretical basis of international trade",
+    "periods": 43,
+    "levels": [
+     {
+      "level": "9.1",
+      "title": "Analyses the factors of basis of international trade",
+      "periods": 10
+     },
+     {
+      "level": "9.2",
+      "title": "Analyses protectionist policies and impact on free trade",
+      "periods": 6
+     },
+     {
+      "level": "9.3",
+      "title": "Analyses reasons for change and consequences of foreign terms of trade",
+      "periods": 9
+     },
+     {
+      "level": "9.4",
+      "title": "Investigates globalization, regionalization and bilateral trade agreements",
+      "periods": 9
+     },
+     {
+      "level": "9.5",
+      "title": "Investigates nature of foreign trade and foreign trade policies in Sri Lanka",
+      "periods": 9
+     }
+    ]
+   },
+   {
+    "competency": "10.0",
+    "title": "Explores how foreign finance affects the Sri Lankan economy",
+    "periods": null,
+    "levels": [
+     {
+      "level": "10.1",
+      "title": "Analyses items of Balance of Payments",
+      "periods": 5
+     },
+     {
+      "level": "10.2",
+      "title": "Proposes strategies and solutions for Balance of Payments imbalances in Sri Lanka",
+      "periods": 6
+     },
+     {
+      "level": "10.3",
+      "title": "Analyses foreign resource gap and change of import potential of foreign assets",
+      "periods": 6
+     },
+     {
+      "level": "10.4",
+      "title": "Investigates how foreign investments affect the economy of a country",
+      "periods": 4
+     },
+     {
+      "level": "10.5",
+      "title": "Analyses determination of foreign exchange rate",
+      "periods": 4
+     },
+     {
+      "level": "10.6",
+      "title": "Comparatively describes Foreign Exchange Rate Systems",
+      "periods": 8
+     },
+     {
+      "level": "10.7",
+      "title": "Analyses changes of Foreign Exchange Rate and its consequences",
+      "periods": null
+     },
+     {
+      "level": "10.8",
+      "title": "Inquires the functions of Multilateral Financial Institutions",
+      "periods": 6
+     }
+    ]
+   },
+   {
+    "competency": "11.0",
+    "title": "Exhibits interest in contribution to sustainable development by analyzing diversity of development",
+    "periods": null,
+    "levels": [
+     {
+      "level": "11.1",
+      "title": "Analyses factors of economic growth by realizing importance of economic growth",
+      "periods": 6
+     },
+     {
+      "level": "11.2",
+      "title": "Analyses various concepts related to development",
+      "periods": 6
+     },
+     {
+      "level": "11.3",
+      "title": "Investigates composite indices used to measure development",
+      "periods": 6
+     },
+     {
+      "level": "11.4",
+      "title": "Examines standard methods used to measure income inequalities",
+      "periods": 8
+     },
+     {
+      "level": "11.5",
+      "title": "States the way of measuring poverty by analyzing concept of poverty",
+      "periods": 8
+     },
+     {
+      "level": "11.6",
+      "title": "Investigates poverty in Sri Lanka",
+      "periods": 8
+     },
+     {
+      "level": "11.7",
+      "title": null,
+      "periods": null
+     },
+     {
+      "level": "11.8",
+      "title": "Analyses Labour Force in Sri Lanka and ways of computing",
+      "periods": 8
+     },
+     {
+      "level": "11.9",
+      "title": "Inquires structural changes of employment and unemployment in Sri Lanka",
+      "periods": 8
+     }
+    ]
+   },
+   {
+    "competency": "12.0",
+    "title": "Comparatively investigates economic structure and economic policies of Sri Lanka",
+    "periods": 20,
+    "levels": [
+     {
+      "level": "12.1",
+      "title": "Investigates the changes after independence of Sri Lanka",
+      "periods": 8
+     },
+     {
+      "level": "12.2",
+      "title": "Explores the new trends of Sri Lankan economy",
+      "periods": 8
+     },
+     {
+      "level": "12.3",
+      "title": "Inquires the contemporary economic issues and policies",
+      "periods": 4
+     }
+    ]
+   }
+  ]
+ },
+ "notes": "Verified from rendered level-header pages: acc12 levels 1.x, 2.1-2.2, 4.1-4.7/4.9-4.10, 5.x, 6.1, 10.x; all BS12; BS13 syllabus table (comp totals 45,45,45,45,45,35,40; rows 13.8-13.9 and 15.7-15.9 periods from lesson pages, some 13.x/15.x/16.x level periods inferred to match totals); Economics level headers. NOT fully verified (views truncated): acc12 2.3 periods (2), 4.8 (7), comps 3,6,7,8,9 level lists/periods (competency totals 12,40,10,16,14 as given, level periods null); acc13 comps 11-15 level periods (11.1/11.2 null; 14.7 printed as 14.6 in guide) - only comp 16 and 12.4.2 viewed directly. Economics guides have no syllabus table; G13 7.1-7.7 and 10.7 periods not printed (null); 11.7 title/periods not found (null). Competency totals are sums of levels unless printed. Titles are short paraphrases."
+}

@@ -175,6 +175,8 @@ class Question(Base):
     source: Mapped[str] = mapped_column(String(30), default="seed")  # seed | past_paper | generated
     paper_year: Mapped[int | None] = mapped_column(Integer, nullable=True)
     marks: Mapped[int] = mapped_column(Integer, default=2)
+    topic: Mapped[str | None] = mapped_column(String(120), nullable=True, index=True)  # past-paper topic label
+    paper: Mapped[str | None] = mapped_column(String(3), nullable=True)  # I | II
 
 
 class Assessment(Base):
@@ -339,3 +341,17 @@ class PastPaperLink(Base):
     url: Mapped[str] = mapped_column(String(500))
     media: Mapped[str] = mapped_column(String(20), default="")  # comma list of si,ta,en offered on the page
     source: Mapped[str] = mapped_column(String(50), default="govdoc.lk")
+
+
+class TopicForecast(Base):
+    """Per-topic forecast for the next A/L exam, derived from the past-paper topic analysis."""
+    __tablename__ = "topic_forecasts"
+    __table_args__ = (UniqueConstraint("subject_slug", "topic"),)
+    id: Mapped[int] = mapped_column(primary_key=True)
+    subject_slug: Mapped[str] = mapped_column(String(50), index=True)
+    topic: Mapped[str] = mapped_column(String(120))
+    paper2_likelihood: Mapped[float] = mapped_column(Float)
+    paper1_expected: Mapped[float] = mapped_column(Float)
+    trend: Mapped[str] = mapped_column(String(10))  # rising | steady | falling
+    band: Mapped[str] = mapped_column(String(15))
+    last_in_paper2: Mapped[int | None] = mapped_column(Integer, nullable=True)

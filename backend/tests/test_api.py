@@ -149,9 +149,59 @@ def test_forum(client):
 def test_past_paper_link_catalog(client):
     r = client.get("/api/past-papers?subject=accounting&level=AL&kind=paper").json()
     assert {i["year"] for i in r["items"]} == set(range(2015, 2027)) | {2013, 2012, 2011, 2010}
-    assert all(i["media"] == ["si", "ta", "en"] for i in r["items"])
+    media = {i["year"]: i["media"] for i in r["items"]}
+    assert media[2023] == ["si", "ta", "en"] and media[2025] == ["si"] and media[2019] == ["si", "ta"]
+    book = client.get("/api/past-papers?kind=textbook").json()["items"]
+    assert len(book) == 1 and book[0]["level"] == "OL"
+    guides = client.get("/api/past-papers?kind=teacher_guide").json()["items"]
+    assert len(guides) == 6 and all(g["media"] == ["si", "ta", "en"] for g in guides)
     assert all(i["url"].startswith("https://govdoc.lk/") for i in r["items"]) and r["notice"]
     ol = client.get("/api/past-papers?level=OL").json()["items"]
     assert ol and all(i["subject"] == "ol-business-accounting" for i in ol)
     assert len({i["url"] for i in client.get("/api/past-papers").json()["items"]}) == len(
         client.get("/api/past-papers").json()["items"])
+
+
+def test_predictions_forecast_and_practice(client):
+    h, _ = register(client)
+    f = client.get("/api/predictions/accounting").json()
+    assert "not inside knowledge" in f["disclaimer"] and f["backtest"]["paper2_topic_overlap_pct"] >= 70
+    top = f["topics"][0]
+    assert top["band"] == "very likely" and top["practice_questions"] >= 5
+    assert all(0 <= t["paper2_likelihood"] <= 1 for t in f["topics"])
+    run = client.post("/api/predictions/accounting/practice", headers=h, json={"topic": top["topic"], "count": 5}).json()
+    assert run["questions"] and all("answer" not in q and "explanation" not in q for q in run["questions"])
+    assert all(q["topic"] == top["topic"] and q["type"] != "structured" for q in run["questions"])
+    res = client.post(f"/api/attempts/{run['attempt_id']}/submit", headers=h, json={"answers": {}}).json()
+    assert res["score"] == 0 and len(res["results"]) == len(run["questions"])
+    st = client.get(f"/api/predictions/economics/structured?topic=Demand%20%26%20supply%20%2F%20equilibrium").json()
+    assert st and "model_answer" not in st[0]
+    assert "model_answer" in client.get(f"/api/predictions/structured/{st[0]['id']}/model-answer", headers=h).json()
+    assert client.post("/api/predictions/economics/practice", headers=h, json={"topic": "Nope"}).status_code == 404
+    # predicted questions must not leak into ordinary quizzes
+    quiz = client.post("/api/quizzes/generate", headers=h, json={"subject_slug": "accounting", "count": 20}).json()
+    assert all(q["id"] <= 8 for q in quiz["questions"])
+
+
+def test_predicted_questions_are_well_formed_and_correct_on_submission(client):
+    h, _ = register(client)
+    import json
+    from pathlib import Path
+    data = json.loads((Path(__file__).parent.parent / "app" / "data" / "predicted_questions.json").read_text(encoding="utf-8"))
+    assert {k: len(v) for k, v in data.items()} == {"accounting": 60, "business-studies": 70, "economics": 70}
+    # answering every auto-gradable question with its stored key scores full marks
+    for slug in data:
+        run = client.post(f"/api/predictions/{slug}/practice", headers=h, json={"count": 30}).json()
+        key = {}
+        for item in data[slug]:
+            c = item["content"]
+            key[(item["topic"], c["text"])] = c.get("answer", c.get("answers", [None])[0] if "answers" in c else None)
+        submitted = {q["id"]: key[(q["topic"], q["text"])] for q in run["questions"]}
+        res = client.post(f"/api/attempts/{run['attempt_id']}/submit", headers=h, json={"answers": submitted}).json()
+        assert res["percentage"] == 100, (slug, [r for r in res["results"] if not r["correct"]])
+
+
+def test_syllabus_structure(client):
+    r = client.get("/api/syllabus/accounting").json()
+    assert {"12", "13"} <= set(r["grades"]) and r["notes"]
+    assert client.get("/api/syllabus/notes").status_code == 404

@@ -1,0 +1,1058 @@
+{
+ "generated": "2026-10-12",
+ "target": "next exam after the 2026 papers",
+ "subjects": {
+  "accounting": {
+   "years_analysed": [
+    2010,
+    2011,
+    2012,
+    2013,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "topics": [
+    {
+     "topic": "Marginal costing & CVP",
+     "paper2_likelihood": 0.91,
+     "paper1_expected_questions": 2.6,
+     "trend": "steady",
+     "last_in_paper2": 2026,
+     "band": "very likely"
+    },
+    {
+     "topic": "Ratio & financial statement analysis",
+     "paper2_likelihood": 0.91,
+     "paper1_expected_questions": 2.4,
+     "trend": "steady",
+     "last_in_paper2": 2026,
+     "band": "very likely"
+    },
+    {
+     "topic": "Cost - overheads & absorption",
+     "paper2_likelihood": 0.91,
+     "paper1_expected_questions": 2.1,
+     "trend": "steady",
+     "last_in_paper2": 2026,
+     "band": "very likely"
+    },
+    {
+     "topic": "Capital investment appraisal",
+     "paper2_likelihood": 0.91,
+     "paper1_expected_questions": 2.0,
+     "trend": "steady",
+     "last_in_paper2": 2026,
+     "band": "very likely"
+    },
+    {
+     "topic": "Company - financial statements",
+     "paper2_likelihood": 0.91,
+     "paper1_expected_questions": 1.5,
+     "trend": "steady",
+     "last_in_paper2": 2026,
+     "band": "very likely"
+    },
+    {
+     "topic": "Non-profit organisations",
+     "paper2_likelihood": 0.91,
+     "paper1_expected_questions": 1.0,
+     "trend": "steady",
+     "last_in_paper2": 2026,
+     "band": "very likely"
+    },
+    {
+     "topic": "Statement of cash flows",
+     "paper2_likelihood": 0.91,
+     "paper1_expected_questions": 0.9,
+     "trend": "steady",
+     "last_in_paper2": 2026,
+     "band": "very likely"
+    },
+    {
+     "topic": "Accounting equation & transaction analysis",
+     "paper2_likelihood": 0.79,
+     "paper1_expected_questions": 2.3,
+     "trend": "rising",
+     "last_in_paper2": 2026,
+     "band": "likely"
+    },
+    {
+     "topic": "Partnership - operation & appropriation",
+     "paper2_likelihood": 0.65,
+     "paper1_expected_questions": 2.8,
+     "trend": "rising",
+     "last_in_paper2": 2026,
+     "band": "likely"
+    },
+    {
+     "topic": "Source documents & books of prime entry",
+     "paper2_likelihood": 0.55,
+     "paper1_expected_questions": 1.8,
+     "trend": "rising",
+     "last_in_paper2": 2026,
+     "band": "likely"
+    },
+    {
+     "topic": "Bank reconciliation",
+     "paper2_likelihood": 0.41,
+     "paper1_expected_questions": 1.0,
+     "trend": "falling",
+     "last_in_paper2": 2024,
+     "band": "possible"
+    },
+    {
+     "topic": "Payroll accounting",
+     "paper2_likelihood": 0.41,
+     "paper1_expected_questions": 0.8,
+     "trend": "rising",
+     "last_in_paper2": 2025,
+     "band": "possible"
+    },
+    {
+     "topic": "Control accounts",
+     "paper2_likelihood": 0.36,
+     "paper1_expected_questions": 1.1,
+     "trend": "falling",
+     "last_in_paper2": 2023,
+     "band": "possible"
+    },
+    {
+     "topic": "Partnership - changes & dissolution",
+     "paper2_likelihood": 0.35,
+     "paper1_expected_questions": 2.1,
+     "trend": "falling",
+     "last_in_paper2": 2023,
+     "band": "possible"
+    },
+    {
+     "topic": "Cost - materials & labour",
+     "paper2_likelihood": 0.3,
+     "paper1_expected_questions": 1.5,
+     "trend": "steady",
+     "last_in_paper2": 2024,
+     "band": "unlikely"
+    },
+    {
+     "topic": "Inventory valuation",
+     "paper2_likelihood": 0.15,
+     "paper1_expected_questions": 1.5,
+     "trend": "falling",
+     "last_in_paper2": 2020,
+     "band": "unlikely"
+    },
+    {
+     "topic": "Accounting concepts & conceptual framework",
+     "paper2_likelihood": 0.09,
+     "paper1_expected_questions": 6.2,
+     "trend": "steady",
+     "last_in_paper2": 2010,
+     "band": "unlikely"
+    },
+    {
+     "topic": "Other accounting standards (LKAS/SLFRS)",
+     "paper2_likelihood": 0.09,
+     "paper1_expected_questions": 3.9,
+     "trend": "steady",
+     "last_in_paper2": 2010,
+     "band": "unlikely"
+    },
+    {
+     "topic": "Cost classification & management accounting basics",
+     "paper2_likelihood": 0.09,
+     "paper1_expected_questions": 2.3,
+     "trend": "steady",
+     "last_in_paper2": 2010,
+     "band": "unlikely"
+    },
+    {
+     "topic": "Depreciation & PPE",
+     "paper2_likelihood": 0.09,
+     "paper1_expected_questions": 1.9,
+     "trend": "steady",
+     "last_in_paper2": 2013,
+     "band": "unlikely"
+    },
+    {
+     "topic": "Journal, ledger & trial balance",
+     "paper2_likelihood": 0.09,
+     "paper1_expected_questions": 1.5,
+     "trend": "steady",
+     "last_in_paper2": 2010,
+     "band": "unlikely"
+    },
+    {
+     "topic": "Incomplete records",
+     "paper2_likelihood": 0.09,
+     "paper1_expected_questions": 1.3,
+     "trend": "steady",
+     "last_in_paper2": null,
+     "band": "unlikely"
+    },
+    {
+     "topic": "Company - share capital & equity transactions",
+     "paper2_likelihood": 0.09,
+     "paper1_expected_questions": 0.9,
+     "trend": "steady",
+     "last_in_paper2": 2010,
+     "band": "unlikely"
+    },
+    {
+     "topic": "Manufacturing accounts",
+     "paper2_likelihood": 0.09,
+     "paper1_expected_questions": 0.9,
+     "trend": "steady",
+     "last_in_paper2": 2016,
+     "band": "unlikely"
+    },
+    {
+     "topic": "Hire purchase & leases",
+     "paper2_likelihood": 0.09,
+     "paper1_expected_questions": 0.8,
+     "trend": "steady",
+     "last_in_paper2": null,
+     "band": "unlikely"
+    },
+    {
+     "topic": "Errors & suspense account",
+     "paper2_likelihood": 0.09,
+     "paper1_expected_questions": 0.8,
+     "trend": "steady",
+     "last_in_paper2": null,
+     "band": "unlikely"
+    },
+    {
+     "topic": "Sole trader financial statements",
+     "paper2_likelihood": 0.09,
+     "paper1_expected_questions": 0.7,
+     "trend": "steady",
+     "last_in_paper2": 2010,
+     "band": "unlikely"
+    },
+    {
+     "topic": "Accruals, prepayments & year-end adjustments",
+     "paper2_likelihood": 0.09,
+     "paper1_expected_questions": 0.5,
+     "trend": "steady",
+     "last_in_paper2": null,
+     "band": "unlikely"
+    },
+    {
+     "topic": "Bad debts & provisions",
+     "paper2_likelihood": 0.09,
+     "paper1_expected_questions": 0.3,
+     "trend": "steady",
+     "last_in_paper2": null,
+     "band": "unlikely"
+    },
+    {
+     "topic": "Working capital management",
+     "paper2_likelihood": 0.09,
+     "paper1_expected_questions": 0.2,
+     "trend": "steady",
+     "last_in_paper2": 2010,
+     "band": "unlikely"
+    },
+    {
+     "topic": "Other",
+     "paper2_likelihood": 0.09,
+     "paper1_expected_questions": 0.2,
+     "trend": "steady",
+     "last_in_paper2": null,
+     "band": "unlikely"
+    },
+    {
+     "topic": "Taxation (VAT & income tax)",
+     "paper2_likelihood": 0.09,
+     "paper1_expected_questions": 0.1,
+     "trend": "steady",
+     "last_in_paper2": null,
+     "band": "unlikely"
+    },
+    {
+     "topic": "Petty cash & cash book",
+     "paper2_likelihood": 0.09,
+     "paper1_expected_questions": 0.1,
+     "trend": "steady",
+     "last_in_paper2": null,
+     "band": "unlikely"
+    }
+   ],
+   "recent_paper2_structure": {
+    "2021": {
+     "1": "Company - financial statements",
+     "2": "Cost - overheads & absorption",
+     "3": "Bank reconciliation",
+     "4": "Control accounts",
+     "5": "Statement of cash flows",
+     "6": "Non-profit organisations"
+    },
+    "2022": {
+     "1": "Company - financial statements",
+     "2": "Cost - overheads & absorption",
+     "3": "Non-profit organisations",
+     "4": "Bank reconciliation",
+     "5": "Ratio & financial statement analysis",
+     "6": "Statement of cash flows"
+    },
+    "2023": {
+     "1": "Company - financial statements",
+     "2": "Cost - overheads & absorption",
+     "3": "Non-profit organisations",
+     "4": "Control accounts",
+     "5": "Ratio & financial statement analysis",
+     "6": "Statement of cash flows"
+    },
+    "2024": {
+     "1": "Company - financial statements",
+     "2": "Cost - overheads & absorption",
+     "3": "Non-profit organisations",
+     "4": "Source documents & books of prime entry",
+     "5": "Bank reconciliation",
+     "6": "Statement of cash flows"
+    },
+    "2025": {
+     "1": "Company - financial statements",
+     "2": "Cost - overheads & absorption",
+     "3": "Non-profit organisations",
+     "4": "Source documents & books of prime entry",
+     "5": "Ratio & financial statement analysis",
+     "6": "Statement of cash flows"
+    },
+    "2026": {
+     "1": "Company - financial statements",
+     "2": "Cost - overheads & absorption",
+     "3": "Non-profit organisations",
+     "4": "Source documents & books of prime entry",
+     "5": "Partnership - operation & appropriation",
+     "6": "Statement of cash flows"
+    }
+   },
+   "backtest": {
+    "paper2_topic_overlap_pct": 80,
+    "slot_hit_pct": 42,
+    "same_as_last_year_baseline_pct": 55
+   }
+  },
+  "business-studies": {
+   "years_analysed": [
+    2010,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "topics": [
+    {
+     "topic": "Financial institutions, banking & money",
+     "paper2_likelihood": 0.91,
+     "paper1_expected_questions": 3.6,
+     "trend": "steady",
+     "last_in_paper2": 2026,
+     "band": "very likely"
+    },
+    {
+     "topic": "International trade",
+     "paper2_likelihood": 0.91,
+     "paper1_expected_questions": 3.0,
+     "trend": "steady",
+     "last_in_paper2": 2026,
+     "band": "very likely"
+    },
+    {
+     "topic": "Marketing mix (product, price, promotion, brand)",
+     "paper2_likelihood": 0.91,
+     "paper1_expected_questions": 3.0,
+     "trend": "steady",
+     "last_in_paper2": 2026,
+     "band": "very likely"
+    },
+    {
+     "topic": "Information systems & ICT",
+     "paper2_likelihood": 0.91,
+     "paper1_expected_questions": 2.9,
+     "trend": "steady",
+     "last_in_paper2": 2026,
+     "band": "very likely"
+    },
+    {
+     "topic": "Financial management & ratios",
+     "paper2_likelihood": 0.91,
+     "paper1_expected_questions": 2.6,
+     "trend": "steady",
+     "last_in_paper2": 2026,
+     "band": "very likely"
+    },
+    {
+     "topic": "Forms of business organisations",
+     "paper2_likelihood": 0.91,
+     "paper1_expected_questions": 2.5,
+     "trend": "steady",
+     "last_in_paper2": 2026,
+     "band": "very likely"
+    },
+    {
+     "topic": "Human resource management",
+     "paper2_likelihood": 0.91,
+     "paper1_expected_questions": 2.5,
+     "trend": "steady",
+     "last_in_paper2": 2026,
+     "band": "very likely"
+    },
+    {
+     "topic": "Business ethics, CSR & sustainability",
+     "paper2_likelihood": 0.91,
+     "paper1_expected_questions": 2.3,
+     "trend": "steady",
+     "last_in_paper2": 2026,
+     "band": "very likely"
+    },
+    {
+     "topic": "Business environment (PESTLE/SWOT/stakeholders)",
+     "paper2_likelihood": 0.91,
+     "paper1_expected_questions": 1.6,
+     "trend": "steady",
+     "last_in_paper2": 2026,
+     "band": "very likely"
+    },
+    {
+     "topic": "Operations & production management",
+     "paper2_likelihood": 0.91,
+     "paper1_expected_questions": 1.5,
+     "trend": "steady",
+     "last_in_paper2": 2026,
+     "band": "very likely"
+    },
+    {
+     "topic": "Business plan",
+     "paper2_likelihood": 0.91,
+     "paper1_expected_questions": 1.1,
+     "trend": "steady",
+     "last_in_paper2": 2026,
+     "band": "very likely"
+    },
+    {
+     "topic": "E-business & e-commerce",
+     "paper2_likelihood": 0.82,
+     "paper1_expected_questions": 2.6,
+     "trend": "rising",
+     "last_in_paper2": 2026,
+     "band": "very likely"
+    },
+    {
+     "topic": "Insurance",
+     "paper2_likelihood": 0.79,
+     "paper1_expected_questions": 1.6,
+     "trend": "rising",
+     "last_in_paper2": 2026,
+     "band": "likely"
+    },
+    {
+     "topic": "Entrepreneurship",
+     "paper2_likelihood": 0.76,
+     "paper1_expected_questions": 1.6,
+     "trend": "steady",
+     "last_in_paper2": 2026,
+     "band": "likely"
+    },
+    {
+     "topic": "Business concepts, needs & wants, classification",
+     "paper2_likelihood": 0.72,
+     "paper1_expected_questions": 3.2,
+     "trend": "falling",
+     "last_in_paper2": 2025,
+     "band": "likely"
+    },
+    {
+     "topic": "Logistics & transport",
+     "paper2_likelihood": 0.69,
+     "paper1_expected_questions": 1.9,
+     "trend": "steady",
+     "last_in_paper2": 2026,
+     "band": "likely"
+    },
+    {
+     "topic": "Leadership & motivation",
+     "paper2_likelihood": 0.68,
+     "paper1_expected_questions": 0.8,
+     "trend": "rising",
+     "last_in_paper2": 2026,
+     "band": "likely"
+    },
+    {
+     "topic": "Business communication",
+     "paper2_likelihood": 0.67,
+     "paper1_expected_questions": 0.8,
+     "trend": "steady",
+     "last_in_paper2": 2025,
+     "band": "likely"
+    },
+    {
+     "topic": "Small & medium enterprises",
+     "paper2_likelihood": 0.65,
+     "paper1_expected_questions": 1.0,
+     "trend": "falling",
+     "last_in_paper2": 2026,
+     "band": "likely"
+    },
+    {
+     "topic": "Cost-volume-break-even analysis",
+     "paper2_likelihood": 0.59,
+     "paper1_expected_questions": 0.7,
+     "trend": "rising",
+     "last_in_paper2": 2025,
+     "band": "likely"
+    },
+    {
+     "topic": "Marketing concepts, segmentation & consumer behaviour",
+     "paper2_likelihood": 0.57,
+     "paper1_expected_questions": 2.2,
+     "trend": "falling",
+     "last_in_paper2": 2024,
+     "band": "likely"
+    },
+    {
+     "topic": "Labour relations & employment law",
+     "paper2_likelihood": 0.55,
+     "paper1_expected_questions": 0.5,
+     "trend": "steady",
+     "last_in_paper2": 2026,
+     "band": "likely"
+    },
+    {
+     "topic": "Management functions (planning, decision-making, skills)",
+     "paper2_likelihood": 0.53,
+     "paper1_expected_questions": 2.0,
+     "trend": "falling",
+     "last_in_paper2": 2026,
+     "band": "possible"
+    },
+    {
+     "topic": "Quality management & standards",
+     "paper2_likelihood": 0.53,
+     "paper1_expected_questions": 1.4,
+     "trend": "rising",
+     "last_in_paper2": 2026,
+     "band": "possible"
+    },
+    {
+     "topic": "Domestic trade & distribution",
+     "paper2_likelihood": 0.53,
+     "paper1_expected_questions": 0.8,
+     "trend": "rising",
+     "last_in_paper2": 2026,
+     "band": "possible"
+    },
+    {
+     "topic": "Stock market & securities",
+     "paper2_likelihood": 0.52,
+     "paper1_expected_questions": 1.2,
+     "trend": "steady",
+     "last_in_paper2": 2026,
+     "band": "possible"
+    },
+    {
+     "topic": "Inventory management",
+     "paper2_likelihood": 0.33,
+     "paper1_expected_questions": 0.9,
+     "trend": "falling",
+     "last_in_paper2": 2024,
+     "band": "possible"
+    },
+    {
+     "topic": "Government & business (taxes, policy, state enterprises)",
+     "paper2_likelihood": 0.32,
+     "paper1_expected_questions": 2.1,
+     "trend": "falling",
+     "last_in_paper2": 2023,
+     "band": "possible"
+    },
+    {
+     "topic": "Business combinations & strategy (mergers, outsourcing, vision)",
+     "paper2_likelihood": 0.32,
+     "paper1_expected_questions": 1.3,
+     "trend": "falling",
+     "last_in_paper2": 2023,
+     "band": "possible"
+    },
+    {
+     "topic": "Organising & organisational structure",
+     "paper2_likelihood": 0.3,
+     "paper1_expected_questions": 0.8,
+     "trend": "falling",
+     "last_in_paper2": 2023,
+     "band": "unlikely"
+    },
+    {
+     "topic": "Consumer protection & trade malpractices",
+     "paper2_likelihood": 0.19,
+     "paper1_expected_questions": 0.5,
+     "trend": "falling",
+     "last_in_paper2": 2020,
+     "band": "unlikely"
+    },
+    {
+     "topic": "Packaging & labelling",
+     "paper2_likelihood": 0.18,
+     "paper1_expected_questions": 0.1,
+     "trend": "falling",
+     "last_in_paper2": 2022,
+     "band": "unlikely"
+    },
+    {
+     "topic": "Basic accounting statements",
+     "paper2_likelihood": 0.09,
+     "paper1_expected_questions": 0.0,
+     "trend": "steady",
+     "last_in_paper2": 2018,
+     "band": "unlikely"
+    }
+   ],
+   "recent_paper2_structure": {
+    "2021": {
+     "1": "Business ethics, CSR & sustainability",
+     "2": "Forms of business organisations",
+     "3": "Financial institutions, banking & money",
+     "4": "E-business & e-commerce",
+     "5": "Management functions (planning, decision-making, skills)",
+     "6": "Operations & production management",
+     "7": "Financial management & ratios",
+     "8": "Human resource management"
+    },
+    "2022": {
+     "1": "Business concepts, needs & wants, classification",
+     "2": "Forms of business organisations",
+     "3": "Financial institutions, banking & money",
+     "4": "Logistics & transport",
+     "5": "Management functions (planning, decision-making, skills)",
+     "6": "Financial institutions, banking & money",
+     "7": "Human resource management",
+     "8": "Information systems & ICT"
+    },
+    "2023": {
+     "1": "Business concepts, needs & wants, classification",
+     "2": "Forms of business organisations",
+     "3": "Financial institutions, banking & money",
+     "4": "International trade",
+     "5": "Organising & organisational structure",
+     "6": "Financial management & ratios",
+     "7": "Financial management & ratios",
+     "8": "Information systems & ICT"
+    },
+    "2024": {
+     "1": "Business environment (PESTLE/SWOT/stakeholders)",
+     "2": "Forms of business organisations",
+     "3": "Financial institutions, banking & money",
+     "4": "Business communication",
+     "5": "Operations & production management",
+     "6": "Marketing concepts, segmentation & consumer behaviour",
+     "7": "Financial management & ratios",
+     "8": "Information systems & ICT"
+    },
+    "2025": {
+     "1": "Business concepts, needs & wants, classification",
+     "2": "Forms of business organisations",
+     "3": "Financial institutions, banking & money",
+     "4": "International trade",
+     "5": "Operations & production management",
+     "6": "Marketing mix (product, price, promotion, brand)",
+     "7": "Financial management & ratios",
+     "8": "Business plan"
+    },
+    "2026": {
+     "1": "Forms of business organisations",
+     "2": "Domestic trade & distribution",
+     "3": "Financial institutions, banking & money",
+     "4": "International trade",
+     "5": "Operations & production management",
+     "6": "Financial management & ratios",
+     "7": "Human resource management",
+     "8": "Information systems & ICT"
+    }
+   },
+   "backtest": {
+    "paper2_topic_overlap_pct": 83,
+    "slot_hit_pct": 61,
+    "same_as_last_year_baseline_pct": 49
+   }
+  },
+  "economics": {
+   "years_analysed": [
+    2010,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "topics": [
+    {
+     "topic": "Demand & supply / equilibrium",
+     "paper2_likelihood": 0.91,
+     "paper1_expected_questions": 5.0,
+     "trend": "steady",
+     "last_in_paper2": 2026,
+     "band": "very likely"
+    },
+    {
+     "topic": "National income accounting",
+     "paper2_likelihood": 0.91,
+     "paper1_expected_questions": 4.2,
+     "trend": "steady",
+     "last_in_paper2": 2026,
+     "band": "very likely"
+    },
+    {
+     "topic": "Balance of payments & exchange rates",
+     "paper2_likelihood": 0.91,
+     "paper1_expected_questions": 3.6,
+     "trend": "steady",
+     "last_in_paper2": 2026,
+     "band": "very likely"
+    },
+    {
+     "topic": "Government intervention in markets (taxes, subsidies, price controls)",
+     "paper2_likelihood": 0.91,
+     "paper1_expected_questions": 2.6,
+     "trend": "steady",
+     "last_in_paper2": 2026,
+     "band": "very likely"
+    },
+    {
+     "topic": "Money & banking",
+     "paper2_likelihood": 0.91,
+     "paper1_expected_questions": 2.6,
+     "trend": "steady",
+     "last_in_paper2": 2026,
+     "band": "very likely"
+    },
+    {
+     "topic": "Market failure, externalities & public goods",
+     "paper2_likelihood": 0.91,
+     "paper1_expected_questions": 2.4,
+     "trend": "steady",
+     "last_in_paper2": 2026,
+     "band": "very likely"
+    },
+    {
+     "topic": "Fiscal policy & public finance",
+     "paper2_likelihood": 0.91,
+     "paper1_expected_questions": 2.1,
+     "trend": "steady",
+     "last_in_paper2": 2026,
+     "band": "very likely"
+    },
+    {
+     "topic": "Perfect competition & firm equilibrium",
+     "paper2_likelihood": 0.91,
+     "paper1_expected_questions": 1.8,
+     "trend": "steady",
+     "last_in_paper2": 2026,
+     "band": "very likely"
+    },
+    {
+     "topic": "Production & costs",
+     "paper2_likelihood": 0.91,
+     "paper1_expected_questions": 1.8,
+     "trend": "steady",
+     "last_in_paper2": 2026,
+     "band": "very likely"
+    },
+    {
+     "topic": "Production possibilities & factors of production",
+     "paper2_likelihood": 0.91,
+     "paper1_expected_questions": 1.4,
+     "trend": "steady",
+     "last_in_paper2": 2026,
+     "band": "very likely"
+    },
+    {
+     "topic": "Monetary policy & central bank",
+     "paper2_likelihood": 0.91,
+     "paper1_expected_questions": 1.4,
+     "trend": "steady",
+     "last_in_paper2": 2026,
+     "band": "very likely"
+    },
+    {
+     "topic": "Economic systems & basic concepts",
+     "paper2_likelihood": 0.91,
+     "paper1_expected_questions": 0.7,
+     "trend": "steady",
+     "last_in_paper2": 2026,
+     "band": "very likely"
+    },
+    {
+     "topic": "Economic development & indicators",
+     "paper2_likelihood": 0.86,
+     "paper1_expected_questions": 2.2,
+     "trend": "rising",
+     "last_in_paper2": 2026,
+     "band": "very likely"
+    },
+    {
+     "topic": "Poverty, inequality & welfare",
+     "paper2_likelihood": 0.84,
+     "paper1_expected_questions": 1.9,
+     "trend": "rising",
+     "last_in_paper2": 2026,
+     "band": "very likely"
+    },
+    {
+     "topic": "Multiplier / aggregate demand & income determination",
+     "paper2_likelihood": 0.82,
+     "paper1_expected_questions": 2.5,
+     "trend": "rising",
+     "last_in_paper2": 2026,
+     "band": "very likely"
+    },
+    {
+     "topic": "Sri Lanka economic policy & reforms",
+     "paper2_likelihood": 0.81,
+     "paper1_expected_questions": 1.7,
+     "trend": "falling",
+     "last_in_paper2": 2026,
+     "band": "very likely"
+    },
+    {
+     "topic": "Inflation",
+     "paper2_likelihood": 0.79,
+     "paper1_expected_questions": 1.0,
+     "trend": "rising",
+     "last_in_paper2": 2026,
+     "band": "likely"
+    },
+    {
+     "topic": "Scarcity, choice & opportunity cost",
+     "paper2_likelihood": 0.78,
+     "paper1_expected_questions": 1.2,
+     "trend": "falling",
+     "last_in_paper2": 2026,
+     "band": "likely"
+    },
+    {
+     "topic": "Consumer theory / utility",
+     "paper2_likelihood": 0.73,
+     "paper1_expected_questions": 0.7,
+     "trend": "steady",
+     "last_in_paper2": 2026,
+     "band": "likely"
+    },
+    {
+     "topic": "International trade theory & policy",
+     "paper2_likelihood": 0.72,
+     "paper1_expected_questions": 2.1,
+     "trend": "falling",
+     "last_in_paper2": 2025,
+     "band": "likely"
+    },
+    {
+     "topic": "Sri Lanka economy: structure & sectors",
+     "paper2_likelihood": 0.65,
+     "paper1_expected_questions": 0.8,
+     "trend": "falling",
+     "last_in_paper2": 2026,
+     "band": "likely"
+    },
+    {
+     "topic": "Population & human resources",
+     "paper2_likelihood": 0.6,
+     "paper1_expected_questions": 0.4,
+     "trend": "rising",
+     "last_in_paper2": 2026,
+     "band": "likely"
+    },
+    {
+     "topic": "Elasticity",
+     "paper2_likelihood": 0.57,
+     "paper1_expected_questions": 1.8,
+     "trend": "falling",
+     "last_in_paper2": 2024,
+     "band": "likely"
+    },
+    {
+     "topic": "Factor markets & income distribution",
+     "paper2_likelihood": 0.47,
+     "paper1_expected_questions": 0.1,
+     "trend": "steady",
+     "last_in_paper2": 2025,
+     "band": "possible"
+    },
+    {
+     "topic": "International economic organisations & globalization",
+     "paper2_likelihood": 0.45,
+     "paper1_expected_questions": 0.9,
+     "trend": "rising",
+     "last_in_paper2": 2026,
+     "band": "possible"
+    },
+    {
+     "topic": "Business cycles & economic growth",
+     "paper2_likelihood": 0.45,
+     "paper1_expected_questions": 0.8,
+     "trend": "falling",
+     "last_in_paper2": 2026,
+     "band": "possible"
+    },
+    {
+     "topic": "Unemployment & labour market",
+     "paper2_likelihood": 0.43,
+     "paper1_expected_questions": 0.7,
+     "trend": "rising",
+     "last_in_paper2": 2025,
+     "band": "possible"
+    },
+    {
+     "topic": "Sustainable development & environment",
+     "paper2_likelihood": 0.39,
+     "paper1_expected_questions": 0.2,
+     "trend": "rising",
+     "last_in_paper2": 2025,
+     "band": "possible"
+    },
+    {
+     "topic": "Monopoly & imperfect competition",
+     "paper2_likelihood": 0.24,
+     "paper1_expected_questions": 0.5,
+     "trend": "rising",
+     "last_in_paper2": 2025,
+     "band": "unlikely"
+    },
+    {
+     "topic": "Consumption, saving & investment",
+     "paper2_likelihood": 0.18,
+     "paper1_expected_questions": 0.2,
+     "trend": "falling",
+     "last_in_paper2": 2022,
+     "band": "unlikely"
+    },
+    {
+     "topic": "Economic statistics & index numbers",
+     "paper2_likelihood": 0.14,
+     "paper1_expected_questions": 0.4,
+     "trend": "falling",
+     "last_in_paper2": 2019,
+     "band": "unlikely"
+    },
+    {
+     "topic": "Nature & methodology of economics",
+     "paper2_likelihood": 0.09,
+     "paper1_expected_questions": 0.5,
+     "trend": "steady",
+     "last_in_paper2": null,
+     "band": "unlikely"
+    }
+   ],
+   "recent_paper2_structure": {
+    "2021": {
+     "1": "Economic systems & basic concepts",
+     "2": "Demand & supply / equilibrium",
+     "3": "Government intervention in markets (taxes, subsidies, price controls)",
+     "4": "Production & costs",
+     "5": "National income accounting",
+     "6": "Money & banking",
+     "7": "Market failure, externalities & public goods",
+     "8": "Balance of payments & exchange rates",
+     "9": "Sri Lanka economic policy & reforms",
+     "10": "Balance of payments & exchange rates"
+    },
+    "2022": {
+     "1": "Production possibilities & factors of production",
+     "2": "Demand & supply / equilibrium",
+     "3": "Government intervention in markets (taxes, subsidies, price controls)",
+     "4": "Perfect competition & firm equilibrium",
+     "5": "Consumption, saving & investment",
+     "6": "Money & banking",
+     "7": "Fiscal policy & public finance",
+     "8": "International trade theory & policy",
+     "9": "Poverty, inequality & welfare",
+     "10": "Sri Lanka economic policy & reforms"
+    },
+    "2023": {
+     "1": "Production possibilities & factors of production",
+     "2": "Demand & supply / equilibrium",
+     "3": "Government intervention in markets (taxes, subsidies, price controls)",
+     "4": "Perfect competition & firm equilibrium",
+     "5": "Multiplier / aggregate demand & income determination",
+     "6": "Money & banking",
+     "7": "Fiscal policy & public finance",
+     "8": "Balance of payments & exchange rates",
+     "9": "Unemployment & labour market",
+     "10": "Sustainable development & environment"
+    },
+    "2024": {
+     "1": "Production possibilities & factors of production",
+     "2": "Demand & supply / equilibrium",
+     "3": "Government intervention in markets (taxes, subsidies, price controls)",
+     "4": "Production & costs",
+     "5": "National income accounting",
+     "6": "Inflation",
+     "7": "Market failure, externalities & public goods",
+     "8": "International trade theory & policy",
+     "9": "Economic development & indicators",
+     "10": "Sri Lanka economic policy & reforms"
+    },
+    "2025": {
+     "1": "Economic systems & basic concepts",
+     "2": "Demand & supply / equilibrium",
+     "3": "Government intervention in markets (taxes, subsidies, price controls)",
+     "4": "Production & costs",
+     "5": "National income accounting",
+     "6": "Money & banking",
+     "7": "Fiscal policy & public finance",
+     "8": "Balance of payments & exchange rates",
+     "9": "Unemployment & labour market",
+     "10": "Sri Lanka economic policy & reforms"
+    },
+    "2026": {
+     "1": "Production possibilities & factors of production",
+     "2": "Demand & supply / equilibrium",
+     "3": "Government intervention in markets (taxes, subsidies, price controls)",
+     "4": "Production & costs",
+     "5": "National income accounting",
+     "6": "Money & banking",
+     "7": "Fiscal policy & public finance",
+     "8": "Balance of payments & exchange rates",
+     "9": "Business cycles & economic growth",
+     "10": "Sri Lanka economy: structure & sectors"
+    }
+   },
+   "backtest": {
+    "paper2_topic_overlap_pct": 87,
+    "slot_hit_pct": 53,
+    "same_as_last_year_baseline_pct": 52
+   }
+  }
+ },
+ "method": "Topic labels were extracted from 16 years of A/L papers (2010-2026). Likelihood is the recency-weighted, smoothed share of recent exams (2019-2026) whose Paper II covered the topic; Paper I expectation is the recency-weighted average number of multiple-choice questions per paper. Backtesting on 2018-2026 shows topic coverage is predictable (80-87% of Paper II topics were in the predicted set) but the exact question slot is not reliably predictable (42-61%, about the same as repeating last year). These are statistical forecasts, not inside knowledge of the exam."
+}
