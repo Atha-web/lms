@@ -1,0 +1,623 @@
+{
+ "id": "business-studies-g13-t1",
+ "subject": "business-studies",
+ "kind": "term",
+ "title": "Business Studies Grade 13 Term 1 Test",
+ "grade": 13,
+ "term": 1,
+ "year_forecast": null,
+ "duration_minutes": 150,
+ "instructions": "Paper I (60 marks, 30 items, 2 marks each) and Paper II (answer any 3 of 5 questions, 20 marks each = 60 marks). Total 120 marks. All answers must be in your own words. Original practice paper; not an official examination paper.",
+ "blueprint_notes": "Coverage: Grade 13 competencies 12.0 (management, 45 periods), 13.0 (operations management, break-even, inventory, quality, 45) and 14.1-14.3 (marketing concepts, evolution and target marketing, 14 periods) = about 104 of 300 periods, the first third of Grade 13. Grade 12 content is not tested. Paper I: 20 MCQ + 10 short items, 2 marks each, including break-even and EOQ calculations. Paper II: 5 questions x 20 marks, answer 3; Q1, Q2, Q3 and Q4 are scenario based; Q3 and Q4 are calculation heavy. Original questions.",
+ "paper1": {
+  "instructions": "Answer all 30 items. Items 1-20: choose the one correct option (2 marks each). Items 21-30: short written answers (2 marks each).",
+  "questions": [
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Management functions (planning, decision-making, skills)",
+    "text": "The four basic functions of management are",
+    "options": [
+     "planning, organising, leading and controlling",
+     "buying, selling, storing and delivering",
+     "hiring, training, paying and firing",
+     "producing, packing, pricing and promoting",
+     "auditing, taxing, lending and saving"
+    ],
+    "answer_index": 0,
+    "explanation": "The management process: plan, organise, lead, control.",
+    "no": 1
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Management functions (planning, decision-making, skills)",
+    "text": "Which skill is relatively MOST important for top-level managers?",
+    "options": [
+     "Technical skill",
+     "Conceptual skill",
+     "Manual skill",
+     "Clerical skill",
+     "Physical skill"
+    ],
+    "answer_index": 1,
+    "explanation": "Top managers must see the organisation as a whole and think strategically.",
+    "no": 2
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Management functions (planning, decision-making, skills)",
+    "text": "What is the first step in a formal decision-making process?",
+    "options": [
+     "Selecting the best alternative",
+     "Identifying the problem",
+     "Implementing the decision",
+     "Evaluating the results",
+     "Collecting salaries"
+    ],
+    "answer_index": 1,
+    "explanation": "A problem must be defined before alternatives are generated.",
+    "no": 3
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Management functions (planning, decision-making, skills)",
+    "text": "A plan that covers a period of more than a year and sets the overall direction of the business is a",
+    "options": [
+     "operational plan",
+     "strategic plan",
+     "daily plan",
+     "tactical schedule",
+     "weekly roster"
+    ],
+    "answer_index": 1,
+    "explanation": "Strategic plans are long term and made by top management.",
+    "no": 4
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Management functions (planning, decision-making, skills)",
+    "text": "Setting standards, measuring actual performance and correcting deviations are steps of",
+    "options": [
+     "controlling",
+     "planning",
+     "staffing",
+     "branding",
+     "distribution"
+    ],
+    "answer_index": 0,
+    "explanation": "The control process compares performance against standards.",
+    "no": 5
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Organising & organisational structure",
+    "text": "The number of subordinates who report directly to a manager is known as the",
+    "options": [
+     "chain of command",
+     "span of control",
+     "delegation",
+     "authority gap",
+     "unity of command"
+    ],
+    "answer_index": 1,
+    "explanation": "Span of control is the number of direct reports.",
+    "no": 6
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Organising & organisational structure",
+    "text": "Passing authority and responsibility for a task to a subordinate is",
+    "options": [
+     "delegation",
+     "centralisation",
+     "dismissal",
+     "promotion",
+     "coordination"
+    ],
+    "answer_index": 0,
+    "explanation": "Delegation spreads decision-making down the hierarchy.",
+    "no": 7
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Leadership & motivation",
+    "text": "A leader who makes decisions alone and expects strict obedience is",
+    "options": [
+     "democratic",
+     "autocratic",
+     "laissez-faire",
+     "transformational only",
+     "participative"
+    ],
+    "answer_index": 1,
+    "explanation": "Autocratic leaders centralise decisions.",
+    "no": 8
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Leadership & motivation",
+    "text": "In Maslow's hierarchy, which need is at the base?",
+    "options": [
+     "Self-actualisation",
+     "Esteem",
+     "Social",
+     "Physiological",
+     "Safety"
+    ],
+    "answer_index": 3,
+    "explanation": "Basic survival needs come first.",
+    "no": 9
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Leadership & motivation",
+    "text": "Herzberg described salary level, working conditions and supervision as",
+    "options": [
+     "motivators",
+     "hygiene factors",
+     "growth needs",
+     "social needs",
+     "ego needs"
+    ],
+    "answer_index": 1,
+    "explanation": "Hygiene factors prevent dissatisfaction but do not motivate by themselves.",
+    "no": 10
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Operations & production management",
+    "text": "A factory making a single product continuously on a production line, such as bottled water, uses",
+    "options": [
+     "job production",
+     "batch production",
+     "flow (mass) production",
+     "project production",
+     "craft production"
+    ],
+    "answer_index": 2,
+    "explanation": "Flow production is continuous and standardised.",
+    "no": 11
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Operations & production management",
+    "text": "A tailor making a wedding dress to a customer's own measurements uses",
+    "options": [
+     "job production",
+     "flow production",
+     "batch production",
+     "assembly line",
+     "continuous process"
+    ],
+    "answer_index": 0,
+    "explanation": "Job production is single, made-to-order.",
+    "no": 12
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Operations & production management",
+    "text": "Which is a function of operations management?",
+    "options": [
+     "Designing the production process and planning capacity",
+     "Collecting income tax",
+     "Issuing currency",
+     "Hiring auditors",
+     "Setting interest rates"
+    ],
+    "answer_index": 0,
+    "explanation": "Operations managers organise the transformation process.",
+    "no": 13
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Cost-volume-break-even analysis",
+    "text": "At the break-even point",
+    "options": [
+     "profit is maximum",
+     "total revenue equals total cost",
+     "fixed cost is zero",
+     "variable cost is zero",
+     "loss is maximum"
+    ],
+    "answer_index": 1,
+    "explanation": "No profit and no loss.",
+    "no": 14
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Cost-volume-break-even analysis",
+    "text": "Fixed costs Rs. 120,000, selling price Rs. 50 and variable cost Rs. 30 per unit. The break-even quantity is",
+    "options": [
+     "2,400 units",
+     "4,000 units",
+     "6,000 units",
+     "8,000 units",
+     "12,000 units"
+    ],
+    "answer_index": 2,
+    "explanation": "120,000 / (50 - 30) = 6,000.",
+    "no": 15
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Inventory management",
+    "text": "If annual demand is 1,600 units, ordering cost Rs. 200 per order and holding cost Rs. 4 per unit per year, the EOQ is",
+    "options": [
+     "200",
+     "300",
+     "400",
+     "800",
+     "1,600"
+    ],
+    "answer_index": 2,
+    "explanation": "sqrt(2 x 1,600 x 200 / 4) = sqrt(160,000) = 400.",
+    "no": 16
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Inventory management",
+    "text": "The FIFO method of issuing stock means",
+    "options": [
+     "the newest stock is issued first",
+     "the oldest stock is issued first",
+     "the most expensive stock is issued first",
+     "random stock is issued",
+     "stock is never issued"
+    ],
+    "answer_index": 1,
+    "explanation": "First in, first out.",
+    "no": 17
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Inventory management",
+    "text": "Reorder level is normally calculated as",
+    "options": [
+     "maximum usage x maximum lead time",
+     "minimum usage x minimum lead time",
+     "average stock x price",
+     "EOQ / 2",
+     "safety stock only"
+    ],
+    "answer_index": 0,
+    "explanation": "A buffer protects against the worst-case usage and delay.",
+    "no": 18
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Quality management & standards",
+    "text": "Which of the following best describes quality control by inspection of finished goods only?",
+    "options": [
+     "Prevents all defects",
+     "Detects defects after production",
+     "Is the same as TQM",
+     "Eliminates waste",
+     "Is done by customers"
+    ],
+    "answer_index": 1,
+    "explanation": "Inspection detects but does not prevent defects.",
+    "no": 19
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Marketing concepts, segmentation & consumer behaviour",
+    "text": "The marketing concept holds that an organisation achieves its goals by",
+    "options": [
+     "producing the cheapest goods",
+     "satisfying customer needs better than competitors",
+     "heavy selling",
+     "reducing advertising",
+     "cutting wages"
+    ],
+    "answer_index": 1,
+    "explanation": "It is customer-oriented.",
+    "no": 20
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Management functions (planning, decision-making, skills)",
+    "text": "State two roles of a manager according to Mintzberg's categories.",
+    "model_answer": "Any two: interpersonal (figurehead, leader); informational (monitor, spokesperson); decisional (entrepreneur, disturbance handler, resource allocator) (1 each).",
+    "explanation": "Mintzberg grouped roles into three categories.",
+    "no": 21
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Management functions (planning, decision-making, skills)",
+    "text": "Name the three levels of management.",
+    "model_answer": "Top (1), middle (1) and lower/first-line (supervisory) level management (1) - any correct three, 2 marks for all three.",
+    "explanation": "Hierarchy of management.",
+    "no": 22
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Organising & organisational structure",
+    "text": "Distinguish between line authority and staff authority.",
+    "model_answer": "Line: right to give orders to subordinates in the chain of command (1). Staff: advisory/support role to line managers (1).",
+    "explanation": "Line versus staff.",
+    "no": 23
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Organising & organisational structure",
+    "text": "State two advantages of delegation.",
+    "model_answer": "Any two: reduces manager's workload (1); trains and motivates subordinates (1); faster decisions (1).",
+    "explanation": "Benefits of delegation.",
+    "no": 24
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Leadership & motivation",
+    "text": "State two characteristics of an effective leader.",
+    "model_answer": "Any two: vision; communication; integrity; decisiveness; empathy (1 each).",
+    "explanation": "Leadership traits.",
+    "no": 25
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Operations & production management",
+    "text": "State two differences between job production and batch production.",
+    "model_answer": "Job: one-off, customised; Batch: group of identical items made in lots (1). Job: general-purpose labour; batch: some specialisation (1).",
+    "explanation": "Production methods compared.",
+    "no": 26
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Cost-volume-break-even analysis",
+    "text": "A firm has fixed cost Rs. 90,000. Selling price per unit is Rs. 60 and variable cost per unit Rs. 40. Calculate its break-even quantity.",
+    "model_answer": "Contribution = 60 - 40 = Rs. 20 (1); BEP = 90,000 / 20 = 4,500 units (1).",
+    "explanation": "Formula practice.",
+    "no": 27
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Inventory management",
+    "text": "State two reasons why a business holds inventory.",
+    "model_answer": "Any two: meet sudden demand (1); avoid production stoppage (1); gain bulk discounts (1); protect against price rises (1).",
+    "explanation": "Purposes of stock.",
+    "no": 28
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Quality management & standards",
+    "text": "Name two quality control methods.",
+    "model_answer": "Any two: inspection; statistical sampling; quality circles; TQM; ISO standards/SLS certification (1 each).",
+    "explanation": "Quality assurance tools.",
+    "no": 29
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Marketing concepts, segmentation & consumer behaviour",
+    "text": "State the five marketing concepts in order of evolution.",
+    "model_answer": "Production, product, selling, marketing, societal marketing concepts (2 for all five; 1 if three or four correct).",
+    "explanation": "Evolution of marketing thinking.",
+    "no": 30
+   }
+  ]
+ },
+ "paper2": {
+  "instructions": "Answer any THREE questions. Each question has five parts of 4 marks each (20 marks per question).",
+  "answer_n": 3,
+  "questions": [
+   {
+    "marks": 20,
+    "topic": "Management functions (planning, decision-making, skills)",
+    "text": "Sevana Foods (Pvt) Ltd of Kurunegala makes jackfruit-based snacks. Demand from supermarkets is rising. The board decided to double output within two years (plan). The production manager must decide between buying a new machine and hiring night-shift workers. He lists alternatives, compares costs and quality, selects the machine, and later checks whether output targets are being met.",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 4,
+      "text": "Identify the management levels at which (a) the two-year target and (b) the production manager's decision are made.",
+      "model_answer": "(a) Top-level management / the board (2); (b) middle-level management (2)."
+     },
+     {
+      "label": "(ii)",
+      "marks": 4,
+      "text": "List the steps of the decision-making process followed by the production manager.",
+      "model_answer": "Identify problem (1); generate alternatives (1); evaluate and select (1); implement and review (1)."
+     },
+     {
+      "label": "(iii)",
+      "marks": 4,
+      "text": "Explain the planning done by the board using the terms 'objective' and 'strategy'.",
+      "model_answer": "Objective: double output in two years (2); strategy: how it will be achieved, e.g. new machinery/expansion (2)."
+     },
+     {
+      "label": "(iv)",
+      "marks": 4,
+      "text": "Analyse two management skills required of the production manager.",
+      "model_answer": "Technical skill to understand machinery (2); decision-making/human skill to manage workers (2)."
+     },
+     {
+      "label": "(v)",
+      "marks": 4,
+      "text": "Evaluate the use of control in this firm.",
+      "model_answer": "Standards (output targets) set (1); actual vs target compared (1); corrective action taken (1); judgement of whether control is adequate e.g. needs quality and cost standards too (1)."
+     }
+    ],
+    "no": 1
+   },
+   {
+    "marks": 20,
+    "topic": "Leadership & motivation",
+    "text": "At 'Mahaweli Garments', factory manager Prasad gives all orders himself and allows no suggestions; workers feel afraid and many resign. HR advises him to involve supervisors in target setting, grant them authority to solve line problems, and introduce a bonus for quality. Prasad worries that delegation will cost him control.",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 4,
+      "text": "Identify Prasad's leadership style and give two reasons.",
+      "model_answer": "Autocratic (1); decisions made alone (1); no suggestions allowed (1); fear-based obedience (1)."
+     },
+     {
+      "label": "(ii)",
+      "marks": 4,
+      "text": "Explain two disadvantages of this style shown in the case.",
+      "model_answer": "Low morale (2); high labour turnover (2)."
+     },
+     {
+      "label": "(iii)",
+      "marks": 4,
+      "text": "State two benefits of delegating authority to supervisors.",
+      "model_answer": "Faster solutions at line level (2); develops supervisors' skills and motivation (2)."
+     },
+     {
+      "label": "(iv)",
+      "marks": 4,
+      "text": "Explain how the bonus for quality is related to Herzberg's or Maslow's theory.",
+      "model_answer": "Bonus as recognition fulfils esteem needs / acts as motivator (2); supports quality focus (2)."
+     },
+     {
+      "label": "(v)",
+      "marks": 4,
+      "text": "Evaluate Prasad's worry about losing control.",
+      "model_answer": "Delegation retains accountability and manager can set standards and monitor results (up to 2); risks if supervisors untrained (1); conclusion that controlled delegation improves performance (1)."
+     }
+    ],
+    "no": 2
+   },
+   {
+    "marks": 20,
+    "topic": "Cost-volume-break-even analysis",
+    "text": "Tharanga Plastics (Pvt) Ltd produces 'Lanka Lunch Boxes' in lots of 1,000, switching moulds between sizes. Monthly fixed costs are Rs. 360,000, selling price per box is Rs. 90 and variable cost per box Rs. 60. Last month it sold 15,000 boxes.",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 4,
+      "text": "Identify the production method used and give one reason.",
+      "model_answer": "Batch production (2); produces in lots and changes moulds between lots (2)."
+     },
+     {
+      "label": "(ii)",
+      "marks": 4,
+      "text": "Calculate the break-even quantity in units.",
+      "model_answer": "Contribution = 90 - 60 = Rs. 30 (1); BEP = 360,000 / 30 (1) = 12,000 units (2)."
+     },
+     {
+      "label": "(iii)",
+      "marks": 4,
+      "text": "Calculate the break-even sales revenue and the margin of safety in units.",
+      "model_answer": "BEP revenue = 12,000 x 90 = Rs. 1,080,000 (2); margin of safety = 15,000 - 12,000 = 3,000 units (2)."
+     },
+     {
+      "label": "(iv)",
+      "marks": 4,
+      "text": "How many boxes must be sold to earn a target profit of Rs. 120,000?",
+      "model_answer": "Required units = (360,000 + 120,000) / 30 (2) = 16,000 boxes (2)."
+     },
+     {
+      "label": "(v)",
+      "marks": 4,
+      "text": "Evaluate the usefulness of break-even analysis to the firm.",
+      "model_answer": "Helps price and volume decisions and profit planning (up to 2); limits: assumes constant prices/costs, single product (up to 2)."
+     }
+    ],
+    "no": 3
+   },
+   {
+    "marks": 20,
+    "topic": "Inventory management",
+    "text": "Wijaya Motors (Pvt) Ltd, Matara, uses 10,800 tyres a year. Ordering cost is Rs. 250 per order and holding cost Rs. 15 per tyre per year. Daily usage varies from 20 to 40 tyres (average 30). Supplier lead time varies from 8 to 12 days (average 10). Order quantity is the EOQ.",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 4,
+      "text": "Calculate the EOQ.",
+      "model_answer": "EOQ = sqrt(2 x 10,800 x 250 / 15) (2) = sqrt(360,000) = 600 tyres (2)."
+     },
+     {
+      "label": "(ii)",
+      "marks": 4,
+      "text": "Calculate the number of orders per year and the total ordering plus holding cost at EOQ.",
+      "model_answer": "Orders = 10,800 / 600 = 18 (1); ordering cost 18 x 250 = Rs. 4,500 (1); holding cost 300 x 15 = Rs. 4,500 (1); total Rs. 9,000 (1)."
+     },
+     {
+      "label": "(iii)",
+      "marks": 4,
+      "text": "Calculate the reorder level.",
+      "model_answer": "Maximum usage x maximum lead time = 40 x 12 (2) = 480 tyres (2)."
+     },
+     {
+      "label": "(iv)",
+      "marks": 4,
+      "text": "Calculate the minimum stock level and maximum stock level.",
+      "model_answer": "Minimum = ROL - (avg usage x avg lead time) = 480 - 300 = 180 (2); maximum = ROL + ROQ - (min usage x min lead time) = 480 + 600 - 160 = 920 (2)."
+     },
+     {
+      "label": "(v)",
+      "marks": 4,
+      "text": "Evaluate FIFO as an issuing method for tyres.",
+      "model_answer": "Ensures old stock used first, reducing ageing/deterioration (up to 2); in rising prices charges older low costs, raising profit and tax (1); simple to apply (1)."
+     }
+    ],
+    "no": 4
+   },
+   {
+    "marks": 20,
+    "topic": "Marketing concepts, segmentation & consumer behaviour",
+    "text": "",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 4,
+      "text": "Explain the difference between the selling concept and the marketing concept.",
+      "model_answer": "Selling: focuses on persuading customers to buy what is produced (2). Marketing: starts with customer needs and builds products to satisfy them (2)."
+     },
+     {
+      "label": "(ii)",
+      "marks": 4,
+      "text": "Name the three steps of target marketing.",
+      "model_answer": "Segmentation (1); targeting (1); positioning (2)."
+     },
+     {
+      "label": "(iii)",
+      "marks": 4,
+      "text": "Identify four bases of market segmentation.",
+      "model_answer": "Any four, 1 each: geographic; demographic; psychographic; behavioural."
+     },
+     {
+      "label": "(iv)",
+      "marks": 4,
+      "text": "Describe the societal marketing concept with an example.",
+      "model_answer": "Satisfying customers while considering society's long-term welfare (2); e.g. recycled packaging or fair trade (2)."
+     },
+     {
+      "label": "(v)",
+      "marks": 4,
+      "text": "Analyse why a business benefits from segmenting its market.",
+      "model_answer": "Matches products to specific needs (1); efficient use of promotion budget (1); finds niche opportunities (1); builds loyalty and reduces competition impact (1)."
+     }
+    ],
+    "no": 5
+   }
+  ]
+ }
+}

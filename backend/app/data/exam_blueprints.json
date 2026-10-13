@@ -1,0 +1,1595 @@
+{
+ "accounting": {
+  "paper1": {
+   "papers_used": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "items_per_paper": 50.0,
+   "marks_per_item": [
+    [
+     2,
+     350
+    ]
+   ],
+   "kind_mix": {
+    "mcq": 30.0,
+    "calculation": 10.7,
+    "theory": 9.3
+   },
+   "topic_mix": {
+    "Accounting concepts & conceptual framework": 6.0,
+    "Other accounting standards (LKAS/SLFRS)": 4.0,
+    "Partnership - operation & appropriation": 3.0,
+    "Ratio & financial statement analysis": 2.6,
+    "Accounting equation & transaction analysis": 2.4,
+    "Marginal costing & CVP": 2.4,
+    "Cost - overheads & absorption": 2.1,
+    "Cost classification & management accounting basics": 2.1,
+    "Source documents & books of prime entry": 2.0,
+    "Depreciation & PPE": 2.0,
+    "Capital investment appraisal": 2.0,
+    "Partnership - changes & dissolution": 1.9,
+    "Cost - materials & labour": 1.7,
+    "Company - financial statements": 1.6,
+    "Inventory valuation": 1.4,
+    "Journal, ledger & trial balance": 1.3,
+    "Incomplete records": 1.1,
+    "Sole trader financial statements": 1.0,
+    "Non-profit organisations": 1.0,
+    "Control accounts": 1.0,
+    "Payroll accounting": 0.9,
+    "Manufacturing accounts": 0.9,
+    "Errors & suspense account": 0.9,
+    "Hire purchase & leases": 0.9,
+    "Company - share capital & equity transactions": 0.9
+   },
+   "example_descs": {
+    "Accounting concepts & conceptual framework": [
+     "best description of main purpose of financial statements",
+     "characteristic for current/non-current classification",
+     "basis for recognising assets and liabilities in position statement"
+    ],
+    "Journal, ledger & trial balance": [
+     "journal entries for purchases of equipment and car sale",
+     "classify general ledger accounts by account type",
+     "correct order of steps in the accounting process"
+    ],
+    "Source documents & books of prime entry": [
+     "source documents for credit purchase, return and sale",
+     "prime entry books for first five trader transactions",
+     "source documents for credit purchases and returns"
+    ],
+    "Accounting equation & transaction analysis": [
+     "equation effect of credit purchase and return",
+     "effect of loan repayment and trade discount on equation",
+     "accounting equation effect of sale and purchase of goods"
+    ],
+    "Payroll accounting": [
+     "payroll EPF and ETF contributions and liability",
+     "EPF and ETF liability and employee deductions for month"
+    ],
+    "Inventory valuation": [
+     "statements on LKAS 2 inventory",
+     "inventory value under FIFO and weighted average",
+     "true/false on LKAS 2 inventory"
+    ],
+    "Bad debts & provisions": [
+     "bad debts expense and allowance for doubtful debts"
+    ],
+    "Sole trader financial statements": [],
+    "Manufacturing accounts": [
+     "capitalised cost of self-constructed machines",
+     "total production cost and cost of sales",
+     "opening and closing work in progress and production cost"
+    ],
+    "Non-profit organisations": [
+     "subscription receivable and received for sports club",
+     "increase or decrease in accumulated fund for sports club",
+     "journal for sports equipment depreciation, grant and income"
+    ],
+    "Partnership - operation & appropriation": [
+     "correct statements on Partnership Act section 24",
+     "current account balance of partner after adjustments",
+     "true/false on partnership law"
+    ],
+    "Partnership - changes & dissolution": [
+     "capital and loan balances after retirement or admission",
+     "goodwill journal on admission of partner",
+     "goodwill figure on change in profit sharing"
+    ]
+   }
+  },
+  "paper2": {
+   "years_used": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "slots": {
+    "1": {
+     "avg_total_marks": 40.0,
+     "avg_parts": 1.0,
+     "present_in_years": 8,
+     "kinds": {
+      "statement-preparation": 8
+     },
+     "top_topics": {
+      "Company - financial statements": 8
+     }
+    },
+    "2": {
+     "avg_total_marks": 40.0,
+     "avg_parts": 2.0,
+     "present_in_years": 8,
+     "kinds": {
+      "calculation": 13,
+      "statement-preparation": 3
+     },
+     "top_topics": {
+      "Cost - overheads & absorption": 10,
+      "Payroll accounting": 3,
+      "Cost - materials & labour": 2,
+      "Inventory valuation": 1
+     }
+    },
+    "3": {
+     "avg_total_marks": 40.0,
+     "avg_parts": 1.6,
+     "present_in_years": 8,
+     "kinds": {
+      "statement-preparation": 8,
+      "calculation": 5
+     },
+     "top_topics": {
+      "Accounting equation & transaction analysis": 6,
+      "Non-profit organisations": 5,
+      "Bank reconciliation": 2
+     }
+    },
+    "4": {
+     "avg_total_marks": 40.0,
+     "avg_parts": 2.1,
+     "present_in_years": 8,
+     "kinds": {
+      "statement-preparation": 10,
+      "calculation": 7
+     },
+     "top_topics": {
+      "Capital investment appraisal": 6,
+      "Control accounts": 4,
+      "Source documents & books of prime entry": 3,
+      "Non-profit organisations": 2
+     }
+    },
+    "5": {
+     "avg_total_marks": 40.0,
+     "avg_parts": 2.0,
+     "present_in_years": 8,
+     "kinds": {
+      "statement-preparation": 10,
+      "calculation": 6
+     },
+     "top_topics": {
+      "Partnership - operation & appropriation": 5,
+      "Ratio & financial statement analysis": 4,
+      "Partnership - changes & dissolution": 3,
+      "Statement of cash flows": 2
+     }
+    },
+    "6": {
+     "avg_total_marks": 40.0,
+     "avg_parts": 2.4,
+     "present_in_years": 8,
+     "kinds": {
+      "calculation": 11,
+      "statement-preparation": 7,
+      "theory": 1
+     },
+     "top_topics": {
+      "Marginal costing & CVP": 7,
+      "Statement of cash flows": 6,
+      "Ratio & financial statement analysis": 3,
+      "Capital investment appraisal": 2
+     }
+    }
+   },
+   "latest_year_outline": [
+    {
+     "q": "1",
+     "marks": 40,
+     "kind": "statement-preparation",
+     "topic": "Company - financial statements",
+     "desc": "PLC statements of profit/OCI, financial position, changes in equity with many adjustments incl. leases and vehicle loan"
+    },
+    {
+     "q": "2(a)",
+     "marks": 10,
+     "kind": "calculation",
+     "topic": "Cost - overheads & absorption",
+     "desc": "EOQ and inventory cost figures for item X"
+    },
+    {
+     "q": "2(b)",
+     "marks": 30,
+     "kind": "calculation",
+     "topic": "Cost - overheads & absorption",
+     "desc": "overhead analysis, service department apportionment, absorption rates, product cost and selling price"
+    },
+    {
+     "q": "3(a)",
+     "marks": 25,
+     "kind": "calculation",
+     "topic": "Accounting equation & transaction analysis",
+     "desc": "VAT partnership-style trader equation effects of 12 transactions and gross profit"
+    },
+    {
+     "q": "3(b)",
+     "marks": 15,
+     "kind": "statement-preparation",
+     "topic": "Non-profit organisations",
+     "desc": "sports club subscriptions, life members, donations, income statement and equity"
+    },
+    {
+     "q": "4(a)",
+     "marks": 25,
+     "kind": "statement-preparation",
+     "topic": "Source documents & books of prime entry",
+     "desc": "VAT trader prime books, journals and general ledger accounts"
+    },
+    {
+     "q": "4(b)",
+     "marks": 15,
+     "kind": "calculation",
+     "topic": "Capital investment appraisal",
+     "desc": "net cash flows, NPV and ARR for machine replacement"
+    },
+    {
+     "q": "5(a)",
+     "marks": 10,
+     "kind": "calculation",
+     "topic": "Ratio & financial statement analysis",
+     "desc": "seven ratios from income statement and position data"
+    },
+    {
+     "q": "5(b)",
+     "marks": 30,
+     "kind": "statement-preparation",
+     "topic": "Partnership - operation & appropriation",
+     "desc": "partnership income statement, appropriation, current and capital accounts"
+    },
+    {
+     "q": "6(a)",
+     "marks": 20,
+     "kind": "statement-preparation",
+     "topic": "Statement of cash flows",
+     "desc": "statement of cash flows indirect method for PLC"
+    },
+    {
+     "q": "6(b)",
+     "marks": 20,
+     "kind": "calculation",
+     "topic": "Marginal costing & CVP",
+     "desc": "sports event costs, per-member contribution and break-even participants"
+    }
+   ]
+  },
+  "common_opening_words": [
+   "true",
+   "false",
+   "profit",
+   "statements",
+   "correct",
+   "effect",
+   "cash",
+   "classify",
+   "which",
+   "inventory",
+   "journal",
+   "total",
+   "partnership",
+   "match",
+   "overhead"
+  ]
+ },
+ "business-studies": {
+  "paper1": {
+   "papers_used": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2025
+   ],
+   "items_per_paper": 55.3,
+   "marks_per_item": [
+    [
+     2,
+     332
+    ]
+   ],
+   "kind_mix": {
+    "mcq": 28.8,
+    "theory": 25.3,
+    "calculation": 1.2
+   },
+   "topic_mix": {
+    "Financial institutions, banking & money": 3.7,
+    "Business concepts, needs & wants, classification": 3.5,
+    "Marketing mix (product, price, promotion, brand)": 3.0,
+    "Forms of business organisations": 2.8,
+    "International trade": 2.8,
+    "Human resource management": 2.8,
+    "Information systems & ICT": 2.7,
+    "Financial management & ratios": 2.5,
+    "E-business & e-commerce": 2.5,
+    "Business ethics, CSR & sustainability": 2.3,
+    "Management functions (planning, decision-making, skills)": 2.3,
+    "Government & business (taxes, policy, state enterprises)": 2.2,
+    "Marketing concepts, segmentation & consumer behaviour": 2.2,
+    "Entrepreneurship": 1.7,
+    "Logistics & transport": 1.7,
+    "Insurance": 1.5,
+    "Quality management & standards": 1.5,
+    "Business environment (PESTLE/SWOT/stakeholders)": 1.3,
+    "Business plan": 1.3,
+    "Operations & production management": 1.3,
+    "Business combinations & strategy (mergers, outsourcing, vision)": 1.0,
+    "Domestic trade & distribution": 1.0,
+    "Cost-volume-break-even analysis": 1.0,
+    "Small & medium enterprises": 1.0,
+    "Leadership & motivation": 1.0
+   },
+   "example_descs": {
+    "Business concepts, needs & wants, classification": [
+     "essential items humans must satisfy (needs/wants)",
+     "business classification by nature (ownership/sector)",
+     "count R&D-type improvement actions in footwear scenario"
+    ],
+    "Business environment (PESTLE/SWOT/stakeholders)": [
+     "internal vs external environment influence statements",
+     "stakeholders matched with their involvement",
+     "stakeholders matched with business activities"
+    ],
+    "Business ethics, CSR & sustainability": [
+     "meaning of sustainability and its dimensions",
+     "socio-economic issues among world problems",
+     "sustainable development economic, social, environmental aspects"
+    ],
+    "Government & business (taxes, policy, state enterprises)": [
+     "service not provided by local government institutions",
+     "identify direct taxes in Sri Lanka",
+     "goals belonging only to government"
+    ],
+    "Consumer protection & trade malpractices": [
+     "responsibilities of consumer",
+     "item not an objective of Consumer Affairs Authority"
+    ],
+    "Forms of business organisations": [
+     "correct statement on sole proprietorship",
+     "characteristic of public limited company",
+     "matters under Companies Act 2007"
+    ],
+    "Business combinations & strategy (mergers, outsourcing, vision)": [
+     "backward and forward integration; inventory flow",
+     "vision statement and mission statement",
+     "merger versus acquisition"
+    ],
+    "Entrepreneurship": [
+     "order of steps in entrepreneurial process",
+     "characteristics of social entrepreneurship",
+     "entrepreneurial concept statement"
+    ],
+    "Financial institutions, banking & money": [
+     "monetary policy instruments quantitative only",
+     "central bank functions as government agent",
+     "money market instruments identification"
+    ],
+    "Insurance": [
+     "insurable risk example",
+     "meaning of insurance intermediary term",
+     "contracts under liability insurance"
+    ],
+    "Logistics & transport": [
+     "inbound and outbound logistics; leadership orientation",
+     "elements of a transport system",
+     "third-party and reverse logistics"
+    ],
+    "Domestic trade & distribution": [
+     "intermediary taking ownership (wholesaler)"
+    ]
+   }
+  },
+  "paper2": {
+   "years_used": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "slots": {
+    "1": {
+     "avg_total_marks": 19.9,
+     "avg_parts": 5.0,
+     "present_in_years": 8,
+     "kinds": {
+      "case-study": 40
+     },
+     "top_topics": {
+      "Business concepts, needs & wants, classification": 11,
+      "Business environment (PESTLE/SWOT/stakeholders)": 11,
+      "Business ethics, CSR & sustainability": 7,
+      "Marketing concepts, segmentation & consumer behaviour": 2
+     }
+    },
+    "2": {
+     "avg_total_marks": 20.0,
+     "avg_parts": 5.0,
+     "present_in_years": 8,
+     "kinds": {
+      "case-study": 25,
+      "theory": 15
+     },
+     "top_topics": {
+      "Forms of business organisations": 21,
+      "Business ethics, CSR & sustainability": 5,
+      "Small & medium enterprises": 2,
+      "Consumer protection & trade malpractices": 2
+     }
+    },
+    "3": {
+     "avg_total_marks": 20.0,
+     "avg_parts": 5.0,
+     "present_in_years": 8,
+     "kinds": {
+      "theory": 32,
+      "case-study": 8
+     },
+     "top_topics": {
+      "Financial institutions, banking & money": 16,
+      "Small & medium enterprises": 7,
+      "Entrepreneurship": 5,
+      "Logistics & transport": 2
+     }
+    },
+    "4": {
+     "avg_total_marks": 20.0,
+     "avg_parts": 5.0,
+     "present_in_years": 8,
+     "kinds": {
+      "theory": 39,
+      "case-study": 1
+     },
+     "top_topics": {
+      "International trade": 14,
+      "Logistics & transport": 5,
+      "Business communication": 5,
+      "E-business & e-commerce": 5
+     }
+    },
+    "5": {
+     "avg_total_marks": 20.0,
+     "avg_parts": 5.0,
+     "present_in_years": 8,
+     "kinds": {
+      "case-study": 22,
+      "theory": 12,
+      "calculation": 6
+     },
+     "top_topics": {
+      "Operations & production management": 16,
+      "Management functions (planning, decision-making, skills)": 12,
+      "Organising & organisational structure": 4,
+      "Leadership & motivation": 4
+     }
+    },
+    "6": {
+     "avg_total_marks": 20.0,
+     "avg_parts": 5.0,
+     "present_in_years": 8,
+     "kinds": {
+      "case-study": 21,
+      "theory": 16,
+      "calculation": 3
+     },
+     "top_topics": {
+      "Marketing mix (product, price, promotion, brand)": 12,
+      "Marketing concepts, segmentation & consumer behaviour": 7,
+      "Financial management & ratios": 4,
+      "Operations & production management": 3
+     }
+    },
+    "7": {
+     "avg_total_marks": 20.0,
+     "avg_parts": 5.0,
+     "present_in_years": 8,
+     "kinds": {
+      "theory": 31,
+      "case-study": 8,
+      "calculation": 1
+     },
+     "top_topics": {
+      "Human resource management": 16,
+      "Financial management & ratios": 13,
+      "Labour relations & employment law": 3,
+      "Information systems & ICT": 2
+     }
+    },
+    "8": {
+     "avg_total_marks": 20.0,
+     "avg_parts": 5.0,
+     "present_in_years": 8,
+     "kinds": {
+      "theory": 39,
+      "case-study": 1
+     },
+     "top_topics": {
+      "Information systems & ICT": 17,
+      "Business plan": 12,
+      "Human resource management": 4,
+      "Stock market & securities": 2
+     }
+    }
+   },
+   "latest_year_outline": [
+    {
+     "q": "1(i)",
+     "marks": 4,
+     "kind": "case-study",
+     "topic": "Forms of business organisations",
+     "desc": "co-operative society members' needs and benefits"
+    },
+    {
+     "q": "1(ii)",
+     "marks": 4,
+     "kind": "case-study",
+     "topic": "Domestic trade & distribution",
+     "desc": "supplier relations; consumer co-operative retailing benefits"
+    },
+    {
+     "q": "1(iii)",
+     "marks": 4,
+     "kind": "case-study",
+     "topic": "Business environment (PESTLE/SWOT/stakeholders)",
+     "desc": "stakeholders and their interests in society"
+    },
+    {
+     "q": "1(iv)",
+     "marks": 4,
+     "kind": "case-study",
+     "topic": "Business ethics, CSR & sustainability",
+     "desc": "social responsibilities of the society"
+    },
+    {
+     "q": "1(v)",
+     "marks": 4,
+     "kind": "case-study",
+     "topic": "Forms of business organisations",
+     "desc": "co-operative principles and member contribution"
+    },
+    {
+     "q": "2(i)",
+     "marks": 4,
+     "kind": "case-study",
+     "topic": "International trade",
+     "desc": "import of electrical equipment; services; benefits of the business"
+    },
+    {
+     "q": "2(ii)",
+     "marks": 4,
+     "kind": "case-study",
+     "topic": "Domestic trade & distribution",
+     "desc": "trade distribution and supplier decision factors"
+    },
+    {
+     "q": "2(iii)",
+     "marks": 4,
+     "kind": "case-study",
+     "topic": "Entrepreneurship",
+     "desc": "entrepreneurial attributes and risks"
+    },
+    {
+     "q": "2(iv)",
+     "marks": 4,
+     "kind": "case-study",
+     "topic": "Forms of business organisations",
+     "desc": "legal registration requirements of the business"
+    },
+    {
+     "q": "2(v)",
+     "marks": 4,
+     "kind": "case-study",
+     "topic": "Operations & production management",
+     "desc": "cost-reduction methods in production"
+    },
+    {
+     "q": "3(i)",
+     "marks": 4,
+     "kind": "case-study",
+     "topic": "Small & medium enterprises",
+     "desc": "SME classification and economic contribution"
+    },
+    {
+     "q": "3(ii)",
+     "marks": 4,
+     "kind": "case-study",
+     "topic": "Financial institutions, banking & money",
+     "desc": "bank services and credit benefits for business"
+    },
+    {
+     "q": "3(iii)",
+     "marks": 4,
+     "kind": "case-study",
+     "topic": "Financial institutions, banking & money",
+     "desc": "support institutions and government help for starting business"
+    },
+    {
+     "q": "3(iv)",
+     "marks": 4,
+     "kind": "case-study",
+     "topic": "Stock market & securities",
+     "desc": "share market investment benefits and risks"
+    },
+    {
+     "q": "3(v)",
+     "marks": 4,
+     "kind": "case-study",
+     "topic": "Marketing mix (product, price, promotion, brand)",
+     "desc": "brand name registration and market value advantages"
+    },
+    {
+     "q": "4(i)",
+     "marks": 4,
+     "kind": "theory",
+     "topic": "Insurance",
+     "desc": "general insurance benefits; export credit insurance (SLECIC)"
+    },
+    {
+     "q": "4(ii)",
+     "marks": 4,
+     "kind": "theory",
+     "topic": "Logistics & transport",
+     "desc": "meaning and functions of logistics"
+    },
+    {
+     "q": "4(iii)",
+     "marks": 4,
+     "kind": "theory",
+     "topic": "International trade",
+     "desc": "domestic versus international trade; goods vs people transport channels"
+    },
+    {
+     "q": "4(iv)",
+     "marks": 4,
+     "kind": "theory",
+     "topic": "International trade",
+     "desc": "WTO-type benefits of international trade; trade barriers"
+    },
+    {
+     "q": "4(v)",
+     "marks": 4,
+     "kind": "theory",
+     "topic": "International trade",
+     "desc": "import restriction measures quantitative and qualitative"
+    },
+    {
+     "q": "5(i)",
+     "marks": 4,
+     "kind": "case-study",
+     "topic": "Operations & production management",
+     "desc": "reducing waste; impact of plastics on environment"
+    },
+    {
+     "q": "5(ii)",
+     "marks": 4,
+     "kind": "case-study",
+     "topic": "Management functions (planning, decision-making, skills)",
+     "desc": "recruitment constraints and employee hiring decisions"
+    },
+    {
+     "q": "5(iii)",
+     "marks": 4,
+     "kind": "case-study",
+     "topic": "Leadership & motivation",
+     "desc": "participative leadership and employee motivation"
+    },
+    {
+     "q": "5(iv)",
+     "marks": 4,
+     "kind": "case-study",
+     "topic": "Operations & production management",
+     "desc": "poor management effects on production volume"
+    },
+    {
+     "q": "5(v)",
+     "marks": 4,
+     "kind": "case-study",
+     "topic": "Operations & production management",
+     "desc": "reducing idle time and production method suggestions"
+    },
+    {
+     "q": "6(i)",
+     "marks": 4,
+     "kind": "case-study",
+     "topic": "Marketing mix (product, price, promotion, brand)",
+     "desc": "marketing mix for telemarketing service company"
+    },
+    {
+     "q": "6(ii)",
+     "marks": 4,
+     "kind": "case-study",
+     "topic": "E-business & e-commerce",
+     "desc": "digital marketing and social media promotion benefits"
+    },
+    {
+     "q": "6(iii)",
+     "marks": 4,
+     "kind": "case-study",
+     "topic": "Business ethics, CSR & sustainability",
+     "desc": "environmentally friendly practices improving social reputation"
+    },
+    {
+     "q": "6(iv)",
+     "marks": 4,
+     "kind": "case-study",
+     "topic": "Financial institutions, banking & money",
+     "desc": "credit card or bank loan use by customers"
+    },
+    {
+     "q": "6(v)",
+     "marks": 4,
+     "kind": "case-study",
+     "topic": "Financial management & ratios",
+     "desc": "financial management and fund raising options"
+    },
+    {
+     "q": "7(i)",
+     "marks": 4,
+     "kind": "case-study",
+     "topic": "Human resource management",
+     "desc": "walk-in interview recruitment advantages and alternatives"
+    },
+    {
+     "q": "7(ii)",
+     "marks": 4,
+     "kind": "case-study",
+     "topic": "Human resource management",
+     "desc": "training benefits and cost sharing"
+    },
+    {
+     "q": "7(iii)",
+     "marks": 4,
+     "kind": "case-study",
+     "topic": "Human resource management",
+     "desc": "compensation plan advantages"
+    },
+    {
+     "q": "7(iv)",
+     "marks": 4,
+     "kind": "case-study",
+     "topic": "Labour relations & employment law",
+     "desc": "labour law implications; meaning of collective agreement"
+    },
+    {
+     "q": "7(v)",
+     "marks": 4,
+     "kind": "case-study",
+     "topic": "Quality management & standards",
+     "desc": "zero defects principle advantages"
+    },
+    {
+     "q": "8(i)",
+     "marks": 4,
+     "kind": "theory",
+     "topic": "Information systems & ICT",
+     "desc": "search engine; cyber security threats"
+    },
+    {
+     "q": "8(ii)",
+     "marks": 4,
+     "kind": "theory",
+     "topic": "Information systems & ICT",
+     "desc": "open source software; input devices"
+    },
+    {
+     "q": "8(iii)",
+     "marks": 4,
+     "kind": "theory",
+     "topic": "Information systems & ICT",
+     "desc": "big data benefits; LAN versus WAN"
+    },
+    {
+     "q": "8(iv)",
+     "marks": 4,
+     "kind": "theory",
+     "topic": "Business plan",
+     "desc": "situations needing business plan; revision occasions"
+    },
+    {
+     "q": "8(v)",
+     "marks": 4,
+     "kind": "theory",
+     "topic": "Business plan",
+     "desc": "pre-operating expenses meaning, examples and effects"
+    }
+   ]
+  },
+  "common_opening_words": [
+   "business",
+   "meaning",
+   "government",
+   "importance",
+   "information",
+   "factors",
+   "characteristics",
+   "financial",
+   "consumer",
+   "production",
+   "e",
+   "benefits",
+   "internal",
+   "classify",
+   "marketing"
+  ]
+ },
+ "economics": {
+  "paper1": {
+   "papers_used": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "items_per_paper": 50.0,
+   "marks_per_item": [
+    [
+     null,
+     400
+    ]
+   ],
+   "kind_mix": {
+    "mcq": 50.0
+   },
+   "topic_mix": {
+    "Demand & supply / equilibrium": 5.1,
+    "National income accounting": 4.1,
+    "Balance of payments & exchange rates": 3.5,
+    "Money & banking": 2.8,
+    "Government intervention in markets (taxes, subsidies, price controls)": 2.5,
+    "Market failure, externalities & public goods": 2.5,
+    "Multiplier / aggregate demand & income determination": 2.2,
+    "Fiscal policy & public finance": 2.2,
+    "International trade theory & policy": 2.1,
+    "Economic development & indicators": 2.0,
+    "Production & costs": 1.9,
+    "Poverty, inequality & welfare": 1.9,
+    "Perfect competition & firm equilibrium": 1.6,
+    "Elasticity": 1.6,
+    "Sri Lanka economic policy & reforms": 1.5,
+    "Production possibilities & factors of production": 1.4,
+    "Monetary policy & central bank": 1.4,
+    "Business cycles & economic growth": 1.0,
+    "International economic organisations & globalization": 1.0,
+    "Sri Lanka economy: structure & sectors": 1.0,
+    "Scarcity, choice & opportunity cost": 1.0,
+    "Unemployment & labour market": 0.9,
+    "Economic systems & basic concepts": 0.8,
+    "Consumer theory / utility": 0.8,
+    "Inflation": 0.8
+   },
+   "example_descs": {
+    "Nature & methodology of economics": [
+     "positive versus normative economics",
+     "true statement about macroeconomic indicators or scope"
+    ],
+    "Factor markets & income distribution": [],
+    "Economic systems & basic concepts": [
+     "socialist system feature",
+     "feature of planned or mixed economic system"
+    ],
+    "Production possibilities & factors of production": [
+     "meaning of capital",
+     "movement along PPF and efficiency",
+     "economic growth and PPF shifts"
+    ],
+    "Consumer theory / utility": [
+     "inferior good price fall and effects",
+     "bus fare diagram consumer surplus area"
+    ],
+    "Demand & supply / equilibrium": [
+     "cause of movement along supply curve",
+     "factor not shifting demand rightward",
+     "substitute supply increase effect"
+    ],
+    "Government intervention in markets (taxes, subsidies, price controls)": [
+     "removal of price ceiling effect",
+     "specific tax revenue, producer surplus, deadweight loss areas",
+     "policy to raise farmer income without raising price"
+    ],
+    "Monopoly & imperfect competition": [
+     "monopolistic competition characteristics",
+     "market structure identified by concentration share"
+    ],
+    "Production & costs": [
+     "diseconomies of scale",
+     "average fixed cost from cost table",
+     "marginal cost from cost table"
+    ],
+    "Perfect competition & firm equilibrium": [
+     "zero economic profit condition",
+     "firm decision to shut down in short run",
+     "perfectly competitive market features"
+    ],
+    "Business cycles & economic growth": [
+     "GDP as measure of development criticisms"
+    ],
+    "National income accounting": [
+     "value added method of GDP",
+     "meaning of informal economy",
+     "GNDI exceeding GNI meaning"
+    ]
+   }
+  },
+  "paper2": {
+   "years_used": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "slots": {
+    "1": {
+     "avg_total_marks": 20.0,
+     "avg_parts": 4.9,
+     "present_in_years": 8,
+     "kinds": {
+      "theory": 34,
+      "diagram": 5
+     },
+     "top_topics": {
+      "Production possibilities & factors of production": 16,
+      "Economic systems & basic concepts": 13,
+      "Scarcity, choice & opportunity cost": 7,
+      "Production & costs": 3
+     }
+    },
+    "2": {
+     "avg_total_marks": 20.0,
+     "avg_parts": 5.6,
+     "present_in_years": 8,
+     "kinds": {
+      "theory": 29,
+      "calculation": 9,
+      "diagram": 7
+     },
+     "top_topics": {
+      "Demand & supply / equilibrium": 27,
+      "Elasticity": 9,
+      "Consumer theory / utility": 6,
+      "Economic systems & basic concepts": 2
+     }
+    },
+    "3": {
+     "avg_total_marks": 20.0,
+     "avg_parts": 5.5,
+     "present_in_years": 8,
+     "kinds": {
+      "calculation": 22,
+      "theory": 14,
+      "diagram": 8
+     },
+     "top_topics": {
+      "Government intervention in markets (taxes, subsidies, price controls)": 34,
+      "Demand & supply / equilibrium": 10
+     }
+    },
+    "4": {
+     "avg_total_marks": 20.0,
+     "avg_parts": 6.0,
+     "present_in_years": 8,
+     "kinds": {
+      "theory": 25,
+      "calculation": 19,
+      "diagram": 4
+     },
+     "top_topics": {
+      "Production & costs": 22,
+      "Perfect competition & firm equilibrium": 21,
+      "Factor markets & income distribution": 4,
+      "Monopoly & imperfect competition": 1
+     }
+    },
+    "5": {
+     "avg_total_marks": 20.5,
+     "avg_parts": 6.9,
+     "present_in_years": 8,
+     "kinds": {
+      "calculation": 31,
+      "theory": 19,
+      "diagram": 5
+     },
+     "top_topics": {
+      "National income accounting": 29,
+      "Multiplier / aggregate demand & income determination": 21,
+      "Consumption, saving & investment": 3,
+      "Market failure, externalities & public goods": 1
+     }
+    },
+    "6": {
+     "avg_total_marks": 20.1,
+     "avg_parts": 5.8,
+     "present_in_years": 8,
+     "kinds": {
+      "theory": 34,
+      "calculation": 10,
+      "diagram": 1
+     },
+     "top_topics": {
+      "Money & banking": 24,
+      "Monetary policy & central bank": 10,
+      "Inflation": 8,
+      "Economic statistics & index numbers": 1
+     }
+    },
+    "7": {
+     "avg_total_marks": 20.0,
+     "avg_parts": 4.9,
+     "present_in_years": 8,
+     "kinds": {
+      "theory": 35,
+      "diagram": 2,
+      "calculation": 2
+     },
+     "top_topics": {
+      "Fiscal policy & public finance": 18,
+      "Market failure, externalities & public goods": 17,
+      "Sri Lanka economic policy & reforms": 4
+     }
+    },
+    "8": {
+     "avg_total_marks": 20.6,
+     "avg_parts": 5.5,
+     "present_in_years": 8,
+     "kinds": {
+      "theory": 34,
+      "calculation": 9,
+      "data-response": 1
+     },
+     "top_topics": {
+      "Balance of payments & exchange rates": 25,
+      "International trade theory & policy": 12,
+      "Sri Lanka economy: structure & sectors": 4,
+      "Sri Lanka economic policy & reforms": 2
+     }
+    },
+    "9": {
+     "avg_total_marks": 19.9,
+     "avg_parts": 5.0,
+     "present_in_years": 8,
+     "kinds": {
+      "theory": 36,
+      "data-response": 4
+     },
+     "top_topics": {
+      "Poverty, inequality & welfare": 12,
+      "Economic development & indicators": 10,
+      "Business cycles & economic growth": 5,
+      "Unemployment & labour market": 5
+     }
+    },
+    "10": {
+     "avg_total_marks": 20.0,
+     "avg_parts": 4.1,
+     "present_in_years": 8,
+     "kinds": {
+      "theory": 31,
+      "data-response": 2
+     },
+     "top_topics": {
+      "Sri Lanka economic policy & reforms": 16,
+      "Sustainable development & environment": 5,
+      "Sri Lanka economy: structure & sectors": 4,
+      "International economic organisations & globalization": 2
+     }
+    }
+   },
+   "latest_year_outline": [
+    {
+     "q": "1(i)",
+     "marks": 3,
+     "kind": "theory",
+     "topic": "Scarcity, choice & opportunity cost",
+     "desc": "why some goods are free versus economic"
+    },
+    {
+     "q": "1(ii)",
+     "marks": 4,
+     "kind": "theory",
+     "topic": "Production possibilities & factors of production",
+     "desc": "which resources are renewable or non-renewable"
+    },
+    {
+     "q": "1(iii)",
+     "marks": 4,
+     "kind": "theory",
+     "topic": "Production possibilities & factors of production",
+     "desc": "farmers' main entrepreneurial functions"
+    },
+    {
+     "q": "1(iv)",
+     "marks": 4,
+     "kind": "theory",
+     "topic": "Economic systems & basic concepts",
+     "desc": "how price mechanism differs among economic systems"
+    },
+    {
+     "q": "1(v)",
+     "marks": 5,
+     "kind": "theory",
+     "topic": "Economic systems & basic concepts",
+     "desc": "features showing SL is a mixed economy"
+    },
+    {
+     "q": "2(i)(a)",
+     "marks": 1,
+     "kind": "calculation",
+     "topic": "Demand & supply / equilibrium",
+     "desc": "quantity supplied at a given price"
+    },
+    {
+     "q": "2(i)(b)",
+     "marks": 2,
+     "kind": "calculation",
+     "topic": "Demand & supply / equilibrium",
+     "desc": "minimum price for given supply quantity"
+    },
+    {
+     "q": "2(ii)(a)",
+     "marks": 2,
+     "kind": "theory",
+     "topic": "Demand & supply / equilibrium",
+     "desc": "conditions for demand law"
+    },
+    {
+     "q": "2(ii)(b)",
+     "marks": 2,
+     "kind": "theory",
+     "topic": "Demand & supply / equilibrium",
+     "desc": "when law of demand does not hold"
+    },
+    {
+     "q": "2(iii)",
+     "marks": 3,
+     "kind": "theory",
+     "topic": "Consumer theory / utility",
+     "desc": "factors considered by consumers choosing product"
+    },
+    {
+     "q": "2(iv)",
+     "marks": 4,
+     "kind": "theory",
+     "topic": "Demand & supply / equilibrium",
+     "desc": "why supply may rise despite price fall"
+    },
+    {
+     "q": "2(v)(a)",
+     "marks": 3,
+     "kind": "theory",
+     "topic": "Demand & supply / equilibrium",
+     "desc": "effect of bread price on related good demand"
+    },
+    {
+     "q": "2(v)(b)",
+     "marks": 3,
+     "kind": "diagram",
+     "topic": "Demand & supply / equilibrium",
+     "desc": "consumer choice factors with graph"
+    },
+    {
+     "q": "3(i)(a)",
+     "marks": 2,
+     "kind": "theory",
+     "topic": "Demand & supply / equilibrium",
+     "desc": "meaning of competitive market"
+    },
+    {
+     "q": "3(i)(b)",
+     "marks": 4,
+     "kind": "theory",
+     "topic": "Government intervention in markets (taxes, subsidies, price controls)",
+     "desc": "why government regulates competitive market with examples"
+    },
+    {
+     "q": "3(ii)",
+     "marks": 6,
+     "kind": "diagram",
+     "topic": "Government intervention in markets (taxes, subsidies, price controls)",
+     "desc": "price ceiling, price and DWL on diagram"
+    },
+    {
+     "q": "3(iii)(a)",
+     "marks": 4,
+     "kind": "calculation",
+     "topic": "Government intervention in markets (taxes, subsidies, price controls)",
+     "desc": "consumer surplus before and after price support"
+    },
+    {
+     "q": "3(iii)(b)",
+     "marks": 4,
+     "kind": "calculation",
+     "topic": "Government intervention in markets (taxes, subsidies, price controls)",
+     "desc": "producer surplus change after intervention"
+    },
+    {
+     "q": "4(i)",
+     "marks": 3,
+     "kind": "diagram",
+     "topic": "Production & costs",
+     "desc": "short-run cost curves of firm"
+    },
+    {
+     "q": "4(ii)(a)",
+     "marks": 1,
+     "kind": "theory",
+     "topic": "Production & costs",
+     "desc": "meaning of internal economies of scale"
+    },
+    {
+     "q": "4(ii)(b)",
+     "marks": 2,
+     "kind": "theory",
+     "topic": "Production & costs",
+     "desc": "internal versus external economies of scale"
+    },
+    {
+     "q": "4(iii)(a)",
+     "marks": 2,
+     "kind": "calculation",
+     "topic": "Perfect competition & firm equilibrium",
+     "desc": "should loss-making firm shut down in short run"
+    },
+    {
+     "q": "4(iii)(b)",
+     "marks": 2,
+     "kind": "calculation",
+     "topic": "Perfect competition & firm equilibrium",
+     "desc": "profit or loss of firm from cost data"
+    },
+    {
+     "q": "4(iv)(a)",
+     "marks": 2,
+     "kind": "calculation",
+     "topic": "Production & costs",
+     "desc": "explicit cost of firm"
+    },
+    {
+     "q": "4(iv)(b)",
+     "marks": 2,
+     "kind": "calculation",
+     "topic": "Production & costs",
+     "desc": "implicit cost"
+    },
+    {
+     "q": "4(iv)(c)",
+     "marks": 2,
+     "kind": "calculation",
+     "topic": "Production & costs",
+     "desc": "total economic cost"
+    },
+    {
+     "q": "4(iv)(d)",
+     "marks": 2,
+     "kind": "calculation",
+     "topic": "Perfect competition & firm equilibrium",
+     "desc": "revenue and economic profit"
+    },
+    {
+     "q": "4(iv)(e)",
+     "marks": 2,
+     "kind": "calculation",
+     "topic": "Perfect competition & firm equilibrium",
+     "desc": "accounting profit"
+    },
+    {
+     "q": "5(i)(a)",
+     "marks": 2,
+     "kind": "theory",
+     "topic": "National income accounting",
+     "desc": "production boundary in national accounting"
+    },
+    {
+     "q": "5(i)(b)",
+     "marks": 3,
+     "kind": "theory",
+     "topic": "National income accounting",
+     "desc": "which household activities counted in GDP"
+    },
+    {
+     "q": "5(ii)(a)",
+     "marks": 2,
+     "kind": "calculation",
+     "topic": "National income accounting",
+     "desc": "GDP from sectoral data"
+    },
+    {
+     "q": "5(ii)(b)",
+     "marks": 2,
+     "kind": "calculation",
+     "topic": "National income accounting",
+     "desc": "net primary income and GNI"
+    },
+    {
+     "q": "5(iii)(a)",
+     "marks": 2,
+     "kind": "calculation",
+     "topic": "Multiplier / aggregate demand & income determination",
+     "desc": "equilibrium income from consumption function"
+    },
+    {
+     "q": "5(iii)(b)",
+     "marks": 2,
+     "kind": "calculation",
+     "topic": "Multiplier / aggregate demand & income determination",
+     "desc": "recessionary gap size"
+    },
+    {
+     "q": "5(iii)(c)",
+     "marks": 2,
+     "kind": "calculation",
+     "topic": "Multiplier / aggregate demand & income determination",
+     "desc": "government spending to reach full employment"
+    },
+    {
+     "q": "5(iv)(a)",
+     "marks": 2,
+     "kind": "theory",
+     "topic": "National income accounting",
+     "desc": "meaning of inventory change in national accounts"
+    },
+    {
+     "q": "5(iv)(b)",
+     "marks": 3,
+     "kind": "theory",
+     "topic": "National income accounting",
+     "desc": "difference between aggregate demand and supply"
+    },
+    {
+     "q": "6(i)",
+     "marks": 3,
+     "kind": "data-response",
+     "topic": "Business cycles & economic growth",
+     "desc": "growth cycle phase identification from growth data"
+    },
+    {
+     "q": "6(ii)(a)",
+     "marks": 2,
+     "kind": "theory",
+     "topic": "Inflation",
+     "desc": "demand-pull inflation meaning"
+    },
+    {
+     "q": "6(ii)(b)",
+     "marks": 4,
+     "kind": "theory",
+     "topic": "Inflation",
+     "desc": "effect of demand rise on price level and output"
+    },
+    {
+     "q": "6(iii)(a)",
+     "marks": 2,
+     "kind": "calculation",
+     "topic": "Money & banking",
+     "desc": "commercial bank assets and liabilities from data"
+    },
+    {
+     "q": "6(iii)(b)",
+     "marks": 2,
+     "kind": "calculation",
+     "topic": "Money & banking",
+     "desc": "bank liquid assets and ratios"
+    },
+    {
+     "q": "6(iii)(c)",
+     "marks": 2,
+     "kind": "calculation",
+     "topic": "Money & banking",
+     "desc": "bank deposits and loan capacity"
+    },
+    {
+     "q": "6(iv)(a)",
+     "marks": 3,
+     "kind": "theory",
+     "topic": "Money & banking",
+     "desc": "components of SL money supply"
+    },
+    {
+     "q": "6(iv)(b)",
+     "marks": 4,
+     "kind": "theory",
+     "topic": "Monetary policy & central bank",
+     "desc": "central bank tools to alter money supply"
+    },
+    {
+     "q": "7(i)(a)",
+     "marks": 2,
+     "kind": "theory",
+     "topic": "Market failure, externalities & public goods",
+     "desc": "public good versus free-rider goods definition"
+    },
+    {
+     "q": "7(i)(b)",
+     "marks": 2,
+     "kind": "theory",
+     "topic": "Market failure, externalities & public goods",
+     "desc": "why free-rider problem arises for public goods"
+    },
+    {
+     "q": "7(ii)",
+     "marks": 3,
+     "kind": "theory",
+     "topic": "Fiscal policy & public finance",
+     "desc": "main sources of SL government revenue"
+    },
+    {
+     "q": "7(iii)",
+     "marks": 3,
+     "kind": "theory",
+     "topic": "Fiscal policy & public finance",
+     "desc": "fiscal policy in sustainability analysis"
+    },
+    {
+     "q": "7(iv)",
+     "marks": 10,
+     "kind": "calculation",
+     "topic": "Fiscal policy & public finance",
+     "desc": "budget balances from government finance data"
+    },
+    {
+     "q": "8(i)(a)",
+     "marks": 2,
+     "kind": "theory",
+     "topic": "Balance of payments & exchange rates",
+     "desc": "meaning of relative and real exchange rate"
+    },
+    {
+     "q": "8(i)(b)",
+     "marks": 4,
+     "kind": "theory",
+     "topic": "Balance of payments & exchange rates",
+     "desc": "measures to improve real exchange rate competitiveness"
+    },
+    {
+     "q": "8(ii)",
+     "marks": 4,
+     "kind": "theory",
+     "topic": "International economic organisations & globalization",
+     "desc": "effects of protectionist trade policies of major economies"
+    },
+    {
+     "q": "8(iii)",
+     "marks": 4,
+     "kind": "theory",
+     "topic": "Balance of payments & exchange rates",
+     "desc": "why import dependence strains SL foreign exchange"
+    },
+    {
+     "q": "8(iv)(a)",
+     "marks": 3,
+     "kind": "theory",
+     "topic": "Sri Lanka economic policy & reforms",
+     "desc": "outlook for SL rupee in 2026 data"
+    },
+    {
+     "q": "8(iv)(b)",
+     "marks": 2,
+     "kind": "theory",
+     "topic": "Sri Lanka economic policy & reforms",
+     "desc": "central bank and government responses to external pressure"
+    },
+    {
+     "q": "9(i)",
+     "marks": 3,
+     "kind": "theory",
+     "topic": "Business cycles & economic growth",
+     "desc": "meaning of economic growth"
+    },
+    {
+     "q": "9(ii)",
+     "marks": 4,
+     "kind": "theory",
+     "topic": "Business cycles & economic growth",
+     "desc": "whether GDP alone measures growth"
+    },
+    {
+     "q": "9(iii)",
+     "marks": 4,
+     "kind": "theory",
+     "topic": "Poverty, inequality & welfare",
+     "desc": "SL rural and estate poverty analysis"
+    },
+    {
+     "q": "9(iv)",
+     "marks": 4,
+     "kind": "theory",
+     "topic": "Economic development & indicators",
+     "desc": "reasons SL fell into middle-income trap"
+    },
+    {
+     "q": "9(v)",
+     "marks": 5,
+     "kind": "theory",
+     "topic": "Population & human resources",
+     "desc": "ageing, labour supply and growth link"
+    },
+    {
+     "q": "10(i)",
+     "marks": 5,
+     "kind": "theory",
+     "topic": "Sri Lanka economy: structure & sectors",
+     "desc": "reasons for SL offshore services contribution to GDP"
+    },
+    {
+     "q": "10(ii)",
+     "marks": 5,
+     "kind": "theory",
+     "topic": "Sri Lanka economy: structure & sectors",
+     "desc": "SL sector structure in economic transformation"
+    },
+    {
+     "q": "10(iii)",
+     "marks": 5,
+     "kind": "theory",
+     "topic": "Sri Lanka economy: structure & sectors",
+     "desc": "agriculture's role in long-run economic transformation"
+    },
+    {
+     "q": "10(iv)",
+     "marks": 5,
+     "kind": "theory",
+     "topic": "Sri Lanka economic policy & reforms",
+     "desc": "digitalisation and economic growth in SL"
+    }
+   ]
+  },
+  "common_opening_words": [
+   "sl",
+   "meaning",
+   "why",
+   "equilibrium",
+   "economic",
+   "effect",
+   "price",
+   "cause",
+   "factors",
+   "how",
+   "gdp",
+   "comparative",
+   "government",
+   "main",
+   "market"
+  ]
+ }
+}

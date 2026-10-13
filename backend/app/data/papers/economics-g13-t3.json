@@ -1,0 +1,637 @@
+{
+ "id": "economics-g13-t3",
+ "subject": "economics",
+ "kind": "term",
+ "title": "Grade 13 Economics - Term 3 Trial Examination (Original Practice Paper)",
+ "grade": 13,
+ "term": 3,
+ "year_forecast": null,
+ "duration_minutes": 180,
+ "instructions": "This is a full-syllabus trial examination covering Grade 12 and Grade 13. The paper has two parts. Paper I: 25 multiple-choice questions (2 marks each, 50 marks). Paper II: five structured/essay questions of 20 marks each; answer any three (60 marks). Calculators are permitted for arithmetic only. All figures are hypothetical.",
+ "blueprint_notes": "Full-syllabus trial (Grade 12 + Grade 13), modelled on the real mix: Paper I items spread over demand/supply, elasticity, government intervention, firm equilibrium, market failure, national income, multiplier, money and monetary policy, inflation, fiscal balances, trade, BoP and exchange rates, growth/development, poverty, sustainability, population and the Sri Lankan economy. Paper II: Q1 market equilibrium/elasticity/tax (Grade 12 weight: demand-supply and intervention appear every year), Q2 national income and multiplier, Q3 money, quantity theory and monetary policy with 2022 inflation context, Q4 inequality, poverty and HDI (Grade 13 Competency 11), Q5 Sri Lanka crisis and reforms, population and sustainability (Competencies 11-12). Predictions weighting: crisis/reform topics (IMF programme, debt restructuring, exchange rate float, inflation targeting) are given extra weight since 2022. Forecast caution: topic coverage is predictable but exact questions are not. 25 MCQ x 2 marks; Paper II 5 x 20 marks, answer 3; duration 180 minutes. All numbers original and script-verified.",
+ "paper1": {
+  "instructions": "Answer all 25 questions. Each question has five options and only one is correct. Each question carries 2 marks (Paper I total 50 marks).",
+  "questions": [
+   {
+    "no": 1,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Production possibilities & factors of production",
+    "text": "A PPF for goods X and Y passes through B (20 of X, 40 of Y) and C (40 of X, 0 of Y). Moving from B to C, the opportunity cost of one unit of X is",
+    "options": [
+     "1 unit of Y",
+     "20 units of Y",
+     "0.5 units of Y",
+     "2 units of Y",
+     "40 units of Y"
+    ],
+    "answer_index": 3,
+    "explanation": "Gain 20 X, lose 40 Y: 40/20 = 2."
+   },
+   {
+    "no": 2,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Demand & supply / equilibrium",
+    "text": "Demand is Qd = 400 - 5P and supply Qs = -80 + 3P. The equilibrium price and quantity are",
+    "options": [
+     "Rs 45 and 175",
+     "Rs 60 and 120",
+     "Rs 50 and 150",
+     "Rs 60 and 100",
+     "Rs 80 and 0"
+    ],
+    "answer_index": 3,
+    "explanation": "400 - 5P = -80 + 3P gives 480 = 8P, P = 60; Q = 100."
+   },
+   {
+    "no": 3,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Demand & supply / equilibrium",
+    "text": "Demand rises to Qd = 440 - 5P (supply unchanged, Qs = -80 + 3P). The new equilibrium price and quantity are",
+    "options": [
+     "Rs 60 and 100",
+     "Rs 65 and 100",
+     "Rs 65 and 115",
+     "Rs 70 and 90",
+     "Rs 55 and 115"
+    ],
+    "answer_index": 2,
+    "explanation": "440 - 5P = -80 + 3P gives 520 = 8P, P = 65; Q = 115."
+   },
+   {
+    "no": 4,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Elasticity",
+    "text": "When the price of a product falls from Rs 50 to Rs 40, the quantity demanded rises from 100 to 140 and total revenue rises from Rs 5,000 to Rs 5,600. Demand over this range is",
+    "options": [
+     "perfectly elastic",
+     "price elastic",
+     "unit elastic",
+     "perfectly inelastic",
+     "price inelastic"
+    ],
+    "answer_index": 1,
+    "explanation": "A price fall raises total revenue only when demand is elastic (here 40%/20% = 2)."
+   },
+   {
+    "no": 5,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Government intervention in markets (taxes, subsidies, price controls)",
+    "text": "With Qd = 400 - 5P and Qs = -80 + 3P, a unit subsidy of Rs 8 is paid to producers. The total cost of the subsidy is",
+    "options": [
+     "Rs 920",
+     "Rs 460",
+     "Rs 800",
+     "Rs 480",
+     "Rs 1,180"
+    ],
+    "answer_index": 0,
+    "explanation": "Qs = -80 + 3(P + 8) = -56 + 3P; 456 = 8P, P = 57, Q = 115; cost = 8 x 115 = 920."
+   },
+   {
+    "no": 6,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Government intervention in markets (taxes, subsidies, price controls)",
+    "text": "With the same demand and supply, a minimum price of Rs 70 is fixed and the government buys the entire surplus. The cost of its purchases is",
+    "options": [
+     "Rs 3,500",
+     "Rs 800",
+     "Rs 5,600",
+     "Rs 4,200",
+     "Rs 9,100"
+    ],
+    "answer_index": 2,
+    "explanation": "At 70: Qd = 50, Qs = 130; surplus 80; 80 x 70 = 5,600."
+   },
+   {
+    "no": 7,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Perfect competition & firm equilibrium",
+    "text": "A perfectly competitive firm sells at Rs 40 and produces 50 units where MC = MR. Average total cost at that output is Rs 36. Its profit is",
+    "options": [
+     "Rs 200",
+     "Rs 4",
+     "Rs 2,000",
+     "Rs 1,800",
+     "Rs 0"
+    ],
+    "answer_index": 0,
+    "explanation": "(40 - 36) x 50 = 200 (supernormal profit)."
+   },
+   {
+    "no": 8,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Market failure, externalities & public goods",
+    "text": "Which of the following is best described as a pure public good?",
+    "options": [
+     "A toll expressway",
+     "A bottle of water",
+     "A bus ticket",
+     "National defence",
+     "A private school"
+    ],
+    "answer_index": 3,
+    "explanation": "It is non-rival and non-excludable; the others can be priced and denied to non-payers."
+   },
+   {
+    "no": 9,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "National income accounting",
+    "text": "Consumption 1,400, investment 400, government spending 300, exports 500 and imports 450 (Rs bn). GDP is",
+    "options": [
+     "Rs 2,250 bn",
+     "Rs 2,600 bn",
+     "Rs 2,150 bn",
+     "Rs 1,850 bn",
+     "Rs 2,100 bn"
+    ],
+    "answer_index": 2,
+    "explanation": "1,400 + 400 + 300 + 500 - 450 = 2,150."
+   },
+   {
+    "no": 10,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "National income accounting",
+    "text": "GDP is Rs 2,150 bn, net primary income from abroad is -120 and net current transfers (remittances) are +300. Gross national disposable income is",
+    "options": [
+     "Rs 2,570 bn",
+     "Rs 2,450 bn",
+     "Rs 2,150 bn",
+     "Rs 2,030 bn",
+     "Rs 2,330 bn"
+    ],
+    "answer_index": 4,
+    "explanation": "GNI = 2,150 - 120 = 2,030; GNDI = 2,030 + 300 = 2,330."
+   },
+   {
+    "no": 11,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Multiplier / aggregate demand & income determination",
+    "text": "MPC = 0.6 and investment rises by Rs 80 bn. National income rises by",
+    "options": [
+     "Rs 200 bn",
+     "Rs 48 bn",
+     "Rs 133 bn",
+     "Rs 320 bn",
+     "Rs 120 bn"
+    ],
+    "answer_index": 0,
+    "explanation": "k = 1/0.4 = 2.5; 2.5 x 80 = 200."
+   },
+   {
+    "no": 12,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Multiplier / aggregate demand & income determination",
+    "text": "Consumption is 0.8 of disposable income, the income tax rate is 25% and there are no imports. The multiplier is",
+    "options": [
+     "1.25",
+     "5",
+     "4",
+     "2.5",
+     "3.33"
+    ],
+    "answer_index": 3,
+    "explanation": "Marginal propensity to spend out of income = 0.8 x 0.75 = 0.6; k = 1/0.4 = 2.5."
+   },
+   {
+    "no": 13,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Money & banking",
+    "text": "The M2 money multiplier is 6. If the central bank raises the monetary base by Rs 50 bn, M2 rises by",
+    "options": [
+     "Rs 8.3 bn",
+     "Rs 56 bn",
+     "Rs 50 bn",
+     "Rs 600 bn",
+     "Rs 300 bn"
+    ],
+    "answer_index": 4,
+    "explanation": "6 x 50 = 300."
+   },
+   {
+    "no": 14,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Monetary policy & central bank",
+    "text": "An increase in the statutory reserve requirement will, other things equal,",
+    "options": [
+     "reduce banks' capacity to lend",
+     "raise the money multiplier",
+     "increase the monetary base",
+     "increase banks' lending capacity",
+     "reduce the policy rate directly"
+    ],
+    "answer_index": 0,
+    "explanation": "More of each deposit must be held as reserves, shrinking the credit multiplier."
+   },
+   {
+    "no": 15,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Inflation",
+    "text": "The CPI rises from 125 to 160. The rate of inflation is",
+    "options": [
+     "35%",
+     "22%",
+     "21.9%",
+     "28%",
+     "1.28%"
+    ],
+    "answer_index": 3,
+    "explanation": "(160 - 125)/125 = 28%."
+   },
+   {
+    "no": 16,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Fiscal policy & public finance",
+    "text": "Government revenue is Rs 2,400 bn, total expenditure is Rs 3,500 bn and interest payments are Rs 900 bn. The primary deficit is",
+    "options": [
+     "Rs 200 bn",
+     "Rs 2,600 bn",
+     "Rs 900 bn",
+     "Rs 1,100 bn",
+     "Rs 1,300 bn"
+    ],
+    "answer_index": 0,
+    "explanation": "Primary balance = 2,400 - (3,500 - 900) = -200."
+   },
+   {
+    "no": 17,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "International trade theory & policy",
+    "text": "Export prices index is 110 and import prices index is 88. The terms of trade index is",
+    "options": [
+     "80, a deterioration",
+     "22, an improvement",
+     "125, a deterioration",
+     "125, an improvement",
+     "98, an improvement"
+    ],
+    "answer_index": 3,
+    "explanation": "110/88 x 100 = 125; each export buys more imports."
+   },
+   {
+    "no": 18,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Balance of payments & exchange rates",
+    "text": "Current account -2.0, capital account +0.1 and financial account net inflow +1.4 (US$ bn); no errors. The overall balance is",
+    "options": [
+     "-0.5",
+     "-3.4",
+     "+3.5",
+     "+0.5",
+     "-2.0"
+    ],
+    "answer_index": 0,
+    "explanation": "-2.0 + 0.1 + 1.4 = -0.5; reserves fall by 0.5."
+   },
+   {
+    "no": 19,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Balance of payments & exchange rates",
+    "text": "The rupee rate rises from 200 to 240 per US dollar, US prices rise 5% and Sri Lankan prices rise 30%. The real exchange rate index (base 100) is about",
+    "options": [
+     "103.2, a real depreciation",
+     "96.9, a real depreciation",
+     "120, a real depreciation",
+     "96.9, a real appreciation of the rupee",
+     "104.2, a real appreciation"
+    ],
+    "answer_index": 3,
+    "explanation": "Index = 100 x 1.20 x 1.05/1.30 = 96.9. A fall in E x P*/P means the rupee became relatively dearer (real appreciation), even though it fell nominally."
+   },
+   {
+    "no": 20,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Economic development & indicators",
+    "text": "The Human Development Index combines indicators of",
+    "options": [
+     "health, education and income",
+     "exports, imports and reserves",
+     "savings, investment and taxes",
+     "inflation, unemployment and growth",
+     "population, area and climate"
+    ],
+    "answer_index": 0,
+    "explanation": "Life expectancy, years of schooling and GNI per capita."
+   },
+   {
+    "no": 21,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Poverty, inequality & welfare",
+    "text": "3.0 million of a population of 20 million live below the national poverty line. The poverty headcount ratio is",
+    "options": [
+     "30%",
+     "85%",
+     "15%",
+     "3%",
+     "6.7%"
+    ],
+    "answer_index": 2,
+    "explanation": "3/20 x 100 = 15%."
+   },
+   {
+    "no": 22,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Sustainable development & environment",
+    "text": "Sustainable development refers to development that",
+    "options": [
+     "relies solely on foreign aid",
+     "stops all industrialisation",
+     "only protects wildlife",
+     "meets present needs without compromising the ability of future generations to meet theirs",
+     "maximises present consumption"
+    ],
+    "answer_index": 3,
+    "explanation": "The standard definition links economic growth, social inclusion and environmental protection."
+   },
+   {
+    "no": 23,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Population & human resources",
+    "text": "Per 100 people there are 25 aged 0-14, 60 aged 15-59 and 15 aged 60+. The total dependency ratio is",
+    "options": [
+     "166.7%",
+     "40%",
+     "25%",
+     "66.7%",
+     "15%"
+    ],
+    "answer_index": 3,
+    "explanation": "(25 + 15)/60 x 100 = 66.7%."
+   },
+   {
+    "no": 24,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Sri Lanka economic policy & reforms",
+    "text": "Which measure was a central part of Sri Lanka's reform agenda after 2022?",
+    "options": [
+     "Flexible exchange rate with improved tax revenue and cost-reflective pricing of energy",
+     "Doubling of subsidies for all",
+     "Import ban on all goods",
+     "Permanent exchange rate peg at Rs 200",
+     "Large income tax cuts and monetary financing"
+    ],
+    "answer_index": 0,
+    "explanation": "The programme combined revenue enhancement, a market-determined exchange rate, central bank independence and debt restructuring."
+   },
+   {
+    "no": 25,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Sri Lanka economy: structure & sectors",
+    "text": "In Sri Lanka's GDP, the sector with the largest share is",
+    "options": [
+     "fisheries",
+     "industry",
+     "services",
+     "agriculture",
+     "mining"
+    ],
+    "answer_index": 2,
+    "explanation": "Services contribute roughly half or more of GDP, with agriculture a much smaller share but a larger share of employment."
+   }
+  ]
+ },
+ "paper2": {
+  "instructions": "Answer any THREE questions. Each question carries 20 marks (Paper II total 60 marks). Draw neat, labelled diagrams where requested.",
+  "answer_n": 3,
+  "questions": [
+   {
+    "no": 1,
+    "marks": 20,
+    "topic": "Demand & supply / equilibrium",
+    "text": "The market for tinned fish has demand Qd = 500 - 4P and supply Qs = -100 + 6P (quantities in thousand tins, price in Rs).",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 3,
+      "text": "Calculate the equilibrium price and quantity.",
+      "model_answer": "500 - 4P = -100 + 6P (1); 600 = 10P, P = Rs 60 (1); Q = 500 - 240 = 260 thousand tins (1)."
+     },
+     {
+      "label": "(ii)",
+      "marks": 3,
+      "text": "Calculate the price elasticity of demand at the equilibrium and interpret it.",
+      "model_answer": "PED = (dQ/dP) x P/Q = 4 x 60/260 = 0.92 (2); inelastic (less than 1): consumers are not very responsive to price (1)."
+     },
+     {
+      "label": "(iii)",
+      "marks": 4,
+      "text": "A specific tax of Rs 10 per tin is imposed on sellers. Derive the new supply function and the new equilibrium price and quantity.",
+      "model_answer": "Qs = -100 + 6(P - 10) = -160 + 6P (2). 500 - 4P = -160 + 6P gives 660 = 10P, P = Rs 66 (1); Q = 500 - 264 = 236 (1)."
+     },
+     {
+      "label": "(iv)",
+      "marks": 4,
+      "text": "Calculate the tax revenue and the amounts of the tax borne by consumers and by producers.",
+      "model_answer": "Revenue = 10 x 236 = Rs 2,360 thousand (1). Consumers: price rises 60 to 66 = 6 per tin, 6 x 236 = 1,416 (1.5). Producers: receive 56, lose 4 per tin, 4 x 236 = 944 (1.5). Consumers bear more because demand is less elastic than supply."
+     },
+     {
+      "label": "(v)",
+      "marks": 3,
+      "text": "Calculate the deadweight loss.",
+      "model_answer": "DWL = 1/2 x 10 x (260 - 236) = Rs 120 thousand (3)."
+     },
+     {
+      "label": "(vi)",
+      "marks": 3,
+      "text": "Instead the government sets a maximum price of Rs 50. Calculate the shortage and explain two likely consequences.",
+      "model_answer": "Qd = 300; Qs = 200; shortage 100 thousand tins (1). Consequences e.g. queues/rationing, black market, quality fall, reduced supply (2)."
+     }
+    ]
+   },
+   {
+    "no": 2,
+    "marks": 20,
+    "topic": "Multiplier / aggregate demand & income determination",
+    "text": "In a closed economy with a government, consumption is C = 200 + 0.75Y, planned investment is Rs 150 bn and government spending is Rs 250 bn (no taxes for simplicity). Full-employment income is Rs 2,600 bn.",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 4,
+      "text": "Calculate equilibrium national income.",
+      "model_answer": "Y = 200 + 0.75Y + 150 + 250 (1). 0.25Y = 600 (2). Y = Rs 2,400 bn (1)."
+     },
+     {
+      "label": "(ii)",
+      "marks": 3,
+      "text": "Calculate consumption and saving at equilibrium and show that leakages equal injections.",
+      "model_answer": "C = 200 + 1,800 = 2,000 (1). S = 2,400 - 2,000 = 400 (1). Injections I + G = 150 + 250 = 400 = S (1)."
+     },
+     {
+      "label": "(iii)",
+      "marks": 3,
+      "text": "Calculate the recessionary gap and the government spending increase needed to close the output gap.",
+      "model_answer": "Output gap = 2,600 - 2,400 = 200; multiplier = 4, so extra G = 200/4 = Rs 50 bn (3: gap 1, multiplier 1, result 1). Expenditure gap = 50."
+     },
+     {
+      "label": "(iv)",
+      "marks": 3,
+      "text": "Net primary income from abroad is -100 and consumption of fixed capital is 200. With GDP = 2,400, calculate GNI and NNI.",
+      "model_answer": "GNI = 2,400 - 100 = Rs 2,300 bn (1.5). NNI = 2,300 - 200 = Rs 2,100 bn (1.5)."
+     },
+     {
+      "label": "(v)",
+      "marks": 4,
+      "text": "Nominal GDP is Rs 2,400 bn and the GDP deflator is 125. The previous year's real GDP was Rs 1,875 bn. Calculate real GDP and the growth rate.",
+      "model_answer": "Real GDP = 2,400/125 x 100 = Rs 1,920 bn (2). Growth = (1,920 - 1,875)/1,875 = 2.4% (2)."
+     },
+     {
+      "label": "(vi)",
+      "marks": 3,
+      "text": "Explain why the multiplier is smaller in an open economy with income taxes.",
+      "model_answer": "Taxes and imports are leakages: the marginal propensity to withdraw is larger, so each round of spending is smaller (2), reducing k = 1/(1 - MPC(1 - t) + MPM) (1)."
+     }
+    ]
+   },
+   {
+    "no": 3,
+    "marks": 20,
+    "topic": "Money & banking",
+    "text": "A small economy has a money supply M = Rs 2,000 bn, velocity V = 5 and real output Q = 1,250 (units, priced in base-year rupees). The central bank policy rate is 15% and inflation is 5%.",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 3,
+      "text": "Using the quantity theory MV = PQ, calculate the price level.",
+      "model_answer": "P = MV/Q = 2,000 x 5/1,250 = 8 (3)."
+     },
+     {
+      "label": "(ii)",
+      "marks": 3,
+      "text": "If M rises by 25% with V and Q constant, calculate the new price level and state the assumption behind the result.",
+      "model_answer": "M = 2,500; P = 2,500 x 5/1,250 = 10, a 25% rise (2). Assumes V and Q are constant (monetarist view that money growth causes inflation) (1)."
+     },
+     {
+      "label": "(iii)",
+      "marks": 3,
+      "text": "Calculate the approximate real interest rate and the exact real rate.",
+      "model_answer": "Approximate = 15% - 5% = 10% (1.5). Exact = (1.15/1.05 - 1) = 9.52% (1.5)."
+     },
+     {
+      "label": "(iv)",
+      "marks": 4,
+      "text": "Explain how an increase in the policy interest rate works through the economy to reduce inflation.",
+      "model_answer": "Higher policy rate raises market lending and deposit rates (1); borrowing for consumption and investment falls (1); aggregate demand falls and the exchange rate is supported (1); inflation pressure eases, with time lags (1)."
+     },
+     {
+      "label": "(v)",
+      "marks": 4,
+      "text": "Explain why financing a large budget deficit by printing money in 2021-22 contributed to high inflation and exchange rate pressure in Sri Lanka.",
+      "model_answer": "Money creation raised the monetary base and demand without matching output (2). Excess rupee liquidity increased import demand and demand for dollars, depreciating the rupee, which raised import prices (cost-push) (2)."
+     },
+     {
+      "label": "(vi)",
+      "marks": 3,
+      "text": "Describe two features of flexible inflation targeting.",
+      "model_answer": "Any two: announced numerical inflation target; policy rate as the main instrument; central bank independence and accountability; forward-looking forecasts and communication (1.5 each)."
+     }
+    ]
+   },
+   {
+    "no": 4,
+    "marks": 20,
+    "topic": "Poverty, inequality & welfare",
+    "text": "The distribution of household income among five equal groups (quintiles), poorest to richest: 6%, 10%, 14%, 22%, 48% of national income. The poverty line is Rs 15,000 per person per month; 4.2 million of 20 million people are below it, and the average income of the poor is Rs 12,000. Education, health and income indices are 0.8, 0.7 and 0.6.",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 3,
+      "text": "Calculate the cumulative income shares of the quintiles and describe the Lorenz curve.",
+      "model_answer": "Cumulative: 6, 16, 30, 52, 100 (%) (2). Lorenz curve lies below the 45-degree line of equality, bowing away from it (1)."
+     },
+     {
+      "label": "(ii)",
+      "marks": 4,
+      "text": "Estimate the Gini coefficient using the trapezium method.",
+      "model_answer": "Area under Lorenz = 0.2 x [(0+0.06)/2 + (0.06+0.16)/2 + (0.16+0.30)/2 + (0.30+0.52)/2 + (0.52+1)/2] = 0.2 x 1.54 = 0.308 (2.5). Gini = 1 - 2 x 0.308 = 0.384 (1.5)."
+     },
+     {
+      "label": "(iii)",
+      "marks": 3,
+      "text": "Calculate the ratio of the income share of the richest 20% to the poorest 20% and comment.",
+      "model_answer": "48/6 = 8 (2). The richest fifth receive eight times the share of the poorest fifth: substantial inequality (1)."
+     },
+     {
+      "label": "(iv)",
+      "marks": 3,
+      "text": "Calculate the poverty headcount ratio and the poverty gap ratio.",
+      "model_answer": "Headcount = 4.2/20 x 100 = 21% (1.5). Poverty gap = (15,000 - 12,000)/15,000 = 20% of the line (1.5)."
+     },
+     {
+      "label": "(v)",
+      "marks": 4,
+      "text": "Calculate the HDI as the geometric mean of the three indices and explain why a geometric mean is used.",
+      "model_answer": "HDI = (0.8 x 0.7 x 0.6)^(1/3) = 0.336^(1/3) = 0.695 (3). Geometric mean penalises imbalance, so low achievement in one dimension is not fully offset by another (1)."
+     },
+     {
+      "label": "(vi)",
+      "marks": 3,
+      "text": "Explain three causes of persistent poverty in Sri Lanka's estate and rural sectors.",
+      "model_answer": "Any three, 1 each: low productivity and wages in plantation/agriculture, limited non-farm jobs, poor education/health access, vulnerability to shocks, inflation of food prices, geographic isolation."
+     }
+    ]
+   },
+   {
+    "no": 5,
+    "marks": 20,
+    "topic": "Sri Lanka economic policy & reforms",
+    "text": "Sector shares of Sri Lanka's GDP (hypothetical): agriculture 8.0%; industry 27.5%; services 57.5%; taxes less subsidies on products 7.0%. Population by age: 0-14 years 22%; 15-59 years 59%; 60 years and over 19%.",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 4,
+      "text": "Explain four causes of the 2022 balance of payments and debt crisis in Sri Lanka.",
+      "model_answer": "Any four, 1 each: large fiscal deficits after tax cuts and revenue decline; heavy foreign borrowing and weak reserves; COVID-19 loss of tourism and remittances; abrupt fertiliser import ban cutting farm output; money financing of the deficit and an unsustainable exchange rate peg."
+     },
+     {
+      "label": "(ii)",
+      "marks": 4,
+      "text": "State and explain four reforms in the post-2022 stabilisation and IMF-supported programme.",
+      "model_answer": "Any four, 1 each: higher tax revenue (VAT, income tax); exchange rate flexibility; central bank independence and inflation targeting; cost-reflective energy pricing; debt restructuring; social protection reform (Aswesuma); state-owned enterprise reform."
+     },
+     {
+      "label": "(iii)",
+      "marks": 3,
+      "text": "Using the data, compare the share of services and industry and explain what it says about structural transformation.",
+      "model_answer": "Services 57.5% is more than twice industry (27.5%) and about seven times agriculture (1). The economy has moved from agriculture to services (1) but manufacturing remains modest: transformation is service-led, with low-productivity agriculture still employing many (1)."
+     },
+     {
+      "label": "(iv)",
+      "marks": 5,
+      "text": "Calculate the youth, elderly and total dependency ratios and discuss one implication of population ageing for the economy.",
+      "model_answer": "Youth = 22/59 = 37.3%; elderly = 19/59 = 32.2% (2); total = 41/59 = 69.5% (1). Implication e.g. shrinking labour force and slower growth, rising pension and health spending, need for productivity growth and savings (2)."
+     },
+     {
+      "label": "(v)",
+      "marks": 4,
+      "text": "Explain the three pillars of sustainable development and give one Sri Lankan policy example of environmental sustainability.",
+      "model_answer": "Economic (growth and efficiency), social (equity and inclusion) and environmental (protecting natural capital) (1.5 for three pillars, brief explanation 1). Example e.g. renewable energy targets, coastal conservation, ban on single-use plastics, climate-resilient agriculture (1.5)."
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -5,7 +5,7 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from .config import settings
 from .db import Base, engine
-from .routers import assessments, auth, courses, engagement, people, predictions, workbook
+from .routers import assessments, auth, courses, engagement, exampapers, people, predictions, workbook
 
 
 @asynccontextmanager
@@ -19,7 +19,7 @@ app = FastAPI(title="SL A/L Commerce LMS", version="0.1.0", lifespan=lifespan)
 app.add_middleware(CORSMiddleware, allow_origins=settings.cors_origins, allow_methods=["*"], allow_headers=["*"],
                    allow_origin_regex=r"^http://(127\.0\.0\.1|192\.168\.\d+\.\d+|10\.\d+\.\d+\.\d+):3000$",
                    allow_credentials=True)
-for r in (auth, courses, assessments, workbook, engagement, people, predictions):
+for r in (auth, courses, assessments, workbook, engagement, people, predictions, exampapers):
     app.include_router(r.router)
 app.include_router(predictions.syllabus_router)
 

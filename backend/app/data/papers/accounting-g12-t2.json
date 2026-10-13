@@ -1,0 +1,492 @@
+{
+ "id": "accounting-g12-t2",
+ "subject": "accounting",
+ "kind": "term",
+ "title": "Grade 12 Accounting - Term 2 Test",
+ "grade": 12,
+ "term": 2,
+ "year_forecast": null,
+ "duration_minutes": 180,
+ "instructions": "This paper has two parts. Paper I (25 items, 50 marks, about 60 minutes) and Paper II (4 questions, answer any 3, 75 marks, about 120 minutes). Total 125 marks. Standard assumptions unless a question states otherwise: company income tax 30%; VAT 18%; EPF employer 12% and employee 8% of total earnings; ETF employer 3%. Questions are original and written for classroom practice; they are not past examination questions.",
+ "blueprint_notes": "Coverage: Grade 12 competencies 5.0-7.0 (accounting concepts, sole proprietor financial statements with year-end adjustments, accruals and prepayments, bad debts and allowances, depreciation and disposal of non-current assets, inventory valuation, manufacturing business statements). Term 2 = competencies 5, 6 and 7 (86 of 296 Grade 12 periods; Term 1 = 1-4, Term 3 = 8-10). Only content met by this term is tested; Term 1 topics (double entry, books of prime entry, reconciliations, control accounts) appear only as background. Paper I: 25 items (20 MCQ + 5 short), concepts and adjustments weighted as in real Paper I. Paper II: four 25-mark questions (sole trader statements, manufacturing account, non-current asset accounts, profit correction and inventory); answer any three. Original questions; no past-paper wording or figures.",
+ "paper1": {
+  "instructions": "Answer all 25 questions. Questions 1-20 are multiple choice: choose the one correct option from the five given. Questions 21-25 are short-answer or calculation items: write the answer and show brief working. Each question carries 2 marks (total 50 marks). All amounts are in Sri Lankan rupees (Rs.). Calculators may be used.",
+  "questions": [
+   {
+    "no": 1,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Accounting concepts & conceptual framework",
+    "text": "Electricity charges of Rs. 18,000 for December are paid in January and are nevertheless recorded as an expense of December. Which concept is being applied?",
+    "options": [
+     "Realisation concept",
+     "Accrual (matching) concept",
+     "Historical cost concept",
+     "Going concern concept",
+     "Materiality concept"
+    ],
+    "answer_index": 1,
+    "explanation": "Expenses are recognised in the period in which they are incurred, not when cash is paid."
+   },
+   {
+    "no": 2,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Accounting concepts & conceptual framework",
+    "text": "Inventory is valued at the lower of cost and net realisable value. Which concept does this reflect?",
+    "options": [
+     "Consistency",
+     "Money measurement",
+     "Business entity",
+     "Periodicity",
+     "Prudence"
+    ],
+    "answer_index": 4,
+    "explanation": "Prudence avoids overstating assets and profit; a likely loss is recognised immediately."
+   },
+   {
+    "no": 3,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Accounting concepts & conceptual framework",
+    "text": "A business buys a stapler for Rs. 650 and charges it to expenses immediately instead of treating it as a non-current asset. Which concept justifies this?",
+    "options": [
+     "Prudence",
+     "Substance over form",
+     "Materiality",
+     "Going concern",
+     "Historical cost"
+    ],
+    "answer_index": 2,
+    "explanation": "The amount is too small to influence decisions, so it is expensed."
+   },
+   {
+    "no": 4,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Accounting concepts & conceptual framework",
+    "text": "Land bought for Rs. 4,000,000 now has a market value of Rs. 9,000,000 but is still shown at Rs. 4,000,000. Which concept is applied?",
+    "options": [
+     "Historical cost concept",
+     "Prudence concept",
+     "Realisation concept",
+     "Matching concept",
+     "Accrual concept"
+    ],
+    "answer_index": 0,
+    "explanation": "Assets are recorded at the cost at which they were acquired."
+   },
+   {
+    "no": 5,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Accounting concepts & conceptual framework",
+    "text": "A vehicle is acquired under an arrangement where the business controls and uses it for its whole life and bears the risks, although legal title remains with the financier. The business shows the vehicle as its asset. Which concept is applied?",
+    "options": [
+     "Business entity",
+     "Consistency",
+     "Periodicity",
+     "Substance over form",
+     "Money measurement"
+    ],
+    "answer_index": 3,
+    "explanation": "The economic reality, not the legal form, determines the accounting treatment."
+   },
+   {
+    "no": 6,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Accruals, prepayments & year-end adjustments",
+    "text": "Rent of Rs. 120,000 for 12 months starting 1 October was paid in advance. The year end is 31 December. What is the prepaid rent in the statement of financial position?",
+    "options": [
+     "Rs. 30,000",
+     "Rs. 90,000",
+     "Rs. 120,000",
+     "Rs. 60,000",
+     "Rs. 10,000"
+    ],
+    "answer_index": 1,
+    "explanation": "Nine months remain unexpired: 120,000 x 9/12 = 90,000."
+   },
+   {
+    "no": 7,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Accruals, prepayments & year-end adjustments",
+    "text": "Wages paid during the year were Rs. 840,000. The accrued wages were Rs. 40,000 at the start and Rs. 65,000 at the end of the year. What is the wages expense for the income statement?",
+    "options": [
+     "Rs. 840,000",
+     "Rs. 815,000",
+     "Rs. 945,000",
+     "Rs. 735,000",
+     "Rs. 865,000"
+    ],
+    "answer_index": 4,
+    "explanation": "840,000 - 40,000 + 65,000 = 865,000."
+   },
+   {
+    "no": 8,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Bad debts & provisions",
+    "text": "Debtors at year end total Rs. 400,000. Bad debts of Rs. 20,000 are to be written off and an allowance of 5% is to be made on the remaining debtors. What is the allowance for doubtful debts?",
+    "options": [
+     "Rs. 20,000",
+     "Rs. 1,000",
+     "Rs. 19,000",
+     "Rs. 21,000",
+     "Rs. 39,000"
+    ],
+    "answer_index": 2,
+    "explanation": "5% x (400,000 - 20,000) = 19,000."
+   },
+   {
+    "no": 9,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Bad debts & provisions",
+    "text": "Debtors are Rs. 600,000 before writing off Rs. 30,000 of bad debts. The allowance for doubtful debts is to be 4% of the remaining debtors; the existing allowance is Rs. 18,000. What is the total charge to the income statement for bad debts and the allowance?",
+    "options": [
+     "Rs. 34,800",
+     "Rs. 52,800",
+     "Rs. 22,800",
+     "Rs. 48,000",
+     "Rs. 25,200"
+    ],
+    "answer_index": 0,
+    "explanation": "Bad debts 30,000 + increase in allowance (22,800 - 18,000) = 34,800."
+   },
+   {
+    "no": 10,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Depreciation & PPE",
+    "text": "A machine costs Rs. 960,000, has an expected residual value of Rs. 60,000 and a useful life of 5 years. What is the annual straight-line depreciation?",
+    "options": [
+     "Rs. 192,000",
+     "Rs. 204,000",
+     "Rs. 150,000",
+     "Rs. 180,000",
+     "Rs. 132,000"
+    ],
+    "answer_index": 3,
+    "explanation": "(960,000 - 60,000) / 5 = 180,000."
+   },
+   {
+    "no": 11,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Depreciation & PPE",
+    "text": "A machine costing Rs. 800,000 is depreciated at 20% per year on the reducing balance. What is the depreciation charge for the second year?",
+    "options": [
+     "Rs. 160,000",
+     "Rs. 128,000",
+     "Rs. 320,000",
+     "Rs. 144,000",
+     "Rs. 640,000"
+    ],
+    "answer_index": 1,
+    "explanation": "Carrying amount after year 1 = 640,000; 20% of this = 128,000."
+   },
+   {
+    "no": 12,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Depreciation & PPE",
+    "text": "A machine that cost Rs. 500,000 with accumulated depreciation of Rs. 320,000 is sold for Rs. 150,000. What is the result of the disposal?",
+    "options": [
+     "Profit of Rs. 30,000",
+     "Loss of Rs. 350,000",
+     "Profit of Rs. -170,000",
+     "Loss of Rs. 170,000",
+     "Loss of Rs. 30,000"
+    ],
+    "answer_index": 4,
+    "explanation": "Carrying amount 180,000 less proceeds 150,000 = loss of 30,000."
+   },
+   {
+    "no": 13,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Inventory valuation",
+    "text": "Two items of inventory: A has cost Rs. 60,000 and net realisable value Rs. 70,000; B has cost Rs. 90,000 and net realisable value Rs. 72,000. At what total value should inventory be shown, item by item?",
+    "options": [
+     "Rs. 150,000",
+     "Rs. 142,000",
+     "Rs. 132,000",
+     "Rs. 162,000",
+     "Rs. 72,000"
+    ],
+    "answer_index": 2,
+    "explanation": "Each item at the lower of cost and NRV: A 60,000 + B 72,000 = 132,000."
+   },
+   {
+    "no": 14,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Inventory valuation",
+    "text": "Opening inventory 100 units at Rs. 40; purchases of 200 units at Rs. 46 and then 100 units at Rs. 50. 250 units are issued. Under FIFO, what is the value of the closing inventory?",
+    "options": [
+     "Rs. 7,300",
+     "Rs. 6,500",
+     "Rs. 8,100",
+     "Rs. 7,000",
+     "Rs. 10,800"
+    ],
+    "answer_index": 0,
+    "explanation": "150 units remain: the latest 100 at Rs. 50 = 5,000 plus 50 at Rs. 46 = 2,300; total 7,300."
+   },
+   {
+    "no": 15,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Sole trader financial statements",
+    "text": "Sales Rs. 1,250,000; sales returns Rs. 50,000; opening inventory Rs. 180,000; purchases Rs. 760,000; carriage inwards Rs. 20,000; closing inventory Rs. 210,000. What is the gross profit?",
+    "options": [
+     "Rs. 500,000",
+     "Rs. 430,000",
+     "Rs. 550,000",
+     "Rs. 450,000",
+     "Rs. 400,000"
+    ],
+    "answer_index": 3,
+    "explanation": "Net sales 1,200,000 less cost of sales 750,000 = 450,000."
+   },
+   {
+    "no": 16,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Sole trader financial statements",
+    "text": "Where is carriage inwards (transport cost of bringing purchased goods to the shop) shown?",
+    "options": [
+     "Deducted from sales",
+     "Added to purchases in the trading section of the income statement",
+     "Among selling and distribution expenses",
+     "In the statement of financial position as an asset",
+     "Deducted from closing inventory"
+    ],
+    "answer_index": 1,
+    "explanation": "Carriage inwards is part of the cost of purchases."
+   },
+   {
+    "no": 17,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Sole trader financial statements",
+    "text": "Current assets are Rs. 640,000 and current liabilities are Rs. 415,000. What is the working capital?",
+    "options": [
+     "Rs. 1,055,000",
+     "Rs. -225,000",
+     "Rs. 640,000",
+     "Rs. 275,000",
+     "Rs. 225,000"
+    ],
+    "answer_index": 4,
+    "explanation": "Working capital = current assets - current liabilities."
+   },
+   {
+    "no": 18,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Manufacturing accounts",
+    "text": "Opening raw materials Rs. 50,000; purchases Rs. 420,000; closing raw materials Rs. 60,000; direct wages Rs. 180,000; royalties on production Rs. 15,000. What is the prime cost?",
+    "options": [
+     "Rs. 590,000",
+     "Rs. 625,000",
+     "Rs. 605,000",
+     "Rs. 615,000",
+     "Rs. 665,000"
+    ],
+    "answer_index": 2,
+    "explanation": "Raw materials consumed 410,000 + direct wages 180,000 + royalties 15,000 = 605,000."
+   },
+   {
+    "no": 19,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Manufacturing accounts",
+    "text": "Which of the following is NOT a factory overhead?",
+    "options": [
+     "Depreciation of the delivery van",
+     "Factory rent",
+     "Depreciation of factory machinery",
+     "Indirect factory wages",
+     "Factory power"
+    ],
+    "answer_index": 0,
+    "explanation": "The delivery van is a distribution cost, charged in the income statement."
+   },
+   {
+    "no": 20,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Manufacturing accounts",
+    "text": "Prime cost Rs. 605,000; factory overheads Rs. 210,000; work in progress Rs. 40,000 opening and Rs. 55,000 closing. What is the cost of production?",
+    "options": [
+     "Rs. 815,000",
+     "Rs. 830,000",
+     "Rs. 860,000",
+     "Rs. 800,000",
+     "Rs. 910,000"
+    ],
+    "answer_index": 3,
+    "explanation": "605,000 + 210,000 + 40,000 - 55,000 = 800,000."
+   },
+   {
+    "no": 21,
+    "type": "short",
+    "marks": 2,
+    "topic": "Depreciation & PPE",
+    "text": "A machine costing Rs. 1,200,000 is depreciated at 15% per year on the reducing balance. Calculate its carrying amount at the end of the second year.",
+    "model_answer": "Year 1 charge 180,000; carrying amount 1,020,000. Year 2 charge 153,000. Carrying amount = Rs. 867,000.",
+    "explanation": "Carrying amount = cost x 0.85 x 0.85."
+   },
+   {
+    "no": 22,
+    "type": "short",
+    "marks": 2,
+    "topic": "Accruals, prepayments & year-end adjustments",
+    "text": "An annual insurance premium of Rs. 72,000 was paid on 1 September for 12 months. The financial year ends on 31 December. Calculate the insurance expense for the year and the prepayment at the year end.",
+    "model_answer": "Expense = 72,000 x 4/12 = Rs. 24,000. Prepayment = 72,000 x 8/12 = Rs. 48,000.",
+    "explanation": "Four months have expired and eight months are unexpired."
+   },
+   {
+    "no": 23,
+    "type": "short",
+    "marks": 2,
+    "topic": "Inventory valuation",
+    "text": "Opening inventory was 200 units at Rs. 30 and 300 units were purchased at Rs. 35. During the period 350 units were issued. Using the weighted average cost method, calculate the cost of units issued and the closing inventory value.",
+    "model_answer": "Average cost = (6,000 + 10,500) / 500 = Rs. 33 per unit. Cost of issues = 350 x 33 = Rs. 11,550. Closing inventory = 150 x 33 = Rs. 4,950.",
+    "explanation": "Weighted average = total cost / total units."
+   },
+   {
+    "no": 24,
+    "type": "short",
+    "marks": 2,
+    "topic": "Bad debts & provisions",
+    "text": "Debtors before any adjustment are Rs. 250,000. A bad debt of Rs. 8,500 is to be written off and an allowance for doubtful debts of 3% of the remaining debtors is to be created (no previous allowance). Calculate the allowance and the total expense.",
+    "model_answer": "Remaining debtors = 241,500; allowance = 3% = Rs. 7,245. Total expense = 8,500 + 7,245 = Rs. 15,745.",
+    "explanation": "Write off first; then compute the percentage on the remaining balance."
+   },
+   {
+    "no": 25,
+    "type": "short",
+    "marks": 2,
+    "topic": "Manufacturing accounts",
+    "text": "A manufacturer's cost of production is Rs. 800,000. Finished goods are transferred to the trading section at cost plus 20%. Calculate the transfer price and the manufacturing profit.",
+    "model_answer": "Transfer price = 800,000 x 1.20 = Rs. 960,000. Manufacturing profit = 960,000 - 800,000 = Rs. 160,000.",
+    "explanation": "The mark-up is on cost."
+   }
+  ]
+ },
+ "paper2": {
+  "instructions": "Answer any THREE of the four questions. Each question carries 25 marks (total 75 marks). Show all workings clearly; marks are awarded for method as well as for the final answer. Use the stated assumptions where a rate is not given in the question. Names of businesses and persons are fictitious.",
+  "answer_n": 3,
+  "questions": [
+   {
+    "no": 1,
+    "marks": 25,
+    "topic": "Sole trader financial statements",
+    "text": "The trial balance of Tharaka Electricals, a sole proprietorship, at 31 December is given below.\nAccount | Dr (Rs.) | Cr (Rs.)\nInventory at 1 January | 185,000 | \nPurchases | 1,420,000 | \nCarriage inwards | 18,000 | \nSales returns | 32,000 | \nWages and salaries | 360,000 | \nRent and rates | 96,000 | \nInsurance | 54,000 | \nElectricity | 61,500 | \nOffice expenses | 40,500 | \nBad debts | 9,500 | \nPremises | 3,000,000 | \nMotor vehicles (cost) | 1,200,000 | \nFixtures (cost) | 480,000 | \nDebtors | 410,000 | \nBank | 148,000 | \nCash | 12,000 | \nDrawings | 240,000 | \nSales |  | 2,640,000\nPurchases returns |  | 41,000\nDiscount received |  | 17,500\nCreditors |  | 232,000\nAllowance for doubtful debts |  | 12,000\nAccumulated depreciation - motor vehicles |  | 360,000\nAccumulated depreciation - fixtures |  | 144,000\nBank loan (10% p.a.) |  | 800,000\nCapital |  | 3,520,000\nTotal | 7,766,500 | 7,766,500\nAdjustments:\n1. Closing inventory is valued at Rs. 212,000.\n2. Wages Rs. 28,000 and electricity Rs. 4,500 are owing; insurance prepaid is Rs. 13,500.\n3. A debtor owing Rs. 6,000 is to be written off as a bad debt; the allowance for doubtful debts is to be 5% of the remaining debtors.\n4. Depreciation: motor vehicles 20% per year on the reducing balance (carrying amount); fixtures 10% per year on cost. Premises are not depreciated.\n5. Interest on the bank loan for the whole year, at 10%, has not been paid or recorded.",
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 14,
+      "text": "Prepare the income statement of Tharaka Electricals for the year ended 31 December.",
+      "model_answer": "Item | Rs. | Rs.\nSales | 2,640,000 | \nLess: sales returns | (32,000) | 2,608,000\nOpening inventory | 185,000 | \nPurchases + carriage inwards - purchases returns | 1,397,000 | \nLess: closing inventory | (212,000) | (1,370,000)\nGross profit |  | 1,238,000\nAdd: Discount received |  | 17,500\nWages and salaries (360,000 + 28,000) | 388,000 | \nRent and rates | 96,000 | \nInsurance (54,000 - 13,500) | 40,500 | \nElectricity (61,500 + 4,500) | 66,000 | \nOffice expenses | 40,500 | \nBad debts (9,500 + 6,000) | 15,500 | \nIncrease in allowance for doubtful debts (20,200 - 12,000) | 8,200 | \nDepreciation - motor vehicles (20% reducing balance) | 168,000 | \nDepreciation - fixtures (10% on cost) | 48,000 | \nLoan interest (10% x 800,000) | 80,000 | \nTotal expenses |  | (950,700)\nNet profit |  | 304,800\nMarks: net sales 1.5; cost of sales (purchases net, closing inventory) 3; gross profit 1; discount received 0.5; adjusted wages, insurance, electricity 2.5; bad debts and allowance 2; depreciation 2; loan interest 1; net profit 0.5. Total 14."
+     },
+     {
+      "label": "(b)",
+      "marks": 11,
+      "text": "Prepare the statement of financial position of Tharaka Electricals as at 31 December.",
+      "model_answer": "Item | Rs.\nNon-current assets | \nPremises | 3,000,000\nMotor vehicles (1,200,000 - 360,000 - 168,000) | 672,000\nFixtures (480,000 - 144,000 - 48,000) | 288,000\n | 3,960,000\nCurrent assets | \nInventory | 212,000\nDebtors (410,000 - 6,000 - allowance 20,200) | 383,800\nPrepaid insurance | 13,500\nBank | 148,000\nCash | 12,000\n | 769,300\nTotal assets | 4,729,300\nCapital: opening 3,520,000 + net profit 304,800 - drawings 240,000 | 3,584,800\nNon-current liability: bank loan | 800,000\nCurrent liabilities | \nCreditors | 232,000\nAccrued expenses (28,000 + 4,500 + 80,000) | 112,500\n | 344,500\nTotal capital and liabilities | 4,729,300\nMarks: non-current assets at carrying amounts 3; each current asset 1.5 in total (inventory, debtors net, prepayment, bank and cash); capital with profit and drawings 2.5; loan 1; creditors and accruals 2; totals agree and classification 1. Total 11. Check: assets 4,729,300 = capital and liabilities."
+     }
+    ]
+   },
+   {
+    "no": 2,
+    "marks": 25,
+    "topic": "Manufacturing accounts",
+    "text": "Sunrise Furniture Manufacturers made 4,000 units of a product in the year ended 31 December. The following balances are extracted from the books (Rs.):\nRaw materials 1 January 62,000; purchases of raw materials 548,000; carriage inwards on raw materials 11,000; direct wages 236,000; indirect factory wages 84,000; factory rent 120,000; factory power 66,000; depreciation of factory machinery 90,000; work in progress 1 January 38,000; finished goods inventory 1 January 92,000; sales 1,560,000; administration expenses 210,000; selling and distribution expenses 180,000.\nAt 31 December: raw materials 71,500; work in progress 45,500; finished goods 104,000. All 4,000 units were completed; the finished goods are transferred to the trading section at cost.",
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 12,
+      "text": "Prepare the manufacturing account for the year showing prime cost, total factory cost and cost of production.",
+      "model_answer": "Item | Rs. | Rs.\nOpening raw materials | 62,000 | \nPurchases of raw materials | 548,000 | \nCarriage inwards | 11,000 | \nLess: closing raw materials | (71,500) | \nRaw materials consumed |  | 549,500\nDirect wages |  | 236,000\nPRIME COST |  | 785,500\nIndirect factory wages | 84,000 | \nFactory rent | 120,000 | \nFactory power | 66,000 | \nDepreciation - factory machinery | 90,000 | \nTotal factory overheads |  | 360,000\nTotal factory cost |  | 1,145,500\nAdd: opening work in progress |  | 38,000\nLess: closing work in progress |  | (45,500)\nCOST OF PRODUCTION (transferred to trading) |  | 1,138,000\nMarks: raw materials consumed 3; prime cost 1.5; factory overheads (4 items) 3; factory cost 1; work in progress adjustment 2; cost of production 1.5. Total 12."
+     },
+     {
+      "label": "(b)",
+      "marks": 7,
+      "text": "Prepare the income statement (trading and profit sections) for the year.",
+      "model_answer": "Item | Rs. | Rs.\nSales |  | 1,560,000\nOpening finished goods | 92,000 | \nCost of production transferred | 1,138,000 | \nLess: closing finished goods | (104,000) | \nCost of sales |  | (1,126,000)\nGross profit |  | 434,000\nLess: administration expenses | 210,000 | \nSelling and distribution expenses | 180,000 | \nTotal expenses |  | (390,000)\nNet profit |  | 44,000\nMarks: cost of sales 3; gross profit 1; expenses 2; net profit 1. Total 7."
+     },
+     {
+      "label": "(c)",
+      "marks": 6,
+      "text": "Calculate the cost per unit produced and the selling price per unit needed to earn a mark-up of 30% on production cost. The average actual selling price is Rs. 400 per unit; comment briefly.",
+      "model_answer": "Cost per unit = 1,138,000 / 4,000 = Rs. 284.50 (2 marks). Price with 30% mark-up = 284.50 x 1.30 = Rs. 369.85 (2 marks). Comment (2 marks): the actual price of Rs. 400 is above the target price of Rs. 369.85, so the 30% mark-up on production cost is achieved; selling and administration costs must still be covered from the margin."
+     }
+    ]
+   },
+   {
+    "no": 3,
+    "marks": 25,
+    "topic": "Depreciation & PPE",
+    "text": "Janaka Industries depreciates machinery at 20% per year on cost using the straight-line method. A full year's charge is made in the year of purchase and none in the year of disposal. There is no residual value. The financial year ends on 31 December.\nAt 1 January: machinery at cost Rs. 2,400,000 made up of Machine A Rs. 1,000,000 (bought three years ago), Machine B Rs. 800,000 (bought two years ago) and Machine C Rs. 600,000 (bought last year). Accumulated depreciation at 1 January was Rs. 1,040,000.\nDuring the year: (i) on 30 September Machine A was sold for Rs. 350,000 in cash; (ii) on 1 October Machine D was bought for Rs. 1,500,000, plus Rs. 100,000 for installation and testing; (iii) Rs. 45,000 was paid to repair Machine B.",
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "text": "Prepare the machinery (cost) account for the year.",
+      "model_answer": "Machinery at cost account\nDr particulars | Rs | Cr particulars | Rs\nBalance b/d | 2,400,000 | Disposal - Machine A | 1,000,000\nBank - Machine D (1,500,000 + 100,000) | 1,600,000 | Balance c/d | 3,000,000\nTotal | 4,000,000 | Total | 4,000,000\nMarks: balance b/d 1; Machine D cost including installation 2; disposal credit 1.5; balance c/d 1.5. Total 6."
+     },
+     {
+      "label": "(b)",
+      "marks": 6,
+      "text": "Prepare the accumulated depreciation - machinery account for the year.",
+      "model_answer": "Accumulated depreciation - machinery account\nDr particulars | Rs | Cr particulars | Rs\nDisposal - Machine A (3 x 200,000) | 600,000 | Balance b/d | 1,040,000\nBalance c/d | 1,040,000 | Income statement - depreciation (B 160,000 + C 120,000 + D 320,000) | 600,000\nTotal | 1,640,000 | Total | 1,640,000\nMarks: balance b/d 1; depreciation charge on B, C and D only 3; transfer on disposal 1; balance c/d 1. Total 6."
+     },
+     {
+      "label": "(c)",
+      "marks": 5,
+      "text": "Prepare the disposal account and state the profit or loss on disposal.",
+      "model_answer": "Disposal of machinery account\nDr particulars | Rs | Cr particulars | Rs\nMachinery at cost - Machine A | 1,000,000 | Bank - proceeds | 350,000\n |  | Accumulated depreciation | 600,000\n |  | Income statement - loss on disposal | 50,000\nTotal | 1,000,000 | Total | 1,000,000\nCarrying amount 400,000 - proceeds 350,000 = loss 50,000. Marks: cost 1; proceeds 1; accumulated depreciation 1; loss with statement 2. Total 5."
+     },
+     {
+      "label": "(d)",
+      "marks": 8,
+      "text": "(i) Show the carrying amount of machinery in the statement of financial position at 31 December. (ii) Explain how each of the installation cost of Rs. 100,000 and the repair cost of Rs. 45,000 is treated, and why.",
+      "model_answer": "(i) Cost 3,000,000 - accumulated depreciation 1,040,000 = carrying amount Rs. 1,960,000 (3 marks: cost 1, accumulated depreciation 1, carrying amount 1). (ii) The installation and testing cost of 100,000 is capital expenditure: it is necessary to bring the asset to working condition, so it is added to the cost of Machine D and depreciated (2.5 marks). The repair of 45,000 only maintains the existing earning capacity, so it is revenue expenditure charged in full to the income statement (2.5 marks)."
+     }
+    ]
+   },
+   {
+    "no": 4,
+    "marks": 25,
+    "topic": "Inventory valuation",
+    "text": "Part 1. The draft net profit of Cosmo Traders for the year ended 31 December was Rs. 982,000. The following errors and omissions were then discovered.\n1. Closing inventory included an item at its cost of Rs. 85,000; its net realisable value is Rs. 70,000.\n2. Insurance prepaid at the year end, Rs. 12,000, was not recorded.\n3. Wages accrued at the year end, Rs. 18,000, were not recorded.\n4. Debtors total Rs. 520,000. A debt of Rs. 14,000 is irrecoverable and has not been written off. The allowance for doubtful debts is to be 5% of the remaining debtors; the existing allowance of Rs. 20,000 has not been changed.\n5. Equipment costing Rs. 600,000 has not been depreciated; the rate is 10% per year on cost.\n6. Rent received in advance, Rs. 9,000, was included in rent income.\n7. A printer bought on 1 January for Rs. 38,000 was charged to office expenses; printers are depreciated at 20% per year on cost.\nPart 2. Cosmo Traders deals in one product. Opening inventory 200 units at Rs. 120. Purchases: 400 units at Rs. 135 (March) and 400 units at Rs. 141 (June). Sales during the year were 650 units at Rs. 200 each.",
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 14,
+      "text": "Prepare a statement showing the corrected net profit.",
+      "model_answer": "Item | Rs.\nDraft net profit | 982,000\nClosing inventory overstated: cost 85,000 against net realisable value 70,000 | -15,000\nInsurance prepaid not recorded | +12,000\nWages accrued not recorded | -18,000\nBad debt not written off | -14,000\nAllowance for doubtful debts to be 5% of (520,000 - 14,000) = 25,300; existing 20,000 unchanged | -5,300\nDepreciation omitted on equipment: 10% of 600,000 | -60,000\nRent received in advance wrongly taken as income | -9,000\nPrinter bought on 1 January, Rs. 38,000, charged to office expenses (add back cost, deduct 20% depreciation 7,600) | +30,400\nCorrected net profit | 903,100\nMarks: starting profit 0.5; each of the 8 adjustments 1.5 for correct amount and direction (12); corrected total 1.5. Total 14."
+     },
+     {
+      "label": "(b)",
+      "marks": 8,
+      "text": "Calculate the closing inventory, cost of sales and gross profit under (i) FIFO and (ii) the periodic weighted average cost method.",
+      "model_answer": "Units available 1,000 at total cost 24,000 + 54,000 + 56,400 = Rs. 134,400. Units sold 650, so closing units = 350. Sales = 650 x 200 = Rs. 130,000.\nFIFO: closing = 350 units x Rs. 141 = Rs. 49,350; cost of sales = 134,400 - 49,350 = Rs. 85,050; gross profit = Rs. 44,950.\nWeighted average: unit cost = 134,400 / 1,000 = Rs. 134.4; closing = 350 x 134.4 = Rs. 47,040; cost of sales = Rs. 87,360; gross profit = Rs. 42,640.\nMarks: total units and cost 2; FIFO closing inventory 1.5, cost of sales 1, gross profit 0.5; average unit cost 1, closing 1, cost of sales 0.5, gross profit 0.5. Total 8."
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "text": "Which accounting concept requires the inventory in item 1 of Part 1 to be valued at Rs. 70,000? Explain in two sentences.",
+      "model_answer": "Prudence (1 mark). Inventory is valued at the lower of cost and net realisable value (1 mark) so that assets and profit are not overstated and an expected loss is recognised as soon as it is foreseen, not when the goods are eventually sold (1 mark)."
+     }
+    ]
+   }
+  ]
+ }
+}

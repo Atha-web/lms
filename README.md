@@ -61,6 +61,17 @@ written new, not copied from papers; numeric answers were computed by script and
 set has not been reviewed by a subject teacher. `/api/syllabus/{subject}` serves the competency structure read from the
 NIE teacher guides (titles and periods only; some period counts are unverified, see `notes`).
 
+### Model papers (forecast and term exams)
+
+`backend/analysis/blueprint.py` reads the per-question tables (paper, question number, marks, type, topic, own-words
+description) and writes the real exam structure (item counts, marks per slot, question styles, topic mix) to
+`app/data/exam_blueprints.json`. Original full papers were then written to that structure: one 2027 forecast paper per
+subject (topics weighted by the forecast) and Grade 12/13 Term 1-3 papers per subject, each with Paper I answers and
+worked Paper II marking schemes (`app/data/papers/`, `/api/exam-papers`, "Model papers" page; `python -m scripts.validate_papers`
+checks marks and options). Limits: question text of the real papers was not stored (they are scanned images and
+government copyright), only own-words structure; official marking schemes are not in the catalog, so the analysis
+uses questions only. Papers are English only and have not been reviewed by a subject teacher.
+
 ## Product decision
 
 The platform is not monetized: no plans, payments, premium tiers or usage limits. All features are free for every user.

@@ -1,0 +1,625 @@
+{
+ "id": "economics-g12-t1",
+ "subject": "economics",
+ "kind": "term",
+ "title": "Grade 12 Economics - Term 1 Test (Original Practice Paper)",
+ "grade": 12,
+ "term": 1,
+ "year_forecast": null,
+ "duration_minutes": 150,
+ "instructions": "The paper has two parts. Paper I: 25 multiple-choice questions (2 marks each, 50 marks). Paper II: five structured/essay questions of 20 marks each; answer any three (60 marks). Calculators are permitted for arithmetic only. All figures are hypothetical.",
+ "blueprint_notes": "Coverage (Grade 12 first third, about 100 of 300 periods): Competency 1 (nature of economics, wants and consumption, factors of production, scarcity and choice, basic problems, economic systems, PPF and opportunity cost) and Competency 2 levels 2.1-2.7 (demand, change in quantity demanded vs demand, price/cross/income elasticity of demand, supply and law of supply). Market equilibrium, government intervention, costs and national accounts are NOT tested. Paper I is 25 items x 2 marks (scaled from the real 50-item paper); Paper II has 5 questions x 20 marks, answer 3. All numbers are original and script-verified.",
+ "paper1": {
+  "instructions": "Answer all 25 questions. Each question has five options and only one is correct. Each question carries 2 marks (Paper I total 50 marks).",
+  "questions": [
+   {
+    "no": 1,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Nature & methodology of economics",
+    "text": "Which of the following is a positive economic statement?",
+    "options": [
+     "The government should raise pensions for all elderly people.",
+     "It is wrong for shops to charge more during shortages.",
+     "Fair prices are those that every farmer finds acceptable.",
+     "Rich households ought to pay a higher rate of tax.",
+     "Unemployment in the district rose from 4% to 6% last year."
+    ],
+    "answer_index": 4,
+    "explanation": "A positive statement can be tested against facts; the others contain value judgements (should, ought, fair, wrong)."
+   },
+   {
+    "no": 2,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Scarcity, choice & opportunity cost",
+    "text": "A farmer can produce either 40 tonnes of paddy or 25 tonnes of vegetables from the same land. The opportunity cost of one tonne of vegetables is",
+    "options": [
+     "15 tonnes of paddy",
+     "1.6 tonnes of paddy",
+     "25 tonnes of paddy",
+     "0.625 tonnes of paddy",
+     "40 tonnes of paddy"
+    ],
+    "answer_index": 1,
+    "explanation": "Opportunity cost of 1 t vegetables = 40/25 = 1.6 t paddy given up."
+   },
+   {
+    "no": 3,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Scarcity, choice & opportunity cost",
+    "text": "Long queues for fuel during a severe shortage mainly illustrate that",
+    "options": [
+     "fuel is a free good",
+     "resources are unlimited",
+     "prices always clear markets instantly",
+     "wants are limited",
+     "scarcity forces society to ration limited resources in some way"
+    ],
+    "answer_index": 4,
+    "explanation": "Queues are a non-price rationing device that arises because the quantity available is less than the quantity wanted at the going price."
+   },
+   {
+    "no": 4,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Production possibilities & factors of production",
+    "text": "The usual PPF is bowed outward from the origin because",
+    "options": [
+     "opportunity cost is constant",
+     "all resources are perfectly adaptable",
+     "resources are not equally suited to producing both goods, so opportunity cost rises",
+     "there is no technology",
+     "money is scarce"
+    ],
+    "answer_index": 2,
+    "explanation": "Specialised resources moved to the other good are progressively less productive, giving increasing opportunity cost."
+   },
+   {
+    "no": 5,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Production possibilities & factors of production",
+    "text": "On a PPF diagram, a combination of goods located inside the frontier indicates",
+    "options": [
+     "maximum economic growth",
+     "unemployed or inefficiently used resources",
+     "full employment of all resources",
+     "an unattainable combination",
+     "an outward shift of the frontier"
+    ],
+    "answer_index": 1,
+    "explanation": "Points inside the curve are attainable but waste resources; points outside are unattainable."
+   },
+   {
+    "no": 6,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Production possibilities & factors of production",
+    "text": "Which of the following would most directly shift an economy's PPF outward?",
+    "options": [
+     "A discovery of new technology that raises output per worker",
+     "Moving from point A to point B on the same PPF",
+     "A rise in the price of consumer goods",
+     "A temporary rise in unemployment",
+     "A fall in the general price level"
+    ],
+    "answer_index": 0,
+    "explanation": "Growth in productive capacity (technology, more or better factors) shifts the PPF outward; movements along or inside do not."
+   },
+   {
+    "no": 7,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Production possibilities & factors of production",
+    "text": "Tea and rubber combinations on a PPF: C (60 tea, 50 rubber), D (40 tea, 60 rubber). Moving from C to D, the opportunity cost of one more unit of rubber is",
+    "options": [
+     "0.5 units of tea",
+     "1 unit of tea",
+     "2 units of tea",
+     "10 units of tea",
+     "20 units of tea"
+    ],
+    "answer_index": 2,
+    "explanation": "Rubber gain = 10, tea lost = 20; 20/10 = 2 units of tea per unit of rubber."
+   },
+   {
+    "no": 8,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Economic systems & basic concepts",
+    "text": "The essential feature of a mixed economy is that",
+    "options": [
+     "only households and firms exist",
+     "both the private sector and the government take part in answering the basic economic questions",
+     "the state owns all resources",
+     "there is no price system",
+     "there is no foreign trade"
+    ],
+    "answer_index": 1,
+    "explanation": "A mixed economy combines market forces with a significant public sector."
+   },
+   {
+    "no": 9,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Economic systems & basic concepts",
+    "text": "In a command (centrally planned) economy, what, how and for whom to produce are decided mainly by",
+    "options": [
+     "private entrepreneurs seeking profit",
+     "a central planning authority",
+     "consumer spending in markets",
+     "foreign investors",
+     "trade unions"
+    ],
+    "answer_index": 1,
+    "explanation": "A planning authority sets output targets and allocates resources instead of the price mechanism."
+   },
+   {
+    "no": 10,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Economic systems & basic concepts",
+    "text": "The basic economic question 'for whom to produce' concerns",
+    "options": [
+     "which technology is used",
+     "which goods are produced",
+     "where factories are located",
+     "how much labour is hired",
+     "how the output is distributed among members of society"
+    ],
+    "answer_index": 4,
+    "explanation": "'For whom' is the distribution question; 'what' is allocation of output and 'how' is the production method."
+   },
+   {
+    "no": 11,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Demand & supply / equilibrium",
+    "text": "Other things remaining equal, a rise in the price of a substitute good will",
+    "options": [
+     "reduce the quantity supplied",
+     "shift the supply curve to the left",
+     "cause a movement down the demand curve",
+     "shift the demand curve for the related good to the right",
+     "have no effect on demand"
+    ],
+    "answer_index": 3,
+    "explanation": "Consumers switch to the cheaper related good, raising its demand at every price."
+   },
+   {
+    "no": 12,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Demand & supply / equilibrium",
+    "text": "When household income rises, the demand for dried fish falls. Dried fish is therefore",
+    "options": [
+     "an inferior good",
+     "a complement",
+     "a public good",
+     "a free good",
+     "a luxury good"
+    ],
+    "answer_index": 0,
+    "explanation": "Demand moving in the opposite direction to income defines an inferior good."
+   },
+   {
+    "no": 13,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Demand & supply / equilibrium",
+    "text": "The market demand is Qd = 500 - 4P. The quantity demanded at a price of Rs 60 is",
+    "options": [
+     "500",
+     "300",
+     "260",
+     "740",
+     "240"
+    ],
+    "answer_index": 2,
+    "explanation": "Qd = 500 - 4(60) = 500 - 240 = 260."
+   },
+   {
+    "no": 14,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Elasticity",
+    "text": "The price of a good rises from Rs 20 to Rs 24 and the quantity demanded falls from 200 to 170 units. Price elasticity of demand (ignoring sign) is",
+    "options": [
+     "0.15",
+     "0.75",
+     "1.33",
+     "0.60",
+     "1.50"
+    ],
+    "answer_index": 1,
+    "explanation": "%change in Q = 30/200 = 15%; %change in P = 4/20 = 20%; 15/20 = 0.75 (inelastic)."
+   },
+   {
+    "no": 15,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Elasticity",
+    "text": "If demand for a product is price elastic, a fall in its price will",
+    "options": [
+     "leave total revenue unchanged",
+     "increase total revenue",
+     "make demand perfectly inelastic",
+     "always decrease quantity demanded",
+     "decrease total revenue"
+    ],
+    "answer_index": 1,
+    "explanation": "The proportionate rise in quantity exceeds the proportionate fall in price, so P x Q increases."
+   },
+   {
+    "no": 16,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Elasticity",
+    "text": "A 10% rise in the price of tea reduces the demand for sugar by 4%. The cross elasticity of demand is",
+    "options": [
+     "+2.5, showing complements",
+     "-2.5, showing substitutes",
+     "-0.4, showing the goods are complements",
+     "0, showing unrelated goods",
+     "+0.4, showing substitutes"
+    ],
+    "answer_index": 2,
+    "explanation": "XED = -4/10 = -0.4; a negative sign indicates complementary goods."
+   },
+   {
+    "no": 17,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Elasticity",
+    "text": "Income rises by 8% and the quantity demanded of a good rises by 12%. Income elasticity of demand is",
+    "options": [
+     "1.5, a normal good with income-elastic demand",
+     "0.67, a normal good with income-inelastic demand",
+     "-1.5, a normal good",
+     "1.5, an inferior good",
+     "0.67, an inferior good"
+    ],
+    "answer_index": 0,
+    "explanation": "YED = 12/8 = 1.5, positive and greater than one: a normal 'luxury' type good."
+   },
+   {
+    "no": 18,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Elasticity",
+    "text": "Demand is likely to be most price inelastic for",
+    "options": [
+     "a holiday package",
+     "imported chocolates",
+     "a particular brand of biscuits",
+     "a new smartphone model",
+     "salt used in the household"
+    ],
+    "answer_index": 4,
+    "explanation": "Necessities with few substitutes and a small share of income have inelastic demand."
+   },
+   {
+    "no": 19,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Demand & supply / equilibrium",
+    "text": "Which of the following will shift the supply curve of garments to the right?",
+    "options": [
+     "An increase in consumers' income",
+     "A rise in wages of garment workers",
+     "A rise in the price of garments",
+     "A fall in consumers' taste for garments",
+     "A fall in the price of imported fabric used by producers"
+    ],
+    "answer_index": 4,
+    "explanation": "Lower input cost raises profitability at each price, increasing supply; the price of the good itself only moves along the curve."
+   },
+   {
+    "no": 20,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Elasticity",
+    "text": "The price of a vegetable rises from Rs 50 to Rs 60 and the quantity supplied rises from 100 to 130 kg. Price elasticity of supply is",
+    "options": [
+     "3.0",
+     "1.2",
+     "0.3",
+     "1.5",
+     "0.67"
+    ],
+    "answer_index": 3,
+    "explanation": "%change in Qs = 30%; %change in P = 20%; 30/20 = 1.5 (elastic)."
+   },
+   {
+    "no": 21,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Demand & supply / equilibrium",
+    "text": "A fall in the price of paddy causes farmers to supply less paddy. This is best described as",
+    "options": [
+     "an increase in demand",
+     "an increase in supply",
+     "a decrease in supply",
+     "a shift of the supply curve to the left",
+     "a contraction in quantity supplied"
+    ],
+    "answer_index": 4,
+    "explanation": "A change in the good's own price causes a movement along the same supply curve."
+   },
+   {
+    "no": 22,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Consumer theory / utility",
+    "text": "The total utility from consuming units of a good is 10, 18, 24, 28. The marginal utility of the 4th unit is",
+    "options": [
+     "6",
+     "24",
+     "28",
+     "4",
+     "7"
+    ],
+    "answer_index": 3,
+    "explanation": "MU of 4th unit = TU4 - TU3 = 28 - 24 = 4; MU is falling (diminishing marginal utility)."
+   },
+   {
+    "no": 23,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Production possibilities & factors of production",
+    "text": "The reward received by the factor of production 'entrepreneur' is",
+    "options": [
+     "interest",
+     "profit",
+     "royalty",
+     "rent",
+     "wages"
+    ],
+    "answer_index": 1,
+    "explanation": "Land earns rent, labour wages, capital interest and the entrepreneur earns profit for bearing risk."
+   },
+   {
+    "no": 24,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Production possibilities & factors of production",
+    "text": "A tractor used by a farmer is classified as which factor of production?",
+    "options": [
+     "Labour",
+     "Capital",
+     "Land",
+     "A consumer good",
+     "Entrepreneurship"
+    ],
+    "answer_index": 1,
+    "explanation": "Man-made goods used to produce further output are capital."
+   },
+   {
+    "no": 25,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Demand & supply / equilibrium",
+    "text": "The expectation that the price of rice will rise next month will, other things equal,",
+    "options": [
+     "cause a movement down the demand curve",
+     "decrease the current demand for rice",
+     "reduce the quantity supplied now only",
+     "leave demand unchanged",
+     "increase the current demand for rice"
+    ],
+    "answer_index": 4,
+    "explanation": "Consumers buy earlier to avoid the expected higher price, shifting current demand to the right."
+   }
+  ]
+ },
+ "paper2": {
+  "instructions": "Answer any THREE questions. Each question carries 20 marks (Paper II total 60 marks). Draw neat, labelled diagrams where requested.",
+  "answer_n": 3,
+  "questions": [
+   {
+    "no": 1,
+    "marks": 20,
+    "topic": "Scarcity, choice & opportunity cost",
+    "text": "Scarcity forces every society to choose. A farmer has 10 hectares of land. Each hectare can produce either 4 tonnes of paddy or 6 tonnes of onions in a season.",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 3,
+      "text": "Explain the meaning of scarcity and show how it gives rise to choice.",
+      "model_answer": "Scarcity: human wants are unlimited while resources are limited relative to wants (1). Because not all wants can be met, society/individuals must rank wants and choose (1). Every choice means giving up the next best alternative (opportunity cost) (1)."
+     },
+     {
+      "label": "(ii)",
+      "marks": 3,
+      "text": "Distinguish between an economic good and a free good, giving one example of each.",
+      "model_answer": "Economic good: scarce, has an opportunity cost and requires payment/resources to obtain, e.g. rice, a bus ride (1.5). Free good: available in quantities that satisfy all wants at zero price, no opportunity cost, e.g. air in open areas (1.5)."
+     },
+     {
+      "label": "(iii)",
+      "marks": 4,
+      "text": "(a) Calculate the maximum paddy and the maximum onions the farmer can produce. (b) Calculate the opportunity cost of one tonne of onions in terms of paddy.",
+      "model_answer": "(a) All land to paddy: 10 x 4 = 40 t (1); all land to onions: 10 x 6 = 60 t (1). (b) One hectare gives 6 t onions or 4 t paddy, so 1 t onions costs 4/6 = 0.67 t (2/3 t) of paddy (2)."
+     },
+     {
+      "label": "(iv)",
+      "marks": 5,
+      "text": "During a fuel shortage, queues and rationing appear. Explain how this illustrates scarcity and discuss two ways the shortage can be managed.",
+      "model_answer": "Shortage: quantity demanded exceeds quantity available at the controlled price, so non-price rationing (queues, quotas) appears (2). Two ways, 1.5 each with reasoning: let the price rise to ration by willingness to pay; organised quota/rationing with fairness rules; raise supply through imports or alternative energy; reduce demand through public transport."
+     },
+     {
+      "label": "(v)",
+      "marks": 5,
+      "text": "State the three basic economic problems every economy must solve and illustrate each with an example from Sri Lanka.",
+      "model_answer": "What to produce (1) e.g. paddy or export crops (0.67); how to produce (1) e.g. labour-intensive or mechanised plucking in tea (0.67); for whom to produce (1) e.g. market incomes and welfare transfers such as Aswesuma (0.66). Names 3 marks, examples 2 marks."
+     }
+    ]
+   },
+   {
+    "no": 2,
+    "marks": 20,
+    "topic": "Production possibilities & factors of production",
+    "text": "A hypothetical economy produces only capital goods and consumer goods. Its production possibilities are:\nCombination | Capital goods (units) | Consumer goods (units)\nA | 0 | 100\nB | 10 | 90\nC | 20 | 70\nD | 30 | 40\nE | 40 | 0",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 3,
+      "text": "Describe how you would draw the production possibility frontier (PPF) from this table, stating the axes and the shape of the curve.",
+      "model_answer": "Capital goods on the horizontal axis, consumer goods on the vertical axis (1). Plot A(0,100) to E(40,0) and join the points (1). The curve is concave (bowed outward) to the origin (1)."
+     },
+     {
+      "label": "(ii)",
+      "marks": 4,
+      "text": "Calculate the opportunity cost of one additional unit of capital goods when moving (a) from B to C, (b) from C to D, (c) from D to E. State what the pattern shows.",
+      "model_answer": "B to C: 20 consumer goods lost per 10 capital = 2 (1). C to D: 30/10 = 3 (1). D to E: 40/10 = 4 (1). Opportunity cost rises, so the law of increasing opportunity cost holds (1)."
+     },
+     {
+      "label": "(iii)",
+      "marks": 3,
+      "text": "Point F (20 capital, 50 consumer) and point G (30 capital, 70 consumer) are not on the frontier. Explain what each indicates.",
+      "model_answer": "F lies inside the PPF: attainable but resources are unemployed or inefficiently used (1.5). G lies outside the PPF: unattainable with present resources and technology; it needs growth (1.5)."
+     },
+     {
+      "label": "(iv)",
+      "marks": 5,
+      "text": "Explain two causes of an outward shift of the PPF. Describe in words what happens to the PPF if new technology improves only the production of consumer goods.",
+      "model_answer": "Causes e.g. increase in quantity/quality of labour (education), capital accumulation, discovery of resources, technology (2 x 1.5 = 3). If only consumer goods technology improves: the consumer-goods intercept moves up while the capital-goods intercept stays; the PPF pivots outward along that axis (2)."
+     },
+     {
+      "label": "(v)",
+      "marks": 5,
+      "text": "Name the four factors of production and the reward of each, and explain two determinants of labour productivity.",
+      "model_answer": "Land - rent; labour - wages; capital - interest; entrepreneurship - profit (4 x 0.5 = 2). Determinants of labour productivity: skills/education and training, health, capital per worker, technology, management (any two, 1.5 each = 3)."
+     }
+    ]
+   },
+   {
+    "no": 3,
+    "marks": 20,
+    "topic": "Economic systems & basic concepts",
+    "text": "Economies solve the basic problems of what, how and for whom to produce in different ways. Consider the following three statements:\n(P) A planning commission fixes output targets and prices of all goods.\n(Q) Prices signal consumers' wants and firms respond in search of profit.\n(R) Private firms operate beside a state bank, a state railway and welfare programmes.",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 3,
+      "text": "Identify the economic system described by each of P, Q and R.",
+      "model_answer": "P: command (centrally planned) economy (1). Q: market (capitalist) economy (1). R: mixed economy (1)."
+     },
+     {
+      "label": "(ii)",
+      "marks": 4,
+      "text": "Explain how the price mechanism helps to answer 'what to produce' in a market economy.",
+      "model_answer": "Consumers' spending shows demand; rising prices and profits in a good attract resources into it (2); falling prices/losses draw resources out (1); producers follow consumer sovereignty (1)."
+     },
+     {
+      "label": "(iii)",
+      "marks": 4,
+      "text": "Give two advantages and two disadvantages of central planning.",
+      "model_answer": "Advantages (any two, 1 each): can mobilise resources for national goals, reduces income inequality, avoids duplication/unemployment in principle. Disadvantages (any two, 1 each): lack of incentives, shortages and surpluses from planners' errors, no consumer choice, information problems."
+     },
+     {
+      "label": "(iv)",
+      "marks": 4,
+      "text": "State four features of Sri Lanka that show it is a mixed economy.",
+      "model_answer": "Any four, 1 each: state-owned enterprises (CEB, SLTB); private sector in plantations, garments, trade; government regulates prices of some goods; free education and health; welfare transfers; central bank regulation of banks."
+     },
+     {
+      "label": "(v)",
+      "marks": 5,
+      "text": "'No economy is purely market or purely command.' Discuss the statement using the criteria of ownership of resources and the method of allocation.",
+      "model_answer": "Ownership: pure market has private ownership, pure command has state ownership; in practice both coexist (2). Allocation: price mechanism versus planning; real economies use prices but intervene (taxes, price controls, public goods) (2). Conclusion: systems lie on a spectrum, mixed economies differ in degree (1)."
+     }
+    ]
+   },
+   {
+    "no": 4,
+    "marks": 20,
+    "topic": "Demand & supply / equilibrium",
+    "text": "Market schedules for a drink in a town are given below.\nPrice (Rs) | Quantity demanded | Quantity supplied\n10 | 400 | 0\n20 | 320 | 80\n30 | 240 | 160\n40 | 160 | 240\n50 | 80 | 320\nTwo identical consumers, A and B, make up the market; each has the demand function Qd = 240 - 4P.",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 2,
+      "text": "State the law of demand.",
+      "model_answer": "Other things remaining equal, a fall in price raises the quantity demanded and a rise in price lowers it, i.e. an inverse price-quantity relationship (2)."
+     },
+     {
+      "label": "(ii)",
+      "marks": 3,
+      "text": "Show that the market demand function is Qd = 480 - 8P and use it to find the quantity demanded at a price of Rs 35.",
+      "model_answer": "Market demand is the horizontal sum: (240 - 4P) + (240 - 4P) = 480 - 8P (2). At P = 35: 480 - 280 = 200 units (1)."
+     },
+     {
+      "label": "(iii)",
+      "marks": 3,
+      "text": "Describe how the market demand curve would be drawn from the schedule, and give its slope.",
+      "model_answer": "Price on vertical axis, quantity on horizontal axis; plot the five pairs and join them as a downward-sloping straight line (2). Slope = change in P / change in Q = 10 / (-80) = -1/8 (1)."
+     },
+     {
+      "label": "(iv)",
+      "marks": 4,
+      "text": "Classify each as a movement along the demand curve or a shift of the curve, giving reasons: (a) the price of the drink falls from Rs 40 to Rs 30; (b) consumers' incomes rise and the drink is a normal good.",
+      "model_answer": "(a) Movement along the curve (extension): own price change, Qd rises 160 to 240 (2). (b) Shift to the right: non-price determinant, more is demanded at every price (2)."
+     },
+     {
+      "label": "(v)",
+      "marks": 4,
+      "text": "Using the supply data, find the supply function in the form Qs = a + bP and state the quantity supplied at Rs 35. At what price would suppliers supply nothing?",
+      "model_answer": "Slope = 80/10 = 8 per rupee; Qs = -80 + 8P (2). At P = 35: -80 + 280 = 200 units (1). Qs = 0 when P = 10 (1)."
+     },
+     {
+      "label": "(vi)",
+      "marks": 4,
+      "text": "Explain two factors, other than the price of the drink, that could shift its supply curve to the right.",
+      "model_answer": "Any two, 2 marks each (factor + direction of effect): fall in cost of inputs (sugar, labour); improved technology; subsidy; more sellers; favourable weather for ingredients."
+     }
+    ]
+   },
+   {
+    "no": 5,
+    "marks": 20,
+    "topic": "Elasticity",
+    "text": "A study of a small town market gives the following data.\n(a) Bread: price rises from Rs 80 to Rs 88 per loaf; quantity demanded falls from 1,000 to 850 loaves a day.\n(b) Tea price rises from Rs 400 to Rs 440 per packet; the quantity of coffee demanded rises from 200 to 230 packets.\n(c) Household income rises from Rs 40,000 to Rs 46,000; consumption of dried fish falls from 120 kg to 108 kg per month.\n(d) Fish price rises from Rs 50 to Rs 55 per kg; quantity supplied rises from 200 to 214 kg.",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 3,
+      "text": "Calculate the price elasticity of demand for bread and say whether demand is elastic or inelastic.",
+      "model_answer": "%change in P = 8/80 = 10% (1). %change in Q = -150/1000 = -15% (1). PED = 15/10 = 1.5 (ignoring sign), elastic (1)."
+     },
+     {
+      "label": "(ii)",
+      "marks": 3,
+      "text": "Calculate the change in the bakery's daily total revenue and state whether the price rise was wise.",
+      "model_answer": "Before: 80 x 1000 = Rs 80,000 (1); after: 88 x 850 = Rs 74,800 (1); revenue falls by Rs 5,200, so with elastic demand raising price was unwise (1)."
+     },
+     {
+      "label": "(iii)",
+      "marks": 3,
+      "text": "Calculate the cross elasticity of demand of coffee with respect to tea and interpret it.",
+      "model_answer": "%change in Qcoffee = 30/200 = 15% (1); %change in P tea = 40/400 = 10% (1); XED = +1.5, positive so tea and coffee are substitutes (1)."
+     },
+     {
+      "label": "(iv)",
+      "marks": 3,
+      "text": "Calculate the income elasticity of demand for dried fish and interpret it.",
+      "model_answer": "%change in income = 6,000/40,000 = 15% (1); %change in Q = -12/120 = -10% (1); YED = -10/15 = -0.67; negative, so dried fish is an inferior good (1)."
+     },
+     {
+      "label": "(v)",
+      "marks": 3,
+      "text": "Calculate the price elasticity of supply of fish and state whether supply is elastic or inelastic.",
+      "model_answer": "%change in P = 5/50 = 10% (1); %change in Qs = 14/200 = 7% (1); PES = 7/10 = 0.7, inelastic (1)."
+     },
+     {
+      "label": "(vi)",
+      "marks": 5,
+      "text": "Explain three factors that determine the price elasticity of demand and say why a government may tax cigarettes heavily.",
+      "model_answer": "Factors (any three, 1 each): availability of substitutes, necessity vs luxury, share of income spent, time period, definition of the market; brief explanation each (3 total). Cigarettes: demand is inelastic (addiction, few substitutes), so a tax raises revenue with only a small fall in quantity; also discourages consumption for health reasons (2)."
+     }
+    ]
+   }
+  ]
+ }
+}

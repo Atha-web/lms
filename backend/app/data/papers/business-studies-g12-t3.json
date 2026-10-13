@@ -1,0 +1,623 @@
+{
+ "id": "business-studies-g12-t3",
+ "subject": "business-studies",
+ "kind": "term",
+ "title": "Business Studies Grade 12 Term 3 Test",
+ "grade": 12,
+ "term": 3,
+ "year_forecast": null,
+ "duration_minutes": 150,
+ "instructions": "Paper I (60 marks, 30 items, 2 marks each) and Paper II (answer any 3 of 5 questions, 20 marks each = 60 marks). Total 120 marks. All answers must be in your own words. Original practice paper; not an official examination paper.",
+ "blueprint_notes": "Coverage: Grade 12 competencies 8.0 (insurance, 15 periods), 9.0 (communication, 10), 10.0 (logistics, 20) and 11.0 (trade: domestic, foreign trade, e-commerce, 40) = 85 of 300 periods, the final third; Terms 1-2 content is assumed knowledge. Paper I: 20 MCQ + 10 short items, 2 marks each. Paper II: 5 questions x 20 marks, answer 3; Q1, Q3 and Q5 are scenario based (Q1 includes an average clause calculation). Original questions.",
+ "paper1": {
+  "instructions": "Answer all 30 items. Items 1-20: choose the one correct option (2 marks each). Items 21-30: short written answers (2 marks each).",
+  "questions": [
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Insurance",
+    "text": "The principle of insurance that requires the insured to have a financial interest in the subject matter is",
+    "options": [
+     "utmost good faith",
+     "insurable interest",
+     "subrogation",
+     "contribution",
+     "proximate cause"
+    ],
+    "answer_index": 1,
+    "explanation": "Without insurable interest the policy would be a gamble.",
+    "no": 1
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Insurance",
+    "text": "Under the principle of indemnity, an insured whose stock worth Rs. 400,000 (insured for Rs. 600,000) is completely destroyed may recover",
+    "options": [
+     "Rs. 600,000",
+     "Rs. 200,000",
+     "Rs. 400,000",
+     "Rs. 1,000,000",
+     "nothing"
+    ],
+    "answer_index": 2,
+    "explanation": "Indemnity restores the actual loss, not more.",
+    "no": 2
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Insurance",
+    "text": "Which policy would a Colombo exporter take to cover goods lost at sea?",
+    "options": [
+     "Life insurance",
+     "Marine cargo insurance",
+     "Motor insurance",
+     "Fidelity guarantee",
+     "Crop insurance"
+    ],
+    "answer_index": 1,
+    "explanation": "Marine cargo cover protects goods in transit by sea.",
+    "no": 3
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Insurance",
+    "text": "Disclosing every material fact honestly to the insurer is required by the principle of",
+    "options": [
+     "indemnity",
+     "utmost good faith",
+     "subrogation",
+     "contribution",
+     "average"
+    ],
+    "answer_index": 1,
+    "explanation": "Insurance contracts are contracts of the utmost good faith.",
+    "no": 4
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Business communication",
+    "text": "In the communication process, the person who receives and interprets the message is the",
+    "options": [
+     "sender",
+     "encoder",
+     "receiver",
+     "channel",
+     "noise"
+    ],
+    "answer_index": 2,
+    "explanation": "The receiver decodes the message.",
+    "no": 5
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Business communication",
+    "text": "Which is a barrier to effective communication?",
+    "options": [
+     "Clear language",
+     "Feedback",
+     "Use of technical jargon the receiver does not understand",
+     "Active listening",
+     "Suitable channel"
+    ],
+    "answer_index": 2,
+    "explanation": "Jargon obscures meaning.",
+    "no": 6
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Business communication",
+    "text": "A written, formal and permanent method of communication is a",
+    "options": [
+     "telephone call",
+     "face-to-face chat",
+     "letter or memo",
+     "gesture",
+     "rumour"
+    ],
+    "answer_index": 2,
+    "explanation": "Written methods provide records.",
+    "no": 7
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Logistics & transport",
+    "text": "Which mode of transport is most suitable for carrying high-value, perishable export goods such as fresh flowers to Europe?",
+    "options": [
+     "Road",
+     "Rail",
+     "Air",
+     "Pipeline",
+     "Animal"
+    ],
+    "answer_index": 2,
+    "explanation": "Air is fastest although costly.",
+    "no": 8
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Logistics & transport",
+    "text": "A bonded warehouse is used to store",
+    "options": [
+     "goods before customs duty is paid",
+     "locally produced bread",
+     "vehicles of the company",
+     "documents",
+     "cash"
+    ],
+    "answer_index": 0,
+    "explanation": "Imported goods stay under customs control until duty is paid.",
+    "no": 9
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Logistics & transport",
+    "text": "Which is a function of warehousing?",
+    "options": [
+     "Printing money",
+     "Storing goods until required, thereby balancing supply and demand",
+     "Setting taxes",
+     "Selling shares",
+     "Insuring lives"
+    ],
+    "answer_index": 1,
+    "explanation": "Warehouses bridge time gaps between production and consumption.",
+    "no": 10
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Logistics & transport",
+    "text": "The most economical mode for bulky, non-urgent cargo over long distances overseas is",
+    "options": [
+     "air",
+     "road",
+     "sea",
+     "post",
+     "courier"
+    ],
+    "answer_index": 2,
+    "explanation": "Sea freight has lowest cost per tonne-km.",
+    "no": 11
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Domestic trade & distribution",
+    "text": "A retailer who moves from place to place with goods in a vehicle is a",
+    "options": [
+     "department store",
+     "mobile trader",
+     "supermarket",
+     "wholesaler",
+     "agent"
+    ],
+    "answer_index": 1,
+    "explanation": "Mobile traders sell door to door or street to street.",
+    "no": 12
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Domestic trade & distribution",
+    "text": "Which is a service performed by wholesalers to producers?",
+    "options": [
+     "Selling directly to final consumers",
+     "Buying large quantities and storing them",
+     "Collecting income tax",
+     "Advertising on TV only",
+     "Repairing machines"
+    ],
+    "answer_index": 1,
+    "explanation": "Wholesalers break bulk and provide storage and finance.",
+    "no": 13
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Domestic trade & distribution",
+    "text": "A single retail organisation operating many branches under the same ownership and brand is a",
+    "options": [
+     "multiple (chain) store",
+     "hawker",
+     "consumer co-operative only",
+     "pawn shop",
+     "kiosk"
+    ],
+    "answer_index": 0,
+    "explanation": "Chain stores centralise buying and branding.",
+    "no": 14
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "International trade",
+    "text": "The balance of trade is",
+    "options": [
+     "imports minus exports",
+     "exports minus imports of goods",
+     "savings minus investment",
+     "taxes minus spending",
+     "reserves"
+    ],
+    "answer_index": 1,
+    "explanation": "It is the difference between merchandise exports and imports.",
+    "no": 15
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "International trade",
+    "text": "Which document is issued by the shipping company as a receipt for goods and a title to goods?",
+    "options": [
+     "Invoice",
+     "Bill of lading",
+     "Cheque",
+     "Insurance policy",
+     "Receipt"
+    ],
+    "answer_index": 1,
+    "explanation": "The bill of lading evidences contract of carriage and ownership.",
+    "no": 16
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "International trade",
+    "text": "GSP+ is a trade facility granted to Sri Lanka by the",
+    "options": [
+     "World Bank",
+     "European Union",
+     "SAARC secretariat",
+     "United Nations",
+     "IMF"
+    ],
+    "answer_index": 1,
+    "explanation": "GSP+ gives preferential tariff access to the EU market subject to conditions.",
+    "no": 17
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "International trade",
+    "text": "An importer who pays in advance faces the risk that the exporter will not ship. This risk is reduced by using a",
+    "options": [
+     "fixed deposit",
+     "letter of credit",
+     "savings account",
+     "gift",
+     "bonus"
+    ],
+    "answer_index": 1,
+    "explanation": "A letter of credit guarantees payment on proof of shipment.",
+    "no": 18
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "E-business & e-commerce",
+    "text": "Business conducted between a company and individual consumers over the internet is",
+    "options": [
+     "B2B",
+     "B2C",
+     "C2C only",
+     "G2G",
+     "P2P"
+    ],
+    "answer_index": 1,
+    "explanation": "B2C is business to consumer.",
+    "no": 19
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "E-business & e-commerce",
+    "text": "A major limitation of e-commerce in Sri Lanka is",
+    "options": [
+     "24-hour access",
+     "wide market reach",
+     "security and fraud concerns and limited internet access in some areas",
+     "lower costs",
+     "easy comparison"
+    ],
+    "answer_index": 2,
+    "explanation": "Trust and infrastructure remain concerns.",
+    "no": 20
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Insurance",
+    "text": "State two practical benefits of insurance to a business.",
+    "model_answer": "Any two: compensation for loss (1); encourages risk-taking and new investment (1); security for lenders (1); stability of business income (1).",
+    "explanation": "Insurance transfers risk.",
+    "no": 21
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Insurance",
+    "text": "Explain the principle of 'subrogation'.",
+    "model_answer": "After paying a claim the insurer takes over the insured's rights (1) against a third party responsible for the loss (1).",
+    "explanation": "Prevents double recovery.",
+    "no": 22
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Business communication",
+    "text": "State two elements of the communication process other than the sender.",
+    "model_answer": "Any two: message; channel/medium; receiver; feedback; encoding/decoding (1 each).",
+    "explanation": "Basic process.",
+    "no": 23
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Logistics & transport",
+    "text": "State two factors to be considered when selecting a mode of transport.",
+    "model_answer": "Any two: cost; speed; nature of goods; distance; safety/reliability (1 each).",
+    "explanation": "Selection trade-offs.",
+    "no": 24
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Logistics & transport",
+    "text": "State two benefits of using a warehouse for a manufacturer.",
+    "model_answer": "Any two: stores surplus production (1); maintains continuous supply (1); protects goods from damage and theft (1); allows sorting/packing (1).",
+    "explanation": "Warehousing functions.",
+    "no": 25
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Domestic trade & distribution",
+    "text": "Distinguish between retail trade and wholesale trade.",
+    "model_answer": "Retail: sale of goods in small quantities to final consumers (1). Wholesale: sale in large quantities to retailers and other businesses (1).",
+    "explanation": "Customers and quantity differ.",
+    "no": 26
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "International trade",
+    "text": "State two benefits a country gains from foreign trade.",
+    "model_answer": "Any two: access to goods not produced locally (1); foreign exchange earning (1); specialisation and efficiency (1); larger markets (1).",
+    "explanation": "Gains from trade.",
+    "no": 27
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "International trade",
+    "text": "Name two regional or international trade groupings of which Sri Lanka is a member.",
+    "model_answer": "Any two: SAARC; WTO; SAFTA; APTA; BIMSTEC (1 each).",
+    "explanation": "Membership broadens market access.",
+    "no": 28
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "E-business & e-commerce",
+    "text": "State two benefits of e-commerce to a small business.",
+    "model_answer": "Any two: reaches wider customers (1); lower operating costs (1); 24-hour sales (1); easier promotion (1).",
+    "explanation": "Digital channels lower entry barriers.",
+    "no": 29
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "E-business & e-commerce",
+    "text": "Name two electronic payment tools used for online purchases.",
+    "model_answer": "Any two: credit card; debit card; mobile wallet; LankaQR; online bank transfer (1 each).",
+    "explanation": "Payment instruments in e-commerce.",
+    "no": 30
+   }
+  ]
+ },
+ "paper2": {
+  "instructions": "Answer any THREE questions. Each question has five parts of 4 marks each (20 marks per question).",
+  "answer_n": 3,
+  "questions": [
+   {
+    "marks": 20,
+    "topic": "Insurance",
+    "text": "Hiran owns 'Hiran Hardware', a shop in Kandy. His stock is worth Rs. 2,000,000 but he insured it for Rs. 1,000,000 under a fire policy with an average (under-insurance) clause. A fire destroyed stock worth Rs. 800,000. The insurer says the claim will not be paid in full. Hiran had not told the insurer that the shop stores paint and thinners.",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 4,
+      "text": "Identify the type of policy Hiran bought.",
+      "model_answer": "Fire insurance policy (2); covering business stock/property (2)."
+     },
+     {
+      "label": "(ii)",
+      "marks": 4,
+      "text": "State the principle of insurance Hiran violated by not disclosing the paint and thinners.",
+      "model_answer": "Utmost good faith (2); all material facts that affect risk must be disclosed (2)."
+     },
+     {
+      "label": "(iii)",
+      "marks": 4,
+      "text": "Calculate the claim payable under the average clause.",
+      "model_answer": "Claim = loss x (sum insured / value) (1); = 800,000 x 1,000,000 / 2,000,000 (1); = Rs. 400,000 (2)."
+     },
+     {
+      "label": "(iv)",
+      "marks": 4,
+      "text": "Explain the principle of indemnity using the case.",
+      "model_answer": "Insured should be compensated only for actual loss (2), not make a profit; here payment cannot exceed the Rs. 800,000 loss, and is reduced for underinsurance (2)."
+     },
+     {
+      "label": "(v)",
+      "marks": 4,
+      "text": "Evaluate the importance of insurance for a retailer such as Hiran.",
+      "model_answer": "Protection from financial collapse after fire/theft (up to 2); lender confidence and continuity (1); cost of premium and need to insure properly/disclose (1). Reasoned conclusion."
+     }
+    ],
+    "no": 1
+   },
+   {
+    "marks": 20,
+    "topic": "Business communication",
+    "text": "",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 4,
+      "text": "Draw (or describe) the basic communication process and name its elements.",
+      "model_answer": "Sender encodes message (1); channel (1); receiver decodes (1); feedback (1)."
+     },
+     {
+      "label": "(ii)",
+      "marks": 4,
+      "text": "State two barriers to communication in a business.",
+      "model_answer": "Any two (2 each): language/jargon; noise; poor listening; status differences; faulty channel."
+     },
+     {
+      "label": "(iii)",
+      "marks": 4,
+      "text": "Distinguish between formal and informal communication with an example each.",
+      "model_answer": "Formal: official channels, e.g. circular (2). Informal: social, e.g. chat among colleagues (2)."
+     },
+     {
+      "label": "(iv)",
+      "marks": 4,
+      "text": "Explain two advantages of email as a business communication method.",
+      "model_answer": "Fast and low cost (2); written record and attachments (2)."
+     },
+     {
+      "label": "(v)",
+      "marks": 4,
+      "text": "Analyse how effective communication benefits a business.",
+      "model_answer": "Better coordination (1); fewer mistakes (1); improved employee motivation (1); better customer relations (1)."
+     }
+    ],
+    "no": 2
+   },
+   {
+    "marks": 20,
+    "topic": "Logistics & transport",
+    "text": "Ceylon Fresh Foods (Pvt) Ltd of Nuwara Eliya sends vegetables daily to Colombo hotels and sometimes to the Maldives. Rain damages roads and vegetables spoil because the firm has no cold storage. Management is considering renting a warehouse near the Colombo market.",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 4,
+      "text": "Identify two modes of transport the firm could use for Colombo and the Maldives respectively.",
+      "model_answer": "Road/refrigerated truck for Colombo (2); air or sea cargo for Maldives (2)."
+     },
+     {
+      "label": "(ii)",
+      "marks": 4,
+      "text": "State two factors affecting the choice of transport for these vegetables.",
+      "model_answer": "Perishability/speed (2); cost and reliability of road conditions (2)."
+     },
+     {
+      "label": "(iii)",
+      "marks": 4,
+      "text": "Explain two functions of the proposed warehouse.",
+      "model_answer": "Storage and cold-chain preservation (2); distribution, sorting and packing for customers (2)."
+     },
+     {
+      "label": "(iv)",
+      "marks": 4,
+      "text": "Analyse two problems of the current logistics.",
+      "model_answer": "Spoilage due to no cold storage (2); delays and damage due to poor roads in rain (2)."
+     },
+     {
+      "label": "(v)",
+      "marks": 4,
+      "text": "Evaluate whether renting the warehouse is a good decision.",
+      "model_answer": "For: reduced spoilage, quick delivery (up to 2). Against: rental and cooling cost, may not be used fully (up to 2). Conclusion."
+     }
+    ],
+    "no": 3
+   },
+   {
+    "marks": 20,
+    "topic": "Domestic trade & distribution",
+    "text": "",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 4,
+      "text": "Distinguish between a department store and a supermarket.",
+      "model_answer": "Department store: many departments under one roof with varied lines (2). Supermarket: self-service, mainly groceries and household goods (2)."
+     },
+     {
+      "label": "(ii)",
+      "marks": 4,
+      "text": "Explain two services of a wholesaler to retailers.",
+      "model_answer": "Break bulk (2); credit and delivery (2). Other valid services accepted."
+     },
+     {
+      "label": "(iii)",
+      "marks": 4,
+      "text": "State two advantages of a mobile shop to rural customers.",
+      "model_answer": "Brings goods to doorstep (2); saves travel time and cost (2)."
+     },
+     {
+      "label": "(iv)",
+      "marks": 4,
+      "text": "Describe two ways in which a producer can sell directly to consumers.",
+      "model_answer": "Own showroom/factory outlet (2); online store or door-to-door selling (2)."
+     },
+     {
+      "label": "(v)",
+      "marks": 4,
+      "text": "Analyse the advantages for a supermarket chain of buying directly from farmers.",
+      "model_answer": "Lower cost by eliminating middlemen (1); fresher goods (1); control of quality (1); stable supply relations (1)."
+     }
+    ],
+    "no": 4
+   },
+   {
+    "marks": 20,
+    "topic": "International trade",
+    "text": "Sunil of 'Lanka Cinnamon Exports (Pvt) Ltd' is shipping cinnamon to Germany. The buyer's bank opened a letter of credit. Sunil needs a bill of lading and a commercial invoice. Recently the rupee has fallen against the euro and the EU's GSP+ benefits give Sri Lankan exporters lower tariffs. Sunil's competitor imports packaging from India under a regional trade agreement.",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 4,
+      "text": "Identify two documents mentioned in the case and state the function of one.",
+      "model_answer": "Letter of credit (1); bill of lading (1); function e.g. bill of lading is a receipt and title for goods (2)."
+     },
+     {
+      "label": "(ii)",
+      "marks": 4,
+      "text": "Explain how the letter of credit protects both parties.",
+      "model_answer": "Exporter assured of payment once documents are presented (2); importer pays only after proof of shipment (2)."
+     },
+     {
+      "label": "(iii)",
+      "marks": 4,
+      "text": "Explain how the fall in the rupee against the euro affects Sunil.",
+      "model_answer": "Exports earn more rupees per euro (2); price becomes more competitive abroad, though imported inputs cost more (2)."
+     },
+     {
+      "label": "(iv)",
+      "marks": 4,
+      "text": "State two benefits of GSP+ to Sri Lankan exporters.",
+      "model_answer": "Reduced or zero tariffs in the EU (2); wider market access and competitiveness (2)."
+     },
+     {
+      "label": "(v)",
+      "marks": 4,
+      "text": "Evaluate the importance of foreign trade to Sri Lanka.",
+      "model_answer": "Foreign exchange, employment, variety of goods and technology (up to 2); risks: dependence on few markets, trade deficits, currency volatility (up to 2). Conclusion."
+     }
+    ],
+    "no": 5
+   }
+  ]
+ }
+}

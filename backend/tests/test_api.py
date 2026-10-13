@@ -212,3 +212,28 @@ def test_past_paper_files(client):
     assert items and all("files" in i for i in items)
     assert client.get("/api/past-papers/files/nope.pdf").status_code == 404
     assert client.get("/api/past-papers/files/..%2Fmanifest.json").status_code == 404
+
+
+def test_exam_papers_valid_secret_and_graded(client):
+    import json
+    from pathlib import Path
+    from app.exampapers import load_all, problems
+    root = Path(__file__).resolve().parent.parent
+    for p in load_all().values():
+        vocab = set(json.loads((root / "analysis" / f"{p['subject']}.json").read_text(encoding="utf-8"))["vocabulary"])
+        assert problems(p, vocab) == [], p["id"]
+    items = client.get("/api/exam-papers").json()["items"]
+    if not items:
+        return
+    pid = items[0]["id"]
+    paper = client.get(f"/api/exam-papers/{pid}").json()
+    blob = json.dumps(paper)
+    assert "answer_index" not in blob and "model_answer" not in blob and "explanation" not in blob
+    h, _ = register(client, "papers@example.com")
+    first_mcq = next(q for q in paper["paper1"]["questions"] if q["type"] == "mcq")
+    full = load_all()[pid]["paper1"]["questions"]
+    right = next(q for q in full if q["no"] == first_mcq["no"])["answer_index"]
+    r = client.post(f"/api/exam-papers/{pid}/grade", json={"answers": {str(first_mcq["no"]): right}}, headers=h).json()
+    assert r["score"] == first_mcq["marks"]
+    assert client.get(f"/api/exam-papers/{pid}/marking-scheme/{paper['paper2']['questions'][0]['no']}", headers=h).status_code == 200
+    assert client.post(f"/api/exam-papers/{pid}/grade", json={"answers": {}}).status_code == 401

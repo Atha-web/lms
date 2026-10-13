@@ -1,0 +1,623 @@
+{
+ "id": "business-studies-g13-t3",
+ "subject": "business-studies",
+ "kind": "term",
+ "title": "Business Studies Grade 13 Term 3 Full Syllabus Trial Paper",
+ "grade": 13,
+ "term": 3,
+ "year_forecast": null,
+ "duration_minutes": 180,
+ "instructions": "Paper I (60 marks, 30 items, 2 marks each) and Paper II (answer any 3 of 5 questions, 20 marks each = 60 marks). Total 120 marks. All answers must be in your own words. Original practice paper; not an official examination paper.",
+ "blueprint_notes": "Coverage: full syllabus trial paper, Grade 12 (competencies 1.0-11.0) plus Grade 13 (competencies 12.0-18.0), ordered like recent real papers: Q1 environment case study, Q2 forms of business and combinations, Q3 marketing mix, Q4 operations and break-even calculation, Q5 human resource management and labour law. Paper I: 20 MCQ spread across topics + 10 short items (ICT, business plan, labour law, HRM, finance, inventory, quality, logistics, organising), 2 marks each. Paper II: 5 questions x 20 marks, answer 3; Q1-Q4 scenario based. Original questions.",
+ "paper1": {
+  "instructions": "Answer all 30 items. Items 1-20: choose the one correct option (2 marks each). Items 21-30: short written answers (2 marks each).",
+  "questions": [
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Business concepts, needs & wants, classification",
+    "text": "A business that buys goods in bulk and sells them to retailers is classified as a",
+    "options": [
+     "manufacturing business",
+     "wholesale trading business",
+     "extractive business",
+     "service-only business",
+     "public utility"
+    ],
+    "answer_index": 1,
+    "explanation": "Wholesalers are intermediaries who sell in bulk.",
+    "no": 1
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Business environment (PESTLE/SWOT/stakeholders)",
+    "text": "The government raising VAT on a firm's product is a change in the ... environment.",
+    "options": [
+     "internal",
+     "legal/political",
+     "technological",
+     "social only",
+     "competitive only"
+    ],
+    "answer_index": 1,
+    "explanation": "Tax policy is a government and legal factor in the macro environment.",
+    "no": 2
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Business ethics, CSR & sustainability",
+    "text": "Which action best shows an environmentally responsible business?",
+    "options": [
+     "Dumping waste in rivers",
+     "Using recycled packaging and treating waste",
+     "Hiding pollution data",
+     "Using banned chemicals",
+     "Ignoring complaints"
+    ],
+    "answer_index": 1,
+    "explanation": "Sustainable practice reduces environmental harm.",
+    "no": 3
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Government & business (taxes, policy, state enterprises)",
+    "text": "A tax holiday for new export industries is an example of",
+    "options": [
+     "monetary policy",
+     "fiscal policy",
+     "price control",
+     "exchange control",
+     "rationing"
+    ],
+    "answer_index": 1,
+    "explanation": "Tax concessions are fiscal measures.",
+    "no": 4
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Consumer protection & trade malpractices",
+    "text": "Which authority in Sri Lanka investigates unfair trade practices and consumer complaints?",
+    "options": [
+     "Central Bank",
+     "Consumer Affairs Authority",
+     "Securities and Exchange Commission",
+     "Board of Investment",
+     "Inland Revenue Department"
+    ],
+    "answer_index": 1,
+    "explanation": "The CAA enforces consumer protection law.",
+    "no": 5
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Forms of business organisations",
+    "text": "The liability of shareholders in a company limited by shares is limited to",
+    "options": [
+     "nothing",
+     "the unpaid amount on their shares",
+     "their entire personal wealth",
+     "the directors' wealth",
+     "the manager's wealth"
+    ],
+    "answer_index": 1,
+    "explanation": "Limited liability caps the loss at the share value.",
+    "no": 6
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Forms of business organisations",
+    "text": "A private company in Sri Lanka cannot",
+    "options": [
+     "have a board of directors",
+     "offer its shares to the public",
+     "borrow from banks",
+     "own land",
+     "employ staff"
+    ],
+    "answer_index": 1,
+    "explanation": "Offering shares to the public is restricted to public companies.",
+    "no": 7
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Business combinations & strategy (mergers, outsourcing, vision)",
+    "text": "A company taking over its supplier to control raw materials is an example of",
+    "options": [
+     "forward integration",
+     "backward integration",
+     "horizontal merger only",
+     "franchising",
+     "outsourcing"
+    ],
+    "answer_index": 1,
+    "explanation": "Backward integration moves up the supply chain.",
+    "no": 8
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Entrepreneurship",
+    "text": "The first requirement of the entrepreneurial process is",
+    "options": [
+     "recruiting staff",
+     "identifying a business opportunity",
+     "paying tax",
+     "buying a vehicle",
+     "advertising"
+    ],
+    "answer_index": 1,
+    "explanation": "The opportunity precedes resource arrangement.",
+    "no": 9
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Small & medium enterprises",
+    "text": "A government support measure that particularly helps SMEs obtain finance is",
+    "options": [
+     "higher import duties on their inputs",
+     "concessionary loans and credit guarantees",
+     "nationalisation",
+     "compulsory merger",
+     "ban on advertising"
+    ],
+    "answer_index": 1,
+    "explanation": "Access to credit is the main SME problem.",
+    "no": 10
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Financial institutions, banking & money",
+    "text": "Which of the following is a function of the Central Bank of Sri Lanka?",
+    "options": [
+     "Accepting public deposits for profit",
+     "Implementing monetary policy",
+     "Operating supermarkets",
+     "Selling insurance",
+     "Providing consumer goods"
+    ],
+    "answer_index": 1,
+    "explanation": "Monetary policy is a CBSL function.",
+    "no": 11
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Insurance",
+    "text": "A firm insures a building for its full value and a fire damages half of it. Under indemnity the insurer pays about",
+    "options": [
+     "nothing",
+     "half of the value",
+     "the full value",
+     "double the loss",
+     "a fixed bonus"
+    ],
+    "answer_index": 1,
+    "explanation": "Payment equals the actual loss.",
+    "no": 12
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Stock market & securities",
+    "text": "A share that gives a fixed dividend and priority over ordinary shares in dividend payment is a",
+    "options": [
+     "debenture",
+     "preference share",
+     "bond",
+     "bill",
+     "warrant"
+    ],
+    "answer_index": 1,
+    "explanation": "Preference shareholders rank before ordinary shareholders for dividends.",
+    "no": 13
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "E-business & e-commerce",
+    "text": "Which is an advantage of e-commerce for a Sri Lankan exporter?",
+    "options": [
+     "Cannot reach foreign customers",
+     "Access to global buyers at low cost",
+     "No competition",
+     "No need for delivery",
+     "Eliminates all risk"
+    ],
+    "answer_index": 1,
+    "explanation": "Online selling widens markets.",
+    "no": 14
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "International trade",
+    "text": "A country's exports of Rs. 90 billion and imports of Rs. 150 billion give a balance of trade of",
+    "options": [
+     "surplus Rs. 60 billion",
+     "deficit Rs. 60 billion",
+     "surplus Rs. 240 billion",
+     "balanced",
+     "deficit Rs. 240 billion"
+    ],
+    "answer_index": 1,
+    "explanation": "90 - 150 = -60, a deficit.",
+    "no": 15
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Management functions (planning, decision-making, skills)",
+    "text": "A plan prepared for the day-to-day running of a department is a(n)",
+    "options": [
+     "strategic plan",
+     "operational plan",
+     "vision",
+     "mission",
+     "SWOT"
+    ],
+    "answer_index": 1,
+    "explanation": "Operational plans are short term and detailed.",
+    "no": 16
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Leadership & motivation",
+    "text": "A leader consults the team and takes decisions after considering their views. This is",
+    "options": [
+     "autocratic",
+     "democratic",
+     "laissez-faire",
+     "coercive",
+     "bureaucratic"
+    ],
+    "answer_index": 1,
+    "explanation": "Participation characterises democratic leadership.",
+    "no": 17
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Cost-volume-break-even analysis",
+    "text": "Fixed cost Rs. 200,000, price Rs. 100, variable cost Rs. 60. How many units must be sold to earn a profit of Rs. 40,000?",
+    "options": [
+     "4,000",
+     "5,000",
+     "6,000",
+     "8,000",
+     "10,000"
+    ],
+    "answer_index": 2,
+    "explanation": "(200,000 + 40,000) / 40 = 6,000.",
+    "no": 18
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Marketing mix (product, price, promotion, brand)",
+    "text": "A manufacturer lowers the price of a product after another brand enters the market. This is a decision in the",
+    "options": [
+     "promotion mix",
+     "price element of the marketing mix",
+     "place element",
+     "product design",
+     "packaging"
+    ],
+    "answer_index": 1,
+    "explanation": "Price is an element of the mix.",
+    "no": 19
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Financial management & ratios",
+    "text": "Net profit Rs. 150,000 and sales Rs. 1,500,000. The net profit margin is",
+    "options": [
+     "5%",
+     "10%",
+     "15%",
+     "20%",
+     "1%"
+    ],
+    "answer_index": 1,
+    "explanation": "150,000 / 1,500,000 = 10%.",
+    "no": 20
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Information systems & ICT",
+    "text": "Distinguish between data and information.",
+    "model_answer": "Data: raw unprocessed facts (1). Information: processed data that is meaningful for decisions (1).",
+    "explanation": "Data processing yields information.",
+    "no": 21
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Information systems & ICT",
+    "text": "Name two information systems and the management level each serves.",
+    "model_answer": "Any two: TPS - operational; MIS - middle; DSS - middle/senior; EIS - top (1 each pairing).",
+    "explanation": "Classification by level.",
+    "no": 22
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Business plan",
+    "text": "State two components of a business plan.",
+    "model_answer": "Any two: executive summary; marketing plan; operational plan; human resource plan; financial plan (1 each).",
+    "explanation": "Business plan structure.",
+    "no": 23
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Labour relations & employment law",
+    "text": "State two statutory contributions that an employer makes for employees in Sri Lanka.",
+    "model_answer": "EPF contribution (12% of earnings) (1); ETF contribution (3%) (1).",
+    "explanation": "Employer contributions.",
+    "no": 24
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Human resource management",
+    "text": "State two methods of selecting employees.",
+    "model_answer": "Any two: interviews; written/aptitude tests; reference checks; practical tests (1 each).",
+    "explanation": "Selection tools.",
+    "no": 25
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Financial management & ratios",
+    "text": "State two uses of financial ratios.",
+    "model_answer": "Any two: compare performance across years (1); compare with competitors (1); assess liquidity and profitability (1); support loan decisions (1).",
+    "explanation": "Ratio analysis.",
+    "no": 26
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Inventory management",
+    "text": "State two costs related to holding inventory.",
+    "model_answer": "Any two: storage cost; insurance; deterioration/obsolescence; capital tied up/interest (1 each).",
+    "explanation": "Carrying cost.",
+    "no": 27
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Quality management & standards",
+    "text": "State two benefits of quality certification such as SLS or ISO.",
+    "model_answer": "Any two: customer trust; access to export markets; fewer defects; competitive advantage (1 each).",
+    "explanation": "Standards.",
+    "no": 28
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Logistics & transport",
+    "text": "State two ways a business can reduce transport costs.",
+    "model_answer": "Any two: route planning; bulk shipping; choosing cheaper modes; sharing transport (1 each).",
+    "explanation": "Logistics efficiency.",
+    "no": 29
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Organising & organisational structure",
+    "text": "State two advantages of a functional organisational structure.",
+    "model_answer": "Any two: specialisation (1); clear roles (1); efficient use of resources (1).",
+    "explanation": "Structure types.",
+    "no": 30
+   }
+  ]
+ },
+ "paper2": {
+  "instructions": "Answer any THREE questions. Each question has five parts of 4 marks each (20 marks per question).",
+  "answer_n": 3,
+  "questions": [
+   {
+    "marks": 20,
+    "topic": "Business environment (PESTLE/SWOT/stakeholders)",
+    "text": "Hela Organics (Pvt) Ltd of Kegalle sells organic fertiliser and employs 60 workers. The Central Bank raised interest rates and the government banned several chemical fertilisers, increasing demand for organic products. A new competitor entered the market with lower prices. The firm's management team is young and innovative, but its cash reserves are low. The firm donates fertiliser to school gardens.",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 4,
+      "text": "Identify one internal strength and one internal weakness of the firm.",
+      "model_answer": "Strength: innovative management team (2). Weakness: low cash reserves (2)."
+     },
+     {
+      "label": "(ii)",
+      "marks": 4,
+      "text": "Name two macro environment factors affecting the firm and the type of each.",
+      "model_answer": "Interest rate rise (economic) (2); ban on chemical fertilisers (political-legal) (2)."
+     },
+     {
+      "label": "(iii)",
+      "marks": 4,
+      "text": "Explain two stakeholder groups of the firm and an interest of each.",
+      "model_answer": "Employees - wages/security (2); school communities or customers - benefit from donations/products (2). Others accepted."
+     },
+     {
+      "label": "(iv)",
+      "marks": 4,
+      "text": "Analyse the opportunity and threat for the firm in the case.",
+      "model_answer": "Opportunity: increased demand due to ban (2); Threat: low-priced competitor and costly borrowing (2)."
+     },
+     {
+      "label": "(v)",
+      "marks": 4,
+      "text": "Evaluate the social responsibility step taken by the firm.",
+      "model_answer": "Donations improve image and community relations (up to 2); but should be balanced with finances and extended to sustainability and fair treatment of workers (up to 2)."
+     }
+    ],
+    "no": 1
+   },
+   {
+    "marks": 20,
+    "topic": "Forms of business organisations",
+    "text": "Ceylon Pearl Hotels PLC, a listed company, wants to buy 'Galle Beach Resorts (Pvt) Ltd', a smaller hotel business, and also to take over a tour operator that supplies most of its guests. The board is led by a chairman and independent directors who must be answerable to shareholders. Some minority shareholders of Galle Beach Resorts do not wish to sell.",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 4,
+      "text": "Identify the type of company Ceylon Pearl Hotels is and one feature.",
+      "model_answer": "Public limited company (2); shares listed and tradable on CSE, limited liability or separate legal entity (2)."
+     },
+     {
+      "label": "(ii)",
+      "marks": 4,
+      "text": "State two differences between the two companies' legal form.",
+      "model_answer": "Public can offer shares to the public, private cannot (2); public has more disclosure requirements and unrestricted membership (2)."
+     },
+     {
+      "label": "(iii)",
+      "marks": 4,
+      "text": "Explain the integration strategy involved in buying the tour operator.",
+      "model_answer": "Vertical integration - backward/forward integration along the supply chain (2); secures guests and reduces dependence (2)."
+     },
+     {
+      "label": "(iv)",
+      "marks": 4,
+      "text": "Explain the horizontal merger involved with Galle Beach Resorts and one benefit.",
+      "model_answer": "Combination of two firms in the same business (2); economies of scale/wider market share (2)."
+     },
+     {
+      "label": "(v)",
+      "marks": 4,
+      "text": "Evaluate the decision to expand through acquisition.",
+      "model_answer": "Faster growth, synergies, reduced competition (up to 2); risks: high cost, integration problems, resistance, debt (up to 2). Conclusion."
+     }
+    ],
+    "no": 2
+   },
+   {
+    "marks": 20,
+    "topic": "Marketing mix (product, price, promotion, brand)",
+    "text": "Nilmini designs handmade batik clothing under the brand 'Nila'. She sells at Colombo exhibitions and recently opened an online shop. Prices are above mass-produced clothes. She uses Instagram advertisements and offers a gift voucher to first-time buyers. Her packaging is eco-friendly cloth bags.",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 4,
+      "text": "Identify the target market and the positioning of 'Nila'.",
+      "model_answer": "Target: fashion-conscious, higher-income, young adult buyers (2). Positioning: premium, handmade, eco-friendly (2)."
+     },
+     {
+      "label": "(ii)",
+      "marks": 4,
+      "text": "Describe the marketing mix elements used for each 'P'.",
+      "model_answer": "Product: handmade batik (1); price: premium (1); place: exhibitions and online (1); promotion: Instagram and vouchers (1)."
+     },
+     {
+      "label": "(iii)",
+      "marks": 4,
+      "text": "State two benefits of the eco-friendly packaging.",
+      "model_answer": "Environmental responsibility (2); brand image/differentiation (2)."
+     },
+     {
+      "label": "(iv)",
+      "marks": 4,
+      "text": "Explain two advantages of Instagram as a promotion channel.",
+      "model_answer": "Targeted reach and low cost (2); interactive feedback and visual appeal (2)."
+     },
+     {
+      "label": "(v)",
+      "marks": 4,
+      "text": "Evaluate premium pricing for the brand.",
+      "model_answer": "Supports image and profit margins (up to 2); may limit volume and customers (up to 2). Conclusion."
+     }
+    ],
+    "no": 3
+   },
+   {
+    "marks": 20,
+    "topic": "Cost-volume-break-even analysis",
+    "text": "Dilshan Ceramics (Pvt) Ltd produces tea cups. Fixed costs are Rs. 480,000 per month, selling price is Rs. 120 per cup and variable cost is Rs. 80 per cup. Normal sales are 14,000 cups per month. Quality problems cause 5% of cups to be rejected, and ISO certification is being considered.",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 4,
+      "text": "Calculate the break-even point in units.",
+      "model_answer": "Contribution = 120 - 80 = 40 (1); 480,000 / 40 (1) = 12,000 cups (2)."
+     },
+     {
+      "label": "(ii)",
+      "marks": 4,
+      "text": "Calculate break-even sales revenue and margin of safety.",
+      "model_answer": "12,000 x 120 = Rs. 1,440,000 (2); margin of safety 14,000 - 12,000 = 2,000 cups (2)."
+     },
+     {
+      "label": "(iii)",
+      "marks": 4,
+      "text": "Calculate monthly profit at normal sales of 14,000 cups.",
+      "model_answer": "Contribution 14,000 x 40 = Rs. 560,000 (2); less fixed costs 480,000 = Rs. 80,000 profit (2)."
+     },
+     {
+      "label": "(iv)",
+      "marks": 4,
+      "text": "Explain two ways of reducing the 5% rejection rate.",
+      "model_answer": "Quality inspection and quality circles/staff training (2); better raw material and maintenance, TQM (2)."
+     },
+     {
+      "label": "(v)",
+      "marks": 4,
+      "text": "Evaluate ISO certification for this firm.",
+      "model_answer": "Benefits: quality image, exports (up to 2); costs and documentation (up to 2). Conclusion."
+     }
+    ],
+    "no": 4
+   },
+   {
+    "marks": 20,
+    "topic": "Human resource management",
+    "text": "",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 4,
+      "text": "State the stages of the staffing process in correct order.",
+      "model_answer": "Human resource planning (1); recruitment (1); selection (1); induction/training (1)."
+     },
+     {
+      "label": "(ii)",
+      "marks": 4,
+      "text": "Calculate the employer's EPF and ETF contributions and the employee's EPF contribution for a monthly earning of Rs. 80,000.",
+      "model_answer": "Employer EPF 12% = Rs. 9,600 (1); employer ETF 3% = Rs. 2,400 (1); employee EPF 8% = Rs. 6,400 (1); correct method shown (1)."
+     },
+     {
+      "label": "(iii)",
+      "marks": 4,
+      "text": "Explain two methods of employee development.",
+      "model_answer": "On-the-job training and job rotation (2); off-the-job courses/seminars (2)."
+     },
+     {
+      "label": "(iv)",
+      "marks": 4,
+      "text": "Describe two causes of industrial disputes and one way to resolve them.",
+      "model_answer": "Causes: wage disputes, poor conditions (2); resolution: negotiation/collective bargaining or arbitration (2)."
+     },
+     {
+      "label": "(v)",
+      "marks": 4,
+      "text": "Analyse how good human resource management gives a business a competitive advantage.",
+      "model_answer": "Motivated and skilled staff (1); lower turnover and costs (1); better productivity and service (1); stronger employer brand (1)."
+     }
+    ],
+    "no": 5
+   }
+  ]
+ }
+}

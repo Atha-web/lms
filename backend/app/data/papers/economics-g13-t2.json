@@ -1,0 +1,643 @@
+{
+ "id": "economics-g13-t2",
+ "subject": "economics",
+ "kind": "term",
+ "title": "Grade 13 Economics - Term 2 Test (Original Practice Paper)",
+ "grade": 13,
+ "term": 2,
+ "year_forecast": null,
+ "duration_minutes": 150,
+ "instructions": "The paper has two parts. Paper I: 25 multiple-choice questions (2 marks each, 50 marks). Paper II: five structured/essay questions of 20 marks each; answer any three (60 marks). Calculators are permitted for arithmetic only. All figures are hypothetical.",
+ "blueprint_notes": "Coverage (Grade 13 second third, estimated by period order): Competency 8 levels 8.6-8.8 (nature of the government budget, deficit measures, financing the deficit and public debt, supply promotion policies), Competency 9 (basis of international trade, comparative advantage, protectionism, tariffs and quotas, terms of trade, globalization and regional trading blocs, Sri Lanka's trade pattern and policy) and Competency 10 (balance of payments accounts, strategies for BoP problems, foreign resource gap, foreign investment, exchange rate determination and regimes, effects of exchange rate changes, IMF/World Bank). Sri Lanka's 2022 debt and exchange rate crisis and IMF programme are used as context. Money, banking, externalities and development topics (Term 1/3) are NOT tested. Paper I 25 items x 2 marks; Paper II 5 x 20 marks, answer 3. All numbers original and script-verified.",
+ "paper1": {
+  "instructions": "Answer all 25 questions. Each question has five options and only one is correct. Each question carries 2 marks (Paper I total 50 marks).",
+  "questions": [
+   {
+    "no": 1,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Fiscal policy & public finance",
+    "text": "Government revenue and grants total Rs 3,800 bn and total expenditure is Rs 5,700 bn. The budget deficit is",
+    "options": [
+     "Rs 1,900 bn",
+     "Rs 2,000 bn",
+     "Rs 9,500 bn",
+     "Rs 1,800 bn",
+     "Rs 3,800 bn"
+    ],
+    "answer_index": 0,
+    "explanation": "Deficit = expenditure - revenue and grants = 5,700 - 3,800 = 1,900."
+   },
+   {
+    "no": 2,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Fiscal policy & public finance",
+    "text": "Revenue is Rs 3,000 bn, total expenditure Rs 4,400 bn and interest payments Rs 1,300 bn. The primary balance is",
+    "options": [
+     "a primary surplus of Rs 100 bn",
+     "a primary deficit of Rs 1,400 bn",
+     "a primary deficit of Rs 100 bn",
+     "a primary surplus of Rs 1,300 bn",
+     "a primary deficit of Rs 1,300 bn"
+    ],
+    "answer_index": 2,
+    "explanation": "Primary balance = revenue - (expenditure - interest) = 3,000 - 3,100 = -100."
+   },
+   {
+    "no": 3,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Fiscal policy & public finance",
+    "text": "Financing a budget deficit by borrowing from the central bank (money creation) is most likely to",
+    "options": [
+     "lower the exchange rate pressure",
+     "reduce the money supply",
+     "reduce public debt immediately",
+     "increase inflationary pressure",
+     "have no effect on prices"
+    ],
+    "answer_index": 3,
+    "explanation": "It expands the monetary base without a matching increase in output."
+   },
+   {
+    "no": 4,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Fiscal policy & public finance",
+    "text": "Public debt is Rs 21,000 bn and GDP is Rs 15,000 bn. The debt-to-GDP ratio is",
+    "options": [
+     "140%",
+     "36%",
+     "1.4%",
+     "714%",
+     "71.4%"
+    ],
+    "answer_index": 0,
+    "explanation": "21,000/15,000 x 100 = 140%."
+   },
+   {
+    "no": 5,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Fiscal policy & public finance",
+    "text": "Heavy government borrowing from the domestic market that pushes up interest rates and reduces private investment is called",
+    "options": [
+     "multiplier effect",
+     "import substitution",
+     "fiscal drag",
+     "crowding out",
+     "the accelerator"
+    ],
+    "answer_index": 3,
+    "explanation": "Competition for loanable funds raises interest rates and displaces private spending."
+   },
+   {
+    "no": 6,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Fiscal policy & public finance",
+    "text": "Which of the following is a supply promotion (supply-side) policy?",
+    "options": [
+     "Increasing import quotas",
+     "Imposing a price ceiling on rice",
+     "Investment in vocational training and tax incentives for productive investment",
+     "Raising the policy interest rate",
+     "Printing money to pay salaries"
+    ],
+    "answer_index": 2,
+    "explanation": "Supply-side policies raise productive capacity and efficiency."
+   },
+   {
+    "no": 7,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Sri Lanka economic policy & reforms",
+    "text": "Which of the following is typically a condition of an IMF extended arrangement for a country that has defaulted on its debt?",
+    "options": [
+     "Fiscal consolidation and a path to debt sustainability",
+     "Printing money to finance the deficit",
+     "Banning imports",
+     "Increasing the budget deficit",
+     "Fixing the exchange rate permanently"
+    ],
+    "answer_index": 0,
+    "explanation": "IMF programmes usually require revenue reforms, spending control and debt restructuring to restore sustainability."
+   },
+   {
+    "no": 8,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "International trade theory & policy",
+    "text": "Country A can produce either 10 units of cloth or 5 of wine; Country B can produce either 6 cloth or 4 wine. Country B has a comparative advantage in",
+    "options": [
+     "cloth",
+     "both goods",
+     "wine",
+     "neither good",
+     "cloth and wine equally"
+    ],
+    "answer_index": 2,
+    "explanation": "Opportunity cost of wine: A = 2 cloth, B = 1.5 cloth. B gives up less cloth per wine."
+   },
+   {
+    "no": 9,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "International trade theory & policy",
+    "text": "In the previous example, mutually beneficial trade requires the price of one wine to lie between",
+    "options": [
+     "2 and 3 units of cloth",
+     "0.5 and 0.67 units of cloth",
+     "1 and 1.5 units of cloth",
+     "0 and 1 unit of cloth",
+     "1.5 and 2 units of cloth"
+    ],
+    "answer_index": 4,
+    "explanation": "Each country will trade only at a price better than its own opportunity cost: between 1.5 and 2."
+   },
+   {
+    "no": 10,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "International trade theory & policy",
+    "text": "The export price index is 120 and the import price index is 150. The commodity terms of trade index is",
+    "options": [
+     "125, an improvement",
+     "30, a deterioration",
+     "120, no change",
+     "80, an improvement",
+     "80, a deterioration"
+    ],
+    "answer_index": 4,
+    "explanation": "Terms of trade = export price index / import price index x 100 = 80; fewer imports per unit of export."
+   },
+   {
+    "no": 11,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "International trade theory & policy",
+    "text": "A tariff of Rs 20 per unit is imposed on 300 imported units. Tariff revenue is",
+    "options": [
+     "Rs 300",
+     "Rs 320",
+     "Rs 600",
+     "Rs 15",
+     "Rs 6,000"
+    ],
+    "answer_index": 4,
+    "explanation": "20 x 300 = 6,000."
+   },
+   {
+    "no": 12,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "International trade theory & policy",
+    "text": "The infant industry argument for protection states that",
+    "options": [
+     "new industries need temporary protection until they achieve economies of scale",
+     "all industries should be protected forever",
+     "consumers benefit from tariffs",
+     "exports should be taxed",
+     "imports always cause unemployment"
+    ],
+    "answer_index": 0,
+    "explanation": "Temporary support lets young firms become competitive."
+   },
+   {
+    "no": 13,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "International trade theory & policy",
+    "text": "Compared with a tariff, an import quota",
+    "options": [
+     "increases imports",
+     "does not provide the government with tariff revenue unless licences are auctioned",
+     "always raises more revenue",
+     "lowers the domestic price",
+     "cannot raise domestic prices"
+    ],
+    "answer_index": 1,
+    "explanation": "A quota restricts quantity; the scarcity rent goes to licence holders or foreign suppliers unless auctioned."
+   },
+   {
+    "no": 14,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "International trade theory & policy",
+    "text": "According to the Heckscher-Ohlin theory, a country will export goods that",
+    "options": [
+     "require imported raw materials",
+     "use scarce factors intensively",
+     "have the highest tariffs",
+     "use intensively the factor in which it is relatively abundant",
+     "are cheapest to transport"
+    ],
+    "answer_index": 3,
+    "explanation": "Factor endowments drive comparative advantage."
+   },
+   {
+    "no": 15,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "International economic organisations & globalization",
+    "text": "A free trade area is a group of countries that",
+    "options": [
+     "adopt a common currency",
+     "impose quotas on each other",
+     "merge their governments",
+     "remove tariffs among themselves while each keeps its own tariffs against non-members",
+     "adopt a common external tariff"
+    ],
+    "answer_index": 3,
+    "explanation": "A customs union adds a common external tariff."
+   },
+   {
+    "no": 16,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Balance of payments & exchange rates",
+    "text": "Goods exports 12, goods imports 18, net services +3, net primary income -2, net secondary income (remittances) +7 (US$ bn). The current account balance is",
+    "options": [
+     "+2 bn",
+     "-6 bn",
+     "+12 bn",
+     "+8 bn",
+     "-4 bn"
+    ],
+    "answer_index": 0,
+    "explanation": "-6 + 3 - 2 + 7 = +2."
+   },
+   {
+    "no": 17,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Balance of payments & exchange rates",
+    "text": "Workers' remittances are recorded in the balance of payments under",
+    "options": [
+     "errors and omissions",
+     "merchandise trade",
+     "secondary income in the current account",
+     "the capital account",
+     "the financial account"
+    ],
+    "answer_index": 2,
+    "explanation": "They are current transfers without a return flow."
+   },
+   {
+    "no": 18,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Balance of payments & exchange rates",
+    "text": "Foreign direct investment into Sri Lanka is recorded in the",
+    "options": [
+     "merchandise account",
+     "primary income account",
+     "financial account",
+     "services account",
+     "secondary income"
+    ],
+    "answer_index": 2,
+    "explanation": "It is a cross-border investment flow."
+   },
+   {
+    "no": 19,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Balance of payments & exchange rates",
+    "text": "Current account -1.5, capital account +0.2, financial account net inflow +1.0, errors and omissions 0 (US$ bn). The overall balance is",
+    "options": [
+     "-0.3, so reserves fall",
+     "+2.7, so reserves rise",
+     "0, no change in reserves",
+     "+0.3, so reserves rise",
+     "-1.5, so reserves fall"
+    ],
+    "answer_index": 0,
+    "explanation": "-1.5 + 0.2 + 1.0 = -0.3."
+   },
+   {
+    "no": 20,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Balance of payments & exchange rates",
+    "text": "Imports of goods and services are US$ 20 bn and exports are US$ 14 bn. The foreign resource gap is",
+    "options": [
+     "US$ 6 bn",
+     "US$ 14 bn",
+     "US$ 20 bn",
+     "US$ 34 bn",
+     "US$ 1.4 bn"
+    ],
+    "answer_index": 0,
+    "explanation": "Resource gap = M - X = 6."
+   },
+   {
+    "no": 21,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Balance of payments & exchange rates",
+    "text": "The exchange rate moves from Rs 300 to Rs 360 per US dollar. The US dollar has",
+    "options": [
+     "depreciated by 16.7%",
+     "appreciated by 16.7%",
+     "appreciated by 20% against the rupee",
+     "remained unchanged",
+     "depreciated by 20%"
+    ],
+    "answer_index": 2,
+    "explanation": "(360 - 300)/300 = 20%. The rupee has lost 16.7% of its dollar value."
+   },
+   {
+    "no": 22,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Balance of payments & exchange rates",
+    "text": "A depreciation of the rupee will tend to",
+    "options": [
+     "make exports cheaper in foreign currency and imports dearer in rupees",
+     "reduce the price of imported fuel",
+     "lower domestic inflation immediately",
+     "make imports cheaper",
+     "make exports dearer"
+    ],
+    "answer_index": 0,
+    "explanation": "Foreign buyers pay less in dollars; importers pay more rupees per dollar."
+   },
+   {
+    "no": 23,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Balance of payments & exchange rates",
+    "text": "In a floating exchange rate system, the rate is determined by",
+    "options": [
+     "the demand for and supply of foreign currency in the market",
+     "the central bank's fixed announcement",
+     "the level of reserves only",
+     "the government's budget",
+     "the IMF"
+    ],
+    "answer_index": 0,
+    "explanation": "The market clears without a fixed official target."
+   },
+   {
+    "no": 24,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Balance of payments & exchange rates",
+    "text": "Under a fixed (pegged) exchange rate the central bank must",
+    "options": [
+     "remove all capital controls",
+     "avoid holding reserves",
+     "stop trading currency",
+     "stand ready to buy or sell foreign currency from its reserves",
+     "let the market set the rate"
+    ],
+    "answer_index": 3,
+    "explanation": "Defending the peg requires reserves."
+   },
+   {
+    "no": 25,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "International economic organisations & globalization",
+    "text": "The IMF's main role is to",
+    "options": [
+     "provide balance of payments support and policy surveillance",
+     "issue national currencies",
+     "set tariffs for members",
+     "fix domestic prices",
+     "finance school buildings"
+    ],
+    "answer_index": 0,
+    "explanation": "The World Bank, not the IMF, mainly finances development projects."
+   }
+  ]
+ },
+ "paper2": {
+  "instructions": "Answer any THREE questions. Each question carries 20 marks (Paper II total 60 marks). Draw neat, labelled diagrams where requested.",
+  "answer_n": 3,
+  "questions": [
+   {
+    "no": 1,
+    "marks": 20,
+    "topic": "Fiscal policy & public finance",
+    "text": "Budget data for a year (Rs bn): tax revenue 3,300; non-tax revenue 400; grants 100; recurrent expenditure 4,600 (including interest payments 1,900); capital expenditure and net lending 1,000. GDP is Rs 22,500 bn. The deficit was financed by foreign borrowing 600 and domestic borrowing 1,200 (of which 500 from the banking system and 700 from non-bank sources).",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 3,
+      "text": "Define a budget deficit and calculate it.",
+      "model_answer": "Budget deficit: total expenditure exceeds revenue and grants (1). Revenue and grants = 3,800; expenditure = 5,600; deficit = Rs 1,800 bn (2)."
+     },
+     {
+      "label": "(ii)",
+      "marks": 3,
+      "text": "Calculate the primary balance and explain what it shows.",
+      "model_answer": "Expenditure excluding interest = 5,600 - 1,900 = 3,700; primary balance = 3,800 - 3,700 = +Rs 100 bn surplus (2). Shows the deficit is entirely due to interest costs; current operations are balanced before debt service (1)."
+     },
+     {
+      "label": "(iii)",
+      "marks": 3,
+      "text": "Calculate the current (recurrent) account balance of the budget and comment.",
+      "model_answer": "Revenue (excl. grants) 3,700 - recurrent 4,600 = -Rs 900 bn (2). Government dissaves; borrowing finances some recurrent spending, not just investment (1)."
+     },
+     {
+      "label": "(iv)",
+      "marks": 3,
+      "text": "Express the deficit as a percentage of GDP and the share financed by the banking system.",
+      "model_answer": "1,800/22,500 = 8% (1.5). Banking system 500/1,800 = 27.8% (1.5)."
+     },
+     {
+      "label": "(v)",
+      "marks": 4,
+      "text": "Explain the economic effects of financing a deficit through (a) the central bank and (b) foreign borrowing.",
+      "model_answer": "(a) Central bank financing creates money, raises inflation and may pressure the exchange rate (2). (b) Foreign borrowing adds to external debt and future repayments in foreign currency, but avoids crowding out and money creation; risk of debt distress (2)."
+     },
+     {
+      "label": "(vi)",
+      "marks": 4,
+      "text": "Describe two supply promotion policies to improve the economy's long-run productive capacity.",
+      "model_answer": "Any two, 2 each (policy + how): education/training to raise labour productivity; infrastructure investment; tax incentives or ease of doing business to attract investment; deregulation/competition reform; R&D support."
+     }
+    ]
+   },
+   {
+    "no": 2,
+    "marks": 20,
+    "topic": "International trade theory & policy",
+    "text": "Two countries, X and Y, each have 10 labour-days. Output per labour-day: Country X produces 12 kg of tea or 6 units of cloth; Country Y produces 8 kg of tea or 8 units of cloth. Without trade each country devotes 5 days to each good.",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 3,
+      "text": "Calculate the opportunity cost of one kg of tea in each country.",
+      "model_answer": "X: 6/12 = 0.5 cloth (1.5). Y: 8/8 = 1 cloth (1.5)."
+     },
+     {
+      "label": "(ii)",
+      "marks": 3,
+      "text": "Which country has a comparative advantage in tea and which in cloth? Explain.",
+      "model_answer": "X in tea (lower opportunity cost 0.5 < 1) (1.5). Y in cloth (cost of cloth in Y = 1 tea, in X = 2 tea) (1.5)."
+     },
+     {
+      "label": "(iii)",
+      "marks": 4,
+      "text": "Calculate total world output of tea and cloth without trade and with complete specialisation.",
+      "model_answer": "No trade: X = 60 tea, 30 cloth; Y = 40 tea, 40 cloth; total 100 tea, 70 cloth (2). Specialisation: X 10 x 12 = 120 tea; Y 10 x 8 = 80 cloth (1.5); gain of 20 tea and 10 cloth (0.5)."
+     },
+     {
+      "label": "(iv)",
+      "marks": 4,
+      "text": "The countries trade 40 kg of tea for 30 units of cloth. Show the consumption of each country after trade and its gain.",
+      "model_answer": "X: tea 120 - 40 = 80, cloth 30; gain 20 tea (2). Y: tea 40, cloth 80 - 30 = 50; gain 10 cloth (2)."
+     },
+     {
+      "label": "(v)",
+      "marks": 3,
+      "text": "Between what limits must the terms of trade (cloth per kg of tea) lie for both countries to gain? Is 0.75 within the limits?",
+      "model_answer": "Between 0.5 (X's cost) and 1 (Y's cost) (2). 0.75 lies within, so both gain (1)."
+     },
+     {
+      "label": "(vi)",
+      "marks": 3,
+      "text": "State three limitations of the theory of comparative advantage.",
+      "model_answer": "Any three, 1 each: assumes full employment and no transport cost; ignores economies of scale; resources are not perfectly mobile; ignores terms-of-trade changes and dependence; assumes constant opportunity costs."
+     }
+    ]
+   },
+   {
+    "no": 3,
+    "marks": 20,
+    "topic": "International trade theory & policy",
+    "text": "Sri Lanka's market for a processed food has domestic demand Qd = 1,000 - 10P and domestic supply Qs = -200 + 10P (thousand units, price in Rs). The world price is Rs 40 and Sri Lanka is a small importer.",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 3,
+      "text": "Calculate domestic production, consumption and imports under free trade.",
+      "model_answer": "Qd = 1,000 - 400 = 600 (1); Qs = -200 + 400 = 200 (1); imports 400 thousand units (1)."
+     },
+     {
+      "label": "(ii)",
+      "marks": 3,
+      "text": "A specific tariff of Rs 10 per unit is imposed. Calculate the new domestic price, production, consumption and imports.",
+      "model_answer": "Price = 50 (1). Qd = 500, Qs = 300 (1); imports = 200 thousand units (1)."
+     },
+     {
+      "label": "(iii)",
+      "marks": 3,
+      "text": "Calculate the government's tariff revenue.",
+      "model_answer": "10 x 200 = Rs 2,000 thousand (3)."
+     },
+     {
+      "label": "(iv)",
+      "marks": 4,
+      "text": "Calculate the loss of consumer surplus and the gain of producer surplus caused by the tariff.",
+      "model_answer": "Consumer loss = 10 x 500 + 1/2 x 10 x 100 = 5,000 + 500 = Rs 5,500 thousand (2). Producer gain = 10 x 200 + 1/2 x 10 x 100 = 2,000 + 500 = Rs 2,500 thousand (2)."
+     },
+     {
+      "label": "(v)",
+      "marks": 4,
+      "text": "Calculate the net welfare loss (deadweight loss) and verify your answer.",
+      "model_answer": "DWL = 1/2 x 10 x (300 - 200) + 1/2 x 10 x (600 - 500) = 500 + 500 = Rs 1,000 thousand (2). Check: consumer loss 5,500 = producer gain 2,500 + revenue 2,000 + DWL 1,000 (2)."
+     },
+     {
+      "label": "(vi)",
+      "marks": 3,
+      "text": "State three arguments commonly given for protection and one argument against it.",
+      "model_answer": "For (any three, 2 total): infant industries, national security/food security, protect jobs, reduce dependence, correct BoP deficit, dumping. Against (1): higher consumer prices, inefficiency, retaliation and lost gains from trade."
+     }
+    ]
+   },
+   {
+    "no": 4,
+    "marks": 20,
+    "topic": "Balance of payments & exchange rates",
+    "text": "Balance of payments data (US$ mn): goods exports 12,000; goods imports 18,500; services receipts 4,800; services payments 2,300; net primary income -2,100; net secondary income (mainly workers' remittances) +7,000; capital account +50; financial account net inflows: foreign direct investment +900, portfolio investment -600, other investment +200; errors and omissions -150.",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 3,
+      "text": "Calculate the merchandise trade balance and the net services balance.",
+      "model_answer": "Trade balance = 12,000 - 18,500 = -6,500 (1.5). Services = 4,800 - 2,300 = +2,500 (1.5)."
+     },
+     {
+      "label": "(ii)",
+      "marks": 3,
+      "text": "Calculate the current account balance.",
+      "model_answer": "-6,500 + 2,500 - 2,100 + 7,000 = +US$ 900 mn (3)."
+     },
+     {
+      "label": "(iii)",
+      "marks": 3,
+      "text": "Calculate the overall balance and say what happens to official reserves.",
+      "model_answer": "Financial account = 900 - 600 + 200 = +500 (1). Overall = 900 + 50 + 500 - 150 = +1,300 (1); reserves increase by US$ 1,300 mn (1)."
+     },
+     {
+      "label": "(iv)",
+      "marks": 3,
+      "text": "Explain why net primary income is negative and why remittances matter for Sri Lanka's current account.",
+      "model_answer": "Interest and dividends paid to foreign lenders/investors exceed income received (1.5). Remittances are a large, stable inflow that offsets the goods trade deficit (1.5)."
+     },
+     {
+      "label": "(v)",
+      "marks": 4,
+      "text": "Calculate the foreign resource gap and explain its significance.",
+      "model_answer": "Imports of goods and services = 18,500 + 2,300 = 20,800; exports = 12,000 + 4,800 = 16,800; gap = US$ 4,000 mn (2). It must be financed by remittances/primary income and capital inflows or by drawing down reserves (2)."
+     },
+     {
+      "label": "(vi)",
+      "marks": 4,
+      "text": "Suggest two policies to improve the balance of payments in the long run.",
+      "model_answer": "Any two, 2 each: export diversification and value addition; promote tourism and services exports; import substitution of fuel/food; attract FDI; managing exchange rate competitiveness; reducing budget deficit."
+     }
+    ]
+   },
+   {
+    "no": 5,
+    "marks": 20,
+    "topic": "Balance of payments & exchange rates",
+    "text": "Before the 2022 crisis the exchange rate was Rs 200 per US dollar. After a float it is Rs 300. In the base period the price index was 100 in both Sri Lanka and the US. Later, the US price index is 105 and Sri Lanka's is 150. The real exchange rate is defined as E x P*/P (E = rupees per dollar, P* = foreign price index, P = domestic price index).",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 3,
+      "text": "Calculate the percentage change in the dollar's rupee price and the percentage depreciation of the rupee in dollar terms.",
+      "model_answer": "Dollar appreciation = (300 - 200)/200 = 50% (1.5). Rupee depreciation = (1/200 - 1/300)/(1/200) = 1 - 200/300 = 33.3% (1.5)."
+     },
+     {
+      "label": "(ii)",
+      "marks": 3,
+      "text": "A machine costs US$ 50 and a tea consignment is priced at US$ 20. Calculate their rupee prices before and after the depreciation.",
+      "model_answer": "Machine: 50 x 200 = Rs 10,000 to 50 x 300 = Rs 15,000 (1.5). Tea: 20 x 200 = Rs 4,000 to 20 x 300 = Rs 6,000 (1.5)."
+     },
+     {
+      "label": "(iii)",
+      "marks": 3,
+      "text": "Calculate the real exchange rate in the base period and now and interpret the change.",
+      "model_answer": "Base: 200 x 100/100 = 200; now: 300 x 105/150 = 210 (2). Real depreciation of 5%: Sri Lanka's competitiveness improved only slightly because domestic inflation offset most of the nominal depreciation (1)."
+     },
+     {
+      "label": "(iv)",
+      "marks": 4,
+      "text": "Distinguish between a fixed and a floating exchange rate regime and give one merit and one demerit of each.",
+      "model_answer": "Fixed: authorities maintain a set rate using reserves; merit - certainty; demerit - reserve depletion and misalignment (2). Floating: rate set by market supply and demand; merit - automatic adjustment and reserve savings; demerit - volatility and imported inflation (2)."
+     },
+     {
+      "label": "(v)",
+      "marks": 4,
+      "text": "Explain two consequences of a large rupee depreciation for the Sri Lankan economy.",
+      "model_answer": "Any two, 2 each: imported inflation (fuel, food, medicine); higher rupee burden of foreign debt; export competitiveness (if supply responds); import compression and lower living standards."
+     },
+     {
+      "label": "(vi)",
+      "marks": 3,
+      "text": "Outline the roles of the IMF and the World Bank for a country facing a balance of payments crisis.",
+      "model_answer": "IMF: short-term balance of payments support, policy surveillance and programme conditions (1.5). World Bank: long-term development finance, project and policy support (1.5)."
+     }
+    ]
+   }
+  ]
+ }
+}

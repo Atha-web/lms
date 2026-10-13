@@ -1,0 +1,504 @@
+{
+ "id": "accounting-g13-t1",
+ "subject": "accounting",
+ "kind": "term",
+ "title": "Grade 13 Accounting - Term 1 Test",
+ "grade": 13,
+ "term": 1,
+ "year_forecast": null,
+ "duration_minutes": 180,
+ "instructions": "This paper has two parts. Paper I (25 items, 50 marks, about 60 minutes) and Paper II (4 questions, answer any 3, 75 marks, about 120 minutes). Total 125 marks. Standard assumptions unless a question states otherwise: company income tax 30%; VAT 18%; EPF employer 12% and employee 8% of total earnings; ETF employer 3%. Questions are original and written for classroom practice; they are not past examination questions.",
+ "blueprint_notes": "Coverage: Grade 13 competencies 11.0 (Sri Lanka Accounting Standards: legal background, conceptual framework, accounting estimates, LKAS 2, 16, 37, 10, SLFRS 15 and 16) and 12.0 (limited company: share issues, bonus and rights issues, financial statements, statement of cash flows). Grade 13 has about 287 allotted periods; Term 1 takes the first third by order: competencies 11-12 (117 periods), Term 2 takes 13-14 and Term 3 is a full Grade 12+13 trial. Grade 12 knowledge (sole trader and partnership statements, depreciation, adjustments) is assumed as background. Paper I: 25 items (20 MCQ + 5 short), about half on standards and company accounts, as in the real Paper I mix. Paper II: four 25-mark questions (company statements, share capital, cash flows, standards); answer any three. Company financial statements and cash flows carry the highest forecast likelihood. Original questions; no past-paper wording or figures.",
+ "paper1": {
+  "instructions": "Answer all 25 questions. Questions 1-20 are multiple choice: choose the one correct option from the five given. Questions 21-25 are short-answer or calculation items: write the answer and show brief working. Each question carries 2 marks (total 50 marks). All amounts are in Sri Lankan rupees (Rs.). Calculators may be used.",
+  "questions": [
+   {
+    "no": 1,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Inventory valuation",
+    "text": "Under LKAS 2 (Inventories), which of the following costs is EXCLUDED from the cost of inventory?",
+    "options": [
+     "Import duties on purchased raw materials",
+     "Selling and distribution costs",
+     "Conversion costs such as direct labour",
+     "Transport cost to bring goods to the warehouse",
+     "Production overheads allocated on normal capacity"
+    ],
+    "answer_index": 1,
+    "explanation": "Selling costs and abnormal waste are expensed; purchase, conversion and other costs of bringing inventory to its present location and condition are included."
+   },
+   {
+    "no": 2,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Depreciation & PPE",
+    "text": "A machine is purchased at an invoice price of Rs. 2,400,000, less trade discount Rs. 200,000. Import duty was Rs. 150,000, installation Rs. 80,000, staff training Rs. 40,000 and the opening ceremony cost Rs. 25,000. At what amount is the machine initially recognised under LKAS 16?",
+    "options": [
+     "Rs. 2,470,000",
+     "Rs. 2,495,000",
+     "Rs. 2,630,000",
+     "Rs. 2,280,000",
+     "Rs. 2,430,000"
+    ],
+    "answer_index": 4,
+    "explanation": "Cost = 2,400,000 - 200,000 + 150,000 + 80,000 = 2,430,000; training and ceremony are expensed."
+   },
+   {
+    "no": 3,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Other accounting standards (LKAS/SLFRS)",
+    "text": "A company changes the estimated useful life of a machine from 10 years to 8 years. Under LKAS 8, this change is accounted for:",
+    "options": [
+     "Retrospectively by restating prior year profits",
+     "By adjusting opening retained earnings only",
+     "Prospectively in the current and future periods",
+     "As a prior period error",
+     "It is not permitted"
+    ],
+    "answer_index": 2,
+    "explanation": "A change in an accounting estimate affects the current and future periods; prior periods are not restated."
+   },
+   {
+    "no": 4,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Other accounting standards (LKAS/SLFRS)",
+    "text": "Which of the following is an ADJUSTING event after the reporting period under LKAS 10?",
+    "options": [
+     "The insolvency of a customer, after the reporting date, whose balance was outstanding at the reporting date",
+     "A fire destroying a warehouse after the reporting date",
+     "A decline in market value of investments after the reporting date",
+     "The declaration of an ordinary dividend after the reporting date",
+     "A major business combination after the reporting date"
+    ],
+    "answer_index": 0,
+    "explanation": "The customer's insolvency confirms a condition that existed at the reporting date, so the receivable is adjusted."
+   },
+   {
+    "no": 5,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Other accounting standards (LKAS/SLFRS)",
+    "text": "Under LKAS 37, a provision is recognised only when:",
+    "options": [
+     "An outflow of resources is merely possible",
+     "The management intends to spend money in the future",
+     "The obligation depends on the outcome of a future event outside the entity's control",
+     "There is a present obligation from a past event, an outflow is probable, and a reliable estimate can be made",
+     "A reliable estimate cannot be made but the amount is large"
+    ],
+    "answer_index": 3,
+    "explanation": "All three recognition criteria must be satisfied."
+   },
+   {
+    "no": 6,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Other accounting standards (LKAS/SLFRS)",
+    "text": "Which pair are the two fundamental qualitative characteristics of useful financial information in the Conceptual Framework?",
+    "options": [
+     "Comparability and timeliness",
+     "Relevance and faithful representation",
+     "Understandability and verifiability",
+     "Prudence and materiality",
+     "Reliability and comparability"
+    ],
+    "answer_index": 1,
+    "explanation": "Comparability, verifiability, timeliness and understandability are enhancing characteristics."
+   },
+   {
+    "no": 7,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Other accounting standards (LKAS/SLFRS)",
+    "text": "Under SLFRS 15, an entity recognises revenue when:",
+    "options": [
+     "Cash is received from the customer",
+     "The contract is signed",
+     "An invoice is printed",
+     "The goods leave the factory regardless of the contract terms",
+     "It satisfies a performance obligation by transferring control of goods or services to the customer"
+    ],
+    "answer_index": 4,
+    "explanation": "Revenue follows transfer of control, not cash receipt or invoicing."
+   },
+   {
+    "no": 8,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Hire purchase & leases",
+    "text": "A lessee agrees to pay Rs. 120,000 at the end of each year for 3 years. The discount rate is 8% (annuity factor for 3 years: 2.5771). Under SLFRS 16, at what amount is the lease liability initially recognised?",
+    "options": [
+     "Rs. 360,000",
+     "Rs. 333,992.16",
+     "Rs. 309,252",
+     "Rs. 1,500,000",
+     "Rs. 240,000"
+    ],
+    "answer_index": 2,
+    "explanation": "120,000 x 2.5771 = 309,252 (present value of the lease payments)."
+   },
+   {
+    "no": 9,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Company - share capital & equity transactions",
+    "text": "A company issues 200,000 ordinary shares at Rs. 45 each, fully paid on application, and the money is received. By how much does stated capital increase?",
+    "options": [
+     "Rs. 9,000,000",
+     "Rs. 2,000,000",
+     "Rs. 9,200,000",
+     "Rs. 4,500,000",
+     "No change; the amount goes to retained earnings"
+    ],
+    "answer_index": 0,
+    "explanation": "200,000 x 45 = 9,000,000."
+   },
+   {
+    "no": 10,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Company - share capital & equity transactions",
+    "text": "A company with 500,000 shares makes a bonus issue of 1 share for every 5 held, valued at Rs. 20 per share, out of retained earnings. What is the effect?",
+    "options": [
+     "Stated capital increases by Rs. 2,000,000 and bank increases by Rs. 2,000,000",
+     "Retained earnings increase by Rs. 2,000,000",
+     "Total equity increases by Rs. 2,000,000",
+     "Stated capital increases and retained earnings decrease by Rs. 2,000,000",
+     "Total equity decreases by the same amount"
+    ],
+    "answer_index": 3,
+    "explanation": "100,000 new shares x 20 = 2,000,000 transferred within equity; total equity is unchanged and no cash moves."
+   },
+   {
+    "no": 11,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Company - share capital & equity transactions",
+    "text": "A rights issue of 1 share for every 4 held is made at Rs. 30 per share to holders of 800,000 shares. If all rights are taken up, the cash received is:",
+    "options": [
+     "Rs. 24,000,000",
+     "Rs. 6,000,000",
+     "Rs. 3,000,000",
+     "Rs. 2,000,000",
+     "Rs. 30,000,000"
+    ],
+    "answer_index": 1,
+    "explanation": "200,000 new shares x 30 = 6,000,000."
+   },
+   {
+    "no": 12,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Company - share capital & equity transactions",
+    "text": "A final dividend of Rs. 3 per share on 600,000 shares is declared by the directors on 20 January after a 31 December year end. In the 31 December financial statements:",
+    "options": [
+     "A liability of Rs. 1,800,000 is recognised",
+     "The dividend reduces retained earnings at 31 December",
+     "It is an adjusting event",
+     "Stated capital is reduced by Rs. 1,800,000",
+     "No liability is recognised; the dividend is disclosed in the notes"
+    ],
+    "answer_index": 4,
+    "explanation": "Dividends declared after the reporting period are not liabilities at the reporting date (LKAS 10)."
+   },
+   {
+    "no": 13,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Company - financial statements",
+    "text": "Profit before tax is Rs. 1,800,000. Disallowable expenses are Rs. 200,000 and capital allowances exceed accounting depreciation by Rs. 120,000. Tax rate 30%. What is the income tax payable?",
+    "options": [
+     "Rs. 540,000",
+     "Rs. 636,000",
+     "Rs. 564,000",
+     "Rs. 480,000",
+     "Rs. 600,000"
+    ],
+    "answer_index": 2,
+    "explanation": "Taxable profit = 1,800,000 + 200,000 - 120,000 = 1,880,000; x 30% = 564,000."
+   },
+   {
+    "no": 14,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Company - financial statements",
+    "text": "Opening retained earnings Rs. 1,200,000; profit for the year Rs. 780,000; dividends declared Rs. 300,000. The closing retained earnings in the statement of changes in equity are:",
+    "options": [
+     "Rs. 1,680,000",
+     "Rs. 1,980,000",
+     "Rs. 2,280,000",
+     "Rs. 1,380,000",
+     "Rs. 780,000"
+    ],
+    "answer_index": 0,
+    "explanation": "1,200,000 + 780,000 - 300,000 = 1,680,000."
+   },
+   {
+    "no": 15,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Company - financial statements",
+    "text": "A revaluation surplus on land is presented in:",
+    "options": [
+     "Profit or loss as income",
+     "The statement of cash flows as an operating inflow",
+     "Retained earnings directly as a prior year adjustment",
+     "Other comprehensive income, accumulated in a revaluation reserve in equity",
+     "The notes only, with no accounting entry"
+    ],
+    "answer_index": 3,
+    "explanation": "Under LKAS 16, a revaluation increase goes to OCI and the revaluation surplus unless it reverses a previous decrease."
+   },
+   {
+    "no": 16,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Company - financial statements",
+    "text": "A bank loan of Rs. 800,000 is repayable in 8 months' time. In the statement of financial position it is shown as:",
+    "options": [
+     "A non-current liability",
+     "A current liability",
+     "Part of equity",
+     "A deduction from cash",
+     "A contingent liability"
+    ],
+    "answer_index": 1,
+    "explanation": "A liability due within 12 months of the reporting date is current."
+   },
+   {
+    "no": 17,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Statement of cash flows",
+    "text": "Profit before tax Rs. 640,000; depreciation Rs. 120,000; interest expense Rs. 45,000; increase in receivables Rs. 60,000; increase in payables Rs. 30,000; increase in inventory Rs. 25,000. What is the cash generated from operations (indirect method)?",
+    "options": [
+     "Rs. 805,000",
+     "Rs. 870,000",
+     "Rs. 660,000",
+     "Rs. 690,000",
+     "Rs. 750,000"
+    ],
+    "answer_index": 4,
+    "explanation": "640,000 + 120,000 + 45,000 - 60,000 + 30,000 - 25,000 = 750,000."
+   },
+   {
+    "no": 18,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Statement of cash flows",
+    "text": "Which of the following is classified as a FINANCING activity in the statement of cash flows?",
+    "options": [
+     "Purchase of plant for cash",
+     "Cash received from customers",
+     "Proceeds from the issue of ordinary shares",
+     "Proceeds from the sale of equipment",
+     "Payment to suppliers"
+    ],
+    "answer_index": 2,
+    "explanation": "Share issues and repayment of borrowings relate to the funding of the entity."
+   },
+   {
+    "no": 19,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Statement of cash flows",
+    "text": "During the year a company issued shares for Rs. 1,000,000, repaid a loan of Rs. 400,000 and paid dividends of Rs. 150,000. What is the net cash flow from financing activities?",
+    "options": [
+     "Rs. 450,000 inflow",
+     "Rs. 750,000 inflow",
+     "Rs. 1,250,000 inflow",
+     "Rs. -450,000 outflow",
+     "Rs. 1,000,000 inflow"
+    ],
+    "answer_index": 0,
+    "explanation": "1,000,000 - 400,000 - 150,000 = 450,000."
+   },
+   {
+    "no": 20,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Other accounting standards (LKAS/SLFRS)",
+    "text": "A company changes its inventory cost formula from weighted average to FIFO because the new method gives more relevant information. Under LKAS 8 this is:",
+    "options": [
+     "A change in accounting estimate applied prospectively",
+     "A prior period error",
+     "A non-adjusting event",
+     "A change in accounting policy applied retrospectively",
+     "Not permitted under any circumstances"
+    ],
+    "answer_index": 3,
+    "explanation": "A voluntary policy change is applied as if it had always been used, with comparatives restated."
+   },
+   {
+    "no": 21,
+    "type": "short",
+    "marks": 2,
+    "topic": "Hire purchase & leases",
+    "text": "Using the lease in item 8 (liability 309,252, rate 8%, payment Rs. 120,000 at year end), calculate the first-year interest and the lease liability at the end of year 1 (to the nearest rupee).",
+    "model_answer": "Interest = 309,252 x 8% = Rs. 24,740. Closing liability = 309,252 + 24,740 - 120,000 = Rs. 213,992.",
+    "explanation": "Liability + interest - payment."
+   },
+   {
+    "no": 22,
+    "type": "short",
+    "marks": 2,
+    "topic": "Company - share capital & equity transactions",
+    "text": "A company issues 100,000 ordinary shares at Rs. 60 each, payable in full, and receives the money in the bank. Write the journal entry.",
+    "model_answer": "Dr Bank 6,000,000; Cr Stated capital 6,000,000.",
+    "explanation": "100,000 x 60 = 6,000,000."
+   },
+   {
+    "no": 23,
+    "type": "short",
+    "marks": 2,
+    "topic": "Other accounting standards (LKAS/SLFRS)",
+    "text": "A company is being sued. Its lawyers say it is probable (about 70%) that it will lose and have to pay about Rs. 2,500,000. State how this is treated under LKAS 37 and give the entry.",
+    "model_answer": "Recognise a provision because there is a present obligation, an outflow is probable and the amount is reliably estimated. Dr Legal expense (profit or loss) 2,500,000; Cr Provision for litigation 2,500,000.",
+    "explanation": "If only possible, disclose a contingent liability; if remote, do nothing."
+   },
+   {
+    "no": 24,
+    "type": "short",
+    "marks": 2,
+    "topic": "Company - financial statements",
+    "text": "Profit before tax is Rs. 1,500,000, including depreciation Rs. 200,000 and entertainment Rs. 40,000 (not deductible). Capital allowances are Rs. 260,000. Tax rate 30%. Calculate taxable profit and the tax payable.",
+    "model_answer": "Taxable profit = 1,500,000 + 200,000 - 260,000 + 40,000 = Rs. 1,480,000; tax = 30% x 1,480,000 = Rs. 444,000.",
+    "explanation": "Add back depreciation and non-deductible items; deduct capital allowances."
+   },
+   {
+    "no": 25,
+    "type": "short",
+    "marks": 2,
+    "topic": "Statement of cash flows",
+    "text": "Net cash from operating activities was Rs. 520,000; net cash used in investing activities Rs. 310,000; net cash from financing activities Rs. 90,000. Cash and cash equivalents at the start of the year were Rs. 130,000. Calculate the closing cash and cash equivalents.",
+    "model_answer": "Net increase = 520,000 - 310,000 + 90,000 = 300,000. Closing = 130,000 + 300,000 = Rs. 430,000.",
+    "explanation": "Opening balance plus the net change."
+   }
+  ]
+ },
+ "paper2": {
+  "instructions": "Answer any THREE of the four questions. Each question carries 25 marks (total 75 marks). Show all workings clearly; marks are awarded for method as well as for the final answer. Use the stated assumptions where a rate is not given in the question. Names of businesses and persons are fictitious.",
+  "answer_n": 3,
+  "questions": [
+   {
+    "no": 1,
+    "marks": 25,
+    "topic": "Company - financial statements",
+    "text": "The trial balance of Lanka Plastics PLC at 31 December is below. Income tax is 30%.\nAccount | Dr (Rs.) | Cr (Rs.)\nInventory at 1 January | 420,000 | \nPurchases | 4,860,000 | \nCarriage inwards | 40,000 | \nDistribution costs | 610,000 | \nAdministrative expenses | 785,000 | \nDebenture interest paid | 90,000 | \nLand (at cost) | 4,000,000 | \nBuildings (at cost) | 2,000,000 | \nPlant (at cost) | 3,200,000 | \nVehicles (at cost) | 1,500,000 | \nTrade receivables | 880,000 | \nBank | 365,000 | \nInterim dividend paid | 240,000 | \nRevenue |  | 8,420,000\nStated capital (1,000,000 shares) |  | 5,000,000\nAccumulated depreciation - buildings |  | 400,000\nAccumulated depreciation - plant |  | 1,000,000\nAccumulated depreciation - vehicles |  | 450,000\nTrade payables |  | 520,000\n10% debentures |  | 1,800,000\nAllowance for doubtful debts |  | 20,000\nRetained earnings at 1 January |  | 1,380,000\nTotal | 18,990,000 | 18,990,000\nAdjustments:\n1. Closing inventory is Rs. 465,000.\n2. Depreciation: buildings 2% on cost (administrative); plant 10% on cost (cost of sales); vehicles 20% on carrying amount (distribution). Land is not depreciated.\n3. Land is revalued to Rs. 4,800,000 at the year end.\n4. The allowance for doubtful debts is to be 5% of trade receivables (administrative).\n5. Audit fee of Rs. 35,000 is accrued (administrative). The second half-year's debenture interest of Rs. 90,000 is unpaid.\n6. Income tax expense is to be 30% of profit before tax.\n7. A final dividend of Rs. 360,000 was proposed by the directors on 15 January of the following year.",
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 12,
+      "text": "Prepare the statement of profit or loss and other comprehensive income for the year ended 31 December.",
+      "model_answer": "Item |  | Rs.\nRevenue |  | 8,420,000\nCost of sales (420,000 + 4,860,000 + 40,000 + plant depreciation 320,000 - 465,000) |  | (5,175,000)\nGross profit |  | 3,245,000\nDistribution costs (610,000 + vehicle depreciation 210,000) |  | (820,000)\nAdministrative expenses (785,000 + building depreciation 40,000 + allowance increase 24,000 + audit fee 35,000) |  | (884,000)\nFinance costs (debenture interest 90,000 + 90,000 accrued) |  | (180,000)\nProfit before tax |  | 1,361,000\nIncome tax expense (30%) |  | (408,300)\nProfit for the year |  | 952,700\nOther comprehensive income: revaluation surplus on land (4,800,000 - 4,000,000) |  | 800,000\nTotal comprehensive income for the year |  | 1,752,700\nMarks: cost of sales 3; gross profit 1; distribution 1.5; administrative 2; finance costs 1; profit before tax 0.5; tax 1; profit for the year 0.5; OCI and total comprehensive income 1.5. Total 12."
+     },
+     {
+      "label": "(b)",
+      "marks": 13,
+      "text": "Prepare the statement of financial position at 31 December, and state how the proposed final dividend is treated.",
+      "model_answer": "Item | Rs.\nASSETS | \nNon-current assets | \nLand (revalued) | 4,800,000\nBuildings (2,000,000 - 400,000 - 40,000) | 1,560,000\nPlant (3,200,000 - 1,000,000 - 320,000) | 1,880,000\nVehicles (1,500,000 - 450,000 - 210,000) | 840,000\n | 9,080,000\nCurrent assets | \nInventory | 465,000\nTrade receivables (880,000 - allowance 44,000) | 836,000\nBank | 365,000\n | 1,666,000\nTotal assets | 10,746,000\nEQUITY AND LIABILITIES | \nEquity | \nStated capital | 5,000,000\nRevaluation reserve | 800,000\nRetained earnings (1,380,000 + 952,700 - 240,000) | 2,092,700\nTotal equity | 7,892,700\nNon-current liability: 10% debentures | 1,800,000\nCurrent liabilities | \nTrade payables | 520,000\nAccrued expenses (audit 35,000 + interest 90,000) | 125,000\nIncome tax payable | 408,300\n | 1,053,300\nTotal equity and liabilities | 10,746,000\nThe proposed final dividend of Rs. 360,000 is not recognised as a liability at 31 December because it was declared after the reporting date (a non-adjusting event, LKAS 10); it is disclosed in the notes (2 marks).\nMarks: non-current assets 3; current assets 2; equity 3; debentures 1; current liabilities 2; totals and layout 1; dividend treatment 1 (explanation) so total 13."
+     }
+    ]
+   },
+   {
+    "no": 2,
+    "marks": 25,
+    "topic": "Company - share capital & equity transactions",
+    "text": "Mahaweli Beverages PLC's equity at 1 January was: stated capital Rs. 12,000,000 (800,000 ordinary shares); revaluation reserve Rs. 600,000; retained earnings Rs. 3,400,000.\nDuring the year: (1) on 1 March the company issued 200,000 ordinary shares at Rs. 25 each for cash, and paid issue costs of Rs. 120,000 in cash; (2) on 1 June a bonus issue of 1 share for every 5 held was made, the shares being valued at Rs. 15 each and the amount taken from retained earnings; (3) on 1 September a rights issue of 1 share for every 5 held was made at Rs. 30 per share, and all rights were taken up; (4) the profit for the year was Rs. 1,150,000; no dividends were paid. Before the rights issue the market price was Rs. 50 per share.",
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "text": "Prepare the journal entries for the share issue on 1 March, including the issue costs.",
+      "model_answer": "Dr Bank 5,000,000; Cr Stated capital 5,000,000 (200,000 x 25) (2.5 marks).\nDr Stated capital 120,000; Cr Bank 120,000 (issue costs are deducted from stated capital) (2.5 marks). Net increase in stated capital = Rs. 4,880,000."
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "text": "Prepare the journal entry for the bonus issue and state its effect on total equity.",
+      "model_answer": "Shares after the March issue = 1,000,000; bonus shares = 1,000,000 / 5 = 200,000; value = 200,000 x 15 = Rs. 3,000,000. Dr Retained earnings 3,000,000; Cr Stated capital 3,000,000 (3 marks). Total equity is unchanged because the transfer is within equity (1 mark)."
+     },
+     {
+      "label": "(c)",
+      "marks": 7,
+      "text": "Prepare the journal entry for the rights issue, and calculate the theoretical ex-rights price per share and the value of one right. The market price before the rights issue (cum-rights) was Rs. 50.",
+      "model_answer": "Shares before the rights issue = 1,200,000; new shares = 1,200,000 / 5 = 240,000; cash at Rs. 30 = Rs. 7,200,000. Dr Bank 7,200,000; Cr Stated capital 7,200,000 (3 marks).\nTheoretical ex-rights price = (5 x 50 + 1 x 30) / 6 = 280 / 6 = Rs. 46.67 (2 marks). Value of one right = 50 - 46.67 = Rs. 3.33 per existing share (2 marks)."
+     },
+     {
+      "label": "(d)",
+      "marks": 6,
+      "text": "Prepare the equity section of the statement of financial position at 31 December and the number of shares in issue.",
+      "model_answer": "Item | Rs.\nStated capital (1,440,000 shares): 12,000,000 + 4,880,000 + 3,000,000 + 7,200,000 | 27,080,000\nRevaluation reserve | 600,000\nRetained earnings: 3,400,000 - 3,000,000 + 1,150,000 | 1,550,000\nTotal equity | 29,230,000\nShares: 800,000 + 200,000 + 200,000 + 240,000 = 1,440,000. Marks: stated capital 3; revaluation reserve 0.5; retained earnings 1.5; total 0.5; shares 0.5."
+     },
+     {
+      "label": "(e)",
+      "marks": 3,
+      "text": "Distinguish between a bonus issue and a rights issue (three points).",
+      "model_answer": "Cash: a bonus issue brings in no cash while a rights issue raises cash at the stated price (1 mark). Equity: a bonus issue only transfers amounts within equity (retained earnings or reserves into stated capital) so total equity is unchanged; a rights issue increases total equity (1 mark). Holder's choice: bonus shares are given free in proportion to existing holdings; rights holders must pay to take up their shares or may sell the right (1 mark)."
+     }
+    ]
+   },
+   {
+    "no": 3,
+    "marks": 25,
+    "topic": "Statement of cash flows",
+    "text": "The statement of financial position of Kandy Foods Ltd at 31 December in two successive years is given below (Rs.), with additional information.\nItem | Year 0 | Year 1\nProperty, plant and equipment (carrying amount) | 2,362,000 | 2,486,000\nInventory | 310,000 | 356,000\nTrade receivables | 245,000 | 289,000\nCash and cash equivalents | 75,000 | 385,000\nTotal assets | 2,992,000 | 3,516,000\nStated capital | 1,500,000 | 1,800,000\nRetained earnings | 640,000 | 964,000\nLoan (non-current) | 600,000 | 450,000\nTrade payables | 190,000 | 224,000\nIncome tax payable | 62,000 | 78,000\nTotal equity and liabilities | 2,992,000 | 3,516,000\nAdditional information for Year 1: (1) profit before tax Rs. 720,000 after charging depreciation Rs. 210,000, interest expense Rs. 66,000 (all paid in cash) and crediting a profit on sale of equipment Rs. 14,000; (2) income tax expense Rs. 216,000; (3) equipment with a carrying amount of Rs. 86,000 was sold for Rs. 100,000 cash; new property, plant and equipment was bought for cash; (4) shares were issued for cash; Rs. 150,000 of the loan was repaid; (5) dividends of Rs. 180,000 were declared and paid in the year.",
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "text": "Calculate (i) the income tax paid, (ii) the purchases of property, plant and equipment, and (iii) the dividends paid and check them against the retained earnings movement.",
+      "model_answer": "(i) Tax paid = opening payable 62,000 + charge 216,000 - closing payable 78,000 = Rs. 200,000 (2).\n(ii) PPE: opening 2,362,000 - depreciation 210,000 - disposal 86,000 + additions = closing 2,486,000; additions = Rs. 420,000 (2).\n(iii) Retained earnings: 640,000 + profit after tax (720,000 - 216,000 = 504,000) - dividends = 964,000; dividends = Rs. 180,000 (2)."
+     },
+     {
+      "label": "(b)",
+      "marks": 14,
+      "text": "Prepare the statement of cash flows for Year 1 using the indirect method.",
+      "model_answer": "Item | Rs.\nProfit before tax | 720,000\nAdd: depreciation | 210,000\nAdd: interest expense | 66,000\nLess: profit on sale of equipment | (14,000)\nOperating profit before working capital changes | 982,000\nIncrease in inventory | (46,000)\nIncrease in trade receivables | (44,000)\nIncrease in trade payables | 34,000\nCash generated from operations | 926,000\nInterest paid | (66,000)\nIncome tax paid | (200,000)\nNet cash from operating activities | 660,000\nPurchase of PPE | (420,000)\nProceeds from sale of equipment | 100,000\nNet cash used in investing activities | (320,000)\nProceeds from issue of shares | 300,000\nRepayment of loan | (150,000)\nDividends paid | (180,000)\nNet cash used in financing activities | (30,000)\nNet increase in cash and cash equivalents | 310,000\nCash at beginning of year | 75,000\nCash at end of year | 385,000\nThe closing cash 385,000 agrees with the statement of financial position. Marks: adjustments for non-cash items 3; working capital changes 3; interest and tax paid 2; investing 2; financing 2.5; net increase and closing agreement 1.5. Total 14."
+     },
+     {
+      "label": "(c)",
+      "marks": 5,
+      "text": "Explain briefly two reasons why profit before tax differs from the net cash generated from operating activities.",
+      "model_answer": "Any two of the following, 2.5 marks each (1.5 for the reason plus 1 for the link to the data): (1) Non-cash charges such as depreciation (210,000) reduce profit but not cash, so they are added back. (2) Working capital: receivables grew by 44,000 and inventory by 46,000, so profit was earned but cash was not yet received or was tied up in inventory, while payables grew by 34,000 which delayed cash payments. (3) Tax and interest are paid on a different basis from the charge (tax paid 200,000 against a charge of 216,000). (4) Profit on disposal is included in investing proceeds, not operating cash flow."
+     }
+    ]
+   },
+   {
+    "no": 4,
+    "marks": 25,
+    "topic": "Other accounting standards (LKAS/SLFRS)",
+    "text": "Part 1 (inventory). Hela Hardware's year-end inventory consists of three lines: A cost Rs. 340,000, estimated selling price Rs. 395,000; B cost Rs. 520,000, estimated selling price Rs. 600,000, selling costs Rs. 95,000; C cost Rs. 270,000, estimated selling price Rs. 300,000, costs to complete Rs. 50,000 and selling costs Rs. 15,000.\nPart 2 (property, plant and equipment). On 1 July the company bought a machine with a list price of Rs. 3,200,000, less a 5% trade discount, plus import duty Rs. 240,000, freight Rs. 60,000, installation Rs. 90,000, testing Rs. 30,000, staff training Rs. 45,000 and general administration costs allocated of Rs. 55,000. The residual value is Rs. 460,000 and the life is 8 years (straight line, time-apportioned). At 31 December the machine is revalued to Rs. 3,700,000.\nPart 3 (lease). On 1 January the company leased a delivery truck for 4 years at Rs. 250,000 payable at the end of each year. The rate implicit in the lease is 10% (annuity factor for 4 years 3.1699). The right-of-use asset is depreciated over the lease term on a straight-line basis.\nPart 4 (events after the reporting period). Between the year end and the date of authorisation of the statements: (i) a customer whose Rs. 140,000 balance was outstanding at the year end was declared insolvent; (ii) a fire destroyed a warehouse; (iii) inventory counted at the year end was sold at below cost; (iv) the directors declared a final dividend; (v) a court case existing at the year end was settled for more than the provision made.",
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "text": "Value the inventory in accordance with LKAS 2 and state the amount of any write-down.",
+      "model_answer": "Line | Cost | Net realisable value | Lower of cost and NRV | Write-down\nA | 340,000 | 395,000 | 340,000 | 0\nB | 520,000 | 505,000 | 505,000 | 15,000\nC | 270,000 | 235,000 | 235,000 | 35,000\nTotal | 1,130,000 |  | 1,080,000 | 50,000\nNRV: A = 395,000; B = 600,000 - 95,000 = 505,000; C = 300,000 - 50,000 - 15,000 = 235,000. Inventory = Rs. 1,080,000; write-down = Rs. 50,000 (charged to cost of sales). Marks: NRV calculations 3; lower of cost and NRV 2; write-down 1."
+     },
+     {
+      "label": "(b)",
+      "marks": 6,
+      "text": "Calculate the cost of the machine, the depreciation for the year, and the revaluation surplus at 31 December.",
+      "model_answer": "Cost = 3,200,000 - 160,000 discount + 240,000 + 60,000 + 90,000 + 30,000 = Rs. 3,460,000; training and administration costs are expensed (3 marks).\nAnnual depreciation = (3,460,000 - 460,000) / 8 = 375,000; for 6 months = Rs. 187,500 (1.5 marks).\nCarrying amount 3,272,500; revaluation surplus = 3,700,000 - 3,272,500 = Rs. 427,500, shown in other comprehensive income and the revaluation reserve (1.5 marks)."
+     },
+     {
+      "label": "(c)",
+      "marks": 8,
+      "text": "Calculate the initial lease liability, the interest for year 1, the closing liability, its current and non-current split, and the right-of-use depreciation for year 1.",
+      "model_answer": "Initial liability = 250,000 x 3.1699 = Rs. 792,475 (right-of-use asset also 792,475) (2 marks).\nYear-1 interest = 10% x 792,475 = Rs. 79,248 (1.5).\nClosing liability = 792,475 + 79,248 - 250,000 = Rs. 621,723 (1.5).\nYear-2 interest = 10% x 621,723 = 62,172; current portion = payment 250,000 - interest 62,172 = Rs. 187,828; non-current = 621,723 - 187,828 = Rs. 433,895 (2).\nRight-of-use depreciation = 792,475 / 4 = Rs. 198,118 (1)."
+     },
+     {
+      "label": "(d)",
+      "marks": 5,
+      "text": "Classify each event in Part 4 as an adjusting or a non-adjusting event and state the accounting treatment.",
+      "model_answer": "(i) Adjusting: insolvency confirms the debt was impaired at the year end; write off or provide for the 140,000 (1). (ii) Non-adjusting: the fire arose after the reporting date; disclose if material (1). (iii) Adjusting: the sale at below cost gives evidence of net realisable value at the year end; write inventory down (1). (iv) Non-adjusting: no liability at the year end; disclose the dividend (1). (v) Adjusting: confirms a present obligation at the year end; adjust the provision (1)."
+     }
+    ]
+   }
+  ]
+ }
+}

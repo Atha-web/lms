@@ -1,0 +1,623 @@
+{
+ "id": "business-studies-g12-t2",
+ "subject": "business-studies",
+ "kind": "term",
+ "title": "Business Studies Grade 12 Term 2 Test",
+ "grade": 12,
+ "term": 2,
+ "year_forecast": null,
+ "duration_minutes": 150,
+ "instructions": "Paper I (60 marks, 30 items, 2 marks each) and Paper II (answer any 3 of 5 questions, 20 marks each = 60 marks). Total 120 marks. All answers must be in your own words. Original practice paper; not an official examination paper.",
+ "blueprint_notes": "Coverage: Grade 12 competencies 4.0 (business organisations, 40 periods), 5.0 (entrepreneurship, 20), 6.0 (small and medium businesses, 15) and 7.0 (money and financial institutions, 40) = 115 of 300 periods, the second third of the grade; Term 1 content (competencies 1-3) may be assumed knowledge but is not directly tested. Paper I: 20 MCQ + 10 short items, 2 marks each. Paper II: 5 questions x 20 marks, answer 3; Q1, Q2 and Q4 are scenario based, Q1 includes a profit-sharing calculation. Original questions.",
+ "paper1": {
+  "instructions": "Answer all 30 items. Items 1-20: choose the one correct option (2 marks each). Items 21-30: short written answers (2 marks each).",
+  "questions": [
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Forms of business organisations",
+    "text": "Which is the main limitation of a sole proprietorship?",
+    "options": [
+     "Heavy legal formalities",
+     "Unlimited liability of the owner",
+     "Separate legal personality",
+     "Profit sharing among many owners",
+     "Perpetual succession"
+    ],
+    "answer_index": 1,
+    "explanation": "The owner and business are one person in law, so personal assets are exposed to business debts.",
+    "no": 1
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Forms of business organisations",
+    "text": "A key difference between a partnership and a company is that a company",
+    "options": [
+     "has no owners",
+     "has a separate legal personality",
+     "pays no tax",
+     "cannot own property",
+     "has unlimited liability for every member"
+    ],
+    "answer_index": 1,
+    "explanation": "A registered company is a legal person distinct from its shareholders.",
+    "no": 2
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Forms of business organisations",
+    "text": "Under Sri Lankan law, the name of a private limited company must end with",
+    "options": [
+     "Ltd.",
+     "(Pvt) Ltd",
+     "PLC",
+     "& Co.",
+     "Co-op"
+    ],
+    "answer_index": 1,
+    "explanation": "A private company's name ends with '(Private) Limited' / '(Pvt) Ltd'; PLC is for public companies.",
+    "no": 3
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Forms of business organisations",
+    "text": "Which statement about a public limited company is correct?",
+    "options": [
+     "Shares cannot be sold to the public",
+     "Shares may be offered to the public and listed on the stock exchange",
+     "It must have fewer than 20 members",
+     "It has unlimited liability",
+     "It cannot raise loans"
+    ],
+    "answer_index": 1,
+    "explanation": "Public companies can raise capital from the public through share issues.",
+    "no": 4
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Forms of business organisations",
+    "text": "The voting principle in a co-operative society is",
+    "options": [
+     "one share one vote",
+     "one member one vote",
+     "one director one vote",
+     "votes according to capital",
+     "votes according to age"
+    ],
+    "answer_index": 1,
+    "explanation": "Co-operatives are democratic: each member has a single vote regardless of shares.",
+    "no": 5
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Forms of business organisations",
+    "text": "Which of the following is a state-owned business organisation?",
+    "options": [
+     "A (Pvt) Ltd company",
+     "A partnership",
+     "A public corporation such as the Ceylon Electricity Board",
+     "A sole proprietorship",
+     "A consumer co-operative"
+    ],
+    "answer_index": 2,
+    "explanation": "Public corporations are established by law and owned by the state.",
+    "no": 6
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Forms of business organisations",
+    "text": "The profit of a partnership, where there is no agreement on sharing, is divided",
+    "options": [
+     "according to capital",
+     "equally",
+     "according to experience",
+     "by age",
+     "by seniority"
+    ],
+    "answer_index": 1,
+    "explanation": "The Partnership Ordinance presumes equal sharing when partners have not agreed otherwise.",
+    "no": 7
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Entrepreneurship",
+    "text": "An entrepreneur is best described as a person who",
+    "options": [
+     "only works for wages",
+     "identifies opportunities and takes risks to start a business",
+     "inherits a business",
+     "lends money to businesses",
+     "works as a government officer"
+    ],
+    "answer_index": 1,
+    "explanation": "Entrepreneurship is opportunity-seeking and risk-bearing innovation.",
+    "no": 8
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Entrepreneurship",
+    "text": "Which is a personal characteristic of a successful entrepreneur?",
+    "options": [
+     "Fear of risk",
+     "Dependence on others",
+     "Self-confidence and persistence",
+     "Avoiding planning",
+     "Lack of creativity"
+    ],
+    "answer_index": 2,
+    "explanation": "Confidence and persistence help overcome obstacles.",
+    "no": 9
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Entrepreneurship",
+    "text": "Which is the correct early order in the entrepreneurial process?",
+    "options": [
+     "Operate, plan, find idea",
+     "Find idea/opportunity, assess it, gather resources, start",
+     "Gather resources, find idea, close",
+     "Start, find idea, assess",
+     "Close, evaluate, start"
+    ],
+    "answer_index": 1,
+    "explanation": "Opportunity identification and evaluation precede resourcing and launch.",
+    "no": 10
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Small & medium enterprises",
+    "text": "Which is a typical feature of small and medium businesses in Sri Lanka?",
+    "options": [
+     "Very large capital",
+     "Limited capital and a small workforce",
+     "Operation only in the stock exchange",
+     "Government ownership",
+     "Global branches"
+    ],
+    "answer_index": 1,
+    "explanation": "SMEs are defined by small size in capital, employees or turnover.",
+    "no": 11
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Small & medium enterprises",
+    "text": "A major contribution of SMEs to the economy is",
+    "options": [
+     "increasing unemployment",
+     "creating jobs, particularly in rural areas",
+     "reducing exports",
+     "raising imports only",
+     "eliminating competition"
+    ],
+    "answer_index": 1,
+    "explanation": "SMEs absorb labour and spread development regionally.",
+    "no": 12
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Small & medium enterprises",
+    "text": "Which is an incentive that may help SMEs?",
+    "options": [
+     "Higher taxes on small firms",
+     "Subsidised credit and training",
+     "Banning exports",
+     "Withdrawal of loans",
+     "Compulsory merger"
+    ],
+    "answer_index": 1,
+    "explanation": "Concessionary loans and training are typical supports.",
+    "no": 13
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Financial institutions, banking & money",
+    "text": "The sole authority to issue currency notes in Sri Lanka is the",
+    "options": [
+     "People's Bank",
+     "Treasury",
+     "Central Bank of Sri Lanka",
+     "Bank of Ceylon",
+     "Securities and Exchange Commission"
+    ],
+    "answer_index": 2,
+    "explanation": "The CBSL has the legal right to issue notes and coins.",
+    "no": 14
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Financial institutions, banking & money",
+    "text": "Money functions as a 'medium of exchange' when it",
+    "options": [
+     "is saved for the future",
+     "is used to buy and sell goods",
+     "expresses value of goods",
+     "is borrowed",
+     "is invested"
+    ],
+    "answer_index": 1,
+    "explanation": "Mediums of exchange remove the double coincidence problem.",
+    "no": 15
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Financial institutions, banking & money",
+    "text": "A deposit from which money can be withdrawn by cheque at any time and which usually earns no interest is a",
+    "options": [
+     "fixed deposit",
+     "savings deposit",
+     "current account deposit",
+     "recurring deposit",
+     "bond"
+    ],
+    "answer_index": 2,
+    "explanation": "Current accounts are for frequent transactions.",
+    "no": 16
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Financial institutions, banking & money",
+    "text": "A cheque crossed with two parallel lines 'A/C Payee Only' can be",
+    "options": [
+     "encashed over the counter by anyone",
+     "paid only into the bank account of the named payee",
+     "paid in gold",
+     "paid only to the drawer",
+     "transferred freely to anyone"
+    ],
+    "answer_index": 1,
+    "explanation": "Crossing prevents cash payment over the counter and restricts it to account credit.",
+    "no": 17
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Financial institutions, banking & money",
+    "text": "The party who writes (issues) a cheque is called the",
+    "options": [
+     "payee",
+     "drawer",
+     "drawee bank",
+     "endorser",
+     "holder"
+    ],
+    "answer_index": 1,
+    "explanation": "The drawer instructs the bank to pay.",
+    "no": 18
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Financial institutions, banking & money",
+    "text": "Which is an electronic payment method available in Sri Lanka?",
+    "options": [
+     "Barter",
+     "Debit card",
+     "Gold coins",
+     "Postal order only",
+     "Promissory note"
+    ],
+    "answer_index": 1,
+    "explanation": "Debit cards use electronic networks for payment.",
+    "no": 19
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Financial institutions, banking & money",
+    "text": "An overdraft facility allows a current account holder to",
+    "options": [
+     "deposit more than needed",
+     "withdraw more than the balance up to an agreed limit",
+     "convert currency",
+     "avoid interest",
+     "obtain insurance"
+    ],
+    "answer_index": 1,
+    "explanation": "It is a short-term borrowing arrangement.",
+    "no": 20
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Forms of business organisations",
+    "text": "State two advantages of a sole proprietorship.",
+    "model_answer": "Any two: easy and cheap to start (1); full control and quick decisions (1); owner keeps all profit (1); secrecy (1).",
+    "explanation": "Typical advantages in own words.",
+    "no": 21
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Forms of business organisations",
+    "text": "State two limitations of a partnership.",
+    "model_answer": "Any two: unlimited liability of partners (1); disagreements (1); limited capital (1); lack of continuity if a partner dies or withdraws (1).",
+    "explanation": "Partnership Ordinance rules.",
+    "no": 22
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Forms of business organisations",
+    "text": "Name two differences between a private limited company and a public limited company.",
+    "model_answer": "Any two: private company cannot offer shares to the public, public can (1); private has a restricted maximum number of shareholders (100) (1); public must publish accounts more fully / is listed (1).",
+    "explanation": "Companies Act No. 7 of 2007.",
+    "no": 23
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Forms of business organisations",
+    "text": "State two features of a co-operative society.",
+    "model_answer": "Any two: voluntary membership (1); democratic control one member one vote (1); service motive (1); limited return on shares (1).",
+    "explanation": "Co-operative principles.",
+    "no": 24
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Forms of business organisations",
+    "text": "Give two reasons for the establishment of state-owned business organisations.",
+    "model_answer": "Any two: provide essential services (1); strategic/national security industries (1); employment generation (1); prevent private monopolies (1).",
+    "explanation": "Public sector rationale.",
+    "no": 25
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Entrepreneurship",
+    "text": "State two benefits of entrepreneurship to the economy.",
+    "model_answer": "Any two: job creation (1); innovation (1); exports and foreign income (1); regional development (1).",
+    "explanation": "Entrepreneurs drive growth.",
+    "no": 26
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Small & medium enterprises",
+    "text": "State two problems commonly faced by SMEs in Sri Lanka.",
+    "model_answer": "Any two: lack of finance (1); weak marketing/technology (1); lack of skilled labour (1); competition from large firms/imports (1).",
+    "explanation": "Common SME constraints.",
+    "no": 27
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Financial institutions, banking & money",
+    "text": "State two functions of the Central Bank of Sri Lanka.",
+    "model_answer": "Any two: issue currency (1); implement monetary policy (1); bank to commercial banks and lender of last resort (1); regulate and supervise banks (1); government's banker (1).",
+    "explanation": "CBSL core roles.",
+    "no": 28
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Financial institutions, banking & money",
+    "text": "Distinguish between a savings deposit and a fixed deposit.",
+    "model_answer": "Savings: withdrawal at any time, lower interest (1). Fixed: money held for an agreed period, higher interest, early withdrawal penalised (1).",
+    "explanation": "Liquidity versus return.",
+    "no": 29
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Financial institutions, banking & money",
+    "text": "Name two electronic money instruments used in Sri Lanka.",
+    "model_answer": "Any two: credit card; debit card; ATM card; mobile wallets/banking apps; LankaQR; online transfers using SLIPS/CEFTS (1 each).",
+    "explanation": "E-money lowers cash handling.",
+    "no": 30
+   }
+  ]
+ },
+ "paper2": {
+  "instructions": "Answer any THREE questions. Each question has five parts of 4 marks each (20 marks per question).",
+  "answer_n": 3,
+  "questions": [
+   {
+    "marks": 20,
+    "topic": "Forms of business organisations",
+    "text": "Kavindu, Saman and Dilini, friends from Galle, run 'Southern Gem Crafts', selling handicrafts to tourists. They formally agreed in writing to share profits 3:2:1 respectively. Business is expanding to include export orders. They worry that if an order goes bad, their personal houses could be seized. They are considering forming a company, but Dilini fears losing control and the extra legal work.",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 4,
+      "text": "Identify the form of business organisation that Southern Gem Crafts currently is.",
+      "model_answer": "Partnership (2); based on a written agreement of three owners sharing profits (2)."
+     },
+     {
+      "label": "(ii)",
+      "marks": 4,
+      "text": "State two advantages the firm gets from being a partnership.",
+      "model_answer": "Any two (2 each): more capital than a sole trader; shared skills and workload; easy formation; simple decision-making."
+     },
+     {
+      "label": "(iii)",
+      "marks": 4,
+      "text": "If the firm earned a profit of Rs. 480,000 last year, compute each partner's share.",
+      "model_answer": "Kavindu 3/6 = Rs. 240,000 (1); Saman 2/6 = Rs. 160,000 (1); Dilini 1/6 = Rs. 80,000 (1); total check 480,000 (1)."
+     },
+     {
+      "label": "(iv)",
+      "marks": 4,
+      "text": "Explain why the partners fear losing their personal houses.",
+      "model_answer": "Partners have unlimited liability (2); creditors can claim personal property when business assets are insufficient (2)."
+     },
+     {
+      "label": "(v)",
+      "marks": 4,
+      "text": "Evaluate whether the firm should convert into a private limited company.",
+      "model_answer": "For: limited liability, separate legal status, easier to raise capital and continuity (up to 2). Against: legal formalities under the Companies Act, registration costs, filing of accounts, loss of some control (up to 2). Reasoned judgement required."
+     }
+    ],
+    "no": 1
+   },
+   {
+    "marks": 20,
+    "topic": "Forms of business organisations",
+    "text": "The 'Maligawa Consumer Co-operative Society' in Anuradhapura has 800 members who each hold one or more shares of Rs. 500. It supplies subsidised essentials to members and returns surplus as a dividend and a rebate on purchases. A private supermarket has recently opened opposite, offering home delivery. Members are asking the board to modernise.",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 4,
+      "text": "Identify two features of a co-operative society seen in the case.",
+      "model_answer": "Open membership with small shares (2); service to members and surplus returned as dividend/rebate (2). Any two features, 2 marks each."
+     },
+     {
+      "label": "(ii)",
+      "marks": 4,
+      "text": "Explain how voting rights in this society differ from those in a company.",
+      "model_answer": "One member one vote irrespective of number of shares (2); in a company, voting is generally according to shares held (2)."
+     },
+     {
+      "label": "(iii)",
+      "marks": 4,
+      "text": "State two benefits members receive from the society.",
+      "model_answer": "Any two (2 each): subsidised/affordable goods; dividend; rebate on purchases; member participation in decisions."
+     },
+     {
+      "label": "(iv)",
+      "marks": 4,
+      "text": "Analyse two threats arising from the new supermarket.",
+      "model_answer": "Loss of customers to home delivery and wider choice (2); price competition affecting sales and surplus (2). Accept other valid threats."
+     },
+     {
+      "label": "(v)",
+      "marks": 4,
+      "text": "Evaluate the suggestion to modernise the society's operations.",
+      "model_answer": "Benefits: retain members through technology/delivery, improve efficiency, increase sales (up to 2); costs and difficulties: funding, training, resistance, risk to social aims (up to 2). Marks for conclusion linked to co-operative values."
+     }
+    ],
+    "no": 2
+   },
+   {
+    "marks": 20,
+    "topic": "Entrepreneurship",
+    "text": "",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 4,
+      "text": "State the meaning of 'entrepreneurship'.",
+      "model_answer": "Process of identifying an opportunity (2) and organising resources and bearing risk to create and run a business (2)."
+     },
+     {
+      "label": "(ii)",
+      "marks": 4,
+      "text": "Identify four personal competencies of a successful entrepreneur.",
+      "model_answer": "Any four, 1 mark each: creativity; risk-taking; self-confidence; persistence; leadership; time management; networking."
+     },
+     {
+      "label": "(iii)",
+      "marks": 4,
+      "text": "Explain two ways in which entrepreneurs contribute to social development.",
+      "model_answer": "Job creation reduces poverty (2); products/services improve living standards or community projects (2)."
+     },
+     {
+      "label": "(iv)",
+      "marks": 4,
+      "text": "Describe the first three stages of the entrepreneurial process.",
+      "model_answer": "Idea generation/opportunity identification (1); opportunity evaluation/feasibility (1); arranging resources such as capital and labour (1); correct sequence (1)."
+     },
+     {
+      "label": "(v)",
+      "marks": 4,
+      "text": "Analyse why many new entrepreneurs fail within the first few years.",
+      "model_answer": "Poor planning and market study (1); insufficient capital and cash-flow problems (1); lack of managerial skills (1); strong competition and changing environment (1)."
+     }
+    ],
+    "no": 3
+   },
+   {
+    "marks": 20,
+    "topic": "Small & medium enterprises",
+    "text": "Priya started 'Priya's Mushroom Farm' at Kurunegala with Rs. 300,000 of savings and five workers. Demand from hotels is rising, but banks asked for collateral she does not have and her packing is poor. She learned of a government programme providing concessionary loans and training for small enterprises.",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 4,
+      "text": "Identify two characteristics of Priya's business that mark it as a small enterprise.",
+      "model_answer": "Small capital (Rs. 300,000) (2); small workforce of five (2)."
+     },
+     {
+      "label": "(ii)",
+      "marks": 4,
+      "text": "Explain two contributions of such businesses to the economy.",
+      "model_answer": "Create jobs in rural areas (2); supply local raw material/products and reduce imports or earn foreign exchange (2)."
+     },
+     {
+      "label": "(iii)",
+      "marks": 4,
+      "text": "State two obstacles Priya faces.",
+      "model_answer": "Lack of collateral/finance (2); poor packaging/marketing skills (2)."
+     },
+     {
+      "label": "(iv)",
+      "marks": 4,
+      "text": "Describe two incentives that could help her.",
+      "model_answer": "Concessionary loans/credit guarantee (2); training and advisory services/market access support (2)."
+     },
+     {
+      "label": "(v)",
+      "marks": 4,
+      "text": "Evaluate whether Priya should expand immediately.",
+      "model_answer": "For: rising hotel demand, available support (up to 2). Against: lack of finance, packaging weakness, risk of overtrading (up to 2). Marks for reasoned conclusion, e.g. improve first, expand gradually."
+     }
+    ],
+    "no": 4
+   },
+   {
+    "marks": 20,
+    "topic": "Financial institutions, banking & money",
+    "text": "",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 4,
+      "text": "Explain two functions of money.",
+      "model_answer": "Any two (2 each): medium of exchange; unit of account; store of value; standard of deferred payment."
+     },
+     {
+      "label": "(ii)",
+      "marks": 4,
+      "text": "Distinguish between a current account and a savings account of a commercial bank.",
+      "model_answer": "Current: cheque facility, no or low interest, for frequent business transactions (2). Savings: interest earned, limited withdrawals, for saving (2)."
+     },
+     {
+      "label": "(iii)",
+      "marks": 4,
+      "text": "State two ways in which a commercial bank supports business operations.",
+      "model_answer": "Any two (2 each): grants loans/overdrafts; accepts deposits; collects cheques; provides foreign exchange and trade finance."
+     },
+     {
+      "label": "(iv)",
+      "marks": 4,
+      "text": "Explain the meaning of 'crossing a cheque' and its advantage.",
+      "model_answer": "Two parallel lines drawn across the face (2); the amount can only be paid through a bank account, reducing risk of theft/fraud (2)."
+     },
+     {
+      "label": "(v)",
+      "marks": 4,
+      "text": "Analyse the benefits of using SLIPS/online transfers rather than cash for a business.",
+      "model_answer": "Fast and secure transfers (1); lower cost and risk of handling cash (1); automatic transaction records (1); 24-hour convenience and lower queue time (1)."
+     }
+    ],
+    "no": 5
+   }
+  ]
+ }
+}

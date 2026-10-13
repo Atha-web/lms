@@ -1,0 +1,631 @@
+{
+ "id": "economics-g12-t2",
+ "subject": "economics",
+ "kind": "term",
+ "title": "Grade 12 Economics - Term 2 Test (Original Practice Paper)",
+ "grade": 12,
+ "term": 2,
+ "year_forecast": null,
+ "duration_minutes": 150,
+ "instructions": "The paper has two parts. Paper I: 25 multiple-choice questions (2 marks each, 50 marks). Paper II: five structured/essay questions of 20 marks each; answer any three (60 marks). Calculators are permitted for arithmetic only. All figures are hypothetical.",
+ "blueprint_notes": "Coverage (Grade 12 second third, about periods 100-200): Competency 2 levels 2.8-2.12 (change in quantity supplied vs supply, price elasticity of supply, the market, market equilibrium and its changes, consumer/producer surplus), Competency 3 (government intervention: unit tax, incidence, unit subsidy, price ceilings and floors) and Competency 4 levels 4.1-4.5 (short-run and long-run production, cost concepts and curves, market structures, short-run behaviour of the perfectly competitive firm). Factor markets, national accounts and the multiplier are NOT tested (Term 3). Basic demand/elasticity from Term 1 is assumed. Paper I: 25 items x 2 marks (scaled from 50-item paper); Paper II: 5 x 20 marks, answer 3. All numbers original and script-verified.",
+ "paper1": {
+  "instructions": "Answer all 25 questions. Each question has five options and only one is correct. Each question carries 2 marks (Paper I total 50 marks).",
+  "questions": [
+   {
+    "no": 1,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Demand & supply / equilibrium",
+    "text": "Market demand is Qd = 300 - 2P and market supply is Qs = -60 + 4P. The equilibrium price and quantity are",
+    "options": [
+     "Rs 60 and 160 units",
+     "Rs 50 and 200 units",
+     "Rs 70 and 160 units",
+     "Rs 60 and 180 units",
+     "Rs 90 and 120 units"
+    ],
+    "answer_index": 3,
+    "explanation": "300 - 2P = -60 + 4P gives 360 = 6P, P = 60; Q = 300 - 120 = 180."
+   },
+   {
+    "no": 2,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Demand & supply / equilibrium",
+    "text": "In the market of the previous item (Qd = 300 - 2P, Qs = -60 + 4P), if the price is fixed at Rs 70 there will be",
+    "options": [
+     "a surplus of 160 units",
+     "a surplus of 60 units",
+     "a shortage of 60 units",
+     "equilibrium",
+     "a shortage of 20 units"
+    ],
+    "answer_index": 1,
+    "explanation": "At 70: Qd = 160, Qs = 220; excess supply = 60."
+   },
+   {
+    "no": 3,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Demand & supply / equilibrium",
+    "text": "A successful advertising campaign increases the demand for a good, supply remaining unchanged. The new equilibrium will have",
+    "options": [
+     "a lower price and a smaller quantity",
+     "a higher price and a smaller quantity",
+     "a lower price and a larger quantity",
+     "a higher price and a larger quantity",
+     "the same price and a larger quantity"
+    ],
+    "answer_index": 3,
+    "explanation": "A rightward demand shift moves along an upward-sloping supply curve to a higher price and quantity."
+   },
+   {
+    "no": 4,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Demand & supply / equilibrium",
+    "text": "A prolonged drought reduces the supply of vegetables. In the new equilibrium",
+    "options": [
+     "both price and quantity are lower",
+     "price is lower and quantity is higher",
+     "price is unchanged and quantity is lower",
+     "price is higher and quantity is lower",
+     "both price and quantity are higher"
+    ],
+    "answer_index": 3,
+    "explanation": "A leftward supply shift along a downward-sloping demand curve raises price and lowers quantity."
+   },
+   {
+    "no": 5,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Demand & supply / equilibrium",
+    "text": "If demand and supply of a good both increase, the effect on equilibrium is that",
+    "options": [
+     "quantity increases and the change in price is uncertain",
+     "price rises and quantity is uncertain",
+     "both price and quantity fall",
+     "price falls and quantity is uncertain",
+     "price and quantity are both unchanged"
+    ],
+    "answer_index": 0,
+    "explanation": "Both shifts raise quantity; price effect depends on the relative size of the shifts."
+   },
+   {
+    "no": 6,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Demand & supply / equilibrium",
+    "text": "Qd = 300 - 2P rises to Qd = 360 - 2P while Qs = -60 + 4P is unchanged. The new equilibrium price is",
+    "options": [
+     "Rs 65",
+     "Rs 60",
+     "Rs 75",
+     "Rs 70",
+     "Rs 80"
+    ],
+    "answer_index": 3,
+    "explanation": "360 - 2P = -60 + 4P, so 420 = 6P and P = 70 (Q = 220)."
+   },
+   {
+    "no": 7,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Elasticity",
+    "text": "The price of a good rises from Rs 50 to Rs 60 and quantity supplied from 160 to 176 units. Price elasticity of supply is",
+    "options": [
+     "0.1",
+     "2.0",
+     "1.1",
+     "0.8",
+     "0.5"
+    ],
+    "answer_index": 4,
+    "explanation": "%change in Qs = 16/160 = 10%; %change in P = 10/50 = 20%; PES = 0.5 (inelastic)."
+   },
+   {
+    "no": 8,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Government intervention in markets (taxes, subsidies, price controls)",
+    "text": "Demand is Qd = 300 - 2P and supply Qs = -60 + 4P. A unit tax of Rs 6 is imposed on sellers. The price consumers pay after the tax is",
+    "options": [
+     "Rs 58",
+     "Rs 60",
+     "Rs 66",
+     "Rs 64",
+     "Rs 62"
+    ],
+    "answer_index": 3,
+    "explanation": "Supply becomes Qs = -60 + 4(P - 6) = -84 + 4P. Equating: 384 = 6P, P = 64 (Q = 172)."
+   },
+   {
+    "no": 9,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Government intervention in markets (taxes, subsidies, price controls)",
+    "text": "In the same market, the total tax revenue from the Rs 6 unit tax is",
+    "options": [
+     "Rs 688",
+     "Rs 1,032",
+     "Rs 344",
+     "Rs 1,080",
+     "Rs 360"
+    ],
+    "answer_index": 1,
+    "explanation": "Revenue = 6 x 172 = Rs 1,032."
+   },
+   {
+    "no": 10,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Government intervention in markets (taxes, subsidies, price controls)",
+    "text": "In the same market, the share of the tax burden borne by consumers is",
+    "options": [
+     "the whole tax",
+     "two-thirds of the tax per unit (Rs 4 of Rs 6)",
+     "one-half (Rs 3 of Rs 6)",
+     "one-third (Rs 2 of Rs 6)",
+     "none of the tax"
+    ],
+    "answer_index": 1,
+    "explanation": "Consumer price rises from 60 to 64 (Rs 4); sellers receive 58, losing Rs 2. Consumers bear 4/6."
+   },
+   {
+    "no": 11,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Government intervention in markets (taxes, subsidies, price controls)",
+    "text": "The burden of an indirect tax falls mostly on consumers when",
+    "options": [
+     "demand is perfectly elastic",
+     "the tax is paid by sellers by law",
+     "demand is price inelastic and supply is price elastic",
+     "demand is price elastic and supply is inelastic",
+     "both demand and supply are perfectly elastic"
+    ],
+    "answer_index": 2,
+    "explanation": "The less responsive side of the market bears more of the tax; legal incidence does not decide economic incidence."
+   },
+   {
+    "no": 12,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Government intervention in markets (taxes, subsidies, price controls)",
+    "text": "With Qd = 300 - 2P and Qs = -60 + 4P, a unit subsidy of Rs 6 to producers is introduced. The government's total subsidy cost is",
+    "options": [
+     "Rs 360",
+     "Rs 1,080",
+     "Rs 564",
+     "Rs 1,128",
+     "Rs 1,032"
+    ],
+    "answer_index": 3,
+    "explanation": "Qs = -60 + 4(P + 6) = -36 + 4P; 336 = 6P, P = 56, Q = 188; cost = 6 x 188 = Rs 1,128."
+   },
+   {
+    "no": 13,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Government intervention in markets (taxes, subsidies, price controls)",
+    "text": "A maximum price (ceiling) of Rs 50 is set where Qd = 300 - 2P and Qs = -60 + 4P. The result is",
+    "options": [
+     "a surplus of 200 units",
+     "a shortage of 20 units",
+     "a surplus of 60 units",
+     "a shortage of 60 units",
+     "no effect"
+    ],
+    "answer_index": 3,
+    "explanation": "At 50: Qd = 200, Qs = 140; shortage = 60. The ceiling is below equilibrium (Rs 60) so it binds."
+   },
+   {
+    "no": 14,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Government intervention in markets (taxes, subsidies, price controls)",
+    "text": "If the government fixes a minimum price of Rs 70 in this market and buys all the surplus at that price, the cost of the purchase is",
+    "options": [
+     "Rs 1,260",
+     "Rs 3,600",
+     "Rs 11,200",
+     "Rs 4,200",
+     "Rs 420"
+    ],
+    "answer_index": 3,
+    "explanation": "Surplus = 220 - 160 = 60 units; 60 x 70 = Rs 4,200."
+   },
+   {
+    "no": 15,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Government intervention in markets (taxes, subsidies, price controls)",
+    "text": "A guaranteed price scheme for paddy set above the market price mainly aims to",
+    "options": [
+     "reduce production",
+     "remove the need for storage",
+     "protect farmers' incomes",
+     "lower consumer prices",
+     "raise imports"
+    ],
+    "answer_index": 2,
+    "explanation": "A support price above equilibrium raises producers' receipts but creates surpluses that must be purchased or stored."
+   },
+   {
+    "no": 16,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Production & costs",
+    "text": "In the short run, a firm differs from the long run in that",
+    "options": [
+     "all factors can be varied",
+     "there are no costs",
+     "output cannot change",
+     "at least one factor of production is fixed",
+     "technology must change"
+    ],
+    "answer_index": 3,
+    "explanation": "Short run: some inputs (e.g. plant) cannot be changed; long run: all inputs are variable."
+   },
+   {
+    "no": 17,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Production & costs",
+    "text": "Total product as labour rises: 10, 24, 36, 44. The marginal product of the 4th worker and average product of 3 workers are",
+    "options": [
+     "8 and 36",
+     "8 and 12",
+     "44 and 11",
+     "10 and 12",
+     "12 and 8"
+    ],
+    "answer_index": 1,
+    "explanation": "MP4 = 44 - 36 = 8; AP3 = 36/3 = 12."
+   },
+   {
+    "no": 18,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Production & costs",
+    "text": "Total fixed cost is Rs 600 and output is 40 units. Average fixed cost is",
+    "options": [
+     "Rs 1.5",
+     "Rs 24,000",
+     "Rs 640",
+     "Rs 60",
+     "Rs 15"
+    ],
+    "answer_index": 4,
+    "explanation": "AFC = TFC/Q = 600/40 = 15."
+   },
+   {
+    "no": 19,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Production & costs",
+    "text": "Total cost is Rs 500 at 10 units and Rs 540 at 11 units. The marginal cost of the 11th unit is",
+    "options": [
+     "Rs 40",
+     "Rs 50",
+     "Rs 49.1",
+     "Rs 4",
+     "Rs 540"
+    ],
+    "answer_index": 0,
+    "explanation": "MC = change in TC / change in Q = 40/1 = 40."
+   },
+   {
+    "no": 20,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Production & costs",
+    "text": "Which of the following is an internal economy of scale?",
+    "options": [
+     "Improved roads built by the government near the industrial area",
+     "A pool of skilled labour that develops in an industrial town",
+     "A supplier industry that locates beside many firms",
+     "A fall in the exchange rate",
+     "A large firm obtains discounts by buying raw materials in bulk"
+    ],
+    "answer_index": 4,
+    "explanation": "Internal economies arise within the firm as its own size grows; the other options are external to the firm."
+   },
+   {
+    "no": 21,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Perfect competition & firm equilibrium",
+    "text": "Which is a feature of a perfectly competitive market?",
+    "options": [
+     "Firms sell highly differentiated products",
+     "Each firm is a price taker selling a homogeneous product",
+     "Firms set price by agreement",
+     "Entry is blocked by patents",
+     "A single seller controls the market"
+    ],
+    "answer_index": 1,
+    "explanation": "Many small sellers, identical products and free entry make firms price takers."
+   },
+   {
+    "no": 22,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Perfect competition & firm equilibrium",
+    "text": "A perfectly competitive firm maximises profit by producing the output where",
+    "options": [
+     "average cost is lowest",
+     "total revenue is largest",
+     "marginal cost equals marginal revenue (price), with MC rising",
+     "marginal cost is falling",
+     "average revenue equals average cost always"
+    ],
+    "answer_index": 2,
+    "explanation": "Profit is maximised at MC = MR (= P in perfect competition) where MC cuts MR from below."
+   },
+   {
+    "no": 23,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Perfect competition & firm equilibrium",
+    "text": "The market price is Rs 30 and the minimum average variable cost is Rs 35. In the short run the firm should",
+    "options": [
+     "continue producing, since price covers fixed cost",
+     "produce where AR = AC",
+     "raise its price",
+     "shut down because price is below average variable cost",
+     "expand output"
+    ],
+    "answer_index": 3,
+    "explanation": "If P < AVC, each unit adds to losses; shutting down loses only fixed costs."
+   },
+   {
+    "no": 24,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Perfect competition & firm equilibrium",
+    "text": "A competitive firm sells 100 units at Rs 50 each. Average total cost at that output is Rs 42. Its profit is",
+    "options": [
+     "Rs 800",
+     "Rs 5,000",
+     "Rs 8",
+     "Rs 200",
+     "Rs 4,200"
+    ],
+    "answer_index": 0,
+    "explanation": "Profit = (50 - 42) x 100 = Rs 800 (supernormal profit)."
+   },
+   {
+    "no": 25,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Monopoly & imperfect competition",
+    "text": "A market with a few large firms selling similar products, such as mobile network operators, is an example of",
+    "options": [
+     "perfect competition",
+     "oligopoly",
+     "a command market",
+     "monopsony",
+     "monopoly"
+    ],
+    "answer_index": 1,
+    "explanation": "Few large interdependent sellers define an oligopoly."
+   }
+  ]
+ },
+ "paper2": {
+  "instructions": "Answer any THREE questions. Each question carries 20 marks (Paper II total 60 marks). Draw neat, labelled diagrams where requested.",
+  "answer_n": 3,
+  "questions": [
+   {
+    "no": 1,
+    "marks": 20,
+    "topic": "Demand & supply / equilibrium",
+    "text": "The market for a locally grown fruit has the functions Qd = 400 - 5P and Qs = -50 + 4P (quantities in tonnes, price in Rs per kg).",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 2,
+      "text": "Define market equilibrium.",
+      "model_answer": "The situation in which quantity demanded equals quantity supplied at the prevailing price, so there is no tendency for the price to change (2)."
+     },
+     {
+      "label": "(ii)",
+      "marks": 3,
+      "text": "Calculate the equilibrium price and quantity.",
+      "model_answer": "400 - 5P = -50 + 4P (1); 450 = 9P, P = Rs 50 (1); Q = 400 - 250 = 150 tonnes (1)."
+     },
+     {
+      "label": "(iii)",
+      "marks": 4,
+      "text": "If the price is fixed at Rs 60, calculate the quantity demanded, the quantity supplied and the surplus/shortage, and explain how the market adjusts if the price is free.",
+      "model_answer": "Qd = 400 - 300 = 100 (1); Qs = -50 + 240 = 190 (1); surplus = 90 tonnes (1). Competition among sellers pushes the price down, quantity demanded rises and supplied falls until Rs 50 (1)."
+     },
+     {
+      "label": "(iv)",
+      "marks": 4,
+      "text": "A health campaign raises demand by 45 tonnes at every price, to Qd = 445 - 5P. Calculate the new equilibrium price and quantity.",
+      "model_answer": "445 - 5P = -50 + 4P (1); 495 = 9P, P = Rs 55 (1.5); Q = 445 - 275 = 170 tonnes (1.5)."
+     },
+     {
+      "label": "(v)",
+      "marks": 4,
+      "text": "Describe the diagram that shows the effect in (iv).",
+      "model_answer": "Axes: price (vertical), quantity (horizontal) (0.5). Original D0 and upward-sloping S intersect at E0 (50, 150) (1). D shifts parallel to the right to D1 (1). New intersection E1 (55, 170) on the same S; mark both price and quantity rises (1.5)."
+     },
+     {
+      "label": "(vi)",
+      "marks": 3,
+      "text": "Using the original functions, explain the effect on equilibrium price and quantity if a new technology raises supply while demand remains unchanged.",
+      "model_answer": "Supply shifts right (1); at the old price there is a surplus so price falls (1); the quantity traded rises (1)."
+     }
+    ]
+   },
+   {
+    "no": 2,
+    "marks": 20,
+    "topic": "Government intervention in markets (taxes, subsidies, price controls)",
+    "text": "A government imposes a specific (unit) tax of Rs 9 per kg on sellers in the fruit market described by Qd = 400 - 5P and Qs = -50 + 4P (quantities in tonnes).",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 2,
+      "text": "Distinguish between a specific (unit) tax and an ad valorem tax.",
+      "model_answer": "Specific tax: a fixed amount per unit (1). Ad valorem: a percentage of the price/value of the good (1)."
+     },
+     {
+      "label": "(ii)",
+      "marks": 3,
+      "text": "Show that the supply function after the tax is Qs = -86 + 4P and calculate the new equilibrium price and quantity.",
+      "model_answer": "Sellers receive P - 9: Qs = -50 + 4(P - 9) = -86 + 4P (1). 400 - 5P = -86 + 4P gives 486 = 9P, P = Rs 54 (1); Q = 400 - 270 = 130 (1)."
+     },
+     {
+      "label": "(iii)",
+      "marks": 4,
+      "text": "Calculate the government's tax revenue and how much of it is paid by consumers and how much by producers.",
+      "model_answer": "Revenue = 9 x 130 = 1,170 (1). Consumers pay 54 instead of 50: Rs 4 per unit, 4 x 130 = 520 (1.5). Producers receive 54 - 9 = 45: Rs 5 per unit less, 5 x 130 = 650 (1.5)."
+     },
+     {
+      "label": "(iv)",
+      "marks": 4,
+      "text": "Calculate the deadweight loss caused by the tax and explain what it represents.",
+      "model_answer": "DWL = 1/2 x tax x fall in quantity = 1/2 x 9 x (150 - 130) = 90 (3). It is the loss of surplus on the units no longer traded that nobody gains, an efficiency loss (1)."
+     },
+     {
+      "label": "(v)",
+      "marks": 4,
+      "text": "Describe the diagram showing the tax, its revenue and the deadweight loss.",
+      "model_answer": "Price vs quantity axes with D and S (0.5). Draw S1 parallel above S by Rs 9 (vertical distance) (1). Equilibrium moves from E0 (50, 150) to E1 on S1 at Q = 130; price paid by buyers 54 (1). Tax revenue rectangle from 45 to 54 up to Q = 130 (0.75). DWL triangle between Q = 130 and 150 bounded by S and D (0.75)."
+     },
+     {
+      "label": "(vi)",
+      "marks": 3,
+      "text": "Explain why the share of the tax paid by consumers depends on the price elasticity of demand.",
+      "model_answer": "If demand is inelastic, consumers cannot cut purchases much and sellers can pass most of the tax into price, so consumers bear more (2). If demand is elastic, buyers switch away so sellers absorb more of the tax (1)."
+     }
+    ]
+   },
+   {
+    "no": 3,
+    "marks": 20,
+    "topic": "Government intervention in markets (taxes, subsidies, price controls)",
+    "text": "In the same fruit market (Qd = 400 - 5P, Qs = -50 + 4P, equilibrium Rs 50 and 150 tonnes) the government considers three measures: (a) a maximum price of Rs 40, (b) a guaranteed minimum price of Rs 60 with the government buying any surplus, and (c) a subsidy of Rs 9 per unit to producers.",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 3,
+      "text": "Explain what a price ceiling and a price floor are and give one Sri Lankan example of each.",
+      "model_answer": "Ceiling: legal maximum price below equilibrium to protect consumers, e.g. controlled price of a milk powder/rice (1.5). Floor: legal minimum above equilibrium to protect producers, e.g. guaranteed price for paddy (1.5)."
+     },
+     {
+      "label": "(ii)",
+      "marks": 4,
+      "text": "Calculate the effect of the maximum price of Rs 40 on quantity demanded, quantity supplied and shortage. State two consequences.",
+      "model_answer": "Qd = 400 - 200 = 200 (1); Qs = -50 + 160 = 110 (1); shortage 90 tonnes (1). Consequences e.g. queues/rationing, black market, lower quality, reduced supply (1 for two)."
+     },
+     {
+      "label": "(iii)",
+      "marks": 4,
+      "text": "Calculate the surplus at a minimum price of Rs 60 and the cost to the government of buying it.",
+      "model_answer": "Qd = 100; Qs = 190 (1.5); surplus 90 (1); cost 60 x 90 = Rs 5,400 (1.5)."
+     },
+     {
+      "label": "(iv)",
+      "marks": 5,
+      "text": "Show that after the Rs 9 subsidy the supply function becomes Qs = -14 + 4P, find the new equilibrium and calculate the subsidy cost and the gain per unit to consumers and to producers.",
+      "model_answer": "Producers receive P + 9: Qs = -50 + 4(P + 9) = -14 + 4P (1). 400 - 5P = -14 + 4P: 414 = 9P, P = 46, Q = 170 (2). Cost = 9 x 170 = 1,530 (1). Consumers pay 4 less (50 to 46); producers receive 46 + 9 = 55, i.e. 5 more (1)."
+     },
+     {
+      "label": "(v)",
+      "marks": 4,
+      "text": "Describe the diagram for the maximum price of Rs 40, showing the shortage.",
+      "model_answer": "Axes with D and S crossing at (150, 50) (1). Horizontal line at 40 below equilibrium (1). Mark Qs = 110 at S and Qd = 200 at D on the price line (1). Shortage is the horizontal gap between 110 and 200; unmet buyers may pay more in a black market (1)."
+     }
+    ]
+   },
+   {
+    "no": 4,
+    "marks": 20,
+    "topic": "Production & costs",
+    "text": "A firm's short-run total cost schedule is:\nOutput (units) | 0 | 1 | 2 | 3 | 4 | 5 | 6\nTotal cost (Rs) | 120 | 170 | 210 | 240 | 280 | 340 | 420",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 4,
+      "text": "Calculate at 4 units of output: total fixed cost, total variable cost, average fixed cost and average total cost.",
+      "model_answer": "TFC = cost at zero output = 120 (1). TVC = 280 - 120 = 160 (1). AFC = 120/4 = 30 (1). ATC = 280/4 = 70 (1)."
+     },
+     {
+      "label": "(ii)",
+      "marks": 3,
+      "text": "Calculate the marginal cost of the 3rd unit and of the 5th unit and explain why marginal cost eventually rises.",
+      "model_answer": "MC3 = 240 - 210 = 30 (1); MC5 = 340 - 280 = 60 (1). Rise follows diminishing marginal returns as more variable input is added to fixed plant (1)."
+     },
+     {
+      "label": "(iii)",
+      "marks": 3,
+      "text": "Find the output at which average total cost is lowest and state the relationship between MC and ATC at that point.",
+      "model_answer": "ATC: 170, 105, 80, 70, 68, 70 so lowest at 5 units, Rs 68 (1.5). MC (60 to 80 around it) cuts ATC from below at its minimum; MC below ATC pulls it down, above pulls it up (1.5)."
+     },
+     {
+      "label": "(iv)",
+      "marks": 4,
+      "text": "Describe the diagram of the firm's short-run cost curves.",
+      "model_answer": "Output on horizontal axis, cost per unit on vertical (0.5). AFC falls continuously, rectangular-hyperbola shape (1). AVC and ATC U-shaped, ATC above AVC with the gap equal to AFC narrowing (1.5). MC U-shaped, cutting AVC and ATC at their minimum points (1)."
+     },
+     {
+      "label": "(v)",
+      "marks": 3,
+      "text": "Distinguish between internal and external economies of scale with one example each.",
+      "model_answer": "Internal: cost advantages from the firm's own expansion, e.g. bulk buying (1.5). External: advantages from growth of the industry/region, e.g. skilled labour pool or better infrastructure (1.5)."
+     },
+     {
+      "label": "(vi)",
+      "marks": 3,
+      "text": "State the law of diminishing marginal returns and explain how it affects the shape of the cost curves.",
+      "model_answer": "As more of a variable factor is added to a fixed factor, beyond some point each additional unit adds less output (1.5). Then MC and AVC rise, giving U-shaped curves (1.5)."
+     }
+    ]
+   },
+   {
+    "no": 5,
+    "marks": 20,
+    "topic": "Perfect competition & firm equilibrium",
+    "text": "Use the firm's total cost schedule below. The firm sells in a perfectly competitive market.\nOutput (units) | 0 | 1 | 2 | 3 | 4 | 5 | 6\nTotal cost (Rs) | 120 | 170 | 210 | 240 | 280 | 340 | 420\nFixed cost is Rs 120.",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 3,
+      "text": "State three features of a perfectly competitive market.",
+      "model_answer": "Any three, 1 each: many buyers and sellers; homogeneous product; free entry and exit; perfect information; firms are price takers."
+     },
+     {
+      "label": "(ii)",
+      "marks": 4,
+      "text": "If the market price is Rs 75, find the profit-maximising output and the profit.",
+      "model_answer": "MR = P = 75; marginal costs of units 1-6 are 50, 40, 30, 40, 60, 80; produce every unit whose MC does not exceed 75, so stop at 5 units (MC 60 < 75 < 80) (2). TR = 375, TC = 340, profit = Rs 35 (2)."
+     },
+     {
+      "label": "(iii)",
+      "marks": 4,
+      "text": "If the price falls to Rs 58, find the output, the profit or loss, and whether the firm should continue to produce.",
+      "model_answer": "MC of 4th unit = 40 < 58 < MC of 5th = 60, so output 4 (1). TR = 232, TC = 280, loss = Rs 48 (1.5). AVC at 4 = 160/4 = 40 < 58, so price covers variable cost; loss (48) is less than fixed cost (120), so continue producing (1.5)."
+     },
+     {
+      "label": "(iv)",
+      "marks": 4,
+      "text": "If the price falls to Rs 35, show that the firm should shut down in the short run.",
+      "model_answer": "MC of 3rd unit = 30 < 35 < MC of 4th = 40, so best output if producing is 3 (1). TR = 105, TC = 240, loss = Rs 135 (1). Minimum AVC = Rs 40 > price 35 (1). Shutting down loses only fixed cost Rs 120 < Rs 135 (1)."
+     },
+     {
+      "label": "(v)",
+      "marks": 5,
+      "text": "Describe the diagrams for a perfectly competitive firm earning supernormal profit and explain how entry restores normal profit in the long run.",
+      "model_answer": "Firm diagram: horizontal AR = MR = P line, U-shaped MC, ATC; MC cuts MR at output q*, price above ATC, profit rectangle shaded (2). Industry: D and S determine price (1). New firms enter, industry supply shifts right, price falls (1) until P = minimum ATC and profit is only normal (1)."
+     }
+    ]
+   }
+  ]
+ }
+}

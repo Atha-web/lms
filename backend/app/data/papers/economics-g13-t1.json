@@ -1,0 +1,643 @@
+{
+ "id": "economics-g13-t1",
+ "subject": "economics",
+ "kind": "term",
+ "title": "Grade 13 Economics - Term 1 Test (Original Practice Paper)",
+ "grade": 13,
+ "term": 1,
+ "year_forecast": null,
+ "duration_minutes": 150,
+ "instructions": "The paper has two parts. Paper I: 25 multiple-choice questions (2 marks each, 50 marks). Paper II: five structured/essay questions of 20 marks each; answer any three (60 marks). Calculators are permitted for arithmetic only. All figures are hypothetical.",
+ "blueprint_notes": "Coverage (Grade 13 first third, estimated from competency order and periods because Competency 7 periods are not listed in the syllabus file): Competency 7 (money and its functions, demand for and supply of money, M1/M2, money multiplier, quantity theory, price level and price indices, the financial system, the Central Bank of Sri Lanka and its tools, commercial banks and credit creation) and Competency 8 levels 8.1-8.5 (market failure, externalities, public goods, role of government, government revenue and tax classification, government expenditure). Budget balances and financing, supply-side policy, trade and balance of payments are NOT tested (Term 2). Grade 12 content is assumed. The 2022 crisis and subsequent reforms are reflected in the inflation and central bank items. Paper I 25 items x 2 marks; Paper II 5 x 20 marks, answer 3. All numbers original and script-verified.",
+ "paper1": {
+  "instructions": "Answer all 25 questions. Each question has five options and only one is correct. Each question carries 2 marks (Paper I total 50 marks).",
+  "questions": [
+   {
+    "no": 1,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Money & banking",
+    "text": "Which function of money allows a wage earner to keep purchasing power from this month to next month?",
+    "options": [
+     "Store of value",
+     "Standard of deferred payment only",
+     "Unit of account",
+     "Medium of exchange",
+     "Legal tender"
+    ],
+    "answer_index": 0,
+    "explanation": "Holding money to spend later is the store of value function."
+   },
+   {
+    "no": 2,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Money & banking",
+    "text": "Currency held by the public is Rs 900 bn and demand deposits are Rs 1,400 bn. Narrow money (M1) is",
+    "options": [
+     "Rs 1,400 bn",
+     "Rs 1,260 bn",
+     "Rs 900 bn",
+     "Rs 3,700 bn",
+     "Rs 2,300 bn"
+    ],
+    "answer_index": 4,
+    "explanation": "M1 = currency held by the public + demand deposits = 2,300."
+   },
+   {
+    "no": 3,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Money & banking",
+    "text": "A fresh deposit of Rs 500 is made when the required reserve ratio is 10% and banks hold no excess reserves. The maximum total deposits that can result is",
+    "options": [
+     "Rs 450",
+     "Rs 5,000",
+     "Rs 50,000",
+     "Rs 4,500",
+     "Rs 550"
+    ],
+    "answer_index": 1,
+    "explanation": "Deposit multiplier = 1/0.10 = 10; 500 x 10 = 5,000."
+   },
+   {
+    "no": 4,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Money & banking",
+    "text": "A bank has deposits of Rs 2,000 mn, a statutory reserve requirement of 8% and actual reserves of Rs 250 mn. Its excess reserves are",
+    "options": [
+     "Rs 90 mn",
+     "Rs 40 mn",
+     "Rs 410 mn",
+     "Rs 160 mn",
+     "Rs 250 mn"
+    ],
+    "answer_index": 0,
+    "explanation": "Required = 160; excess = 250 - 160 = 90."
+   },
+   {
+    "no": 5,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Monetary policy & central bank",
+    "text": "If the central bank buys government securities from the public in the open market, the immediate effect is to",
+    "options": [
+     "decrease the money supply",
+     "reduce the monetary base",
+     "increase bank reserves and the money supply",
+     "decrease bank reserves",
+     "raise interest rates directly"
+    ],
+    "answer_index": 2,
+    "explanation": "Payment for the securities adds to bank deposits and reserves, expanding credit capacity."
+   },
+   {
+    "no": 6,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Monetary policy & central bank",
+    "text": "Which central bank action is most likely to reduce borrowing and investment in the short run?",
+    "options": [
+     "Lowering the policy interest rate",
+     "Raising the policy interest rate",
+     "Buying securities in the open market",
+     "Lowering the statutory reserve ratio",
+     "Printing more currency"
+    ],
+    "answer_index": 1,
+    "explanation": "Higher policy rates raise lending rates and reduce credit-financed spending."
+   },
+   {
+    "no": 7,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Money & banking",
+    "text": "The transactions motive for holding money mainly depends on",
+    "options": [
+     "the exchange rate",
+     "the level of income",
+     "government spending only",
+     "expectations of bond prices",
+     "the rate of interest only"
+    ],
+    "answer_index": 1,
+    "explanation": "Higher income means larger volume of purchases, so more money is held for transactions."
+   },
+   {
+    "no": 8,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Money & banking",
+    "text": "In the equation of exchange MV = PQ, M = 500, V = 4 and Q = 250. The price level P is",
+    "options": [
+     "125",
+     "0.5",
+     "2",
+     "500",
+     "8"
+    ],
+    "answer_index": 4,
+    "explanation": "PQ = 500 x 4 = 2,000; P = 2,000/250 = 8."
+   },
+   {
+    "no": 9,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Inflation",
+    "text": "A basket costs Rs 8,000 in the base year and Rs 10,000 now. The consumer price index is",
+    "options": [
+     "80",
+     "20",
+     "125",
+     "112.5",
+     "25"
+    ],
+    "answer_index": 2,
+    "explanation": "CPI = 10,000/8,000 x 100 = 125."
+   },
+   {
+    "no": 10,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Inflation",
+    "text": "The CPI rises from 125 to 140. The rate of inflation is",
+    "options": [
+     "14%",
+     "10.7%",
+     "12%",
+     "1.12%",
+     "15%"
+    ],
+    "answer_index": 2,
+    "explanation": "(140 - 125)/125 x 100 = 12%."
+   },
+   {
+    "no": 11,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Inflation",
+    "text": "A worker's monthly nominal wage is Rs 60,000 and the CPI is 120 (base 100). The real wage in base-year prices is",
+    "options": [
+     "Rs 48,000",
+     "Rs 120,000",
+     "Rs 50,000",
+     "Rs 72,000",
+     "Rs 60,000"
+    ],
+    "answer_index": 2,
+    "explanation": "Real wage = 60,000/120 x 100 = 50,000."
+   },
+   {
+    "no": 12,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Inflation",
+    "text": "Which of the following is a cost-push cause of inflation?",
+    "options": [
+     "A rise in consumers' confidence",
+     "A rise in export earnings",
+     "An increase in government investment demand",
+     "A sharp rise in imported fuel prices",
+     "A fall in interest rates"
+    ],
+    "answer_index": 3,
+    "explanation": "Rising input costs shift aggregate supply to the left, raising prices."
+   },
+   {
+    "no": 13,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Inflation",
+    "text": "During high inflation, which group is generally worst affected?",
+    "options": [
+     "Borrowers with fixed-rate debt",
+     "Debtors in general",
+     "Owners of real assets",
+     "Speculators",
+     "People living on fixed nominal incomes"
+    ],
+    "answer_index": 4,
+    "explanation": "Fixed money incomes buy less; debtors with fixed rates benefit from falling real debt."
+   },
+   {
+    "no": 14,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Financial markets & capital markets",
+    "text": "Treasury bills are traded in the",
+    "options": [
+     "commodity market",
+     "foreign exchange market only",
+     "labour market",
+     "capital (long-term) market",
+     "money market"
+    ],
+    "answer_index": 4,
+    "explanation": "Short-term securities (up to one year) belong to the money market."
+   },
+   {
+    "no": 15,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Financial markets & capital markets",
+    "text": "Which is the primary function of a commercial bank?",
+    "options": [
+     "Auditing the government",
+     "Setting the policy rate",
+     "Managing foreign reserves of the country",
+     "Accepting deposits and granting loans",
+     "Issuing currency notes"
+    ],
+    "answer_index": 3,
+    "explanation": "Financial intermediation: deposits and credit; currency issue and policy rates are central bank functions."
+   },
+   {
+    "no": 16,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Monetary policy & central bank",
+    "text": "Under the current legal framework for the Central Bank of Sri Lanka, its primary objective is",
+    "options": [
+     "maximising export earnings",
+     "domestic price stability",
+     "maximising bank profits",
+     "financing the government budget deficit",
+     "fixing wages"
+    ],
+    "answer_index": 1,
+    "explanation": "The Central Bank of Sri Lanka Act of 2023 made price stability the primary objective, with financial system stability a secondary one."
+   },
+   {
+    "no": 17,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Market failure, externalities & public goods",
+    "text": "A good that is non-rival and non-excludable is",
+    "options": [
+     "an inferior good",
+     "a merit good always",
+     "a club good",
+     "a pure public good",
+     "a private good"
+    ],
+    "answer_index": 3,
+    "explanation": "Such goods (street lighting, national defence) cannot be withheld and one person's use does not reduce another's."
+   },
+   {
+    "no": 18,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Market failure, externalities & public goods",
+    "text": "A factory pollutes a river without paying for the damage. Compared with the social optimum, the market output is",
+    "options": [
+     "too high because private cost is below social cost",
+     "too low because social benefit is higher",
+     "too low because price is too high",
+     "exactly right",
+     "too high because price is zero"
+    ],
+    "answer_index": 0,
+    "explanation": "A negative production externality leaves MSC above MPC, causing over-production."
+   },
+   {
+    "no": 19,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Market failure, externalities & public goods",
+    "text": "In a market where Qd = 200 - 2P and Qs = -40 + 2P, each unit causes external damage of Rs 8. With a tax equal to the damage, the output falls from 80 to",
+    "options": [
+     "80",
+     "64",
+     "72",
+     "76",
+     "60"
+    ],
+    "answer_index": 2,
+    "explanation": "Taxed supply Qs = -56 + 2P; 256 = 4P, P = 64, Q = 72."
+   },
+   {
+    "no": 20,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Market failure, externalities & public goods",
+    "text": "Free public school meals are most clearly an example of providing",
+    "options": [
+     "a merit good",
+     "an inferior good",
+     "a Giffen good",
+     "a pure public good",
+     "a demerit good"
+    ],
+    "answer_index": 0,
+    "explanation": "Merit goods are under-consumed if left to the market, so the state provides or subsidises them."
+   },
+   {
+    "no": 21,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Market failure, externalities & public goods",
+    "text": "The free-rider problem arises mainly because public goods are",
+    "options": [
+     "only produced abroad",
+     "always demerit goods",
+     "too expensive",
+     "non-excludable so people can benefit without paying",
+     "rival in consumption"
+    ],
+    "answer_index": 3,
+    "explanation": "Without exclusion, private firms cannot charge for the good, leading to under-provision."
+   },
+   {
+    "no": 22,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Fiscal policy & public finance",
+    "text": "Which of the following is a direct tax?",
+    "options": [
+     "Customs duty",
+     "Excise duty on liquor",
+     "Stamp duty on goods",
+     "Personal income tax",
+     "Value added tax"
+    ],
+    "answer_index": 3,
+    "explanation": "Direct taxes are levied on income/wealth of the person who bears them."
+   },
+   {
+    "no": 23,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Fiscal policy & public finance",
+    "text": "A person earning Rs 100,000 pays Rs 5,000 tax and one earning Rs 300,000 pays Rs 45,000. The tax system for these two is",
+    "options": [
+     "regressive",
+     "lump-sum",
+     "neutral",
+     "proportional",
+     "progressive"
+    ],
+    "answer_index": 4,
+    "explanation": "Average rates are 5% and 15%: rising with income."
+   },
+   {
+    "no": 24,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Fiscal policy & public finance",
+    "text": "A trader's sales are Rs 50,000 and VAT of 18% is levied. Input tax paid on purchases is Rs 4,500. The VAT payable to the government is",
+    "options": [
+     "Rs 13,500",
+     "Rs 5,500",
+     "Rs 4,500",
+     "Rs 0",
+     "Rs 9,000"
+    ],
+    "answer_index": 2,
+    "explanation": "Output tax 9,000 - input tax 4,500 = 4,500."
+   },
+   {
+    "no": 25,
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Fiscal policy & public finance",
+    "text": "Construction of a new highway by the government is classified as",
+    "options": [
+     "a transfer payment",
+     "capital expenditure",
+     "recurrent expenditure",
+     "debt servicing",
+     "a subsidy"
+    ],
+    "answer_index": 1,
+    "explanation": "Spending that creates lasting assets is capital expenditure."
+   }
+  ]
+ },
+ "paper2": {
+  "instructions": "Answer any THREE questions. Each question carries 20 marks (Paper II total 60 marks). Draw neat, labelled diagrams where requested.",
+  "answer_n": 3,
+  "questions": [
+   {
+    "no": 1,
+    "marks": 20,
+    "topic": "Money & banking",
+    "text": "Monetary data for an economy (Rs bn): currency held by the public 1,000; demand deposits 2,200; time and savings deposits 5,300; reserves held by commercial banks with the central bank and in cash 700.",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 3,
+      "text": "Define narrow money (M1) and calculate it.",
+      "model_answer": "M1 = currency held by the public + demand deposits (1.5 for definition); = 1,000 + 2,200 = Rs 3,200 bn (1.5)."
+     },
+     {
+      "label": "(ii)",
+      "marks": 2,
+      "text": "Calculate broad money (M2) including time and savings deposits.",
+      "model_answer": "M2 = 3,200 + 5,300 = Rs 8,500 bn (2)."
+     },
+     {
+      "label": "(iii)",
+      "marks": 3,
+      "text": "Monetary base = currency held by the public + bank reserves. Calculate it and the M2 money multiplier.",
+      "model_answer": "Base = 1,000 + 700 = Rs 1,700 bn (1.5). Multiplier = 8,500/1,700 = 5 (1.5)."
+     },
+     {
+      "label": "(iv)",
+      "marks": 4,
+      "text": "If the central bank raises the monetary base by Rs 100 bn through open market purchases and the multiplier is unchanged, calculate the change in M2 and explain the process.",
+      "model_answer": "Change in M2 = 5 x 100 = Rs 500 bn (2). Banks receive reserves, lend part, loans are redeposited and the process repeats, expanding deposits (2)."
+     },
+     {
+      "label": "(v)",
+      "marks": 4,
+      "text": "Explain four functions of money.",
+      "model_answer": "Medium of exchange; unit of account; store of value; standard of deferred payment (1 each, with brief explanation)."
+     },
+     {
+      "label": "(vi)",
+      "marks": 4,
+      "text": "Explain the three motives for holding money.",
+      "model_answer": "Transactions: to finance regular purchases, rises with income (1.5). Precautionary: for unexpected needs (1). Speculative: to avoid capital loss on bonds when interest rates are expected to rise (1.5)."
+     }
+    ]
+   },
+   {
+    "no": 2,
+    "marks": 20,
+    "topic": "Money & banking",
+    "text": "The balance sheet of a commercial bank (Rs mn): Assets - cash and balances with the central bank 700; government securities 1,300; loans and advances 3,000. Liabilities - deposits 5,000. The statutory reserve requirement is 10% of deposits.",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 3,
+      "text": "Classify each item as an asset or a liability and explain why deposits are a liability.",
+      "model_answer": "Cash/central bank balances, securities, loans: assets (2). Deposits are claims of depositors on the bank, so they are liabilities (1)."
+     },
+     {
+      "label": "(ii)",
+      "marks": 3,
+      "text": "Calculate the required reserves and the excess reserves.",
+      "model_answer": "Required = 10% x 5,000 = Rs 500 mn (1.5). Excess = 700 - 500 = Rs 200 mn (1.5)."
+     },
+     {
+      "label": "(iii)",
+      "marks": 3,
+      "text": "Calculate the bank's liquid assets ratio if cash and government securities are liquid.",
+      "model_answer": "Liquid assets = 700 + 1,300 = 2,000 (1.5); ratio = 2,000/5,000 = 40% (1.5)."
+     },
+     {
+      "label": "(iv)",
+      "marks": 4,
+      "text": "A customer deposits Rs 1,000 mn in cash and every bank keeps only the required 10% reserve. Calculate the maximum new loans created in the whole banking system and total deposits created.",
+      "model_answer": "Multiplier = 1/0.10 = 10. Total deposits rise by 1,000 x 10 = Rs 10,000 mn (2). New loans (excluding the original deposit) = 10,000 - 1,000 = Rs 9,000 mn (2)."
+     },
+     {
+      "label": "(v)",
+      "marks": 4,
+      "text": "Explain two factors that limit the amount of credit banks can create.",
+      "model_answer": "Any two, 2 each: holding excess reserves, public holding cash rather than redepositing (cash leakage), low loan demand/creditworthy borrowers, central bank reserve and capital requirements."
+     },
+     {
+      "label": "(vi)",
+      "marks": 3,
+      "text": "Name three instruments the Central Bank of Sri Lanka can use to restrain credit growth.",
+      "model_answer": "Raise policy interest rates; raise statutory reserve ratio; open market operations (sell securities); credit ceilings or macro-prudential measures (any three, 1 each)."
+     }
+    ]
+   },
+   {
+    "no": 3,
+    "marks": 20,
+    "topic": "Inflation",
+    "text": "A consumer price index (base year = 100) uses four groups. Base-year and current prices and weights:\nGroup | Weight | Base price (Rs) | Current price (Rs)\nFood | 50 | 200 | 260\nTransport | 10 | 300 | 450\nHousing | 30 | 10,000 | 11,000\nOther | 10 | 500 | 600",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 5,
+      "text": "Calculate the CPI for the current year.",
+      "model_answer": "Price relatives x 100: Food 130, Transport 150, Housing 110, Other 120 (2). Weighted: (50x130 + 10x150 + 30x110 + 10x120)/100 = (6,500 + 1,500 + 3,300 + 1,200)/100 (2) = 125 (1)."
+     },
+     {
+      "label": "(ii)",
+      "marks": 3,
+      "text": "Next year the CPI is 150. Calculate the rate of inflation.",
+      "model_answer": "(150 - 125)/125 x 100 = 20% (3)."
+     },
+     {
+      "label": "(iii)",
+      "marks": 3,
+      "text": "A worker earns Rs 75,000 when the CPI is 125 and Rs 82,500 when it is 150. Calculate the real wage in each year and comment.",
+      "model_answer": "75,000/125 x 100 = 60,000; 82,500/150 x 100 = 55,000 (2). Real wage fell despite a rise in the nominal wage (1)."
+     },
+     {
+      "label": "(iv)",
+      "marks": 3,
+      "text": "State three limitations of the CPI as a measure of the cost of living.",
+      "model_answer": "Any three, 1 each: fixed basket ignores substitution; new goods and quality change; different households' baskets differ; urban coverage; informal prices not captured."
+     },
+     {
+      "label": "(v)",
+      "marks": 3,
+      "text": "Distinguish between demand-pull and cost-push inflation with an example of each.",
+      "model_answer": "Demand-pull: aggregate demand exceeds supply at full capacity, e.g. excess money creation (1.5). Cost-push: rising costs shift supply left, e.g. higher fuel or wage costs (1.5)."
+     },
+     {
+      "label": "(vi)",
+      "marks": 3,
+      "text": "Explain how very high inflation, as experienced in Sri Lanka in 2022, affects fixed-income households and savers.",
+      "model_answer": "Prices rise faster than their income so real incomes fall (1.5). Savings with interest rates below inflation lose real value, a negative real return (1.5)."
+     }
+    ]
+   },
+   {
+    "no": 4,
+    "marks": 20,
+    "topic": "Market failure, externalities & public goods",
+    "text": "A paper mill sells in a competitive market where the demand (marginal social benefit) is Qd = 200 - 2P and private supply is Qs = -40 + 2P (quantities in thousand tonnes, price in Rs thousand). Dumping of waste into a river causes external damage of Rs 8 thousand on each tonne.",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 3,
+      "text": "Define an externality and a marginal external cost, and say whether this is a positive or negative externality.",
+      "model_answer": "Externality: a cost or benefit to third parties not reflected in the market price (1). Marginal external cost: extra damage to others from one more unit, here Rs 8 thousand (1). Negative production externality (1)."
+     },
+     {
+      "label": "(ii)",
+      "marks": 3,
+      "text": "Calculate the market equilibrium price and quantity.",
+      "model_answer": "200 - 2P = -40 + 2P gives 240 = 4P, P = Rs 60 thousand (1.5); Q = 200 - 120 = 80 thousand tonnes (1.5)."
+     },
+     {
+      "label": "(iii)",
+      "marks": 4,
+      "text": "Calculate the socially optimal output and the price consumers would pay.",
+      "model_answer": "Social supply includes damage: Qs = -40 + 2(P - 8) = -56 + 2P (1.5). 200 - 2P = -56 + 2P gives 256 = 4P, P = Rs 64 thousand (1.5); Q = 200 - 128 = 72 thousand tonnes (1). Market over-produces by 8 thousand."
+     },
+     {
+      "label": "(iv)",
+      "marks": 4,
+      "text": "A Pigouvian tax of Rs 8 thousand per tonne is imposed. Calculate the tax revenue and the deadweight loss removed.",
+      "model_answer": "Revenue = 8 x 72 = Rs 576 thousand (2). Welfare loss from over-production = 1/2 x 8 x (80 - 72) = Rs 32 thousand removed (2)."
+     },
+     {
+      "label": "(v)",
+      "marks": 3,
+      "text": "Describe the diagram for this negative externality.",
+      "model_answer": "Price against quantity: demand = MSB, private supply = MPC, social cost curve MSC above MPC by Rs 8 (parallel) (1). Market equilibrium where MPC meets MSB at Q = 80, optimum where MSC meets MSB at Q = 72 (1). Triangle between 72 and 80 between MSC and MSB = welfare loss (1)."
+     },
+     {
+      "label": "(vi)",
+      "marks": 3,
+      "text": "Explain two other policies, apart from taxes, to deal with the pollution.",
+      "model_answer": "Any two, 1.5 each: direct regulation/emission standards; tradable pollution permits; assigning property rights and negotiation (Coase); subsidies for cleaner technology."
+     }
+    ]
+   },
+   {
+    "no": 5,
+    "marks": 20,
+    "topic": "Fiscal policy & public finance",
+    "text": "Government finance data (Rs bn). Revenue: income taxes 800; VAT 1,500; excise duties 700; customs duties 500; non-tax revenue 300. Expenditure: salaries and wages 1,100; interest payments 1,900; welfare transfers and subsidies 700; other recurrent 1,100; capital expenditure 900.",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 4,
+      "text": "Distinguish between a pure public good and a private good and explain the free-rider problem. Give one Sri Lankan example of a public good.",
+      "model_answer": "Public good: non-rival and non-excludable, e.g. street lighting, national defence, flood control (2). Private good: rival and excludable (1). Free rider: people enjoy the good without paying so private firms will not supply it, hence provision by government (1)."
+     },
+     {
+      "label": "(ii)",
+      "marks": 3,
+      "text": "Calculate total revenue and the shares of direct and indirect taxes in total tax revenue (income tax is the only direct tax here).",
+      "model_answer": "Tax revenue = 800 + 1,500 + 700 + 500 = 3,500; total revenue = 3,800 (1). Direct = 800/3,500 = 22.9% (1); indirect = 2,700/3,500 = 77.1% (1)."
+     },
+     {
+      "label": "(iii)",
+      "marks": 3,
+      "text": "Explain why a high share of indirect taxes may make the tax system regressive.",
+      "model_answer": "Indirect taxes are paid on consumption; poorer households spend a larger share of their income, so tax takes a higher percentage of low incomes (3)."
+     },
+     {
+      "label": "(iv)",
+      "marks": 3,
+      "text": "Calculate interest payments as a percentage of total revenue and explain the implication.",
+      "model_answer": "1,900/3,800 = 50% (1.5). Half of revenue goes to interest leaving little for development or essential services; limits fiscal space (1.5)."
+     },
+     {
+      "label": "(v)",
+      "marks": 4,
+      "text": "Calculate total expenditure and the share of capital expenditure. Distinguish recurrent from capital expenditure.",
+      "model_answer": "Recurrent = 1,100 + 1,900 + 700 + 1,100 = 4,800; total = 5,700 (1.5). Capital share = 900/5,700 = 15.8% (1). Recurrent: day-to-day running costs; capital: creates durable assets (1.5)."
+     },
+     {
+      "label": "(vi)",
+      "marks": 3,
+      "text": "Classify as progressive, proportional or regressive a tax that takes 5% of a Rs 100,000 income and 15% of a Rs 300,000 income, and explain.",
+      "model_answer": "Progressive (1): the average tax rate rises with income (1) and the burden is relatively heavier on higher incomes (1)."
+     }
+    ]
+   }
+  ]
+ }
+}

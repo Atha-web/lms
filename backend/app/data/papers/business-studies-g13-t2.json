@@ -1,0 +1,623 @@
+{
+ "id": "business-studies-g13-t2",
+ "subject": "business-studies",
+ "kind": "term",
+ "title": "Business Studies Grade 13 Term 2 Test",
+ "grade": 13,
+ "term": 2,
+ "year_forecast": null,
+ "duration_minutes": 150,
+ "instructions": "Paper I (60 marks, 30 items, 2 marks each) and Paper II (answer any 3 of 5 questions, 20 marks each = 60 marks). Total 120 marks. All answers must be in your own words. Original practice paper; not an official examination paper.",
+ "blueprint_notes": "Coverage: Grade 13 competencies 14.4-14.10 (marketing mix, products, brand, packaging and labelling, pricing, distribution, promotion; 31 periods), 15.0 (financial management, sources of finance, ratios, financial market and Colombo Stock Exchange; 45) and 16.1-16.4 (human resource management basics, job analysis, HR planning, attracting staff; about 20) = about 96-100 of 300 periods, the second third of Grade 13. Term 1 content is assumed knowledge. Paper I: 20 MCQ + 10 short items, 2 marks each, including ratio and EPS calculations. Paper II: 5 questions x 20 marks, answer 3; Q1-Q4 scenario or data based. Original questions.",
+ "paper1": {
+  "instructions": "Answer all 30 items. Items 1-20: choose the one correct option (2 marks each). Items 21-30: short written answers (2 marks each).",
+  "questions": [
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Marketing mix (product, price, promotion, brand)",
+    "text": "The four Ps of the traditional marketing mix are",
+    "options": [
+     "product, price, place, promotion",
+     "people, process, profit, planning",
+     "production, purchasing, packing, payment",
+     "product, publicity, power, policy",
+     "price, people, place, packaging"
+    ],
+    "answer_index": 0,
+    "explanation": "The classic McCarthy mix.",
+    "no": 1
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Marketing mix (product, price, promotion, brand)",
+    "text": "A company sets a very high initial price for a new innovative gadget and lowers it later. This is",
+    "options": [
+     "penetration pricing",
+     "price skimming",
+     "cost-plus pricing",
+     "loss-leader pricing",
+     "competitive pricing"
+    ],
+    "answer_index": 1,
+    "explanation": "Skimming takes high margins from early adopters.",
+    "no": 2
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Marketing mix (product, price, promotion, brand)",
+    "text": "Setting a low entry price to win a large market share quickly is called",
+    "options": [
+     "skimming",
+     "penetration pricing",
+     "prestige pricing",
+     "price discrimination",
+     "odd pricing"
+    ],
+    "answer_index": 1,
+    "explanation": "Penetration pricing builds volume.",
+    "no": 3
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Marketing mix (product, price, promotion, brand)",
+    "text": "A brand name is best protected legally by",
+    "options": [
+     "advertising",
+     "registering a trademark",
+     "hiring more staff",
+     "lowering prices",
+     "using a plastic container"
+    ],
+    "answer_index": 1,
+    "explanation": "A registered trademark prevents imitation.",
+    "no": 4
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Marketing mix (product, price, promotion, brand)",
+    "text": "A manufacturer selling through a wholesaler to retailers to consumers uses a distribution channel with",
+    "options": [
+     "no intermediaries",
+     "two intermediaries",
+     "a single intermediary",
+     "an e-channel only",
+     "a government agency"
+    ],
+    "answer_index": 1,
+    "explanation": "Wholesaler and retailer are two intermediaries.",
+    "no": 5
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Marketing mix (product, price, promotion, brand)",
+    "text": "Free samples, discounts and coupons are examples of",
+    "options": [
+     "advertising",
+     "sales promotion",
+     "personal selling",
+     "publicity",
+     "public relations"
+    ],
+    "answer_index": 1,
+    "explanation": "Short-term incentives to buy.",
+    "no": 6
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Marketing mix (product, price, promotion, brand)",
+    "text": "Promotion by an unpaid news story about a product is",
+    "options": [
+     "publicity",
+     "advertising",
+     "sales promotion",
+     "direct marketing",
+     "personal selling"
+    ],
+    "answer_index": 0,
+    "explanation": "Publicity is not paid for by the firm.",
+    "no": 7
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Packaging & labelling",
+    "text": "Which is a function of packaging?",
+    "options": [
+     "Protecting the product and attracting buyers",
+     "Collecting taxes",
+     "Setting wages",
+     "Granting loans",
+     "Training staff"
+    ],
+    "answer_index": 0,
+    "explanation": "Protection and promotion are core.",
+    "no": 8
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Packaging & labelling",
+    "text": "Information required on a food label under Sri Lankan consumer law normally includes",
+    "options": [
+     "manufacturer's profit",
+     "batch number, ingredients, and expiry date",
+     "the owner's private address only",
+     "directors' salaries",
+     "cost price"
+    ],
+    "answer_index": 1,
+    "explanation": "Labels inform consumers and are regulated.",
+    "no": 9
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Financial management & ratios",
+    "text": "Which source of finance is a short-term source?",
+    "options": [
+     "Debentures",
+     "Trade credit",
+     "Ordinary shares",
+     "Retained earnings",
+     "Long-term bank loan"
+    ],
+    "answer_index": 1,
+    "explanation": "Supplier credit is repaid within a few months.",
+    "no": 10
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Financial management & ratios",
+    "text": "Retained earnings are",
+    "options": [
+     "profits kept in the business",
+     "a bank loan",
+     "a government grant",
+     "a supplier invoice",
+     "an overdraft"
+    ],
+    "answer_index": 0,
+    "explanation": "They are an internal source of long-term finance.",
+    "no": 11
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Financial management & ratios",
+    "text": "Current assets Rs. 600,000 and current liabilities Rs. 300,000. The current ratio is",
+    "options": [
+     "0.5:1",
+     "1:1",
+     "2:1",
+     "3:1",
+     "4:1"
+    ],
+    "answer_index": 2,
+    "explanation": "600,000 / 300,000 = 2.",
+    "no": 12
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Financial management & ratios",
+    "text": "Current assets Rs. 600,000, inventory Rs. 240,000 and current liabilities Rs. 300,000. The quick (acid test) ratio is",
+    "options": [
+     "0.8:1",
+     "1.2:1",
+     "2:1",
+     "2.8:1",
+     "3.6:1"
+    ],
+    "answer_index": 1,
+    "explanation": "(600,000 - 240,000) / 300,000 = 1.2.",
+    "no": 13
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Financial management & ratios",
+    "text": "Sales Rs. 800,000 and gross profit Rs. 200,000. The gross profit margin is",
+    "options": [
+     "10%",
+     "20%",
+     "25%",
+     "30%",
+     "75%"
+    ],
+    "answer_index": 2,
+    "explanation": "200,000 / 800,000 = 25%.",
+    "no": 14
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Stock market & securities",
+    "text": "The main index of the Colombo Stock Exchange is the",
+    "options": [
+     "ASPI (All Share Price Index)",
+     "CPI",
+     "GDP",
+     "SLIBOR",
+     "M2"
+    ],
+    "answer_index": 0,
+    "explanation": "The ASPI tracks all listed share prices.",
+    "no": 15
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Stock market & securities",
+    "text": "The primary market in securities is where",
+    "options": [
+     "existing shares are traded among investors",
+     "new securities are first issued",
+     "only bonds are valued",
+     "banks lend",
+     "currency is traded"
+    ],
+    "answer_index": 1,
+    "explanation": "Initial public offers are primary market activity.",
+    "no": 16
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Financial management & ratios",
+    "text": "A debenture holder is a",
+    "options": [
+     "part owner of the company",
+     "creditor of the company",
+     "director",
+     "employee",
+     "customer"
+    ],
+    "answer_index": 1,
+    "explanation": "Debentures are loans; holders receive interest.",
+    "no": 17
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Human resource management",
+    "text": "A document that lists duties, responsibilities and reporting lines of a job is the",
+    "options": [
+     "job description",
+     "job specification",
+     "curriculum vitae",
+     "appraisal",
+     "payroll"
+    ],
+    "answer_index": 0,
+    "explanation": "Job description describes the job.",
+    "no": 18
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Human resource management",
+    "text": "The qualifications, skills and experience needed by the person doing a job are in the",
+    "options": [
+     "job description",
+     "job specification",
+     "budget",
+     "contract of sale",
+     "invoice"
+    ],
+    "answer_index": 1,
+    "explanation": "Specification describes the person.",
+    "no": 19
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Human resource management",
+    "text": "Filling a vacancy by promoting an existing employee is an example of",
+    "options": [
+     "internal recruitment",
+     "external recruitment",
+     "outsourcing",
+     "retrenchment",
+     "downsizing"
+    ],
+    "answer_index": 0,
+    "explanation": "Internal sources include promotion and transfer.",
+    "no": 20
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Marketing mix (product, price, promotion, brand)",
+    "text": "Name the three levels of a product.",
+    "model_answer": "Core product (benefit sought); actual product (features, brand, package); augmented product (after-sale services). All three for 2 marks; two correct for 1 mark.",
+    "explanation": "Levels of a product.",
+    "no": 21
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Marketing mix (product, price, promotion, brand)",
+    "text": "State two characteristics of a good brand name.",
+    "model_answer": "Any two: easy to pronounce and remember (1); suggests product benefit (1); distinctive and legally registrable (1); suits the target market (1).",
+    "explanation": "Brand selection.",
+    "no": 22
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Marketing mix (product, price, promotion, brand)",
+    "text": "Mention two factors affecting the price of a product.",
+    "model_answer": "Any two: cost; competition; demand; government regulation; image (1 each).",
+    "explanation": "Pricing determinants.",
+    "no": 23
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Marketing mix (product, price, promotion, brand)",
+    "text": "Name two elements of the promotion mix.",
+    "model_answer": "Any two: advertising; personal selling; sales promotion; public relations/publicity; direct marketing (1 each).",
+    "explanation": "Promotional tools.",
+    "no": 24
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Packaging & labelling",
+    "text": "State two reasons for labelling a product.",
+    "model_answer": "Any two: gives product information; meets legal requirements; identifies brand; helps promote (1 each).",
+    "explanation": "Labelling functions.",
+    "no": 25
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Financial management & ratios",
+    "text": "State two long-term sources of finance.",
+    "model_answer": "Any two: ordinary shares; debentures; term loans; retained earnings; preference shares (1 each).",
+    "explanation": "Long-term financing.",
+    "no": 26
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Financial management & ratios",
+    "text": "Earnings available to ordinary shareholders are Rs. 1,500,000 and there are 500,000 ordinary shares. Calculate earnings per share.",
+    "model_answer": "EPS = 1,500,000 / 500,000 (1) = Rs. 3.00 (1).",
+    "explanation": "EPS formula.",
+    "no": 27
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Stock market & securities",
+    "text": "State two functions of the Colombo Stock Exchange.",
+    "model_answer": "Any two: provides a market to trade securities; helps companies raise capital; gives price information; enables investors to liquidate holdings (1 each).",
+    "explanation": "CSE functions.",
+    "no": 28
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Human resource management",
+    "text": "State two benefits of human resource planning.",
+    "model_answer": "Any two: avoids shortages or surpluses of staff (1); controls labour cost (1); prepares for future skill needs (1).",
+    "explanation": "HR planning.",
+    "no": 29
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Human resource management",
+    "text": "Name two external sources of recruitment.",
+    "model_answer": "Any two: newspaper adverts; online job portals; employment agencies; campus recruitment; walk-ins (1 each).",
+    "explanation": "Attracting candidates.",
+    "no": 30
+   }
+  ]
+ },
+ "paper2": {
+  "instructions": "Answer any THREE questions. Each question has five parts of 4 marks each (20 marks per question).",
+  "answer_n": 3,
+  "questions": [
+   {
+    "marks": 20,
+    "topic": "Marketing mix (product, price, promotion, brand)",
+    "text": "Pearl Naturals (Pvt) Ltd launched a herbal soap 'Sihina' in Matale. It uses a distinctive green wrapper and sells through grocery shops and a mobile app. A rival brand has copied its name style. The firm plans to price the soap slightly below competitors and give a free sample to buyers of its shampoo.",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 4,
+      "text": "Identify the pricing strategy and the promotion method mentioned in the case.",
+      "model_answer": "Competitive/penetration pricing (2); sales promotion by free sample (2)."
+     },
+     {
+      "label": "(ii)",
+      "marks": 4,
+      "text": "Explain why registering the brand name is important to the firm.",
+      "model_answer": "Legal ownership prevents imitation (2); protects brand value and goodwill (2)."
+     },
+     {
+      "label": "(iii)",
+      "marks": 4,
+      "text": "Describe the distribution channels used by the firm.",
+      "model_answer": "Producer to retailer to consumer (2); direct online channel through the mobile app (2)."
+     },
+     {
+      "label": "(iv)",
+      "marks": 4,
+      "text": "Analyse two factors the firm should consider in pricing the soap.",
+      "model_answer": "Competitors' prices and costs (2); target customers' price sensitivity/perceived quality (2)."
+     },
+     {
+      "label": "(v)",
+      "marks": 4,
+      "text": "Evaluate the use of sales promotion for launching the soap.",
+      "model_answer": "Encourages trial and boosts sales (up to 2); costs, may attract only deal seekers, short-lived effect (up to 2); reasoned judgement."
+     }
+    ],
+    "no": 1
+   },
+   {
+    "marks": 20,
+    "topic": "Packaging & labelling",
+    "text": "Ceylon Cashew Delights packs roasted cashew in plastic pouches. Customers complain that the pouches tear and the label does not show the manufacturing date. A supermarket also demands attractive Sinhala-English packaging.",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 4,
+      "text": "Identify two functions of packaging relevant to the case.",
+      "model_answer": "Protection of cashews from damage/moisture (2); promotion/attracting buyers (2)."
+     },
+     {
+      "label": "(ii)",
+      "marks": 4,
+      "text": "State two items of information that should be on the label.",
+      "model_answer": "Any two (2 each): manufacturing and expiry dates; ingredients; net weight; manufacturer's name/address; price."
+     },
+     {
+      "label": "(iii)",
+      "marks": 4,
+      "text": "Explain the problems caused by the missing date.",
+      "model_answer": "Consumers cannot judge freshness (2); legal non-compliance and complaint risk (2)."
+     },
+     {
+      "label": "(iv)",
+      "marks": 4,
+      "text": "Explain the benefits of bilingual labelling.",
+      "model_answer": "Reaches customers of different languages (2); builds trust and meets supermarket needs (2)."
+     },
+     {
+      "label": "(v)",
+      "marks": 4,
+      "text": "Evaluate whether the firm should invest in better packaging.",
+      "model_answer": "Better protection, brand image, lower damage (up to 2); higher cost and environmental concerns (up to 2); reasoned conclusion."
+     }
+    ],
+    "no": 2
+   },
+   {
+    "marks": 20,
+    "topic": "Financial management & ratios",
+    "text": "Lakshan wants to expand his bakery, 'Lakshan Bakers', at a cost of Rs. 5 million. He has Rs. 1 million in savings and can borrow from a commercial bank at a fixed rate, issue shares to friends, or take equipment on supplier credit. He wants to retain control and keep monthly repayments manageable.",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 4,
+      "text": "Name two internal and two external sources of finance for the expansion.",
+      "model_answer": "Internal: owner savings, retained earnings (2). External: bank loan, share issue, supplier credit (2)."
+     },
+     {
+      "label": "(ii)",
+      "marks": 4,
+      "text": "Distinguish between debt finance and equity finance.",
+      "model_answer": "Debt: borrowed funds with fixed interest and repayment (2). Equity: owners' funds with no fixed return but share in profit and control (2)."
+     },
+     {
+      "label": "(iii)",
+      "marks": 4,
+      "text": "Explain one advantage and one disadvantage of bank loans.",
+      "model_answer": "Advantage: no loss of ownership/control, interest tax deductible (2). Disadvantage: fixed repayments, collateral and interest cost (2)."
+     },
+     {
+      "label": "(iv)",
+      "marks": 4,
+      "text": "State two factors to consider when choosing a source of finance.",
+      "model_answer": "Cost (2); control/risk or repayment period (2)."
+     },
+     {
+      "label": "(v)",
+      "marks": 4,
+      "text": "Recommend a financing mix and justify it.",
+      "model_answer": "Reasonable mix, e.g. savings plus bank loan plus supplier credit (2); justification related to control and affordability (2)."
+     }
+    ],
+    "no": 3
+   },
+   {
+    "marks": 20,
+    "topic": "Financial management & ratios",
+    "text": "Data for Navodya Traders (Pvt) Ltd: current assets Rs. 900,000 (including inventory Rs. 300,000); current liabilities Rs. 450,000; sales Rs. 3,000,000; cost of sales Rs. 2,100,000; net profit Rs. 300,000; total debt Rs. 1,200,000; owners' equity Rs. 1,800,000. The firm is considering listing on the Colombo Stock Exchange.",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 4,
+      "text": "Calculate the current ratio.",
+      "model_answer": "900,000 / 450,000 (2) = 2:1 (2)."
+     },
+     {
+      "label": "(ii)",
+      "marks": 4,
+      "text": "Calculate the quick ratio.",
+      "model_answer": "(900,000 - 300,000) / 450,000 (2) = 1.33:1 (2)."
+     },
+     {
+      "label": "(iii)",
+      "marks": 4,
+      "text": "Calculate gross profit margin and net profit margin.",
+      "model_answer": "Gross profit = 900,000; GP margin = 30% (2); net margin = 300,000 / 3,000,000 = 10% (2)."
+     },
+     {
+      "label": "(iv)",
+      "marks": 4,
+      "text": "Calculate the debt to equity ratio and comment.",
+      "model_answer": "1,200,000 / 1,800,000 = 0.67 or 2:3 (2); comment: moderate gearing, debt less than equity (2)."
+     },
+     {
+      "label": "(v)",
+      "marks": 4,
+      "text": "Explain two benefits to the firm of listing on the Colombo Stock Exchange.",
+      "model_answer": "Raises capital from many investors (2); improves prestige and share liquidity (2)."
+     }
+    ],
+    "no": 4
+   },
+   {
+    "marks": 20,
+    "topic": "Human resource management",
+    "text": "",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 4,
+      "text": "Distinguish between a job description and a job specification.",
+      "model_answer": "Description: duties, tasks and responsibilities of the job (2). Specification: qualifications, skills and experience required of the holder (2)."
+     },
+     {
+      "label": "(ii)",
+      "marks": 4,
+      "text": "State four contents of a job description or specification.",
+      "model_answer": "Any four, 1 mark each: job title; duties; reporting line; working conditions; qualifications; experience; skills."
+     },
+     {
+      "label": "(iii)",
+      "marks": 4,
+      "text": "Explain two steps in human resource planning.",
+      "model_answer": "Forecasting demand for staff (2); comparing with current staff supply and planning action (2)."
+     },
+     {
+      "label": "(iv)",
+      "marks": 4,
+      "text": "Explain two advantages of internal recruitment.",
+      "model_answer": "Motivates employees and saves cost (2); candidate already knows organisation, reducing risk (2)."
+     },
+     {
+      "label": "(v)",
+      "marks": 4,
+      "text": "Analyse two disadvantages of external recruitment.",
+      "model_answer": "Higher cost and time (2); new recruit may not fit the organisational culture / demotivates insiders (2)."
+     }
+    ],
+    "no": 5
+   }
+  ]
+ }
+}

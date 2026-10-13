@@ -11,10 +11,12 @@ export default function Practice() {
   const [result, setResult] = useState<any>(null);
   const [err, setErr] = useState("");
 
+  const isOL = subject === "ol-business-accounting";
+
   useEffect(() => {
-    api(`/assessments?subject=${subject}&type=past_paper`).then(setPapers);
-    api(`/past-papers?subject=${subject}&level=AL`).then(setLinks);
-  }, [subject]);
+    api(`/assessments?subject=${subject}&type=past_paper`).then(setPapers).catch(() => setPapers([]));
+    api(`/past-papers?subject=${subject}&level=${isOL ? "OL" : "AL"}`).then(setLinks);
+  }, [subject, isOL]);
 
   const begin = (r: any) => { setRun({ attemptId: r.attempt_id, questions: r.questions, deadline: r.deadline }); setResult(null); setErr(""); };
   const guard = (p: Promise<any>) => p.then(begin).catch((e) => setErr(e.message));
@@ -25,8 +27,9 @@ export default function Practice() {
       <div className="row">
         <select value={subject} onChange={(e) => setSubject(e.target.value)}>
           <option value="accounting">Accounting</option><option value="economics">Economics</option><option value="business-studies">Business Studies</option>
+          <option value="ol-business-accounting">O/L Business &amp; Accounting</option>
         </select>
-        <button onClick={() => guard(api("/quizzes/generate", { method: "POST", json: { subject_slug: subject, count: 5 } }))}>Generate quiz</button>
+        {!isOL && <button onClick={() => guard(api("/quizzes/generate", { method: "POST", json: { subject_slug: subject, count: 5 } }))}>Generate quiz</button>}
       </div>
       {err && <p className="bad">{err}</p>}
 
@@ -46,11 +49,11 @@ export default function Practice() {
 
       {links && (
         <div className="card">
-          <h2>Official past papers and teacher guides</h2>
+          <h2>{isOL ? "O/L past papers and textbooks" : "Official past papers and teacher guides"}</h2>
           <p className="muted">{links.notice}</p>
           <ul>{links.items.filter((i: any) => i.kind !== "year_archive").map((i: any) => (
             <li key={i.url}>
-              {i.kind === "paper" ? i.year : i.title}{" "}
+              {i.kind === "paper" ? (i.title.includes("2024 (2025)") ? "2024/2025" : i.year) : i.title}{" "}
               {i.files.length > 0
                 ? i.files.map((f: any) => <a key={f.url} href={`${API_BASE}${f.url}`} target="_blank" rel="noreferrer noopener" style={{ marginRight: 8 }}>{f.medium.toUpperCase()} PDF</a>)
                 : <a href={i.url} target="_blank" rel="noreferrer noopener">source page</a>}

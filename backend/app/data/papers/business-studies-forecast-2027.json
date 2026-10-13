@@ -1,0 +1,987 @@
+{
+ "id": "business-studies-forecast-2027",
+ "subject": "business-studies",
+ "kind": "forecast",
+ "title": "Business Studies Forecast Paper 2027 (G.C.E. A/L)",
+ "grade": 13,
+ "term": null,
+ "year_forecast": 2027,
+ "duration_minutes": 300,
+ "instructions": "Paper I: 50 questions, 100 marks, 2 hours. Paper II: answer 5 of 8 questions, 100 marks, 3 hours. Original forecast practice paper using fictional businesses; it is not a real exam paper and topic selection reflects likelihood, not certainty.",
+ "blueprint_notes": "Mirrors the 2019-2026 format: Paper I = 30 MCQ + 10 two-part short items (31-40) + 10 single short items (41-50), 2 marks each; Paper II = 8 questions x 5 parts x 4 marks, answer 5. Slots follow recent years: Q1 case-study (business environment/stakeholders/CSR), Q2 forms of business, Q3 financial institutions/insurance/stock market, Q4 international trade, Q5 operations/leadership with productivity, Q6 marketing mix with break-even, Q7 HRM with finance ratios and EPF/ETF, Q8 ICT and business plan.",
+ "paper1": {
+  "instructions": "Answer all 50 questions. Questions 1-30 are multiple choice (choose the one correct answer, 2 marks each). Questions 31-50 are short answer questions of 2 marks each; in 31-40 each part (a) and (b) carries 1 mark. Total 100 marks.",
+  "questions": [
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Business concepts, needs & wants, classification",
+    "text": "Which of the following is a want, and not a need, for an ordinary household in Sri Lanka?",
+    "options": [
+     "Safe drinking water",
+     "Basic shelter",
+     "Basic clothing",
+     "A staple food such as rice",
+     "A branded smart watch"
+    ],
+    "answer_index": 4,
+    "explanation": "Needs are items essential for survival; a branded smart watch is a desire that can be postponed.",
+    "no": 1
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Business concepts, needs & wants, classification",
+    "text": "Ruwan Fernando owns a privately held firm that converts raw milk into cheese. By sector and ownership, the firm is best classified as",
+    "options": [
+     "a primary sector, public sector business",
+     "a secondary sector, private sector business",
+     "a primary sector, private sector business",
+     "a secondary sector, public sector business",
+     "a tertiary sector, private sector business"
+    ],
+    "answer_index": 1,
+    "explanation": "Converting raw material into a finished product is secondary (manufacturing) activity; it is privately owned.",
+    "no": 2
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Business environment (PESTLE/SWOT/stakeholders)",
+    "text": "Which one is an INTERNAL strength in the SWOT analysis of Kandy Cane Furniture (Pvt) Ltd?",
+    "options": [
+     "Entry of a new competitor into the market",
+     "A highly skilled workforce with long experience",
+     "A change in customers' taste towards imported furniture",
+     "A rise in import duty on timber",
+     "Depreciation of the rupee"
+    ],
+    "answer_index": 1,
+    "explanation": "Strengths and weaknesses arise inside the firm; the other options are external opportunities or threats.",
+    "no": 3
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Business ethics, CSR & sustainability",
+    "text": "A garment factory treats its waste water to a standard higher than the law requires before releasing it into a river. This action mainly demonstrates",
+    "options": [
+     "compliance with the minimum legal standard only",
+     "social responsibility going beyond legal compliance",
+     "a method of tax avoidance",
+     "an internal control procedure",
+     "a short-run profit maximisation strategy"
+    ],
+    "answer_index": 1,
+    "explanation": "Acting above the legal minimum for the community and environment is a voluntary social responsibility.",
+    "no": 4
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Government & business (taxes, policy, state enterprises)",
+    "text": "Which of the following is a direct tax in Sri Lanka?",
+    "options": [
+     "Excise duty on liquor",
+     "Value Added Tax (VAT)",
+     "Income tax on the profits of a company",
+     "Cess levy on imports",
+     "Customs duty on imported goods"
+    ],
+    "answer_index": 2,
+    "explanation": "A direct tax is paid by the person on whom it is imposed (income); the others can be passed on to consumers.",
+    "no": 5
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Forms of business organisations",
+    "text": "Which statement about a sole proprietorship is correct?",
+    "options": [
+     "It is a separate legal entity from its owner",
+     "The owner has unlimited liability for the debts of the business",
+     "Its shares can be traded on the Colombo Stock Exchange",
+     "It must file Articles of Association with the Registrar of Companies",
+     "It requires at least two owners"
+    ],
+    "answer_index": 1,
+    "explanation": "A sole proprietor and the business are one in law, so personal assets are exposed to business debts.",
+    "no": 6
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Forms of business organisations",
+    "text": "Under the Companies Act No. 7 of 2007, the maximum number of shareholders of a private company is",
+    "options": [
+     "100",
+     "50",
+     "250",
+     "20",
+     "10"
+    ],
+    "answer_index": 1,
+    "explanation": "The Act limits a private company to 50 shareholders (excluding employees and former employees).",
+    "no": 7
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Entrepreneurship",
+    "text": "A salaried manager of a large company develops a new product line inside the company using the company's resources. Such a person is known as",
+    "options": [
+     "a social entrepreneur",
+     "an intrapreneur",
+     "a franchisee",
+     "a middleman",
+     "a sleeping partner"
+    ],
+    "answer_index": 1,
+    "explanation": "An intrapreneur acts entrepreneurially within an existing organisation.",
+    "no": 8
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Small & medium enterprises",
+    "text": "Which of the following is a common challenge Sri Lankan SMEs face in obtaining formal bank credit?",
+    "options": [
+     "Lack of acceptable collateral and formal financial records",
+     "Excessive economies of scale",
+     "Easy compliance with all regulations",
+     "Too many government subsidies",
+     "Very stable and high demand"
+    ],
+    "answer_index": 0,
+    "explanation": "Banks require collateral and reliable records, which small firms often lack.",
+    "no": 9
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Financial institutions, banking & money",
+    "text": "When the Central Bank of Sri Lanka raises its policy interest rates, the most likely effect on the economy is that",
+    "options": [
+     "market lending rates fall and credit expands",
+     "the money supply increases",
+     "the rupee is certain to depreciate",
+     "market lending rates tend to rise, discouraging borrowing and reducing aggregate demand",
+     "imports become cheaper for everyone"
+    ],
+    "answer_index": 3,
+    "explanation": "A tighter monetary stance raises the cost of borrowing and curbs spending and inflationary pressure.",
+    "no": 10
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Financial institutions, banking & money",
+    "text": "A cheque bearing the crossing 'Account Payee Only' can be",
+    "options": [
+     "turned into a bearer cheque by the paying bank",
+     "paid only into the bank account of the named payee",
+     "encashed over the counter by any holder",
+     "paid in cash to the bearer",
+     "freely endorsed to a third party and paid"
+    ],
+    "answer_index": 1,
+    "explanation": "This special crossing restricts payment to the payee's account.",
+    "no": 11
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Financial institutions, banking & money",
+    "text": "The Sri Lanka Interbank Payment System (SLIPS) is mainly used for",
+    "options": [
+     "issuing currency notes",
+     "electronic transfer of low-value payments between banks",
+     "settling high-value interbank transactions in real time",
+     "recording ownership of shares",
+     "clearing paper cheques"
+    ],
+    "answer_index": 1,
+    "explanation": "SLIPS handles low-value electronic credit transfers; high-value settlement uses a separate RTGS system.",
+    "no": 12
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Insurance",
+    "text": "A machine with a market value of Rs. 800,000 is insured for Rs. 1,000,000 and is totally destroyed by fire. Under the principle of indemnity the maximum amount the insurer will pay is",
+    "options": [
+     "Rs. 500,000",
+     "Rs. 800,000",
+     "Rs. 1,800,000",
+     "Rs. 200,000",
+     "Rs. 1,000,000"
+    ],
+    "answer_index": 1,
+    "explanation": "Indemnity restores the insured to the pre-loss position only, so the actual loss is paid.",
+    "no": 13
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Stock market & securities",
+    "text": "The index that reflects price movements of all the listed shares on the Colombo Stock Exchange is the",
+    "options": [
+     "Consumer Price Index",
+     "S&P SL20 Index",
+     "Central Depository index",
+     "Treasury bill yield index",
+     "All Share Price Index (ASPI)"
+    ],
+    "answer_index": 4,
+    "explanation": "ASPI covers every listed company; the S&P SL20 covers only 20 large companies.",
+    "no": 14
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "E-business & e-commerce",
+    "text": "A Sri Lankan tea exporter sells directly to a foreign supermarket chain through its website. This transaction is an example of",
+    "options": [
+     "G2C e-service",
+     "C2C e-commerce",
+     "B2B e-commerce",
+     "B2G e-commerce",
+     "B2C e-commerce"
+    ],
+    "answer_index": 2,
+    "explanation": "Both the seller and the buyer are businesses.",
+    "no": 15
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "E-business & e-commerce",
+    "text": "The main role of a payment gateway in online shopping is to",
+    "options": [
+     "deliver the goods to the buyer",
+     "store the seller's inventory records",
+     "register the seller's domain name",
+     "securely authorise and process the customer's card payment between the buyer, merchant and bank",
+     "advertise the seller's products on social media"
+    ],
+    "answer_index": 3,
+    "explanation": "A payment gateway encrypts and routes payment information for authorisation.",
+    "no": 16
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "International trade",
+    "text": "Under CIF terms of sale, the seller is responsible for",
+    "options": [
+     "the goods only up to the seller's factory gate",
+     "freight only, with no insurance",
+     "delivering the goods to the buyer's warehouse with all duties paid",
+     "cost of goods, insurance and freight up to the destination port",
+     "nothing after loading the goods on to the vessel"
+    ],
+    "answer_index": 3,
+    "explanation": "CIF = cost, insurance and freight to the named port of destination.",
+    "no": 17
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "International trade",
+    "text": "One main function of the World Trade Organization (WTO) is to",
+    "options": [
+     "lend money to countries with balance of payments deficits",
+     "fix domestic prices of members' products",
+     "administer trade agreements and settle trade disputes among members",
+     "finance infrastructure projects in member countries",
+     "issue a global currency"
+    ],
+    "answer_index": 2,
+    "explanation": "Lending is an IMF role and project finance a World Bank role.",
+    "no": 18
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "International trade",
+    "text": "A Sri Lankan food brand allows a Maldivian firm to use its name and operating system for a fee. This mode of entering a foreign market is",
+    "options": [
+     "a turnkey project",
+     "direct exporting",
+     "a wholly-owned subsidiary",
+     "portfolio investment",
+     "franchising"
+    ],
+    "answer_index": 4,
+    "explanation": "Allowing another party to use a brand and system for fees is franchising.",
+    "no": 19
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Logistics & transport",
+    "text": "Reverse logistics refers to",
+    "options": [
+     "the movement of goods from the consumer back to the seller or manufacturer for return, repair or recycling",
+     "moving raw materials from suppliers to the factory",
+     "storing goods in a bonded warehouse",
+     "exporting goods to foreign markets",
+     "delivery of finished goods to retailers"
+    ],
+    "answer_index": 0,
+    "explanation": "Reverse logistics handles returned and recyclable products.",
+    "no": 20
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Management functions (planning, decision-making, skills)",
+    "text": "Comparing actual performance with set standards and taking corrective action is the management function of",
+    "options": [
+     "organising",
+     "planning",
+     "controlling",
+     "motivating",
+     "staffing"
+    ],
+    "answer_index": 2,
+    "explanation": "Measurement against standards and correction is controlling.",
+    "no": 21
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Leadership & motivation",
+    "text": "A manager who consults employees, welcomes suggestions and shares decision making with the team is following a(n)",
+    "options": [
+     "participative leadership style",
+     "transactional leadership style",
+     "crisis management style",
+     "autocratic leadership style",
+     "charismatic leadership style"
+    ],
+    "answer_index": 0,
+    "explanation": "Involving subordinates in decisions is participative leadership.",
+    "no": 22
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Operations & production management",
+    "text": "A bakery prepares a single wedding cake to the design specified by one customer. The production method used is",
+    "options": [
+     "continuous production",
+     "batch production",
+     "flow production",
+     "job production",
+     "mass production"
+    ],
+    "answer_index": 3,
+    "explanation": "One-off custom orders are produced by job production.",
+    "no": 23
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Quality management & standards",
+    "text": "ISO 14001 is a standard relating to",
+    "options": [
+     "food safety management",
+     "occupational health and safety",
+     "environmental management systems",
+     "quality management systems",
+     "information security"
+    ],
+    "answer_index": 2,
+    "explanation": "ISO 9001 is quality, 22000 food safety, 45001 OHS; 14001 is environmental.",
+    "no": 24
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Marketing concepts, segmentation & consumer behaviour",
+    "text": "Dividing a market into groups of customers with similar age, income and lifestyle is called",
+    "options": [
+     "branding",
+     "product differentiation",
+     "market penetration",
+     "market segmentation",
+     "market positioning"
+    ],
+    "answer_index": 3,
+    "explanation": "Segmentation groups buyers with similar characteristics or needs.",
+    "no": 25
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Marketing mix (product, price, promotion, brand)",
+    "text": "In Sri Lanka, a firm can legally protect its brand logo by registering it as a",
+    "options": [
+     "copyright of the Registrar of Companies",
+     "patent",
+     "trademark under the Intellectual Property Act No. 36 of 2003",
+     "franchise",
+     "business name only"
+    ],
+    "answer_index": 2,
+    "explanation": "Distinctive signs identifying goods are protected as trademarks; patents protect inventions.",
+    "no": 26
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Marketing mix (product, price, promotion, brand)",
+    "text": "In which stage of the product life cycle do sales rise rapidly, profits increase and competitors begin to enter the market?",
+    "options": [
+     "Growth stage",
+     "Maturity stage",
+     "Development stage",
+     "Introduction stage",
+     "Decline stage"
+    ],
+    "answer_index": 0,
+    "explanation": "Rapid sales growth and attractive profits draw competitors during growth.",
+    "no": 27
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Human resource management",
+    "text": "A document that lists the qualifications, skills and experience a job holder must possess is called a",
+    "options": [
+     "organisation chart",
+     "job description",
+     "job specification",
+     "performance appraisal",
+     "job evaluation"
+    ],
+    "answer_index": 2,
+    "explanation": "A job description lists duties; a job specification lists the person requirements.",
+    "no": 28
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Financial management & ratios",
+    "text": "A firm has current assets of Rs. 600,000 (including inventory of Rs. 200,000) and current liabilities of Rs. 400,000. Its quick (acid-test) ratio is",
+    "options": [
+     "0.5 : 1",
+     "2.0 : 1",
+     "1.5 : 1",
+     "1.0 : 1",
+     "3.0 : 1"
+    ],
+    "answer_index": 3,
+    "explanation": "(600,000 - 200,000) / 400,000 = 1.0.",
+    "no": 29
+   },
+   {
+    "type": "mcq",
+    "marks": 2,
+    "topic": "Information systems & ICT",
+    "text": "A fraudulent e-mail that tricks a user into revealing a password or bank details is known as",
+    "options": [
+     "phishing",
+     "data backup",
+     "spooling",
+     "encryption",
+     "a firewall"
+    ],
+    "answer_index": 0,
+    "explanation": "Phishing uses deceptive messages to steal credentials.",
+    "no": 30
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Business ethics, CSR & sustainability",
+    "text": "(a) Give one example of a business practice that is unethical although not illegal.\n(b) Name the three dimensions of sustainable development.",
+    "model_answer": "(a) Any one: misleading but technically true advertising; exploiting suppliers' weak bargaining power; unnecessary over-packaging; delaying payment to small suppliers (1 mark). (b) Economic, social and environmental (1 mark; all three needed).",
+    "explanation": "Ethics goes beyond the law; sustainability rests on three dimensions.",
+    "no": 31
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Financial institutions, banking & money",
+    "text": "(a) Name the institution that supervises licensed commercial banks in Sri Lanka.\n(b) State one function of a commercial bank other than accepting deposits.",
+    "model_answer": "(a) Central Bank of Sri Lanka (1 mark). (b) Any one: granting loans and overdrafts; providing payment and clearing services; issuing credit/debit cards; foreign exchange services; safe custody of valuables (1 mark).",
+    "explanation": "CBSL is the regulator; banks provide several services.",
+    "no": 32
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Business combinations & strategy (mergers, outsourcing, vision)",
+    "text": "(a) Define a merger.\n(b) State one reason why a business may outsource its payroll function.",
+    "model_answer": "(a) Two or more companies combine to form one new or single company, usually by mutual agreement (1 mark). (b) Any one: cost saving; access to expertise; lets management focus on core activities; higher accuracy (1 mark).",
+    "explanation": "Merger and outsourcing are business strategies.",
+    "no": 33
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Business communication",
+    "text": "(a) State one disadvantage of the grapevine (informal communication).\n(b) Name the stage of the communication process in which the receiver interprets the message.",
+    "model_answer": "(a) Any one: spreads rumours/distorted information; cannot be controlled; creates conflicts; no accountability (1 mark). (b) Decoding (1 mark).",
+    "explanation": "Informal channels are fast but unreliable.",
+    "no": 34
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Inventory management",
+    "text": "(a) State one cost included in the inventory holding (carrying) cost.\n(b) A firm uses 2,000 units a year, ordering cost is Rs. 20 per order and holding cost is Rs. 2 per unit per year. Calculate the economic order quantity (EOQ).",
+    "model_answer": "(a) Any one: storage rent; insurance; obsolescence/spoilage; capital cost; handling (1 mark). (b) EOQ = sqrt(2DS/H) = sqrt(2 x 2,000 x 20 / 2) = sqrt(40,000) = 200 units (1 mark; formula with correct answer).",
+    "explanation": "EOQ balances ordering and holding costs.",
+    "no": 35
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Marketing concepts, segmentation & consumer behaviour",
+    "text": "(a) Name the marketing orientation that concentrates on producing goods cheaply in large quantities, assuming customers will buy whatever is available and affordable.\n(b) State one use of marketing research.",
+    "model_answer": "(a) Production concept/orientation (1 mark). (b) Any one: identify customer needs; estimate demand; test new products; evaluate advertising; study competitors (1 mark).",
+    "explanation": "Orientations differ in focus; research reduces risk.",
+    "no": 36
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Business plan",
+    "text": "(a) State the main purpose of the executive summary of a business plan.\n(b) Name one projected statement included in the financial plan of a business plan.",
+    "model_answer": "(a) To give readers a concise overview of the whole plan (business idea, market, finance and request) so they can decide quickly whether to read further (1 mark). (b) Any one: projected cash flow statement; projected income statement; projected statement of financial position (1 mark).",
+    "explanation": "Executive summary is written last but placed first.",
+    "no": 37
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Stock market & securities",
+    "text": "(a) What is the primary market for securities?\n(b) Name the electronic system on the Colombo Stock Exchange that holds records of share ownership.",
+    "model_answer": "(a) The market where new securities are issued by companies/government for the first time to raise funds (1 mark). (b) Central Depository System (CDS) (1 mark).",
+    "explanation": "Primary markets raise new funds; CDS records holdings.",
+    "no": 38
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Logistics & transport",
+    "text": "(a) State one advantage of containerisation.\n(b) What is meant by third-party logistics (3PL)?",
+    "model_answer": "(a) Any one: reduces damage and theft; faster loading/unloading; lower handling cost; easy transfer between transport modes (1 mark). (b) Outsourcing logistics activities such as transport, warehousing and distribution to a specialist external provider (1 mark).",
+    "explanation": "Containers standardise handling; 3PL is outsourced logistics.",
+    "no": 39
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Operations & production management",
+    "text": "(a) Define productivity.\n(b) A workshop produces 1,200 units using 40 workers in a month. Calculate the labour productivity per worker.",
+    "model_answer": "(a) The ratio of output to the input(s) used to produce it (1 mark). (b) 1,200 / 40 = 30 units per worker (1 mark).",
+    "explanation": "Productivity measures efficient use of inputs.",
+    "no": 40
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Entrepreneurship",
+    "text": "State two non-financial services that government institutions provide to entrepreneurs in Sri Lanka.",
+    "model_answer": "Any two x 1 mark: entrepreneurship training and skills development; business advisory/counselling; marketing and trade fair support; technology assistance; market information; help with product design and quality testing.",
+    "explanation": "Government supports entrepreneurs with more than loans.",
+    "no": 41
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "International trade",
+    "text": "Name two documents commonly used in an export transaction.",
+    "model_answer": "Any two x 1 mark: commercial invoice; bill of lading/airway bill; packing list; certificate of origin; export licence/permit; insurance certificate; letter of credit.",
+    "explanation": "Documents evidence and regulate export shipments.",
+    "no": 42
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Cost-volume-break-even analysis",
+    "text": "A firm sells a product at Rs. 80 per unit. Variable cost is Rs. 50 per unit and total fixed costs are Rs. 150,000. Calculate the break-even quantity.",
+    "model_answer": "Contribution per unit = 80 - 50 = Rs. 30 (1 mark). Break-even units = 150,000 / 30 = 5,000 units (1 mark).",
+    "explanation": "Break-even = fixed cost / contribution per unit.",
+    "no": 43
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Marketing mix (product, price, promotion, brand)",
+    "text": "State two factors a firm should consider when fixing the price of a new product.",
+    "model_answer": "Any two x 1 mark: cost of production; competitors' prices; customers' ability and willingness to pay; demand; price objectives; government regulations; brand image.",
+    "explanation": "Pricing is shaped by cost, competition and customers.",
+    "no": 44
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Quality management & standards",
+    "text": "Distinguish quality control from quality assurance in one sentence each.",
+    "model_answer": "Quality control: inspecting finished/in-process output to detect and correct defects (1 mark). Quality assurance: planned preventive system applied throughout the process to ensure defects do not occur (1 mark).",
+    "explanation": "Control is detective; assurance is preventive.",
+    "no": 45
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Labour relations & employment law",
+    "text": "State the rates at which an employer contributes to the Employees' Provident Fund (EPF) and the Employees' Trust Fund (ETF) on an employee's total earnings.",
+    "model_answer": "EPF: 12% of total earnings (1 mark). ETF: 3% of total earnings (1 mark).",
+    "explanation": "The employee separately contributes 8% to EPF.",
+    "no": 46
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Information systems & ICT",
+    "text": "Differentiate between a Local Area Network (LAN) and a Wide Area Network (WAN).",
+    "model_answer": "LAN: connects computers within a limited area such as an office or building (1 mark). WAN: connects computers/networks over a large geographical area such as across cities or countries, e.g., the internet (1 mark).",
+    "explanation": "Networks differ by geographic coverage.",
+    "no": 47
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Human resource management",
+    "text": "State two methods of on-the-job training.",
+    "model_answer": "Any two x 1 mark: job rotation; coaching/mentoring; understudy/apprenticeship; job instruction by a supervisor; orientation by induction.",
+    "explanation": "On-the-job training takes place in the work setting.",
+    "no": 48
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Financial management & ratios",
+    "text": "A firm earned a net profit of Rs. 240,000 on an investment of Rs. 1,200,000. Calculate the return on investment (ROI) as a percentage.",
+    "model_answer": "ROI = Net profit / Investment x 100 = 240,000 / 1,200,000 x 100 (1 mark) = 20% (1 mark).",
+    "explanation": "ROI measures profit earned per rupee invested.",
+    "no": 49
+   },
+   {
+    "type": "short",
+    "marks": 2,
+    "topic": "Consumer protection & trade malpractices",
+    "text": "Name the authority established under the Consumer Affairs Authority Act No. 9 of 2003 and state one trade malpractice it acts against.",
+    "model_answer": "Consumer Affairs Authority (1 mark). Any one: selling above the marked price; hoarding goods; misleading advertisements; selling expired goods; false weights/measures (1 mark).",
+    "explanation": "The CAA protects consumers from unfair trade practices.",
+    "no": 50
+   }
+  ]
+ },
+ "paper2": {
+  "instructions": "Answer any FIVE questions. Each question carries 20 marks. Total 100 marks.",
+  "answer_n": 5,
+  "questions": [
+   {
+    "no": 1,
+    "marks": 20,
+    "topic": "Business environment (PESTLE/SWOT/stakeholders)",
+    "text": "Sunethra Herath started Sigiri Spice Creations (Pvt) Ltd in Matale to make spice mixes and ready-to-cook curry packs, which she sells to supermarkets and exports in small volumes to the Maldives. The business employs 35 people and buys most of its spices from small farmers in the area. During the last two years the firm has faced rising inflation, a depreciating rupee, higher electricity tariffs, higher interest rates on its working capital loan, and import restrictions on printed packaging film. At the same time, health-conscious consumers have increased demand for preservative-free products, and a larger Indian brand has begun supplying supermarkets at lower prices. The firm's strengths are its loyal farmer network and a recipe-based reputation, but its production is limited by old machinery and it has no marketing team.",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 4,
+      "text": "Identify two macro-environmental forces affecting Sigiri Spice Creations from the scenario and state the PESTLE category of each.",
+      "model_answer": "Any two x (force 1 + category 1) = 4 marks. E.g., inflation/rupee depreciation/interest rates - Economic; electricity tariffs/import restrictions - Political/Legal (government policy); health-conscious consumers - Social."
+     },
+     {
+      "label": "(ii)",
+      "marks": 4,
+      "text": "Explain how a rising interest rate and a depreciating rupee may affect the firm.",
+      "model_answer": "Interest rate: higher cost of borrowing/finance cost reduces profit and may delay expansion (2 marks: 1 effect + 1 explanation). Depreciating rupee: imported inputs/packaging become costlier, raising production cost; exports earn more rupees (2 marks: 1 effect + 1 explanation)."
+     },
+     {
+      "label": "(iii)",
+      "marks": 4,
+      "text": "Identify one strength, one weakness, one opportunity and one threat of the firm from the scenario.",
+      "model_answer": "1 mark each: Strength - loyal farmer network/recipe-based reputation; Weakness - old machinery/no marketing team; Opportunity - growing demand for preservative-free products/Maldives export market; Threat - larger Indian brand with lower prices/import restrictions/high interest rates."
+     },
+     {
+      "label": "(iv)",
+      "marks": 4,
+      "text": "Explain the interests of two stakeholders of the firm in its performance.",
+      "model_answer": "Any two x (stakeholder 1 + interest 1) = 4 marks. E.g., employees - job security and wages; farmers - regular purchases at fair prices; bank - timely loan repayment; supermarkets - quality and continuous supply; government - taxes and compliance; community - local employment."
+     },
+     {
+      "label": "(v)",
+      "marks": 4,
+      "text": "Suggest two socially responsible actions Ms. Herath can take and explain how each can benefit the firm.",
+      "model_answer": "Any two x (action 1 + benefit 1) = 4 marks. E.g., fair prices and training for farmers - assured supply and loyalty; eco-friendly or recyclable packaging - better image and consumer preference; safe working conditions and fair wages - productivity and low turnover; supporting local community projects - goodwill."
+     }
+    ]
+   },
+   {
+    "no": 2,
+    "marks": 20,
+    "topic": "Forms of business organisations",
+    "text": "Nilantha Silva and Farzana Rasheed run a partnership called Ceylon Coir Craft in Negombo. They make coir mats and garden products and sell to local hotels and online. Their agreement is oral. Recently a hotel group offered a large annual supply order, but the partners need heavy investment in machinery. A bank asked for personal guarantees from both partners. The partners are considering registering the business name and later converting the business into a private limited company under the Companies Act No. 7 of 2007.",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 4,
+      "text": "State two limitations of the partnership form of business that Ceylon Coir Craft may face.",
+      "model_answer": "Any two x 2 marks (1 limitation + 1 explanation): unlimited liability of partners; limited capital; disputes between partners; mutual agency (one partner binds others); lack of continuity on death/withdrawal; difficulty in transferring ownership."
+     },
+     {
+      "label": "(ii)",
+      "marks": 4,
+      "text": "Explain two reasons why the partners should register the business name.",
+      "model_answer": "Any two x 2 marks: legal recognition and ability to enforce contracts; exclusive right to the name and avoids confusion; easier to obtain credit and licences; builds public confidence; meets legal requirement."
+     },
+     {
+      "label": "(iii)",
+      "marks": 4,
+      "text": "State two documents or details required to incorporate a private limited company under the Companies Act No. 7 of 2007.",
+      "model_answer": "Any two x 2 marks: application to the Registrar of Companies with approved company name; Articles of Association; consent of directors and company secretary; notice of registered office address; details of shareholders/shares."
+     },
+     {
+      "label": "(iv)",
+      "marks": 4,
+      "text": "Explain two advantages the partners would gain by converting the business into a private limited company.",
+      "model_answer": "Any two x 2 marks: limited liability protects personal assets; separate legal entity; continuity; easier to raise capital through shares and loans; easier transfer of ownership; improved credibility."
+     },
+     {
+      "label": "(v)",
+      "marks": 4,
+      "text": "Distinguish a partnership from a private limited company on two bases.",
+      "model_answer": "Any two x 2 marks: legal status (not separate vs separate entity); liability (unlimited vs limited); number of members (2 to 20 vs up to 50 shareholders); regulation and disclosure; continuity; capital raising."
+     }
+    ]
+   },
+   {
+    "no": 3,
+    "marks": 20,
+    "topic": "Financial institutions, banking & money",
+    "text": "Answer all parts of this question.",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 4,
+      "text": "State two functions of the Central Bank of Sri Lanka (CBSL) and explain how any one of them helps the economy.",
+      "model_answer": "Any two functions x 1 mark: formulating monetary policy/price stability; issuing currency; banker to the government; banker to banks (lender of last resort); regulating and supervising financial institutions; managing foreign reserves (2 marks). One explanation of a function's benefit, e.g., price stability protects purchasing power and encourages investment (2 marks)."
+     },
+     {
+      "label": "(ii)",
+      "marks": 4,
+      "text": "(a) What is microfinance?\n(b) Distinguish a credit card from a bank overdraft.",
+      "model_answer": "(a) Providing small loans, savings and other financial services to low-income people and micro enterprises, usually without conventional collateral (2 marks). (b) Credit card: revolving card-based credit with an interest-free period used for purchases; overdraft: permission to withdraw above the balance in a current account up to an agreed limit (2 marks)."
+     },
+     {
+      "label": "(iii)",
+      "marks": 4,
+      "text": "Explain the role of SLIPS and one benefit of electronic payment systems to a business.",
+      "model_answer": "SLIPS: interbank electronic network enabling low-value credit transfers between customers of different banks, operated through LankaPay under CBSL guidance (2 marks). Any one benefit: faster, cheaper, safer than cash or cheques; better records; reduces handling risk (2 marks)."
+     },
+     {
+      "label": "(iv)",
+      "marks": 4,
+      "text": "Explain the principle of indemnity and the principle of insurable interest in insurance, with an example for each.",
+      "model_answer": "Indemnity: insurer compensates only the actual loss, so the insured is not made richer (1) - e.g., a lorry worth Rs. 5 million destroyed; claim cannot exceed Rs. 5 million (1). Insurable interest: the insured must stand to lose financially if the subject matter is damaged (1) - e.g., a factory owner can insure his factory but not a neighbour's (1)."
+     },
+     {
+      "label": "(v)",
+      "marks": 4,
+      "text": "Explain two benefits that a company gets by listing its shares on the Colombo Stock Exchange (CSE).",
+      "model_answer": "Any two x 2 marks: access to large pools of funds from the public; better public image and credibility; liquidity for shareholders; easier future fundraising; ability to value the company; broader ownership."
+     }
+    ]
+   },
+   {
+    "no": 4,
+    "marks": 20,
+    "topic": "International trade",
+    "text": "Answer all parts of this question.",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 4,
+      "text": "State two reasons why countries engage in international trade.",
+      "model_answer": "Any two x 2 marks: resources unevenly distributed; specialisation and comparative advantage; wider markets and economies of scale; access to goods unavailable locally; foreign exchange earnings; cheaper or better products."
+     },
+     {
+      "label": "(ii)",
+      "marks": 4,
+      "text": "Distinguish tariff barriers from non-tariff barriers with an example for each.",
+      "model_answer": "Tariff barrier: tax/duty levied on imports (1), e.g., customs duty or cess (1). Non-tariff barrier: restrictions other than taxes (1), e.g., import quotas, licensing, health and technical standards (1)."
+     },
+     {
+      "label": "(iii)",
+      "marks": 4,
+      "text": "Explain the difference between FOB and CIF terms of sale from the point of view of an importer.",
+      "model_answer": "FOB: seller delivers goods on board at the port of shipment; importer bears freight and insurance beyond that point (2 marks). CIF: seller pays cost, insurance and freight up to the destination port; importer's risk and arrangement burden are lower (2 marks)."
+     },
+     {
+      "label": "(iv)",
+      "marks": 4,
+      "text": "Explain two measures through which the government and its institutions (e.g., the Export Development Board) can promote exports.",
+      "model_answer": "Any two x 2 marks: trade fairs and exhibitions; export market information and training; product development support; export credit and credit insurance (SLECIC); tax and duty concessions; bilateral/free trade agreements."
+     },
+     {
+      "label": "(v)",
+      "marks": 4,
+      "text": "Import restrictions were imposed during a period of foreign-exchange shortage. Explain two effects of such restrictions on businesses and consumers in Sri Lanka.",
+      "model_answer": "Any two x 2 marks: shortage and higher prices of imported goods/inputs; domestic producers may gain from reduced competition; businesses face raw-material shortages and idle capacity; reduced consumer choice; saving of foreign reserves; black-market activity."
+     }
+    ]
+   },
+   {
+    "no": 5,
+    "marks": 20,
+    "topic": "Operations & production management",
+    "text": "Dolapihilla Wooden Toys (Pvt) Ltd in Kurunegala makes educational wooden toys in batches according to monthly orders from retailers. The factory manager, Mr. Anura Perera, gives detailed orders and rarely consults the 45 workers; absenteeism is rising. Last month the factory produced 4,800 units using 2,400 labour hours and 1,200 machine hours. Large amounts of wood offcuts are discarded and machines often stand idle waiting for materials.",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 4,
+      "text": "Name the production method used by the firm and state one advantage and one limitation of it.",
+      "model_answer": "Batch production (2 marks). Any one advantage (1): flexibility to change products between batches; lower unit cost than job production; efficient use of machinery. Any one limitation (1): downtime in changing settings; storage of work in progress; scheduling complexity."
+     },
+     {
+      "label": "(ii)",
+      "marks": 4,
+      "text": "Explain two ways in which the firm can reduce waste in its production process.",
+      "model_answer": "Any two x 2 marks: use offcuts for smaller toy parts or sell them; improve cutting plans; quality checks at each stage; train workers; preventive maintenance of machines; buy materials of correct specification; recycle."
+     },
+     {
+      "label": "(iii)",
+      "marks": 4,
+      "text": "Explain two actions to reduce machine idle time at the factory.",
+      "model_answer": "Any two x 2 marks: improve production planning and scheduling; maintain buffer stocks/better material supply; preventive maintenance; cross-train workers; better layout to cut material handling time; ensure supplier reliability."
+     },
+     {
+      "label": "(iv)",
+      "marks": 4,
+      "text": "(a) Calculate the labour productivity and machine productivity for last month.\n(b) State two ways of improving machine productivity.",
+      "model_answer": "(a) Labour productivity = 4,800 / 2,400 = 2 units per labour hour (1); machine productivity = 4,800 / 1,200 = 4 units per machine hour (1). (b) Any two x 1 mark: preventive maintenance; modern technology; skilled operators; reduce set-up time; reduce breakdowns and idle time."
+     },
+     {
+      "label": "(v)",
+      "marks": 4,
+      "text": "Name the leadership style of Mr. Perera, state one effect of it on the workers, and suggest two non-financial ways of motivating them.",
+      "model_answer": "Autocratic (directive) leadership (1 mark). One effect (1 mark): low morale, absenteeism, little creativity. Any two non-financial methods x 1 mark: involving workers in decisions; recognition and appreciation; job enrichment and promotion opportunities; training; improved working conditions."
+     }
+    ]
+   },
+   {
+    "no": 6,
+    "marks": 20,
+    "topic": "Marketing mix (product, price, promotion, brand)",
+    "text": "Mihiri Wickramage has developed a herbal baby soap called 'Naturelle' and is preparing to launch it nationwide. The raw materials are sourced locally and the soap is free of artificial colour. She has a limited advertising budget. Naturelle will be sold at Rs. 250 per bar. Variable cost is Rs. 150 per bar and monthly fixed costs are Rs. 600,000.",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 4,
+      "text": "Classify the product Naturelle as a consumer or industrial product and by buying habits, and state two features of a good brand name for it.",
+      "model_answer": "Consumer product and convenience/shopping good (2 marks: classification with reason). Any two features x 1 mark: short, simple and easy to pronounce/remember; suggests product benefits; distinctive; legally registrable; suitable for local and foreign languages."
+     },
+     {
+      "label": "(ii)",
+      "marks": 4,
+      "text": "State two factors Mihiri should consider in fixing the price, and name one suitable pricing strategy for the launch with a reason.",
+      "model_answer": "Any two factors x 1 mark: cost, competitors' prices, target customers' income, brand image, regulations (2 marks). Pricing strategy: penetration (or skimming) pricing (1 mark) with a valid reason, e.g., low price to win share quickly (1 mark)."
+     },
+     {
+      "label": "(iii)",
+      "marks": 4,
+      "text": "Suggest two promotion methods, including one digital method, for the launch and justify them.",
+      "model_answer": "Any two x 2 marks (method 1 + justification 1): social media/influencer marketing - low cost, targets young parents; sampling in clinics/supermarkets; in-store displays; print/radio advertising; introductory discounts."
+     },
+     {
+      "label": "(iv)",
+      "marks": 4,
+      "text": "Explain two distribution channels Mihiri can use to sell Naturelle.",
+      "model_answer": "Any two x 2 marks: producer to consumer direct online; producer - retailer (supermarkets) - consumer; producer - wholesaler - retailer - consumer; via pharmacies; with justification for each."
+     },
+     {
+      "label": "(v)",
+      "marks": 4,
+      "text": "Calculate (a) the break-even quantity, (b) the break-even sales value, (c) the margin of safety in units if monthly sales are 8,000 bars, and (d) the profit at that level of sales.",
+      "model_answer": "(a) Contribution/unit = 250 - 150 = 100; break-even = 600,000 / 100 = 6,000 bars (1). (b) 6,000 x 250 = Rs. 1,500,000 (1). (c) 8,000 - 6,000 = 2,000 bars (1). (d) 8,000 x 100 - 600,000 = Rs. 200,000 (1)."
+     }
+    ]
+   },
+   {
+    "no": 7,
+    "marks": 20,
+    "topic": "Human resource management",
+    "text": "Answer all parts of this question.",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 4,
+      "text": "Distinguish internal sources from external sources of finance and give one example for each.",
+      "model_answer": "Internal sources: funds generated within the business (1), e.g., retained profits, sale of assets (1). External sources: funds obtained from outside parties (1), e.g., bank loans, issue of shares, debentures, leasing (1)."
+     },
+     {
+      "label": "(ii)",
+      "marks": 4,
+      "text": "A firm has current assets of Rs. 900,000 (including inventory of Rs. 300,000) and current liabilities of Rs. 450,000. Calculate the current ratio and the quick ratio and comment on its liquidity.",
+      "model_answer": "Current ratio = 900,000 / 450,000 = 2 : 1 (1). Quick ratio = (900,000 - 300,000) / 450,000 = 1.33 : 1 (1). Comment (2 marks): both meet the usual benchmarks (2:1 and 1:1), so liquidity is satisfactory and short-term obligations can be met; too high may indicate idle funds."
+     },
+     {
+      "label": "(iii)",
+      "marks": 4,
+      "text": "Explain one advantage each of recruiting internally and recruiting externally.",
+      "model_answer": "Internal (2 marks): motivates staff, cheaper and faster, known performance. External (2 marks): fresh ideas and skills, wider choice, no internal rivalry. Each: advantage 1 + explanation 1."
+     },
+     {
+      "label": "(iv)",
+      "marks": 4,
+      "text": "(a) State the contribution rates of the employee and employer to the EPF.\n(b) State two consequences for an employer who fails to remit EPF/ETF contributions on time.",
+      "model_answer": "(a) Employee 8% and employer 12% of total earnings (2 marks, 1 each). (b) Any two x 1 mark: surcharge/penalty; legal action and fines; recovery action by the Labour Department; reputational damage; employee dissatisfaction."
+     },
+     {
+      "label": "(v)",
+      "marks": 4,
+      "text": "Explain two benefits of a performance appraisal system to an organisation.",
+      "model_answer": "Any two x 2 marks: identifies training needs; basis for pay, promotion and rewards; improves motivation through feedback; helps HR planning; identifies poor performers; supports disciplinary decisions."
+     }
+    ]
+   },
+   {
+    "no": 8,
+    "marks": 20,
+    "topic": "Information systems & ICT",
+    "text": "Answer all parts of this question.",
+    "parts": [
+     {
+      "label": "(i)",
+      "marks": 4,
+      "text": "Distinguish data from information and state two characteristics of good information.",
+      "model_answer": "Data: raw facts and figures (1). Information: processed data meaningful for decisions (1). Any two characteristics x 1 mark: accurate; timely; relevant; complete; understandable; cost-effective."
+     },
+     {
+      "label": "(ii)",
+      "marks": 4,
+      "text": "Explain the cyber security threats of phishing and ransomware.",
+      "model_answer": "Phishing: deceptive messages to steal passwords or bank details (2 marks). Ransomware: malicious software that locks data and demands payment to restore access (2 marks)."
+     },
+     {
+      "label": "(iii)",
+      "marks": 4,
+      "text": "Explain two ways in which a business can use big data or artificial intelligence.",
+      "model_answer": "Any two x 2 marks: personalised marketing and product recommendations; demand forecasting; fraud detection; customer service chatbots; process automation; risk analysis."
+     },
+     {
+      "label": "(iv)",
+      "marks": 4,
+      "text": "State two situations in which a business needs a business plan.",
+      "model_answer": "Any two x 2 marks: starting a new business; applying for a loan; expansion; seeking investors; entering a new market; reviewing performance; launching a new product."
+     },
+     {
+      "label": "(v)",
+      "marks": 4,
+      "text": "What are pre-operating expenses? Give two examples and explain their effect on the financial plan.",
+      "model_answer": "Costs incurred before the business starts operating (1). Any two examples x 1: registration fees, legal fees, initial licences, trial runs, advertising before launch (2). Effect: they increase initial funding requirements (1)."
+     }
+    ]
+   }
+  ]
+ }
+}
