@@ -2,6 +2,10 @@
 import { useEffect, useState } from "react";
 import { api, API_BASE } from "@/lib/api";
 import QuizRunner, { Q, QuizResult } from "@/components/QuizRunner";
+import { Empty, PageHead, SUBJECT } from "@/components/ui";
+
+const TABS = ["accounting", "economics", "business-studies", "ol-business-accounting"];
+const MEDIUM: Record<string, string> = { si: "Sinhala", ta: "Tamil", en: "English" };
 
 export default function Practice() {
   const [subject, setSubject] = useState("accounting");
@@ -10,7 +14,6 @@ export default function Practice() {
   const [run, setRun] = useState<{ attemptId: number; questions: Q[]; deadline?: string | null } | null>(null);
   const [result, setResult] = useState<any>(null);
   const [err, setErr] = useState("");
-
   const isOL = subject === "ol-business-accounting";
 
   useEffect(() => {
@@ -20,46 +23,62 @@ export default function Practice() {
 
   const begin = (r: any) => { setRun({ attemptId: r.attempt_id, questions: r.questions, deadline: r.deadline }); setResult(null); setErr(""); };
   const guard = (p: Promise<any>) => p.then(begin).catch((e) => setErr(e.message));
+  const docs = (links?.items ?? []).filter((i: any) => i.kind !== "year_archive");
 
   return (
     <>
-      <h1>Practice</h1>
-      <div className="row">
-        <select value={subject} onChange={(e) => setSubject(e.target.value)}>
-          <option value="accounting">Accounting</option><option value="economics">Economics</option><option value="business-studies">Business Studies</option>
-          <option value="ol-business-accounting">O/L Business &amp; Accounting</option>
-        </select>
-        {!isOL && <button onClick={() => guard(api("/quizzes/generate", { method: "POST", json: { subject_slug: subject, count: 5 } }))}>Generate quiz</button>}
+      <PageHead title="Practice" eyebrow="Test yourself">Short quizzes, sample papers and real past papers. Mistakes are how we learn, so don't worry about the score.</PageHead>
+      <div className="seg" role="tablist">
+        {TABS.map((t) => <button key={t} role="tab" aria-selected={subject === t} className={subject === t ? "on" : ""}
+          onClick={() => { setSubject(t); setRun(null); setResult(null); }}>{SUBJECT[t].emoji} {SUBJECT[t].name}</button>)}
       </div>
-      {err && <p className="bad">{err}</p>}
+      {err && <div className="notice err" role="alert">⚠️ {err}</div>}
 
-      {run && <QuizRunner attemptId={run.attemptId} questions={run.questions} deadline={run.deadline}
-        onDone={(r) => { setResult(r); setRun(null); }} />}
-      {result && <QuizResult result={result} />}
-
-      <div className="card">
-        <h2>Interactive sample papers</h2>
-        {papers.map((p) => (
-          <div key={p.id} className="row">
-            <span>{p.title} · {p.question_count} questions</span>
-            <button className="secondary" onClick={() => guard(api(`/assessments/${p.id}/start`, { method: "POST", json: { timed: true } }))}>Start</button>
+      {!isOL && (
+        <div className="card tint-brand">
+          <div className="row between">
+            <div><h2 style={{ margin: 0 }}>Quick quiz</h2><p className="muted" style={{ margin: 0 }}>5 fresh questions, any time you like.</p></div>
+            <button onClick={() => guard(api("/quizzes/generate", { method: "POST", json: { subject_slug: subject, count: 5 } }))}>Start a quiz</button>
           </div>
-        ))}
-      </div>
-
-      {links && (
-        <div className="card">
-          <h2>{isOL ? "O/L past papers and textbooks" : "Official past papers and teacher guides"}</h2>
-          <p className="muted">{links.notice}</p>
-          <ul>{links.items.filter((i: any) => i.kind !== "year_archive").map((i: any) => (
-            <li key={i.url}>
-              {i.kind === "paper" ? (i.title.includes("2024 (2025)") ? "2024/2025" : i.year) : i.title}{" "}
-              {i.files.length > 0
-                ? i.files.map((f: any) => <a key={f.url} href={`${API_BASE}${f.url}`} target="_blank" rel="noreferrer noopener" style={{ marginRight: 8 }}>{f.medium.toUpperCase()} PDF</a>)
-                : <a href={i.url} target="_blank" rel="noreferrer noopener">source page</a>}
-            </li>))}</ul>
         </div>
       )}
+
+      {run && <QuizRunner attemptId={run.attemptId} questions={run.questions} deadline={run.deadline} onDone={(r) => { setResult(r); setRun(null); }} />}
+      {result && <QuizResult result={result} />}
+
+      {papers.length > 0 && (
+        <div className="card">
+          <h2>Interactive sample papers</h2>
+          <div className="stack">
+            {papers.map((p) => (
+              <div key={p.id} className="row between">
+                <span><strong>{p.title}</strong> <span className="muted">· {p.question_count} questions</span></span>
+                <button className="secondary sm" onClick={() => guard(api(`/assessments/${p.id}/start`, { method: "POST", json: { timed: true } }))}>Start</button>
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
+
+      <div className="card">
+        <h2>{isOL ? "O/L past papers and textbooks" : "Past papers and teacher guides"} 📄</h2>
+        {links && <p className="muted" style={{ fontSize: ".85rem" }}>{links.notice}</p>}
+        {docs.length === 0 && <Empty emoji="📭">No documents listed for this subject yet.</Empty>}
+        <div className="table-wrap"><table><tbody>
+          {docs.map((i: any) => (
+            <tr key={i.url}>
+              <td style={{ fontWeight: 500 }}>{i.kind === "paper" ? (i.title.includes("2024 (2025)") ? "2024/2025" : i.year) : i.title}</td>
+              <td style={{ textAlign: "right" }}>
+                <span className="row" style={{ justifyContent: "flex-end" }}>
+                  {i.files.length > 0
+                    ? i.files.map((f: any) => <a key={f.url} className="chip brand" style={{ textDecoration: "none" }} href={`${API_BASE}${f.url}`} target="_blank" rel="noreferrer noopener">{MEDIUM[f.medium] ?? f.medium.replace("grade-", "Grade ")}</a>)
+                    : <a className="chip" style={{ textDecoration: "none" }} href={i.url} target="_blank" rel="noreferrer noopener">Source page ↗</a>}
+                </span>
+              </td>
+            </tr>
+          ))}
+        </tbody></table></div>
+      </div>
     </>
   );
 }

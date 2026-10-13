@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
 import { api } from "@/lib/api";
+import { Empty, PageHead } from "@/components/ui";
 
 export default function Cards() {
   const [due, setDue] = useState<any[]>([]);
@@ -19,29 +20,33 @@ export default function Cards() {
 
   return (
     <>
-      <h1>Flashcards</h1>
-      <p className="muted">Spaced repetition (SM-2): {due.length} due.</p>
+      <PageHead title="Flashcards" eyebrow="Memory boost">
+        Short, regular reviews help ideas stick. {due.length > 0 ? `You have ${due.length} card${due.length === 1 ? "" : "s"} to review today.` : "You're all caught up."}
+      </PageHead>
       {due[0] ? (
-        <div className="card">
+        <div className="card tint-sun flash">
+          <span className="chip sun">Question</span>
           <h2>{due[0].front}</h2>
           {flip ? (
             <>
-              <p>{due[0].back}</p>
-              <div className="row">
-                <button className="secondary" onClick={() => rate(1)}>Again</button>
-                <button className="secondary" onClick={() => rate(3)}>Hard</button>
-                <button onClick={() => rate(4)}>Good</button>
-                <button onClick={() => rate(5)}>Easy</button>
+              <p style={{ fontSize: "1.1rem", maxWidth: "50ch" }}>{due[0].back}</p>
+              <p className="muted" style={{ margin: 0 }}>How did that feel?</p>
+              <div className="row" style={{ justifyContent: "center" }}>
+                <button className="secondary" onClick={() => rate(1)}>😅 Again</button>
+                <button className="secondary" onClick={() => rate(3)}>🤔 Hard</button>
+                <button onClick={() => rate(4)}>🙂 Good</button>
+                <button onClick={() => rate(5)}>😎 Easy</button>
               </div>
             </>
-          ) : <button onClick={() => setFlip(true)}>Show answer</button>}
+          ) : <button onClick={() => setFlip(true)} style={{ padding: "12px 28px" }}>Show the answer</button>}
         </div>
-      ) : <p className="card">Nothing due. 🎉</p>}
+      ) : <div className="card"><Empty emoji="🎉">Nothing due right now. Great work, come back tomorrow!</Empty></div>}
       <form className="card" onSubmit={add}>
-        <h3>New card</h3>
-        <label>Front<input required style={{ width: "100%" }} value={front} onChange={(e) => setFront(e.target.value)} /></label>
-        <label>Back<input required style={{ width: "100%" }} value={back} onChange={(e) => setBack(e.target.value)} /></label>
-        <p><button>Add</button></p>
+        <h2>Make your own card</h2>
+        <p className="muted">Write a question on the front and the answer on the back.</p>
+        <label>Front<input required value={front} onChange={(e) => setFront(e.target.value)} placeholder="e.g. What is a trial balance?" /></label>
+        <label>Back<input required value={back} onChange={(e) => setBack(e.target.value)} placeholder="e.g. A list of ledger balances that checks debits equal credits" /></label>
+        <p style={{ marginTop: 16, marginBottom: 0 }}><button>Add card</button></p>
       </form>
     </>
   );

@@ -1,18 +1,21 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { api } from "@/lib/api";
+import { Icon, PageHead } from "@/components/ui";
 
 type Msg = { role: "user" | "bot"; text: string; meta?: string };
+const IDEAS = ["How do I record a credit sale?", "Explain price elasticity of demand", "What is a SWOT analysis?", "Why must a trial balance agree?"];
 
 export default function Tutor() {
   const [msgs, setMsgs] = useState<Msg[]>([]);
   const [input, setInput] = useState("");
   const [session, setSession] = useState<number | null>(null);
   const [busy, setBusy] = useState(false);
+  const end = useRef<HTMLDivElement>(null);
+  useEffect(() => { end.current?.scrollIntoView({ behavior: "smooth", block: "end" }); }, [msgs, busy]);
 
-  async function send(e: React.FormEvent) {
-    e.preventDefault();
-    const text = input.trim();
+  async function ask(text: string) {
+    text = text.trim();
     if (!text || busy) return;
     setInput("");
     setBusy(true);
@@ -28,16 +31,27 @@ export default function Tutor() {
 
   return (
     <>
-      <h1>AI Tutor</h1>
+      <PageHead title="AI Tutor" eyebrow="Ask anything">
+        Ask about a journal entry, elasticity, SWOT and more. The tutor answers from your syllabus and tells you honestly when it isn't sure.
+      </PageHead>
       <div className="card chat">
-        {msgs.length === 0 && <p className="muted">Ask about a journal entry, elasticity, SWOT… The tutor answers from syllabus material and says so when it is unsure.</p>}
+        {msgs.length === 0 && (
+          <div className="empty">
+            <span className="big">👋</span>Hi! I'm your study buddy. What would you like to understand today?
+            <div className="chips" style={{ justifyContent: "center", marginTop: 16 }}>
+              {IDEAS.map((t) => <button key={t} onClick={() => ask(t)}>{t}</button>)}
+            </div>
+          </div>
+        )}
         {msgs.map((m, i) => (
           <div key={i} className={`msg ${m.role}`}>{m.text}{m.meta && <div><small className="muted">{m.meta}</small></div>}</div>
         ))}
+        {busy && <div className="msg bot muted">Thinking…</div>}
+        <div ref={end} />
       </div>
-      <form className="row" onSubmit={send}>
-        <input style={{ flex: 1 }} value={input} onChange={(e) => setInput(e.target.value)} placeholder="Ask a question…" maxLength={2000} />
-        <button disabled={busy}>Send</button>
+      <form className="row" style={{ flexWrap: "nowrap" }} onSubmit={(e) => { e.preventDefault(); ask(input); }}>
+        <input style={{ flex: 1 }} value={input} onChange={(e) => setInput(e.target.value)} placeholder="Type your question…" maxLength={2000} aria-label="Your question" />
+        <button disabled={busy || !input.trim()} aria-label="Send"><Icon name="send" size={18} />Send</button>
       </form>
     </>
   );

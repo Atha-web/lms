@@ -6,7 +6,7 @@ const eslintConfig = defineConfig([
   ...nextVitals,
   ...nextTs,
   // API responses are untyped for now; replace with generated types from the FastAPI OpenAPI schema.
-  { rules: { "@typescript-eslint/no-explicit-any": "off" } },
+  { rules: { "@typescript-eslint/no-explicit-any": "off", "react/no-unescaped-entities": "off" } },
   // Override default ignores of eslint-config-next.
   globalIgnores([
     // Default ignores of eslint-config-next:

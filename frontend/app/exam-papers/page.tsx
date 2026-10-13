@@ -1,12 +1,10 @@
 "use client";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { api } from "@/lib/api";
+import { PageHead, SUBJECT } from "@/components/ui";
 
-const SUBJECTS: Record<string, string> = { accounting: "Accounting", "business-studies": "Business Studies", economics: "Economics" };
-
-function label(p: any) {
-  return p.kind === "forecast" ? `${p.year_forecast} forecast paper` : `Grade ${p.grade} · Term ${p.term}`;
-}
+const TABS = ["accounting", "economics", "business-studies"];
+const label = (p: any) => (p.kind === "forecast" ? `${p.year_forecast} forecast paper` : `Grade ${p.grade} · Term ${p.term}`);
 
 export default function ExamPapers() {
   const [subject, setSubject] = useState("accounting");
@@ -16,85 +14,100 @@ export default function ExamPapers() {
   const [result, setResult] = useState<any>(null);
   const [schemes, setSchemes] = useState<Record<number, any>>({});
   const [err, setErr] = useState("");
+  const top = useRef<HTMLDivElement>(null);
 
-  useEffect(() => {
-    api(`/exam-papers?subject=${subject}`).then((r) => setList(r.items)).catch((e) => setErr(e.message));
-  }, [subject]);
+  useEffect(() => { api(`/exam-papers?subject=${subject}`).then((r) => setList(r.items)).catch((e) => setErr(e.message)); }, [subject]);
 
   async function open(id: string) {
     setErr(""); setResult(null); setAnswers({}); setSchemes({});
-    try { setPaper(await api(`/exam-papers/${id}`)); } catch (e: any) { setErr(e.message); }
+    try { setPaper(await api(`/exam-papers/${id}`)); setTimeout(() => top.current?.scrollIntoView({ behavior: "smooth" }), 50); } catch (e: any) { setErr(e.message); }
   }
   async function submit() {
-    try { setResult(await api(`/exam-papers/${paper.id}/grade`, { method: "POST", json: { answers } })); }
-    catch (e: any) { setErr(e.message); }
+    try { setResult(await api(`/exam-papers/${paper.id}/grade`, { method: "POST", json: { answers } })); } catch (e: any) { setErr(e.message); }
   }
   async function scheme(no: number) {
-    try { const r = await api(`/exam-papers/${paper.id}/marking-scheme/${no}`); setSchemes((s) => ({ ...s, [no]: r })); }
-    catch (e: any) { setErr(e.message); }
+    try { const r = await api(`/exam-papers/${paper.id}/marking-scheme/${no}`); setSchemes((s) => ({ ...s, [no]: r })); } catch (e: any) { setErr(e.message); }
   }
   const res = (no: number) => result?.results.find((r: any) => r.no === no);
+  const forecasts = list.filter((p) => p.kind === "forecast");
+  const terms = list.filter((p) => p.kind !== "forecast");
+
+  const PaperRow = ({ p }: { p: any }) => (
+    <div className="card lift" style={{ margin: 0 }}>
+      <div className="row between top">
+        <strong>{label(p)}</strong>
+        <span className={`chip ${p.kind === "forecast" ? "sun" : "brand"}`}>{p.kind === "forecast" ? "Forecast" : "Term test"}</span>
+      </div>
+      <p className="muted" style={{ fontSize: ".85rem", margin: "8px 0 14px" }}>
+        Paper I: {p.paper1_items} items ({p.paper1_marks} marks)<br />Paper II: answer {p.paper2_answer_n} of {p.paper2_questions} · {p.duration_minutes} min
+      </p>
+      <button className="sm" onClick={() => open(p.id)}>Open paper</button>
+    </div>
+  );
 
   return (
     <>
-      <h1>Model papers</h1>
-      <select value={subject} onChange={(e) => { setSubject(e.target.value); setPaper(null); }}>
-        {Object.entries(SUBJECTS).map(([k, v]) => <option key={k} value={k}>{v}</option>)}
-      </select>
-      {err && <p className="bad">{err}</p>}
-      <div className="card">
-        <p className="muted">Original papers that follow the structure of the real A/L papers: forecast papers use the topic likelihoods from the past-paper analysis, term papers cover the syllabus up to that term. Not real exam questions.</p>
-        {list.map((p) => (
-          <div key={p.id} className="row">
-            <span><strong>{label(p)}</strong> <span className="muted">· Paper I {p.paper1_items} items ({p.paper1_marks} marks) · Paper II {p.paper2_questions} × {p.paper2_marks_per_question}, answer {p.paper2_answer_n} · {p.duration_minutes} min</span></span>
-            <button className="secondary" onClick={() => open(p.id)}>Open</button>
-          </div>
-        ))}
-        {list.length === 0 && <p className="muted">No papers yet for this subject.</p>}
+      <PageHead title="Model papers" eyebrow="Full practice">
+        Original papers that follow the real A/L layout. Forecast papers focus on the topics most likely to appear; term papers cover what you've learned so far. These are not real exam questions.
+      </PageHead>
+      <div className="seg" role="tablist">
+        {TABS.map((t) => <button key={t} role="tab" aria-selected={subject === t} className={subject === t ? "on" : ""}
+          onClick={() => { setSubject(t); setPaper(null); }}>{SUBJECT[t].emoji} {SUBJECT[t].name}</button>)}
       </div>
+      {err && <div className="notice err" role="alert">⚠️ {err}</div>}
 
+      {forecasts.length > 0 && <><h2>Forecast</h2><div className="grid tight" style={{ marginBottom: 24 }}>{forecasts.map((p) => <PaperRow key={p.id} p={p} />)}</div></>}
+      {terms.length > 0 && <><h2>Term tests</h2><div className="grid tight">{terms.map((p) => <PaperRow key={p.id} p={p} />)}</div></>}
+
+      <div ref={top} style={{ scrollMarginTop: 16 }} />
       {paper && (
         <>
-          <div className="card">
+          <div className="card tint-brand" style={{ marginTop: 24 }}>
             <h2>{paper.title}</h2>
             <p style={{ whiteSpace: "pre-wrap" }}>{paper.instructions}</p>
-            <p className="muted">{paper.blueprint_notes}</p>
+            <small className="muted">{paper.blueprint_notes}</small>
           </div>
+
           <div className="card">
             <h2>Paper I</h2>
-            <p style={{ whiteSpace: "pre-wrap" }}>{paper.paper1.instructions}</p>
-            {result && <p><strong>MCQ score: {result.score} / {result.max_score} ({result.percentage}%)</strong> <span className="muted">{result.note}</span></p>}
+            <p className="muted" style={{ whiteSpace: "pre-wrap" }}>{paper.paper1.instructions}</p>
+            {result && (
+              <div className="notice" style={{ background: "var(--brand-soft)" }}><span>🎯</span>
+                <span><strong>Multiple-choice score: {result.score} / {result.max_score} ({result.percentage}%)</strong><br />{result.note}</span></div>
+            )}
             {paper.paper1.questions.map((q: any) => {
               const r = res(q.no);
               return (
-                <div key={q.no} style={{ marginBottom: 16 }}>
-                  <strong>{q.no}. {q.text}</strong> <small className="muted">({q.marks}) · {q.topic}</small>
+                <div key={q.no} className="q">
+                  <div className="q-text"><span className="q-num">{q.no}</span>{q.text} <small className="muted">({q.marks}) · {q.topic}</small></div>
                   {q.type === "mcq" && q.options.map((o: string, k: number) => (
-                    <label key={k} className={r && k === r.answer_index ? "ok" : r && answers[q.no] === k ? "bad" : ""}>
-                      <input type="radio" name={`p1-${q.no}`} disabled={!!result} onChange={() => setAnswers((a) => ({ ...a, [q.no]: k }))} /> {o}
+                    <label key={k} className={`choice ${r && k === r.answer_index ? "ok" : r && answers[q.no] === k ? "bad" : ""}`}>
+                      <input type="radio" name={`p1-${q.no}`} disabled={!!result} onChange={() => setAnswers((a) => ({ ...a, [q.no]: k }))} />{o}
                     </label>
                   ))}
-                  {q.type === "short" && <div><input style={{ width: "100%" }} disabled={!!result} onChange={(e) => setAnswers((a) => ({ ...a, [q.no]: e.target.value }))} /></div>}
-                  {r && r.explanation && <p className="muted">{r.explanation}</p>}
-                  {r && r.type === "short" && <p style={{ whiteSpace: "pre-wrap" }}><em>Model answer:</em> {r.model_answer}</p>}
+                  {q.type === "short" && <input style={{ width: "100%" }} placeholder="Write your answer" disabled={!!result} onChange={(e) => setAnswers((a) => ({ ...a, [q.no]: e.target.value }))} />}
+                  {r && r.explanation && <p className="muted" style={{ marginTop: 6, fontSize: ".88rem" }}>💡 {r.explanation}</p>}
+                  {r && r.type === "short" && <div className="notice" style={{ whiteSpace: "pre-wrap", marginTop: 8 }}><span>✅</span><span><strong>Model answer</strong><br />{r.model_answer}</span></div>}
                 </div>
               );
             })}
-            {!result && <button onClick={submit}>Submit Paper I</button>}
+            {!result && <button onClick={submit} style={{ padding: "12px 28px" }}>Check Paper I</button>}
           </div>
+
           <div className="card">
             <h2>Paper II</h2>
-            <p style={{ whiteSpace: "pre-wrap" }}>{paper.paper2.instructions}</p>
+            <p className="muted" style={{ whiteSpace: "pre-wrap" }}>{paper.paper2.instructions}</p>
             {paper.paper2.questions.map((q: any) => (
-              <div key={q.no} style={{ marginBottom: 20 }}>
-                <h3>Question {q.no} <small className="muted">({q.marks} marks) · {q.topic}</small></h3>
-                {q.text && <p style={{ whiteSpace: "pre-wrap" }}>{q.text}</p>}
+              <div key={q.no} className="q">
+                <h3><span className="q-num">{q.no}</span>Question {q.no} <small className="muted">({q.marks} marks) · {q.topic}</small></h3>
+                {q.text && <p style={{ whiteSpace: "pre-wrap", background: "var(--bg-soft)", padding: 14, borderRadius: 12 }}>{q.text}</p>}
                 {q.parts.map((x: any) => (
                   <p key={x.label} style={{ whiteSpace: "pre-wrap" }}><strong>{x.label}</strong> {x.text} <small className="muted">({x.marks})</small></p>
                 ))}
                 {schemes[q.no]
-                  ? schemes[q.no].parts.map((x: any) => <p key={x.label} style={{ whiteSpace: "pre-wrap" }}><em>{x.label} marking scheme:</em> {x.model_answer}</p>)
-                  : <button className="secondary" onClick={() => scheme(q.no)}>Show marking scheme</button>}
+                  ? schemes[q.no].parts.map((x: any) => (
+                    <div key={x.label} className="notice" style={{ whiteSpace: "pre-wrap" }}><span>✅</span><span><strong>{x.label} marking scheme</strong><br />{x.model_answer}</span></div>))
+                  : <button className="secondary sm" onClick={() => scheme(q.no)}>Show the marking scheme</button>}
               </div>
             ))}
           </div>
