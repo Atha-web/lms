@@ -1,4 +1,5 @@
 "use client";
+import { Icon } from "@/components/ui";
 import { useState } from "react";
 import { api } from "@/lib/api";
 import { useI18n } from "@/components/Shell";
@@ -21,15 +22,15 @@ export default function ParentLinkCard() {
 
   return (
     <form className="card" onSubmit={link}>
-      <strong style={{ fontSize: ".95rem" }}>👨‍👩‍👧 {t("parentTitle")}</strong>
+      <strong style={{ fontSize: ".95rem" }}><Icon name="users" size={15} /> {t("parentTitle")}</strong>
       <p className="muted" style={{ fontSize: ".82rem", margin: "2px 0 10px" }}>{t("parentSub")}</p>
       <div className="row" style={{ flexWrap: "nowrap" }}>
         <input style={{ flex: 1, minWidth: 0 }} required inputMode="tel" autoComplete="tel" value={phone} onChange={(e) => { setPhone(e.target.value); setDone(false); }}
           placeholder="+94771234567" aria-label={t("parentPhone")} />
         <button disabled={busy || !phone.trim()}>{t("parentLink")}</button>
       </div>
-      {done && <div className="notice" style={{ marginTop: 10, marginBottom: 0, background: "var(--ok-soft)" }}><span>✅</span><span>{t("parentLinked")}</span></div>}
-      {err && <div className="notice err" role="alert" style={{ marginTop: 10, marginBottom: 0 }}><span>⚠️</span><span>{err}</span></div>}
+      {done && <div className="notice" style={{ marginTop: 10, marginBottom: 0, background: "var(--ok-soft)" }}><span><Icon name="checkc" size={15} /></span><span>{t("parentLinked")}</span></div>}
+      {err && <div className="notice err" role="alert" style={{ marginTop: 10, marginBottom: 0 }}><span><Icon name="alert" size={15} /></span><span>{err}</span></div>}
     </form>
   );
 }

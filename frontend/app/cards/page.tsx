@@ -34,15 +34,15 @@ export default function Cards() {
               <p style={{ fontSize: "1rem", maxWidth: "50ch" }}>{due[0].back}</p>
               <p className="muted" style={{ margin: 0 }}>{t("kHow")}</p>
               <div className="row" style={{ justifyContent: "center" }}>
-                <button className="secondary" onClick={() => rate(1)}>😅 {t("kAgain")}</button>
-                <button className="secondary" onClick={() => rate(3)}>🤔 {t("kHard")}</button>
-                <button onClick={() => rate(4)}>🙂 {t("kGood")}</button>
-                <button onClick={() => rate(5)}>😎 {t("kEasy")}</button>
+                <button className="secondary" onClick={() => rate(1)}>{t("kAgain")}</button>
+                <button className="secondary" onClick={() => rate(3)}>{t("kHard")}</button>
+                <button onClick={() => rate(4)}>{t("kGood")}</button>
+                <button onClick={() => rate(5)}>{t("kEasy")}</button>
               </div>
             </>
           ) : <button onClick={() => setFlip(true)} style={{ padding: "12px 28px" }}>{t("kShow")}</button>}
         </div>
-      ) : <div className="card"><Empty emoji="🎉">{t("kNone")}</Empty></div>}
+      ) : <div className="card"><Empty icon="sparkles">{t("kNone")}</Empty></div>}
       <form className="card" onSubmit={add}>
         <h2>{t("kMake")}</h2>
         <p className="muted">{t("kMakeSub")}</p>

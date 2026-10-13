@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 import { api } from "@/lib/api";
 import { useI18n } from "@/components/Shell";
 import LangCard from "@/components/LangCard";
-import { Avatar, Empty, PageHead, Progress, greetingKey } from "@/components/ui";
+import { Icon, Avatar, Empty, PageHead, Progress, greetingKey } from "@/components/ui";
 
 const daysSince = (iso: string) => Math.floor((Date.now() - new Date(iso).getTime()) / 86400000);
 const scoreChip = (s: number | null) => (s === null ? "" : s >= 70 ? "ok" : s >= 40 ? "sky" : "bad");
@@ -41,7 +41,7 @@ export default function Teacher() {
   if (err) return (
     <>
       <PageHead title={t("navClass")} eyebrow={t("tcEyebrow")} />
-      <div className="card"><Empty emoji="🏫">{err === "Insufficient role" ? t("tcTeachersOnly") : err === "Teacher is not attached to a school" ? t("tcNoSchool") : err}</Empty></div>
+      <div className="card"><Empty icon="school">{err === "Insufficient role" ? t("tcTeachersOnly") : err === "Teacher is not attached to a school" ? t("tcNoSchool") : err}</Empty></div>
     </>
   );
   if (!klass) return <p className="muted">{t("tcLoading")}</p>;
@@ -57,15 +57,15 @@ export default function Teacher() {
       <LangCard />
 
       <div className="grid tight">
-        <div className="card tint-brand"><div className="stat"><span className="emoji-tile" style={{ background: "var(--card)" }}>🧑‍🎓</span><div><div className="num">{sm.students}</div><div className="lbl">{t("tcStudents")}</div></div></div></div>
-        <div className="card tint-sky"><div className="stat"><span className="emoji-tile" style={{ background: "var(--card)" }}>✅</span><div><div className="num">{sm.active_this_week}<small className="muted"> / {sm.students}</small></div><div className="lbl">{t("tcActive")}</div></div></div></div>
-        <div className="card tint-sun"><div className="stat"><span className="emoji-tile" style={{ background: "var(--card)" }}>🎯</span><div><div className="num">{sm.avg_score === null ? "–" : `${sm.avg_score}%`}</div><div className="lbl">{t("tcAvgScore")}</div></div></div></div>
-        <div className="card tint-lilac"><div className="stat"><span className="emoji-tile" style={{ background: "var(--card)" }}>📚</span><div><div className="num">{sm.lessons_completed}</div><div className="lbl">{t("tcLessonsDone", { n: sm.minutes_studied })}</div></div></div></div>
+        <div className="card tint-brand"><div className="stat"><span className="emoji-tile" style={{ background: "var(--card)" }}><Icon name="cap" size={20} /></span><div><div className="num">{sm.students}</div><div className="lbl">{t("tcStudents")}</div></div></div></div>
+        <div className="card tint-sky"><div className="stat"><span className="emoji-tile" style={{ background: "var(--card)" }}><Icon name="checkc" size={20} /></span><div><div className="num">{sm.active_this_week}<small className="muted"> / {sm.students}</small></div><div className="lbl">{t("tcActive")}</div></div></div></div>
+        <div className="card tint-sun"><div className="stat"><span className="emoji-tile" style={{ background: "var(--card)" }}><Icon name="target" size={20} /></span><div><div className="num">{sm.avg_score === null ? "–" : `${sm.avg_score}%`}</div><div className="lbl">{t("tcAvgScore")}</div></div></div></div>
+        <div className="card tint-lilac"><div className="stat"><span className="emoji-tile" style={{ background: "var(--card)" }}><Icon name="book" size={20} /></span><div><div className="num">{sm.lessons_completed}</div><div className="lbl">{t("tcLessonsDone", { n: sm.minutes_studied })}</div></div></div></div>
       </div>
 
       <div className="card">
         <h2>{t("tcNeeds")} {needs.length > 0 && <span className="chip bad">{needs.length}</span>}</h2>
-        {needs.length === 0 && <Empty emoji="🎉">{t("tcAllGood")}</Empty>}
+        {needs.length === 0 && <Empty icon="sparkles">{t("tcAllGood")}</Empty>}
         <div className="stack">
           {needs.map((s: any) => (
             <div key={s.student_id} className="row between" style={{ flexWrap: "nowrap", gap: 12 }}>
@@ -93,7 +93,7 @@ export default function Teacher() {
                 <td>{s.lessons_completed}</td><td>{s.quizzes_taken}</td>
                 <td>{s.avg_score === null ? <span className="muted">–</span> : <span className={`chip ${scoreChip(s.avg_score)}`}>{s.avg_score}%</span>}</td>
                 <td style={{ minWidth: 110 }}>{s.mastery_avg === null ? <span className="muted">–</span> : <Progress pct={s.mastery_avg} sun={s.mastery_avg < 40} />}</td>
-                <td>{s.streak > 0 ? `🔥 ${s.streak}` : <span className="muted">–</span>}</td>
+                <td>{s.streak > 0 ? <><Icon name="flame" size={14} /> {s.streak}</> : <span className="muted">–</span>}</td>
                 <td className="muted" style={{ whiteSpace: "nowrap" }}>{ago(s.last_active)}</td>
                 <td><button className="secondary sm" onClick={() => open(s.student_id)}>{t("tcDetails")}</button></td>
               </tr>
@@ -109,7 +109,7 @@ export default function Teacher() {
               <small className="muted">{grade(detail.student.grade)} · {n("tcLessonsWk1", "tcLessonsWk", detail.this_week.lessons_completed)}, {n("tcQuizzesWk1", "tcQuizzesWk", detail.this_week.quizzes_taken)} · {detail.this_week.xp} XP</small></div></div>
             <button className="secondary sm" onClick={() => setDetail(null)}>{t("tcClose")}</button>
           </div>
-          {detail.reason_codes.length > 0 && <div className="notice err" style={{ marginTop: 14 }}><span>💡</span><span>{reasons(detail.reason_codes, detail.this_week.avg_score).join(" · ")}</span></div>}
+          {detail.reason_codes.length > 0 && <div className="notice err" style={{ marginTop: 14 }}><span><Icon name="bulb" size={15} /></span><span>{reasons(detail.reason_codes, detail.this_week.avg_score).join(" · ")}</span></div>}
           <h3 style={{ marginTop: 16 }}>{t("tcConceptMastery")}</h3>
           {detail.mastery.length === 0 && <p className="muted">{t("tcNoQuiz")}</p>}
           <div className="stack">
@@ -127,7 +127,7 @@ export default function Teacher() {
         <div className="card">
           <h2>{t("tcReteach")}</h2>
           <p className="muted" style={{ fontSize: ".85rem" }}>{t("tcReteachSub")}</p>
-          {concepts.length === 0 && <Empty emoji="🧠">{t("tcNoData")}</Empty>}
+          {concepts.length === 0 && <Empty icon="layers">{t("tcNoData")}</Empty>}
           <div className="stack">
             {concepts.slice(0, 6).map((c) => (
               <div key={c.concept_id}>
@@ -140,7 +140,7 @@ export default function Teacher() {
         <div className="card">
           <h2>{t("tcLessonAct")}</h2>
           <p className="muted" style={{ fontSize: ".85rem" }}>{t("tcLessonActSub")}</p>
-          {lessons.length === 0 && <Empty emoji="📚">{t("tcNoAct")}</Empty>}
+          {lessons.length === 0 && <Empty icon="book">{t("tcNoAct")}</Empty>}
           <div className="stack">
             {lessons.slice(0, 6).map((l) => (
               <div key={l.lesson_id}>

@@ -3,7 +3,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { api } from "@/lib/api";
 import { useI18n } from "@/components/Shell";
-import { Empty, PageHead, subjectName, subjectOf } from "@/components/ui";
+import { Icon, Empty, PageHead, subjectName, subjectOf } from "@/components/ui";
 
 export default function Courses() {
   const { t } = useI18n();
@@ -25,14 +25,14 @@ export default function Courses() {
       <div className="seg" role="tablist">
         {subjects.map((x) => (
           <button key={x.slug} role="tab" aria-selected={sel === x.slug} className={sel === x.slug ? "on" : ""}
-            onClick={() => { setSel(x.slug); setTopic(null); setMsg(""); }}>{subjectOf(x.slug).emoji} {subjectName(x.slug, t)}</button>
+            onClick={() => { setSel(x.slug); setTopic(null); setMsg(""); }}><Icon name={subjectOf(x.slug).icon} size={15} /> {subjectName(x.slug, t)}</button>
         ))}
       </div>
 
       {sel && (
         <div className={`card ${s.tint}`}>
           <div className="row between">
-            <div className="row"><span className="emoji-tile" style={{ background: "var(--card)" }}>{s.emoji}</span><div><h2 style={{ margin: 0 }}>{subjectName(sel, t)}</h2><small className="muted">{t("cModules", { n: mods.length })}</small></div></div>
+            <div className="row"><span className="emoji-tile" style={{ background: "var(--card)" }}><Icon name={s.icon} size={20} /></span><div><h2 style={{ margin: 0 }}>{subjectName(sel, t)}</h2><small className="muted">{t("cModules", { n: mods.length })}</small></div></div>
             <div className="row">{msg && <span className="ok">{msg}</span>}<button onClick={enroll}>{t("cJoin")}</button></div>
           </div>
         </div>
@@ -56,7 +56,7 @@ export default function Courses() {
       {topic && (
         <div className="card tint-brand">
           <h2>{topic.name}</h2>
-          {topic.lessons.length === 0 && <Empty emoji="🛠️">{t("cNoLessons")}</Empty>}
+          {topic.lessons.length === 0 && <Empty icon="wrench">{t("cNoLessons")}</Empty>}
           <div className="stack">
             {topic.lessons.map((l: any) => (
               <Link key={l.id} href={`/lessons/${l.id}`} className="card lift" style={{ display: "flex", justifyContent: "space-between", gap: 12, margin: 0, textDecoration: "none", color: "var(--fg)", padding: "14px 18px" }}>

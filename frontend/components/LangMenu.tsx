@@ -19,7 +19,7 @@ export function LangMenuView({ lang, onChange, label }: { lang: Lang; onChange: 
             {LANGS.map((l) => (
               <button type="button" key={l.code} role="menuitemradio" aria-checked={lang === l.code} className={lang === l.code ? "on" : ""}
                 onClick={() => { onChange(l.code); setOpen(false); }}>
-                <span>{l.native}</span>{lang === l.code && <span aria-hidden>✓</span>}
+                <span>{l.native}</span>{lang === l.code && <Icon name="check" size={16} />}
               </button>
             ))}
           </div>

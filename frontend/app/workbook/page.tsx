@@ -2,7 +2,7 @@
 import { useState } from "react";
 import { api } from "@/lib/api";
 import { useI18n } from "@/components/Shell";
-import { PageHead } from "@/components/ui";
+import { Icon, PageHead } from "@/components/ui";
 
 type Line = { account: string; debit: string; credit: string };
 type Entry = { narration: string; lines: Line[] };
@@ -53,10 +53,10 @@ export default function Workbook() {
             <button className="sm" onClick={() => check(ei)}>{t("wCheck")}</button>
           </div>
           {checks[ei] && (checks[ei].valid
-            ? <div className="notice" style={{ marginTop: 12, background: "var(--ok-soft)" }}><span>✅</span><span>{t("wBalanced", { d: checks[ei].total_debit, c: checks[ei].total_credit })}</span></div>
+            ? <div className="notice" style={{ marginTop: 12, background: "var(--ok-soft)" }}><span><Icon name="checkc" size={15} /></span><span>{t("wBalanced", { d: checks[ei].total_debit, c: checks[ei].total_credit })}</span></div>
             : <div className="notice err" style={{ marginTop: 12, flexDirection: "column" }}>
-              {checks[ei].errors.map((m: string) => <div key={m}>✗ {m}</div>)}
-              {checks[ei].hints.map((m: string) => <div key={m} style={{ color: "var(--fg)" }}>💡 {m}</div>)}
+              {checks[ei].errors.map((m: string) => <div key={m}><Icon name="x" size={14} /> {m}</div>)}
+              {checks[ei].hints.map((m: string) => <div key={m} style={{ color: "var(--fg)" }}><Icon name="bulb" size={14} /> {m}</div>)}
             </div>)}
         </div>
       ))}
@@ -64,7 +64,7 @@ export default function Workbook() {
         <button className="secondary" onClick={() => setEntries([...entries, blank()])}>{t("wAddEntry")}</button>
         <button onClick={post}>{t("wPost")}</button>
       </div>
-      {err && <div className="notice err" role="alert" style={{ marginTop: 16 }}>⚠️ {err}</div>}
+      {err && <div className="notice err" role="alert" style={{ marginTop: 16 }}><Icon name="alert" size={15} /> {err}</div>}
       {ledger && (
         <div className="grid" style={{ marginTop: 20 }}>
           {Object.entries<any>(ledger).map(([acct, info]) => (
@@ -82,7 +82,7 @@ export default function Workbook() {
             <tr><th>{t("wTotal")}</th><th>{tb.total_debit}</th><th>{tb.total_credit}</th></tr>
           </tbody></table></div>
           <div className={`notice ${tb.balanced ? "" : "err"}`} style={{ marginTop: 14, background: tb.balanced ? "var(--ok-soft)" : undefined }}>
-            <span>{tb.balanced ? "🎉" : "🔍"}</span><span>{tb.balanced ? t("wAgrees") : t("wDiff", { d: tb.difference })}</span>
+            <span><Icon name={tb.balanced ? "checkc" : "search"} size={15} /></span><span>{tb.balanced ? t("wAgrees") : t("wDiff", { d: tb.difference })}</span>
           </div>
         </div>
       )}

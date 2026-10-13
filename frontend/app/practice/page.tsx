@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 import { api, API_BASE } from "@/lib/api";
 import QuizRunner, { Q, QuizResult } from "@/components/QuizRunner";
-import { Empty, PageHead, SUBJECT, subjectName } from "@/components/ui";
+import { Icon, Empty, PageHead, SUBJECT, subjectName } from "@/components/ui";
 import { useI18n } from "@/components/Shell";
 
 const TABS = ["accounting", "economics", "business-studies", "ol-business-accounting"];
@@ -39,9 +39,9 @@ export default function Practice() {
       <PageHead title={t("practiceTitle")} eyebrow={t("pEyebrow")}>{t("practiceSub")}</PageHead>
       <div className="seg" role="tablist">
         {TABS.map((x) => <button key={x} role="tab" aria-selected={subject === x} className={subject === x ? "on" : ""}
-          onClick={() => { setSubject(x); setRun(null); setResult(null); }}>{SUBJECT[x].emoji} {subjectName(x, t)}</button>)}
+          onClick={() => { setSubject(x); setRun(null); setResult(null); }}><Icon name={SUBJECT[x].icon} size={15} /> {subjectName(x, t)}</button>)}
       </div>
-      {err && <div className="notice err" role="alert">⚠️ {err}</div>}
+      {err && <div className="notice err" role="alert"><Icon name="alert" size={15} /> {err}</div>}
 
       {!isOL && (
         <div className="grid" style={{ gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))" }}>
@@ -78,9 +78,9 @@ export default function Practice() {
       )}
 
       <div className="card" style={{ marginTop: 18 }}>
-        <h2>{isOL ? t("docsOl") : t("docsAl")} 📄</h2>
+        <h2><Icon name="file" size={20} /> {isOL ? t("docsOl") : t("docsAl")}</h2>
         <p className="muted" style={{ fontSize: ".85rem" }}>{t("pNotice")}</p>
-        {docs.length === 0 && <Empty emoji="📭">{t("noDocsInLang")}</Empty>}
+        {docs.length === 0 && <Empty icon="inbox">{t("noDocsInLang")}</Empty>}
         <div className="table-wrap"><table><tbody>
           {docs.map((i: any) => (
             <tr key={i.url}>

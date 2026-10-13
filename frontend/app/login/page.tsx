@@ -2,6 +2,7 @@
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { api, auth } from "@/lib/api";
+import { Icon } from "@/components/ui";
 import { LANGS, translate, TKey } from "@/lib/i18n";
 import { DEMO_LOGINS, DEMO_PASSWORD, SHOW_DEMO } from "@/lib/demo";
 import { hasStoredLang, setStoredLang, useStoredLang } from "@/lib/useStoredLang";
@@ -9,7 +10,7 @@ import { LangMenuView } from "@/components/LangMenu";
 
 type Mode = "login" | "register" | "parent" | "forgot";
 const MODES: [Mode, TKey][] = [["login", "aSignIn"], ["register", "aJoin"], ["parent", "aParent"]];
-const PERKS: [string, TKey][] = [["📚", "aPerk1"], ["🎯", "aPerk2"], ["🤖", "aPerk3"]];
+const PERKS: [string, TKey][] = [["book", "aPerk1"], ["target", "aPerk2"], ["bot", "aPerk3"]];
 
 export default function Login() {
   const router = useRouter();
@@ -63,10 +64,10 @@ export default function Login() {
   return (
     <div className="auth">
       <section className="auth-hero">
-        <div className="row" style={{ gap: 12 }}><span className="logo-mark" style={{ background: "rgba(255,255,255,.22)" }}>🎓</span><strong style={{ fontSize: "1.15rem" }}>Commerce LMS</strong></div>
+        <div className="row" style={{ gap: 12 }}><span className="logo-mark" style={{ background: "rgba(255,255,255,.22)" }}><Icon name="cap" size={15} /></span><strong style={{ fontSize: "1.15rem" }}>Commerce LMS</strong></div>
         <h1>{t("aHeroTitle")}</h1>
         <p style={{ opacity: .92, maxWidth: "46ch" }}>{t("aHeroSub")}</p>
-        {PERKS.map(([e, k]) => <div className="pt" key={k}><span>{e}</span>{t(k)}</div>)}
+        {PERKS.map(([e, k]) => <div className="pt" key={k}><span><Icon name={e} size={15} /></span>{t(k)}</div>)}
       </section>
 
       <section className="auth-form">
@@ -90,7 +91,7 @@ export default function Login() {
                 {DEMO_LOGINS.map((d) => (
                   <div key={d.email} className="row between" style={{ flexWrap: "nowrap", gap: 10 }}>
                     <div style={{ minWidth: 0, fontSize: ".82rem", lineHeight: 1.4 }}>
-                      <div style={{ fontWeight: 600 }}>{d.emoji} {d.role === "Student" ? t("aStudent") : t("aTeacher")}</div>
+                      <div style={{ fontWeight: 600 }}><Icon name={d.icon} size={15} /> {d.role === "Student" ? t("aStudent") : t("aTeacher")}</div>
                       <div style={{ wordBreak: "break-all" }}>{t("aEmail")}: <code>{d.email}</code></div>
                       <div>{t("aPassword")}: <code>{DEMO_PASSWORD}</code></div>
                     </div>
@@ -103,18 +104,18 @@ export default function Login() {
 
           <h2 style={{ fontSize: "1.3rem" }}>{title}</h2>
           <p className="muted">{sub}</p>
-          {info && <div className="notice" style={{ background: "var(--ok-soft)" }} role="status"><span>✅</span><span>{info}</span></div>}
+          {info && <div className="notice" style={{ background: "var(--ok-soft)" }} role="status"><span><Icon name="checkc" size={15} /></span><span>{info}</span></div>}
           <form onSubmit={submit}>
             {mode === "parent" ? (
               <>
                 <label>{t("aPhone")}<input required autoComplete="tel" value={f.phone} onChange={set("phone")} placeholder="+94771234567" /></label>
-                {otpSent && devCode && <div className="notice" style={{ marginTop: 12 }}><span>🧪</span><span>{t("aDemoNotice", { code: devCode })}</span></div>}
+                {otpSent && devCode && <div className="notice" style={{ marginTop: 12 }}><span><Icon name="flask" size={15} /></span><span>{t("aDemoNotice", { code: devCode })}</span></div>}
                 {otpSent && <label>{t("aCode")}<input required inputMode="numeric" autoComplete="one-time-code" value={f.code} onChange={set("code")} placeholder="123456" /></label>}
               </>
             ) : mode === "forgot" ? (
               <>
                 <label>{t("aEmail")}<input required type="email" autoComplete="email" value={f.email} onChange={set("email")} placeholder="you@example.com" disabled={otpSent} /></label>
-                {otpSent && devCode && <div className="notice" style={{ marginTop: 12 }}><span>🧪</span><span>{t("aDemoMailNotice", { code: devCode })}</span></div>}
+                {otpSent && devCode && <div className="notice" style={{ marginTop: 12 }}><span><Icon name="flask" size={15} /></span><span>{t("aDemoMailNotice", { code: devCode })}</span></div>}
                 {otpSent && <label>{t("aCode")}<input required inputMode="numeric" autoComplete="one-time-code" value={f.code} onChange={set("code")} placeholder="123456" /></label>}
                 {otpSent && <label>{t("aNewPassword")}<input required type="password" minLength={8} autoComplete="new-password" value={f.newPassword} onChange={set("newPassword")} placeholder={t("aPasswordPh")} /></label>}
               </>
@@ -145,7 +146,7 @@ export default function Login() {
                 {mode === "login" && <p style={{ margin: "10px 0 0", fontSize: ".85rem" }}><button type="button" className="link" onClick={() => go("forgot")}>{t("aForgot")}</button></p>}
               </>
             )}
-            {err && <div className="notice err" role="alert" style={{ marginTop: 14 }}>⚠️ {err}</div>}
+            {err && <div className="notice err" role="alert" style={{ marginTop: 14 }}><Icon name="alert" size={15} /> {err}</div>}
             <button disabled={busy} style={{ width: "100%", marginTop: 18, padding: "13px 20px" }}>{button}</button>
           </form>
         </div>

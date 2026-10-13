@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { api } from "@/lib/api";
 import { useI18n } from "@/components/Shell";
+import { Icon } from "@/components/ui";
 
 export default function Lesson() {
   const { id } = useParams<{ id: string }>();
@@ -26,7 +27,7 @@ export default function Lesson() {
       <Link href="/courses" className="chip" style={{ textDecoration: "none", marginBottom: 14 }}>{t("lBack")}</Link>
       <div className="page-head"><div className="eyebrow">{t("lEyebrow")}</div><h1>{lesson.name}</h1>
         <div className="row">{lesson.languages.map((l: string) => <span key={l} className="chip brand">{l}</span>)}</div></div>
-      {!lesson.languages.includes(lang) && <div className="notice"><span>🌐</span><span>{t("lessonNotInLang")}</span></div>}
+      {!lesson.languages.includes(lang) && <div className="notice"><span><Icon name="globe" size={15} /></span><span>{t("lessonNotInLang")}</span></div>}
       <div className="card" style={{ padding: 28 }}>
         <p style={{ whiteSpace: "pre-wrap", fontSize: ".93rem", lineHeight: 1.75, margin: 0 }}>{lesson.body}</p>
       </div>

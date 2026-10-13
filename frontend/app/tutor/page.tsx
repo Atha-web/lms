@@ -38,7 +38,7 @@ export default function Tutor() {
       <div className="card chat">
         {msgs.length === 0 && (
           <div className="empty">
-            <span className="big">👋</span>{t("uHello")}
+            <span className="big"><Icon name="chat" size={30} /></span>{t("uHello")}
             <div className="chips" style={{ justifyContent: "center", marginTop: 16 }}>
               {IDEAS.map((x) => <button key={x} onClick={() => ask(x)}>{x}</button>)}
             </div>
@@ -52,7 +52,7 @@ export default function Tutor() {
       </div>
       <form className="row" style={{ flexWrap: "nowrap" }} onSubmit={(e) => { e.preventDefault(); ask(input); }}>
         <input style={{ flex: 1 }} value={input} onChange={(e) => setInput(e.target.value)} placeholder={t("uPlaceholder")} maxLength={2000} aria-label={t("uPlaceholder")} />
-        <button disabled={busy || !input.trim()} aria-label={t("uSend")}><Icon name="send" size={18} />{t("uSend")}</button>
+        <button disabled={busy || !input.trim()} aria-label={t("uSend")}><Icon name="send" size={15} />{t("uSend")}</button>
       </form>
     </>
   );

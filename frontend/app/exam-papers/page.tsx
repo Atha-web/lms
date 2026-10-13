@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import { api } from "@/lib/api";
-import { PageHead, SUBJECT, subjectName } from "@/components/ui";
+import { Icon, PageHead, SUBJECT, subjectName } from "@/components/ui";
 import { useI18n } from "@/components/Shell";
 
 const TABS = ["accounting", "economics", "business-studies"];
@@ -52,10 +52,10 @@ export default function ExamPapers() {
       <PageHead title={t("navPapers")} eyebrow={t("mEyebrow")}>{t("mSub")}</PageHead>
       <div className="seg" role="tablist">
         {TABS.map((x) => <button key={x} role="tab" aria-selected={subject === x} className={subject === x ? "on" : ""}
-          onClick={() => { setSubject(x); setPaper(null); }}>{SUBJECT[x].emoji} {subjectName(x, t)}</button>)}
+          onClick={() => { setSubject(x); setPaper(null); }}><Icon name={SUBJECT[x].icon} size={15} /> {subjectName(x, t)}</button>)}
       </div>
-      {err && <div className="notice err" role="alert">⚠️ {err}</div>}
-      {lang !== "en" && <div className="notice"><span>🌐</span><span>{t("papersEnglishOnly")}</span></div>}
+      {err && <div className="notice err" role="alert"><Icon name="alert" size={15} /> {err}</div>}
+      {lang !== "en" && <div className="notice"><span><Icon name="globe" size={15} /></span><span>{t("papersEnglishOnly")}</span></div>}
 
       {forecasts.length > 0 && <><h2>{t("mForecast")}</h2><div className="grid tight" style={{ marginBottom: 24 }}>{forecasts.map((p) => <PaperRow key={p.id} p={p} />)}</div></>}
       {terms.length > 0 && <><h2>{t("mTerms")}</h2><div className="grid tight">{terms.map((p) => <PaperRow key={p.id} p={p} />)}</div></>}
@@ -73,7 +73,7 @@ export default function ExamPapers() {
             <h2>{t("mPaper1")}</h2>
             <p className="muted" style={{ whiteSpace: "pre-wrap" }}>{paper.paper1.instructions}</p>
             {result && (
-              <div className="notice" style={{ background: "var(--brand-soft)" }}><span>🎯</span>
+              <div className="notice" style={{ background: "var(--brand-soft)" }}><span><Icon name="target" size={15} /></span>
                 <span><strong>{t("mScore", { a: result.score, b: result.max_score, p: result.percentage })}</strong><br />{result.note}</span></div>
             )}
             {paper.paper1.questions.map((q: any) => {
@@ -87,8 +87,8 @@ export default function ExamPapers() {
                     </label>
                   ))}
                   {q.type === "short" && <input style={{ width: "100%" }} placeholder={t("mWrite")} disabled={!!result} onChange={(e) => setAnswers((a) => ({ ...a, [q.no]: e.target.value }))} />}
-                  {r && r.explanation && <p className="muted" style={{ marginTop: 6, fontSize: ".88rem" }}>💡 {r.explanation}</p>}
-                  {r && r.type === "short" && <div className="notice" style={{ whiteSpace: "pre-wrap", marginTop: 8 }}><span>✅</span><span><strong>{t("mModelAns")}</strong><br />{r.model_answer}</span></div>}
+                  {r && r.explanation && <p className="muted" style={{ marginTop: 6, fontSize: ".88rem" }}><Icon name="bulb" size={15} /> {r.explanation}</p>}
+                  {r && r.type === "short" && <div className="notice" style={{ whiteSpace: "pre-wrap", marginTop: 8 }}><span><Icon name="checkc" size={15} /></span><span><strong>{t("mModelAns")}</strong><br />{r.model_answer}</span></div>}
                 </div>
               );
             })}
@@ -107,7 +107,7 @@ export default function ExamPapers() {
                 ))}
                 {schemes[q.no]
                   ? schemes[q.no].parts.map((x: any) => (
-                    <div key={x.label} className="notice" style={{ whiteSpace: "pre-wrap" }}><span>✅</span><span><strong>{t("mScheme", { l: x.label })}</strong><br />{x.model_answer}</span></div>))
+                    <div key={x.label} className="notice" style={{ whiteSpace: "pre-wrap" }}><span><Icon name="checkc" size={15} /></span><span><strong>{t("mScheme", { l: x.label })}</strong><br />{x.model_answer}</span></div>))
                   : <button className="secondary sm" onClick={() => scheme(q.no)}>{t("mMarkingScheme")}</button>}
               </div>
             ))}

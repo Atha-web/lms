@@ -3,6 +3,6 @@
 export const SHOW_DEMO = process.env.NEXT_PUBLIC_HIDE_DEMO !== "1";
 export const DEMO_PASSWORD = "Demo@2026";
 export const DEMO_LOGINS = [
-  { role: "Student", emoji: "🎓", email: "demo.student@lms-demo.com" },
-  { role: "Teacher", emoji: "🧑‍🏫", email: "demo.teacher@lms-demo.com" },
+  { role: "Student", icon: "cap", email: "demo.student@lms-demo.com" },
+  { role: "Teacher", icon: "school", email: "demo.teacher@lms-demo.com" },
 ] as const;

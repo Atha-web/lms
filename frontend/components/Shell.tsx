@@ -3,6 +3,7 @@ import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useCallback, useEffect, useState, createContext, useContext } from "react";
 import { api, auth, User } from "@/lib/api";
+import Loader from "@/components/Loader";
 import { Avatar, Icon } from "@/components/ui";
 import LangMenu from "@/components/LangMenu";
 import { asLang, Lang, TKey, translate } from "@/lib/i18n";
@@ -48,7 +49,7 @@ export default function Shell({ children }: { children: React.ReactNode }) {
     api("/auth/me", { method: "PATCH", json: { language: l } }).catch(() => {});
   }, []);
 
-  if (!user) return <p className="muted pad">{translate("en", "loading")}</p>;
+  if (!user) return <Loader label={translate("en", "loading")} />;
   const nav = user.role === "parent" ? PARENT_NAV : user.role === "teacher" ? TEACHER_NAV : NAV;
   const home = user.role === "parent" ? "/parent" : user.role === "teacher" ? "/teacher" : "/dashboard";
   const tabs = user.role === "parent" ? nav : nav.slice(0, MAIN_TABS);
@@ -62,7 +63,7 @@ export default function Shell({ children }: { children: React.ReactNode }) {
       <div className="app">
         <aside className="side">
           <div className="side-head">
-            <Link href={home} className="logo" style={{ padding: 0 }}><span className="logo-mark">🎓</span>Commerce LMS</Link>
+            <Link href={home} className="logo" style={{ padding: 0 }}><span className="logo-mark"><Icon name="cap" size={20} /></span>Commerce LMS</Link>
             <LangMenu />
           </div>
           <nav className="nav" aria-label="Main">
@@ -79,7 +80,7 @@ export default function Shell({ children }: { children: React.ReactNode }) {
 
         <div className="content">
           <header className="mobilebar">
-            <Link href={home} className="logo" style={{ padding: 0 }}><span className="logo-mark" style={{ width: 34, height: 34 }}>🎓</span>Commerce LMS</Link>
+            <Link href={home} className="logo" style={{ padding: 0 }}><span className="logo-mark" style={{ width: 34, height: 34 }}><Icon name="cap" size={18} /></span>Commerce LMS</Link>
             <div className="row" style={{ gap: 8, flexWrap: "nowrap" }}><LangMenu /><Avatar name={user.name} small /></div>
           </header>
           <main>{children}</main>

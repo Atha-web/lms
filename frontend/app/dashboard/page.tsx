@@ -46,20 +46,20 @@ export default function Dashboard() {
       {stats && (
         <div className="grid" style={{ gridTemplateColumns: "repeat(auto-fit, minmax(230px, 1fr))" }}>
           <div className="card tint-brand">
-            <div className="stat"><span className="emoji-tile" style={{ background: "var(--card)" }}>🏅</span>
+            <div className="stat"><span className="emoji-tile" style={{ background: "var(--card)" }}><Icon name="trend" size={20} /></span>
               <div><div className="lbl">{t("level")} {stats.level}</div><div className="num" style={{ fontSize: "1.05rem" }}>{stats.title}</div></div></div>
             <div style={{ margin: "14px 0 6px" }}><Progress pct={levelPct} /></div>
             <small className="muted">{stats.next_level_xp ? t("nextLevel", { xp: stats.xp, n: Math.max(0, stats.next_level_xp - stats.xp) }) : t("topLevel", { xp: stats.xp })}</small>
           </div>
           <div className="card tint-sun">
-            <div className="stat"><span className="emoji-tile" style={{ background: "var(--card)" }}>🔥</span>
+            <div className="stat"><span className="emoji-tile" style={{ background: "var(--card)" }}><Icon name="flame" size={20} /></span>
               <div><div className="num">{stats.streak} {stats.streak === 1 ? t("day") : t("days")}</div><div className="lbl">{t("streak")}</div></div></div>
             <small className="muted" style={{ display: "block", marginTop: 12 }}>{stats.streak > 0 ? t("streakBest", { n: stats.longest_streak }) : t("streakStart")}</small>
           </div>
           <div className="card tint-lilac">
-            <div className="stat"><span className="emoji-tile" style={{ background: "var(--card)" }}>🎖️</span>
+            <div className="stat"><span className="emoji-tile" style={{ background: "var(--card)" }}><Icon name="award" size={20} /></span>
               <div><div className="num">{stats.badges.length}</div><div className="lbl">{t("badges")}</div></div></div>
-            <div style={{ fontSize: "1.5rem", marginTop: 10, letterSpacing: 4 }}>{stats.badges.map((b: any) => b.icon).join(" ") || <small className="muted" style={{ letterSpacing: 0 }}>{t("firstBadge")}</small>}</div>
+            <div className="row" style={{ marginTop: 10, gap: 6 }}>{stats.badges.length ? stats.badges.map((b: any) => <span key={b.code ?? b.name} className="chip" title={b.name}><Icon name="award" size={14} /> {b.name}</span>) : <small className="muted">{t("firstBadge")}</small>}</div>
           </div>
         </div>
       )}
@@ -75,13 +75,13 @@ export default function Dashboard() {
 
       <div className="card">
         <div className="row between"><h2>{t("mySubjects")}</h2><Link href="/courses" className="chip brand" style={{ textDecoration: "none" }}>{t("browseAll")}</Link></div>
-        {enr && enr.length === 0 && <Empty emoji="🌱">{t("noSubjects")} <Link href="/courses">{t("pickOne")}</Link></Empty>}
+        {enr && enr.length === 0 && <Empty icon="leaf">{t("noSubjects")} <Link href="/courses">{t("pickOne")}</Link></Empty>}
         <div className="stack">
           {enr?.map((e) => {
             const s = subjectOf(e.subject);
             return (
               <div key={e.subject} className="row" style={{ flexWrap: "nowrap", gap: 14 }}>
-                <span className="emoji-tile">{s.emoji}</span>
+                <span className="emoji-tile"><Icon name={s.icon} size={20} /></span>
                 <div style={{ flex: 1, minWidth: 0 }}>
                   <div className="row between"><strong>{e.name}</strong><small className="muted">{e.lessons_completed}/{e.lessons_total} {t("lessons")}</small></div>
                   <Progress pct={e.progress_pct} />
@@ -95,7 +95,7 @@ export default function Dashboard() {
       <div className="grid" style={{ gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))" }}>
         <div className="card">
           <h2>{t("howDoing")}</h2>
-          {mastery && mastery.length === 0 && <Empty emoji="🧠">{t("masteryEmpty")}</Empty>}
+          {mastery && mastery.length === 0 && <Empty icon="layers">{t("masteryEmpty")}</Empty>}
           <div className="stack">
             {mastery?.map((m) => (
               <div key={m.concept_id}>
@@ -109,7 +109,7 @@ export default function Dashboard() {
 
         {board && (
           <div className="card">
-            <h2>{t("topLearners")} 🏆</h2>
+            <h2><Icon name="trophy" size={20} /> {t("topLearners")}</h2>
             {board.private_mode ? <p className="muted">{t("privateMode")}</p> : (
               <div className="stack">
                 {board.entries.map((r: any, i: number) => (
@@ -118,7 +118,7 @@ export default function Dashboard() {
                     <Avatar name={r.name} small /><span style={{ flex: 1 }}>{r.name}</span><span className="chip sun">{r.xp} XP</span>
                   </div>
                 ))}
-                {board.entries.length === 0 && <Empty emoji="🌟">{t("firstOnBoard")}</Empty>}
+                {board.entries.length === 0 && <Empty icon="star">{t("firstOnBoard")}</Empty>}
               </div>
             )}
           </div>

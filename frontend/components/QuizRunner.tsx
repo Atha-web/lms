@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import { Icon } from "@/components/ui";
 import { api } from "@/lib/api";
 import { useI18n } from "@/components/Shell";
 
@@ -65,7 +66,7 @@ export function QuizResult({ result }: { result: any }) {
       <div className="stack" style={{ marginTop: 18 }}>
         {result.results.map((r: any) => (
           <div key={r.question_id} className={`notice ${r.correct ? "" : "err"}`} style={{ margin: 0, background: r.correct ? "var(--ok-soft)" : "var(--bad-soft)", color: "var(--fg)" }}>
-            <span>{r.correct ? "✅" : "💡"}</span><span>{r.feedback}</span>
+            <span><Icon name={r.correct ? "checkc" : "bulb"} size={15} /></span><span>{r.feedback}</span>
           </div>
         ))}
       </div>

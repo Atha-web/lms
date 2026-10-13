@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 import { api } from "@/lib/api";
 import { useI18n } from "@/components/Shell";
-import { Avatar, Empty, PageHead, SUBJECT, subjectName } from "@/components/ui";
+import { Icon, Avatar, Empty, PageHead, SUBJECT, subjectName } from "@/components/ui";
 
 const TABS = ["accounting", "economics", "business-studies"];
 
@@ -41,9 +41,9 @@ export default function Community() {
       <PageHead title={t("cmTitle")} eyebrow={t("cmEyebrow")}>{t("cmSub")}</PageHead>
       <div className="seg" role="tablist">
         {TABS.map((x) => <button key={x} role="tab" aria-selected={subject === x} className={subject === x ? "on" : ""}
-          onClick={() => { setSubject(x); setPosts(null); setReplyTo(null); }}>{SUBJECT[x].emoji} {subjectName(x, t)}</button>)}
+          onClick={() => { setSubject(x); setPosts(null); setReplyTo(null); }}><Icon name={SUBJECT[x].icon} size={15} /> {subjectName(x, t)}</button>)}
       </div>
-      {err && <div className="notice err" role="alert">⚠️ {err}</div>}
+      {err && <div className="notice err" role="alert"><Icon name="alert" size={15} /> {err}</div>}
 
       <form className="card" onSubmit={(e) => { e.preventDefault(); send(null, body, title); }}>
         <strong>{t("cmNew")}</strong>
@@ -52,7 +52,7 @@ export default function Community() {
         <p style={{ margin: "10px 0 0" }}><button disabled={busy || !body.trim()}>{t("cmPost")}</button></p>
       </form>
 
-      {posts && top.length === 0 && <div className="card"><Empty emoji="💬">{t("cmEmpty")}</Empty></div>}
+      {posts && top.length === 0 && <div className="card"><Empty icon="forum">{t("cmEmpty")}</Empty></div>}
       {top.map((p) => (
         <div className="card" key={p.id}>
           <div className="row" style={{ flexWrap: "nowrap", alignItems: "flex-start" }}>

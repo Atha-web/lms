@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 import { api } from "@/lib/api";
 import QuizRunner, { Q, QuizResult } from "@/components/QuizRunner";
-import { PageHead, Progress, SUBJECT, subjectName } from "@/components/ui";
+import { Icon, PageHead, Progress, SUBJECT, subjectName } from "@/components/ui";
 import { useI18n } from "@/components/Shell";
 import type { TKey } from "@/lib/i18n";
 
@@ -46,9 +46,9 @@ export default function Predictions() {
       <PageHead title={t("navForecast")} eyebrow={t("fEyebrow")}>{t("fSub")}</PageHead>
       <div className="seg" role="tablist">
         {TABS.map((x) => <button key={x} role="tab" aria-selected={subject === x} className={subject === x ? "on" : ""}
-          onClick={() => { setSubject(x); setData(null); setRun(null); setResult(null); setStructured([]); setShowAll(false); }}>{SUBJECT[x].emoji} {subjectName(x, t)}</button>)}
+          onClick={() => { setSubject(x); setData(null); setRun(null); setResult(null); setStructured([]); setShowAll(false); }}><Icon name={SUBJECT[x].icon} size={15} /> {subjectName(x, t)}</button>)}
       </div>
-      {err && <div className="notice err" role="alert">⚠️ {err}</div>}
+      {err && <div className="notice err" role="alert"><Icon name="alert" size={15} /> {err}</div>}
       {data && (
         <>
           <div className="notice"><span>ℹ️</span><span><strong>{t("fDisclaimer")}</strong> {t("fYears", { a: data.years_analysed[0], b: data.years_analysed[data.years_analysed.length - 1] })}</span></div>
@@ -80,7 +80,7 @@ export default function Predictions() {
       {structured.map((s) => (
         <div className="card" key={s.id}>
           <p style={{ whiteSpace: "pre-wrap" }}><strong>{s.text}</strong> <small className="muted">({t(s.marks === 1 ? "qMark" : "qMarks", { n: s.marks })})</small></p>
-          {answers[s.id] ? <div className="notice" style={{ whiteSpace: "pre-wrap" }}><span>💡</span><span><strong>{t("fModel")}</strong><br />{answers[s.id]}</span></div>
+          {answers[s.id] ? <div className="notice" style={{ whiteSpace: "pre-wrap" }}><span><Icon name="bulb" size={15} /></span><span><strong>{t("fModel")}</strong><br />{answers[s.id]}</span></div>
             : <button className="secondary sm" onClick={() => reveal(s.id)}>{t("fShowModel")}</button>}
         </div>
       ))}
