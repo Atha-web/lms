@@ -23,7 +23,7 @@ export default function Login() {
 
   function done(r: any) {
     auth.set(r.access_token);
-    router.replace(r.user.role === "parent" ? "/parent" : "/dashboard");
+    router.replace(r.user.role === "parent" ? "/parent" : r.user.role === "teacher" ? "/teacher" : "/dashboard");
   }
   async function submit(e: React.FormEvent) {
     e.preventDefault();

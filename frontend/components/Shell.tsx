@@ -20,6 +20,10 @@ const NAV: Item[] = [
 const TAB_LABEL: Partial<Record<TKey, TKey>> = { navPapers: "tabPapers", navTutor: "tabTutor" };
 const MAIN_TABS = 4; // shown in the mobile tab bar; the rest live under "More"
 const PARENT_NAV: Item[] = [["/parent", "navHome", "users"]];
+const TEACHER_NAV: Item[] = [
+  ["/teacher", "navClass", "users"], ["/courses", "navLearn", "book"], ["/exam-papers", "navPapers", "file"], ["/tutor", "navTutor", "chat"],
+  ["/predictions", "navForecast", "chart"], ["/practice", "navPractice", "target"],
+];
 
 export default function Shell({ children }: { children: React.ReactNode }) {
   const router = useRouter();
@@ -40,7 +44,8 @@ export default function Shell({ children }: { children: React.ReactNode }) {
   }, []);
 
   if (!user) return <p className="muted pad">{translate("en", "loading")}</p>;
-  const nav = user.role === "parent" ? PARENT_NAV : NAV;
+  const nav = user.role === "parent" ? PARENT_NAV : user.role === "teacher" ? TEACHER_NAV : NAV;
+  const home = user.role === "parent" ? "/parent" : user.role === "teacher" ? "/teacher" : "/dashboard";
   const tabs = user.role === "parent" ? nav : nav.slice(0, MAIN_TABS);
   const rest = user.role === "parent" ? [] : nav.slice(MAIN_TABS);
   const active = (href: string) => (path.startsWith(href) ? "active" : "");
@@ -52,7 +57,7 @@ export default function Shell({ children }: { children: React.ReactNode }) {
       <div className="app">
         <aside className="side">
           <div className="side-head">
-            <Link href="/" className="logo" style={{ padding: 0 }}><span className="logo-mark">🎓</span>Commerce LMS</Link>
+            <Link href={home} className="logo" style={{ padding: 0 }}><span className="logo-mark">🎓</span>Commerce LMS</Link>
             <LangMenu />
           </div>
           <nav className="nav" aria-label="Main">
@@ -69,7 +74,7 @@ export default function Shell({ children }: { children: React.ReactNode }) {
 
         <div className="content">
           <header className="mobilebar">
-            <Link href="/" className="logo" style={{ padding: 0 }}><span className="logo-mark" style={{ width: 34, height: 34 }}>🎓</span>Commerce LMS</Link>
+            <Link href={home} className="logo" style={{ padding: 0 }}><span className="logo-mark" style={{ width: 34, height: 34 }}>🎓</span>Commerce LMS</Link>
             <div className="row" style={{ gap: 8, flexWrap: "nowrap" }}><LangMenu /><Avatar name={user.name} small /></div>
           </header>
           <main>{children}</main>

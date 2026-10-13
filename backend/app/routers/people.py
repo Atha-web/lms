@@ -7,7 +7,7 @@ from sqlalchemy import func
 from sqlalchemy.orm import Session
 
 from ..db import get_db
-from ..models import (Notification, ProgressEvent, Question, Role, Streak, User, Lesson)
+from ..models import (Concept, ConceptMastery, Notification, ProgressEvent, Question, Role, Streak, Topic, User, Lesson)
 from ..security import current_user, require_roles
 from ..services import gamification as gm
 from ..services import rag
@@ -30,8 +30,17 @@ def student_summary(db: Session, student: User, days: int = 7) -> dict:
             "xp": gm.total_xp(db, student.id)}
 
 
+def at_risk_reasons(summary: dict) -> list[str]:
+    reasons = []
+    if summary["lessons_completed"] == 0:
+        reasons.append("No lessons completed this week")
+    if summary["avg_score"] is not None and summary["avg_score"] < 40:
+        reasons.append(f"Average quiz score {summary['avg_score']}% is below 40%")
+    return reasons
+
+
 def at_risk(summary: dict) -> bool:
-    return summary["lessons_completed"] == 0 or (summary["avg_score"] is not None and summary["avg_score"] < 40)
+    return bool(at_risk_reasons(summary))
 
 
 # ---------------- parent ----------------
@@ -64,16 +73,58 @@ def my_notifications(user: User = Depends(current_user), db: Session = Depends(g
 
 
 # ---------------- teacher ----------------
+def _school_students(db: Session, user: User) -> list[User]:
+    if not user.school_id:
+        raise HTTPException(400, "Teacher is not attached to a school")
+    return db.query(User).filter_by(school_id=user.school_id, role="student").order_by(User.name).all()
+
+
 @router.get("/teacher/class")
 def teacher_class(user: User = Depends(require_roles(Role.teacher, Role.school_admin)),
                   db: Session = Depends(get_db)):
-    if not user.school_id:
-        raise HTTPException(400, "Teacher is not attached to a school")
-    students = db.query(User).filter_by(school_id=user.school_id, role="student").all()
-    rows = [student_summary(db, s) for s in students]
-    for r in rows:
-        r["at_risk"] = at_risk(r)
-    return {"students": rows, "at_risk_count": sum(r["at_risk"] for r in rows)}
+    students = _school_students(db, user)
+    rows = []
+    for st in students:
+        r = student_summary(db, st)
+        r["reasons"] = at_risk_reasons(r)
+        r["at_risk"] = bool(r["reasons"])
+        last = db.query(func.max(ProgressEvent.created_at)).filter(ProgressEvent.user_id == st.id).scalar()
+        r["last_active"] = last.isoformat() if last else None
+        r["grade"] = st.grade
+        r["mastery_avg"] = db.query(func.avg(ConceptMastery.mastery_level)).filter_by(user_id=st.id).scalar()
+        r["mastery_avg"] = round(100 * r["mastery_avg"]) if r["mastery_avg"] is not None else None
+        rows.append(r)
+    scored = [r["avg_score"] for r in rows if r["avg_score"] is not None]
+    summary = {"students": len(rows), "active_this_week": sum(1 for r in rows if r["lessons_completed"] or r["quizzes_taken"]),
+               "lessons_completed": sum(r["lessons_completed"] for r in rows), "quizzes_taken": sum(r["quizzes_taken"] for r in rows),
+               "avg_score": round(sum(scored) / len(scored), 1) if scored else None,
+               "minutes_studied": sum(r["minutes_studied"] for r in rows)}
+    return {"summary": summary, "students": rows, "at_risk_count": sum(r["at_risk"] for r in rows)}
+
+
+@router.get("/teacher/concept-mastery")
+def class_concept_mastery(user: User = Depends(require_roles(Role.teacher, Role.school_admin)),
+                          db: Session = Depends(get_db)):
+    """Class-average mastery per concept, weakest first, to show what to re-teach."""
+    ids = [s.id for s in _school_students(db, user)]
+    if not ids:
+        return []
+    rows = db.query(Concept.id, Concept.name, Topic.name, func.avg(ConceptMastery.mastery_level), func.count(ConceptMastery.id))         .join(Topic, Concept.topic_id == Topic.id).join(ConceptMastery, ConceptMastery.concept_id == Concept.id)         .filter(ConceptMastery.user_id.in_(ids)).group_by(Concept.id, Concept.name, Topic.name)         .order_by(func.avg(ConceptMastery.mastery_level)).all()
+    return [{"concept_id": i, "concept": c, "topic": t, "avg_mastery": round(100 * m), "students": n} for i, c, t, m, n in rows]
+
+
+@router.get("/teacher/student/{student_id}")
+def teacher_student(student_id: int, user: User = Depends(require_roles(Role.teacher, Role.school_admin)),
+                    db: Session = Depends(get_db)):
+    st = db.get(User, student_id)
+    if not user.school_id or not st or st.role != "student" or st.school_id != user.school_id:
+        raise HTTPException(404, "Student not found in your school")
+    week = student_summary(db, st)
+    mastery = db.query(Concept.name, ConceptMastery.mastery_level, ConceptMastery.attempts).join(
+        ConceptMastery, ConceptMastery.concept_id == Concept.id).filter(ConceptMastery.user_id == st.id)         .order_by(ConceptMastery.mastery_level).all()
+    return {"student": {"id": st.id, "name": st.name, "grade": st.grade, "language": st.language}, "this_week": week,
+            "reasons": at_risk_reasons(week),
+            "mastery": [{"concept": n, "mastery": round(100 * m), "attempts": a} for n, m, a in mastery]}
 
 
 @router.get("/teacher/content-analytics")

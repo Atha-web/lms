@@ -237,3 +237,29 @@ def test_exam_papers_valid_secret_and_graded(client):
     assert r["score"] == first_mcq["marks"]
     assert client.get(f"/api/exam-papers/{pid}/marking-scheme/{paper['paper2']['questions'][0]['no']}", headers=h).status_code == 200
     assert client.post(f"/api/exam-papers/{pid}/grade", json={"answers": {}}).status_code == 401
+
+
+def test_teacher_dashboard_data_and_school_isolation(client, db_session):
+    from app.models import School
+    from app.seed import seed_demo_users
+    with db_session() as db:
+        db.add(School(name="Other College"))
+        db.commit()
+        seed_demo_users(db)
+        seed_demo_users(db)  # idempotent
+    r = client.post("/api/auth/login", data={"username": "demo.teacher@lms-demo.com", "password": "Demo@2026"})
+    th = {"Authorization": f"Bearer {r.json()['access_token']}"}
+    klass = client.get("/api/teacher/class", headers=th).json()
+    assert klass["summary"]["students"] == len(klass["students"]) == 7  # demo student + 6 classmates
+    risky = {s["name"]: s for s in klass["students"] if s["at_risk"]}
+    assert "Arun Kumar" in risky and risky["Arun Kumar"]["reasons"]
+    weakest = client.get("/api/teacher/concept-mastery", headers=th).json()
+    assert weakest and weakest == sorted(weakest, key=lambda c: c["avg_mastery"])
+    sid = next(s["student_id"] for s in klass["students"] if s["name"] == "Arun Kumar")
+    detail = client.get(f"/api/teacher/student/{sid}", headers=th).json()
+    assert detail["student"]["name"] == "Arun Kumar" and detail["mastery"]
+    # a teacher from another school cannot see this student
+    oh, _ = register(client, "other-t@example.com", role="teacher", school_id=1)  # "Other College"
+    assert client.get(f"/api/teacher/student/{sid}", headers=oh).status_code == 404
+    sh, _ = register(client, "plain-student@example.com")
+    assert client.get("/api/teacher/concept-mastery", headers=sh).status_code == 403

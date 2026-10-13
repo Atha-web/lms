@@ -18,6 +18,10 @@ Backend (run from `backend/`, venv at `.venv`; on Windows use `.venv/Scripts/pyt
 
 Frontend (run from `frontend/`): `npm run dev`, `npm run build` (also type-checks), `npm run lint`. API base URL comes from `NEXT_PUBLIC_API_URL` (default `http://localhost:8000`).
 
+## Roles in the UI
+
+Students see the learner menu; teachers get their own menu and a Class dashboard (`/teacher`, backed by `/api/teacher/class`, `/teacher/concept-mastery`, `/teacher/student/{id}` and `/teacher/content-analytics`, all limited to the teacher's own school); parents see `/parent`. `python -m app.seed` also creates a demo school with a demo teacher, a demo student and six classmates with varied progress (`seed_demo_users`), which is not part of `seed()` so tests stay clean.
+
 ## Frontend language
 
 The learner's language (`en`/`si`/`ta`) is `User.language` (set at student sign-up, changed via `PATCH /api/auth/me`). `frontend/lib/i18n.ts` holds the UI strings in all three languages; `Shell` provides `useI18n()` (`lang`, `setLang`, `t`). Only the shell, dashboard and parts of Practice/Lesson/Model papers are translated so far, so new UI text should go through `t()`. The globe icon is reserved for language selection (`components/LangMenu.tsx`). Past-paper files are filtered to the learner's medium; lessons fall back to English when a translation is missing.

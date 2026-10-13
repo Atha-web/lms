@@ -9,7 +9,7 @@ export const LANGS: { code: Lang; native: string; english: string }[] = [
 
 const EN = {
   // navigation
-  navHome: "Home", navLearn: "Learn", navPractice: "Practice", navPapers: "Model papers", navTutor: "AI Tutor",
+  navHome: "Home", navClass: "Class", navLearn: "Learn", navPractice: "Practice", navPapers: "Model papers", navTutor: "AI Tutor",
   navForecast: "Exam forecast", navWorkbook: "Workbook", navCards: "Flashcards", navMore: "More", signOut: "Sign out",
   tabPapers: "Papers", tabTutor: "Tutor", loading: "Getting things ready…", language: "Language",
   // dashboard
@@ -38,7 +38,7 @@ const EN = {
 type Key = keyof typeof EN;
 
 const SI: Record<Key, string> = {
-  navHome: "මුල් පිටුව", navLearn: "ඉගෙනීම", navPractice: "පුහුණුව", navPapers: "ආදර්ශ ප්‍රශ්න පත්‍ර", navTutor: "AI ගුරුවරයා",
+  navHome: "මුල් පිටුව", navClass: "පන්තිය", navLearn: "ඉගෙනීම", navPractice: "පුහුණුව", navPapers: "ආදර්ශ ප්‍රශ්න පත්‍ර", navTutor: "AI ගුරුවරයා",
   navForecast: "විභාග අනාවැකිය", navWorkbook: "වැඩපොත", navCards: "ෆ්ලෑෂ් කාඩ්පත්", navMore: "තවත්", signOut: "ඉවත් වන්න",
   tabPapers: "ප්‍රශ්න පත්‍ර", tabTutor: "ගුරුවරයා", loading: "සූදානම් වෙමින්…", language: "භාෂාව",
   goodMorning: "සුභ උදෑසනක්", goodAfternoon: "සුභ දහවලක්", goodEvening: "සුභ සන්ධ්‍යාවක්",
@@ -63,7 +63,7 @@ const SI: Record<Key, string> = {
 };
 
 const TA: Record<Key, string> = {
-  navHome: "முகப்பு", navLearn: "கற்றல்", navPractice: "பயிற்சி", navPapers: "மாதிரி வினாத்தாள்கள்", navTutor: "AI ஆசிரியர்",
+  navHome: "முகப்பு", navClass: "வகுப்பு", navLearn: "கற்றல்", navPractice: "பயிற்சி", navPapers: "மாதிரி வினாத்தாள்கள்", navTutor: "AI ஆசிரியர்",
   navForecast: "தேர்வு முன்னறிவிப்பு", navWorkbook: "பணிப்புத்தகம்", navCards: "நினைவு அட்டைகள்", navMore: "மேலும்", signOut: "வெளியேறு",
   tabPapers: "வினாத்தாள்", tabTutor: "ஆசிரியர்", loading: "தயாராகிறது…", language: "மொழி",
   goodMorning: "காலை வணக்கம்", goodAfternoon: "மதிய வணக்கம்", goodEvening: "மாலை வணக்கம்",

@@ -2,10 +2,13 @@
 text (licensing is unresolved, see CLAUDE.md). Module names follow the themes in the blueprint; the
 `syllabus_code` values are left empty for curriculum experts to map to official NIE competency codes.
 Run: python -m app.seed"""
+from datetime import datetime, timedelta, timezone
+
 from sqlalchemy.orm import Session
 
 from .db import Base, SessionLocal, engine
-from .models import (Assessment, Badge, Concept, ConceptPrerequisite, Lesson, Module, Question, Subject, Topic, User)
+from .models import (Assessment, Badge, Concept, ConceptMastery, ConceptPrerequisite, Lesson, Module, ProgressEvent, Question, School,
+                     Streak, Subject, Topic, User)
 from .past_papers import seed_links
 from .predictions import seed_predictions
 from .security import hash_secret
@@ -189,11 +192,59 @@ DEMO_USERS = [
 DEMO_PASSWORD = "Demo@2026"
 
 
+DEMO_SCHOOL = "Demo College"
+# (name, email, lessons this week, quiz scores this week, base mastery, streak, minutes studied)
+DEMO_CLASSMATES = [
+    ("Nimali Perera", "demo.nimali@lms-demo.com", 3, [85, 90, 78], 0.82, 6, 140),
+    ("Tharushi Silva", "demo.tharushi@lms-demo.com", 4, [70, 88, 92], 0.78, 9, 190),
+    ("Kasun Fernando", "demo.kasun@lms-demo.com", 2, [62, 55], 0.55, 2, 75),
+    ("Ishan Wickramasinghe", "demo.ishan@lms-demo.com", 2, [58, 66], 0.5, 3, 80),
+    ("Arun Kumar", "demo.arun@lms-demo.com", 1, [28, 35], 0.28, 1, 40),
+    ("Dilini Jayawardena", "demo.dilini@lms-demo.com", 0, [], 0.25, 0, 0),
+]
+
+
 def seed_demo_users(db: Session) -> None:
-    """Idempotent. Not part of seed() so tests and production-style seeding stay free of demo accounts."""
+    """Idempotent. Not part of seed() so tests and production-style seeding stay free of demo accounts.
+    Creates the demo logins, a demo school and a small class with varied progress for the teacher dashboard."""
+    school = db.query(School).filter_by(name=DEMO_SCHOOL).first()
+    if not school:
+        school = School(name=DEMO_SCHOOL)
+        db.add(school)
+        db.flush()
     for name, email, role, grade in DEMO_USERS:
-        if not db.query(User).filter_by(email=email).first():
-            db.add(User(name=name, email=email, password_hash=hash_secret(DEMO_PASSWORD), role=role, grade=grade, language="en"))
+        u = db.query(User).filter_by(email=email).first()
+        if not u:
+            u = User(name=name, email=email, password_hash=hash_secret(DEMO_PASSWORD), role=role, grade=grade, language="en")
+            db.add(u)
+        u.school_id = school.id
+    db.flush()
+    lessons = db.query(Lesson).order_by(Lesson.id).all()
+    concepts = db.query(Concept).order_by(Concept.id).all()
+    now = datetime.now(timezone.utc)
+    for name, email, n_lessons, scores, base, streak, minutes in DEMO_CLASSMATES:
+        if db.query(User).filter_by(email=email).first():
+            continue
+        u = User(name=name, email=email, password_hash=hash_secret(DEMO_PASSWORD), role="student", grade="12",
+                 language="en", school_id=school.id)
+        db.add(u)
+        db.flush()
+        per = max(1, minutes * 60 // max(1, n_lessons + len(scores)))
+        for i in range(n_lessons):
+            if lessons:
+                db.add(ProgressEvent(user_id=u.id, lesson_id=lessons[i % len(lessons)].id, event_type="lesson_completed",
+                                     time_spent_seconds=per, created_at=now - timedelta(hours=6 + 20 * i)))
+                gamification.award_xp(db, u.id, 20, "lesson_completed")
+        for i, sc in enumerate(scores):
+            db.add(ProgressEvent(user_id=u.id, event_type="quiz_attempt", score=float(sc), time_spent_seconds=per,
+                                 created_at=now - timedelta(hours=10 + 22 * i)))
+            gamification.award_xp(db, u.id, int(sc / 4), "quiz_score")
+        for i, c in enumerate(concepts):
+            if scores or i % 3 == 0:  # the inactive student has barely touched anything
+                level = min(0.97, max(0.1, base + ((i * 7) % 5 - 2) * 0.05))
+                db.add(ConceptMastery(user_id=u.id, concept_id=c.id, mastery_level=level, attempts=2 + i % 3,
+                                      consecutive_correct=3 if level > 0.7 else 0, last_assessed_at=now - timedelta(days=i % 5)))
+        db.add(Streak(user_id=u.id, current_streak=streak, longest_streak=max(streak, 4), freezes_available=1))
     db.commit()
 
 
