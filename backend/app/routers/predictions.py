@@ -7,7 +7,7 @@ from sqlalchemy.orm import Session
 from ..db import get_db
 from ..models import Assessment, Attempt, Question, Subject, TopicForecast, User
 from ..predictions import PREDICTED_SOURCE, load_meta
-from ..security import current_user
+from ..security import learner
 from .assessments import public_question
 
 router = APIRouter(prefix="/api/predictions", tags=["predictions"])
@@ -48,7 +48,7 @@ class PracticeIn(BaseModel):
 
 
 @router.post("/{slug}/practice")
-def practice(slug: str, body: PracticeIn, user: User = Depends(current_user), db: Session = Depends(get_db)):
+def practice(slug: str, body: PracticeIn, user: User = Depends(learner), db: Session = Depends(get_db)):
     """Auto-gradable predicted questions (MCQ, numeric, true/false, fill-in). Submit via /api/attempts/{id}/submit."""
     s = _subject(db, slug)
     q = db.query(Question).filter(Question.subject_id == s.id, Question.source == PREDICTED_SOURCE,
@@ -85,7 +85,7 @@ def structured(slug: str, topic: str | None = None, db: Session = Depends(get_db
 
 
 @router.get("/structured/{question_id}/model-answer")
-def model_answer(question_id: int, user: User = Depends(current_user), db: Session = Depends(get_db)):
+def model_answer(question_id: int, user: User = Depends(learner), db: Session = Depends(get_db)):
     c = db.get(Question, question_id)
     if not c or c.source != PREDICTED_SOURCE or c.question_type != "structured":
         raise HTTPException(404, "Question not found")

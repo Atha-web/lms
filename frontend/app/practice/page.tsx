@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 import { api, API_BASE } from "@/lib/api";
 import QuizRunner, { Q, QuizResult } from "@/components/QuizRunner";
-import { Empty, PageHead, SUBJECT } from "@/components/ui";
+import { Empty, PageHead, SUBJECT, subjectName } from "@/components/ui";
 import { useI18n } from "@/components/Shell";
 
 const TABS = ["accounting", "economics", "business-studies", "ol-business-accounting"];
@@ -26,6 +26,8 @@ export default function Practice() {
 
   const begin = (r: any) => { setRun({ attemptId: r.attempt_id, questions: r.questions, deadline: r.deadline }); setResult(null); setErr(""); };
   const guard = (p: Promise<any>) => p.then(begin).catch((e) => setErr(e.message));
+  /** A mock exam is created first, then started like any assessment so that it gets a deadline. */
+  const startMock = () => guard(api(`/mock-exams?subject_slug=${subject}`, { method: "POST" }).then((m) => api(`/assessments/${m.assessment_id}/start`, { method: "POST", json: { timed: true } })));
   const all = (links?.items ?? []).filter((i: any) => i.kind !== "year_archive");
   // Show only the learner's language: keep each document's files in that medium, drop documents with none.
   const mine = all.map((i: any) => ({ ...i, files: i.files.filter((f: any) => f.medium === lang || (lang === "en" && f.medium.startsWith("grade-"))) })).filter((i: any) => i.files.length > 0);
@@ -34,42 +36,50 @@ export default function Practice() {
 
   return (
     <>
-      <PageHead title={t("practiceTitle")} eyebrow="Test yourself">{t("practiceSub")}</PageHead>
+      <PageHead title={t("practiceTitle")} eyebrow={t("pEyebrow")}>{t("practiceSub")}</PageHead>
       <div className="seg" role="tablist">
-        {TABS.map((t) => <button key={t} role="tab" aria-selected={subject === t} className={subject === t ? "on" : ""}
-          onClick={() => { setSubject(t); setRun(null); setResult(null); }}>{SUBJECT[t].emoji} {SUBJECT[t].name}</button>)}
+        {TABS.map((x) => <button key={x} role="tab" aria-selected={subject === x} className={subject === x ? "on" : ""}
+          onClick={() => { setSubject(x); setRun(null); setResult(null); }}>{SUBJECT[x].emoji} {subjectName(x, t)}</button>)}
       </div>
       {err && <div className="notice err" role="alert">⚠️ {err}</div>}
 
       {!isOL && (
-        <div className="card tint-brand">
-          <div className="row between">
-            <div><h2 style={{ margin: 0 }}>{t("quickQuiz")}</h2><p className="muted" style={{ margin: 0 }}>{t("quickQuizSub")}</p></div>
-            <button onClick={() => guard(api("/quizzes/generate", { method: "POST", json: { subject_slug: subject, count: 5 } }))}>{t("startQuiz")}</button>
+        <div className="grid" style={{ gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))" }}>
+          <div className="card tint-brand" style={{ margin: 0 }}>
+            <div className="row between">
+              <div><h2 style={{ margin: 0 }}>{t("quickQuiz")}</h2><p className="muted" style={{ margin: 0 }}>{t("quickQuizSub")}</p></div>
+              <button onClick={() => guard(api("/quizzes/generate", { method: "POST", json: { subject_slug: subject, count: 5 } }))}>{t("startQuiz")}</button>
+            </div>
+          </div>
+          <div className="card tint-sky" style={{ margin: 0 }}>
+            <div className="row between">
+              <div><h2 style={{ margin: 0 }}>{t("mockTitle")}</h2><p className="muted" style={{ margin: 0 }}>{t("mockSub")}</p></div>
+              <button onClick={startMock}>{t("mockStart")}</button>
+            </div>
           </div>
         </div>
       )}
 
-      {run && <QuizRunner attemptId={run.attemptId} questions={run.questions} deadline={run.deadline} onDone={(r) => { setResult(r); setRun(null); }} />}
+      {run && <div style={{ marginTop: 18 }}><QuizRunner attemptId={run.attemptId} questions={run.questions} deadline={run.deadline} onDone={(r) => { setResult(r); setRun(null); }} /></div>}
       {result && <QuizResult result={result} />}
 
       {papers.length > 0 && (
-        <div className="card">
-          <h2>Interactive sample papers</h2>
+        <div className="card" style={{ marginTop: 18 }}>
+          <h2>{t("pSample")}</h2>
           <div className="stack">
             {papers.map((p) => (
               <div key={p.id} className="row between">
-                <span><strong>{p.title}</strong> <span className="muted">· {p.question_count} questions</span></span>
-                <button className="secondary sm" onClick={() => guard(api(`/assessments/${p.id}/start`, { method: "POST", json: { timed: true } }))}>Start</button>
+                <span><strong>{p.title}</strong> <span className="muted">· {t("pNQ", { n: p.question_count })}</span></span>
+                <button className="secondary sm" onClick={() => guard(api(`/assessments/${p.id}/start`, { method: "POST", json: { timed: true } }))}>{t("pStart")}</button>
               </div>
             ))}
           </div>
         </div>
       )}
 
-      <div className="card">
+      <div className="card" style={{ marginTop: 18 }}>
         <h2>{isOL ? t("docsOl") : t("docsAl")} 📄</h2>
-        {links && <p className="muted" style={{ fontSize: ".85rem" }}>{links.notice}</p>}
+        <p className="muted" style={{ fontSize: ".85rem" }}>{t("pNotice")}</p>
         {docs.length === 0 && <Empty emoji="📭">{t("noDocsInLang")}</Empty>}
         <div className="table-wrap"><table><tbody>
           {docs.map((i: any) => (
@@ -78,8 +88,8 @@ export default function Practice() {
               <td style={{ textAlign: "right" }}>
                 <span className="row" style={{ justifyContent: "flex-end" }}>
                   {i.files.length > 0
-                    ? i.files.map((f: any) => <a key={f.url} className="chip brand" style={{ textDecoration: "none" }} href={`${API_BASE}${f.url}`} target="_blank" rel="noreferrer noopener">{MEDIUM[f.medium] ?? f.medium.replace("grade-", "Grade ")}</a>)
-                    : <a className="chip" style={{ textDecoration: "none" }} href={i.url} target="_blank" rel="noreferrer noopener">Source page ↗</a>}
+                    ? i.files.map((f: any) => <a key={f.url} className="chip brand" style={{ textDecoration: "none" }} href={`${API_BASE}${f.url}`} target="_blank" rel="noreferrer noopener">{MEDIUM[f.medium] ?? t("tcGrade", { g: f.medium.replace("grade-", "") })}</a>)
+                    : <a className="chip" style={{ textDecoration: "none" }} href={i.url} target="_blank" rel="noreferrer noopener">{t("pSource")}</a>}
                 </span>
               </td>
             </tr>

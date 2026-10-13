@@ -18,13 +18,17 @@ Backend (run from `backend/`, venv at `.venv`; on Windows use `.venv/Scripts/pyt
 
 Frontend (run from `frontend/`): `npm run dev`, `npm run build` (also type-checks), `npm run lint`. API base URL comes from `NEXT_PUBLIC_API_URL` (default `http://localhost:8000`).
 
+## Access control and abuse limits
+
+`security.learner` guards every learning endpoint (courses, quizzes, workbook, cards, forum, tutor, predictions, model papers); parent accounts get 403 there and only see `/parent/children` and notifications. `app/ratelimit.py` is an in-memory brute-force guard (5 failed logins per address+e-mail, 5 wrong OTP or reset codes, 6 OTP/reset requests per 10 minutes, then 429); it is per-process, so use Redis or the database behind several workers. Password reset (`/api/auth/password-reset/*`) returns its code in the response only while `LMS_OTP_DEV_MODE=true`; there is no mail or SMS gateway yet and no e-mail verification at sign-up. Tokens live in browser storage; move to httpOnly cookies before a real deployment.
+
 ## Roles in the UI
 
 Students see the learner menu; teachers get their own menu and a Class dashboard (`/teacher`, backed by `/api/teacher/class`, `/teacher/concept-mastery`, `/teacher/student/{id}` and `/teacher/content-analytics`, all limited to the teacher's own school); parents see `/parent`. `python -m app.seed` also creates a demo school with a demo teacher, a demo student and six classmates with varied progress (`seed_demo_users`), which is not part of `seed()` so tests stay clean.
 
 ## Frontend language
 
-The learner's language (`en`/`si`/`ta`) is `User.language` (set at student sign-up, changed via `PATCH /api/auth/me`). `frontend/lib/i18n.ts` holds the UI strings in all three languages; `Shell` provides `useI18n()` (`lang`, `setLang`, `t`). Only the shell, dashboard and parts of Practice/Lesson/Model papers are translated so far, so new UI text should go through `t()`. The globe icon is reserved for language selection (`components/LangMenu.tsx`). Past-paper files are filtered to the learner's medium; lessons fall back to English when a translation is missing.
+The learner's language (`en`/`si`/`ta`) is `User.language` (set at student sign-up, changed via `PATCH /api/auth/me`). `frontend/lib/i18n.ts` holds the UI strings in all three languages; `Shell` provides `useI18n()` (`lang`, `setLang`, `t`). Every screen is translated except content that comes from the data (question and lesson text, topic and concept names, model-paper content, the tutor's starter questions); new UI text must go through `t()` and be added for all three languages (the `Record<Key, string>` tables fail the type-check otherwise). The login page uses `lib/useStoredLang.ts` for the language chosen before sign-in. The globe icon is reserved for language selection (`components/LangMenu.tsx`). Past-paper files are filtered to the learner's medium; lessons fall back to English when a translation is missing.
 
 ## Backend architecture
 

@@ -10,7 +10,7 @@ from sqlalchemy.orm import Session
 
 from ..db import get_db
 from ..models import Answer, Assessment, Attempt, PastPaperLink, Question, ProgressEvent, Subject, User
-from ..security import current_user
+from ..security import learner
 from ..services import accounting, gamification as gm, learning
 
 router = APIRouter(prefix="/api", tags=["assessments"])
@@ -42,7 +42,7 @@ def grade(q: Question, submitted) -> tuple[bool, float, str]:
 
 @router.get("/assessments")
 def list_assessments(subject: str | None = None, type: str | None = None, year: int | None = None,
-                     user: User = Depends(current_user), db: Session = Depends(get_db)):
+                     user: User = Depends(learner), db: Session = Depends(get_db)):
     q = db.query(Assessment)
     if subject:
         s = db.query(Subject).filter_by(slug=subject).first()
@@ -61,7 +61,7 @@ class StartIn(BaseModel):
 
 
 @router.post("/assessments/{assessment_id}/start")
-def start(assessment_id: int, body: StartIn = StartIn(), user: User = Depends(current_user),
+def start(assessment_id: int, body: StartIn = StartIn(), user: User = Depends(learner),
           db: Session = Depends(get_db)):
     a = db.get(Assessment, assessment_id)
     if not a:
@@ -81,7 +81,7 @@ class SubmitIn(BaseModel):
 
 
 @router.post("/attempts/{attempt_id}/submit")
-def submit(attempt_id: int, body: SubmitIn, user: User = Depends(current_user), db: Session = Depends(get_db)):
+def submit(attempt_id: int, body: SubmitIn, user: User = Depends(learner), db: Session = Depends(get_db)):
     attempt = db.get(Attempt, attempt_id)
     if not attempt or attempt.user_id != user.id:
         raise HTTPException(404, "Attempt not found")
@@ -132,7 +132,7 @@ class QuizIn(BaseModel):
 
 
 @router.post("/quizzes/generate")
-def generate_quiz(body: QuizIn, user: User = Depends(current_user), db: Session = Depends(get_db)):
+def generate_quiz(body: QuizIn, user: User = Depends(learner), db: Session = Depends(get_db)):
     """Assembles a quiz from the question bank, preferring concepts where the student is weakest."""
     subject = db.query(Subject).filter_by(slug=body.subject_slug).first()
     if not subject:
@@ -159,7 +159,7 @@ def generate_quiz(body: QuizIn, user: User = Depends(current_user), db: Session 
 
 
 @router.post("/mock-exams")
-def create_mock(subject_slug: str, user: User = Depends(current_user), db: Session = Depends(get_db)):
+def create_mock(subject_slug: str, user: User = Depends(learner), db: Session = Depends(get_db)):
     """A/L format: Paper I = 50 MCQs / 2h. Uses as many MCQs as the bank holds (up to 50)."""
     subject = db.query(Subject).filter_by(slug=subject_slug).first()
     if not subject:

@@ -15,14 +15,14 @@ export const useI18n = () => useContext(C)!;
 type Item = [href: string, key: TKey, icon: string];
 const NAV: Item[] = [
   ["/dashboard", "navHome", "home"], ["/courses", "navLearn", "book"], ["/practice", "navPractice", "target"], ["/exam-papers", "navPapers", "file"],
-  ["/tutor", "navTutor", "chat"], ["/predictions", "navForecast", "chart"], ["/workbook", "navWorkbook", "calc"], ["/cards", "navCards", "cards"],
+  ["/tutor", "navTutor", "chat"], ["/community", "navCommunity", "forum"], ["/predictions", "navForecast", "chart"], ["/workbook", "navWorkbook", "calc"], ["/cards", "navCards", "cards"],
 ];
 const TAB_LABEL: Partial<Record<TKey, TKey>> = { navPapers: "tabPapers", navTutor: "tabTutor" };
 const MAIN_TABS = 4; // shown in the mobile tab bar; the rest live under "More"
-const PARENT_NAV: Item[] = [["/parent", "navHome", "users"]];
+const PARENT_NAV: Item[] = [["/parent", "navChildren", "users"]];
 const TEACHER_NAV: Item[] = [
   ["/teacher", "navClass", "users"], ["/courses", "navLearn", "book"], ["/exam-papers", "navPapers", "file"], ["/tutor", "navTutor", "chat"],
-  ["/predictions", "navForecast", "chart"], ["/practice", "navPractice", "target"],
+  ["/community", "navCommunity", "forum"], ["/predictions", "navForecast", "chart"], ["/practice", "navPractice", "target"],
 ];
 
 export default function Shell({ children }: { children: React.ReactNode }) {
@@ -35,6 +35,11 @@ export default function Shell({ children }: { children: React.ReactNode }) {
     if (!auth.get()) return router.replace("/login");
     api<User>("/auth/me").then(setUser).catch(() => router.replace("/login"));
   }, [router]);
+
+  useEffect(() => {
+    // parents only have the "My children" page; send them back if they open a learner page by URL
+    if (user?.role === "parent" && !path.startsWith("/parent")) router.replace("/parent");
+  }, [user, path, router]);
 
   const lang = asLang(user?.language);
   const t = useCallback((key: TKey, vars?: Record<string, string | number>) => translate(lang, key, vars), [lang]);

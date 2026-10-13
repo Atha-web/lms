@@ -4,7 +4,7 @@ from sqlalchemy.orm import Session
 
 from ..db import get_db
 from ..models import (Concept, ConceptMastery, Enrollment, Lesson, Module, ProgressEvent, Subject, Topic, User)
-from ..security import current_user
+from ..security import learner
 from ..services import gamification as gm
 from ..services import learning
 
@@ -34,7 +34,7 @@ def modules(slug: str, grade: str | None = None, db: Session = Depends(get_db)):
 
 
 @router.get("/topics/{topic_id}")
-def topic(topic_id: int, user: User = Depends(current_user), db: Session = Depends(get_db)):
+def topic(topic_id: int, user: User = Depends(learner), db: Session = Depends(get_db)):
     t = db.get(Topic, topic_id)
     if not t:
         raise HTTPException(404, "Topic not found")
@@ -45,7 +45,7 @@ def topic(topic_id: int, user: User = Depends(current_user), db: Session = Depen
 
 
 @router.get("/lessons/{lesson_id}")
-def lesson(lesson_id: int, user: User = Depends(current_user), db: Session = Depends(get_db)):
+def lesson(lesson_id: int, user: User = Depends(learner), db: Session = Depends(get_db)):
     l = db.get(Lesson, lesson_id)
     if not l:
         raise HTTPException(404, "Lesson not found")
@@ -58,7 +58,7 @@ class EnrollIn(BaseModel):
 
 
 @router.post("/enrollments")
-def enroll(body: EnrollIn, user: User = Depends(current_user), db: Session = Depends(get_db)):
+def enroll(body: EnrollIn, user: User = Depends(learner), db: Session = Depends(get_db)):
     s = db.query(Subject).filter_by(slug=body.subject_slug).first()
     if not s:
         raise HTTPException(404, "Subject not found")
@@ -69,7 +69,7 @@ def enroll(body: EnrollIn, user: User = Depends(current_user), db: Session = Dep
 
 
 @router.get("/enrollments")
-def my_enrollments(user: User = Depends(current_user), db: Session = Depends(get_db)):
+def my_enrollments(user: User = Depends(learner), db: Session = Depends(get_db)):
     rows = db.query(Enrollment, Subject).join(Subject, Subject.id == Enrollment.subject_id) \
         .filter(Enrollment.user_id == user.id).all()
     out = []
@@ -89,7 +89,7 @@ class CompleteIn(BaseModel):
 
 
 @router.post("/lessons/{lesson_id}/complete")
-def complete_lesson(lesson_id: int, body: CompleteIn, user: User = Depends(current_user),
+def complete_lesson(lesson_id: int, body: CompleteIn, user: User = Depends(learner),
                     db: Session = Depends(get_db)):
     if not db.get(Lesson, lesson_id):
         raise HTTPException(404, "Lesson not found")
@@ -108,7 +108,7 @@ def complete_lesson(lesson_id: int, body: CompleteIn, user: User = Depends(curre
 
 # ---------------- knowledge graph / mastery ----------------
 @router.get("/concepts/{concept_id}/prerequisites")
-def prerequisites(concept_id: int, user: User = Depends(current_user), db: Session = Depends(get_db)):
+def prerequisites(concept_id: int, user: User = Depends(learner), db: Session = Depends(get_db)):
     if not db.get(Concept, concept_id):
         raise HTTPException(404, "Concept not found")
     unmet = {c.id for c in learning.unmet_prerequisites(db, user.id, concept_id)}
@@ -117,7 +117,7 @@ def prerequisites(concept_id: int, user: User = Depends(current_user), db: Sessi
 
 
 @router.get("/mastery")
-def my_mastery(user: User = Depends(current_user), db: Session = Depends(get_db)):
+def my_mastery(user: User = Depends(learner), db: Session = Depends(get_db)):
     rows = db.query(ConceptMastery, Concept).join(Concept, Concept.id == ConceptMastery.concept_id) \
         .filter(ConceptMastery.user_id == user.id).all()
     return [{"concept_id": c.id, "concept": c.name, "mastery": round(m.mastery_level, 3), "attempts": m.attempts,

@@ -252,7 +252,7 @@ def test_teacher_dashboard_data_and_school_isolation(client, db_session):
     klass = client.get("/api/teacher/class", headers=th).json()
     assert klass["summary"]["students"] == len(klass["students"]) == 7  # demo student + 6 classmates
     risky = {s["name"]: s for s in klass["students"] if s["at_risk"]}
-    assert "Arun Kumar" in risky and risky["Arun Kumar"]["reasons"]
+    assert "Arun Kumar" in risky and risky["Arun Kumar"]["reasons"] and risky["Arun Kumar"]["reason_codes"] == ["low_score"]
     weakest = client.get("/api/teacher/concept-mastery", headers=th).json()
     assert weakest and weakest == sorted(weakest, key=lambda c: c["avg_mastery"])
     sid = next(s["student_id"] for s in klass["students"] if s["name"] == "Arun Kumar")
@@ -263,3 +263,87 @@ def test_teacher_dashboard_data_and_school_isolation(client, db_session):
     assert client.get(f"/api/teacher/student/{sid}", headers=oh).status_code == 404
     sh, _ = register(client, "plain-student@example.com")
     assert client.get("/api/teacher/concept-mastery", headers=sh).status_code == 403
+
+
+def test_quiz_with_several_questions_on_one_concept_for_a_new_student(client, db_session):
+    """Regression: first-time mastery rows were created twice in one submission and hit the UNIQUE constraint (HTTP 500)."""
+    from app.models import Question
+    h, _ = register(client, "multi-concept@example.com")
+    with db_session() as db:
+        q = db.query(Question).filter(Question.concept_id.isnot(None)).first()
+        same = db.query(Question).filter_by(concept_id=q.concept_id).all()
+        assert len(same) >= 1
+        for i in range(2):  # guarantee at least three questions on the same concept
+            db.add(Question(subject_id=q.subject_id, concept_id=q.concept_id, question_type="true_false",
+                            content_json={"text": f"extra {i}", "answer": True, "explanation": "x"}, marks=1))
+        db.commit()
+    qz = client.post("/api/quizzes/generate", headers=h, json={"subject_slug": "accounting", "count": 30}).json()
+    ans = {str(x["id"]): (0 if x["type"] == "mcq" else True) for x in qz["questions"]}
+    r = client.post(f"/api/attempts/{qz['attempt_id']}/submit", headers=h, json={"answers": ans})
+    assert r.status_code == 200, r.text
+
+
+def test_parent_accounts_cannot_use_learner_apis(client, db_session):
+    sh, _ = register(client, "child@example.com")
+    client.post("/api/auth/link-parent", headers=sh, json={"phone": "+94770001111"})
+    code = client.post("/api/auth/otp/request", json={"phone": "+94770001111"}).json()["dev_code"]
+    ph = {"Authorization": f"Bearer {client.post('/api/auth/otp/verify', json={'phone': '+94770001111', 'code': code}).json()['access_token']}"}
+    assert client.get("/api/parent/children", headers=ph).status_code == 200
+    assert client.get("/api/notifications", headers=ph).status_code == 200
+    assert client.patch("/api/auth/me", headers=ph, json={"language": "ta"}).status_code == 200
+    for method, path, body in [("POST", "/api/quizzes/generate", {"subject_slug": "accounting"}), ("GET", "/api/me/stats", None),
+                               ("GET", "/api/leaderboard", None), ("POST", "/api/cards", {"front": "a", "back": "b"}),
+                               ("POST", "/api/tutor/chat", {"message": "hi"}), ("GET", "/api/enrollments", None),
+                               ("POST", "/api/exam-papers/accounting-forecast-2027/grade", {"answers": {}}),
+                               ("POST", "/api/workbook/ledger", {"entries": []}), ("GET", "/api/forum/accounting", None)]:
+        r = client.request(method, path, headers=ph, json=body)
+        assert r.status_code == 403, (path, r.status_code)
+
+
+def test_login_lockout_after_repeated_failures_and_success_resets(client):
+    from app import ratelimit
+    ratelimit.reset_all()
+    register(client, "lock@example.com")
+    for _ in range(5):
+        assert client.post("/api/auth/login", data={"username": "lock@example.com", "password": "wrong-wrong-1"}).status_code == 401
+    r = client.post("/api/auth/login", data={"username": "lock@example.com", "password": "password123"})
+    assert r.status_code == 429 and "Retry-After" in r.headers  # even the right password is refused while locked
+    ratelimit.reset_all()
+    assert client.post("/api/auth/login", data={"username": "lock@example.com", "password": "wrong-wrong-1"}).status_code == 401
+    assert client.post("/api/auth/login", data={"username": "lock@example.com", "password": "password123"}).status_code == 200
+    # failures are per e-mail: another account is unaffected
+    for _ in range(5):
+        client.post("/api/auth/login", data={"username": "lock@example.com", "password": "wrong-wrong-1"})
+    register(client, "other@example.com")
+    assert client.post("/api/auth/login", data={"username": "other@example.com", "password": "password123"}).status_code == 200
+    ratelimit.reset_all()
+
+
+def test_otp_code_guessing_is_limited(client):
+    from app import ratelimit
+    ratelimit.reset_all()
+    sh, _ = register(client, "kid2@example.com")
+    client.post("/api/auth/link-parent", headers=sh, json={"phone": "+94770002222"})
+    client.post("/api/auth/otp/request", json={"phone": "+94770002222"})
+    for _ in range(5):
+        assert client.post("/api/auth/otp/verify", json={"phone": "+94770002222", "code": "000000"}).status_code == 401
+    assert client.post("/api/auth/otp/verify", json={"phone": "+94770002222", "code": "000000"}).status_code == 429
+    ratelimit.reset_all()
+
+
+def test_password_reset_flow(client):
+    from app import ratelimit
+    ratelimit.reset_all()
+    register(client, "forgot@example.com")
+    unknown = client.post("/api/auth/password-reset/request", json={"email": "nobody@example.com"}).json()
+    assert unknown == {"sent": True}  # no hint whether the address exists
+    code = client.post("/api/auth/password-reset/request", json={"email": "forgot@example.com"}).json()["dev_code"]
+    assert client.post("/api/auth/password-reset/confirm", json={"email": "forgot@example.com", "code": "000000", "new_password": "BrandNew-123"}).status_code == 400
+    assert client.post("/api/auth/password-reset/confirm", json={"email": "forgot@example.com", "code": code, "new_password": "short"}).status_code == 422
+    ok = client.post("/api/auth/password-reset/confirm", json={"email": "forgot@example.com", "code": code, "new_password": "BrandNew-123"})
+    assert ok.status_code == 200
+    assert client.post("/api/auth/login", data={"username": "forgot@example.com", "password": "password123"}).status_code == 401
+    assert client.post("/api/auth/login", data={"username": "forgot@example.com", "password": "BrandNew-123"}).status_code == 200
+    reuse = client.post("/api/auth/password-reset/confirm", json={"email": "forgot@example.com", "code": code, "new_password": "Another-1234"})
+    assert reuse.status_code == 400  # a code works once
+    ratelimit.reset_all()

@@ -7,7 +7,7 @@ from datetime import datetime, timedelta, timezone
 from sqlalchemy.orm import Session
 
 from .db import Base, SessionLocal, engine
-from .models import (Assessment, Badge, Concept, ConceptMastery, ConceptPrerequisite, Lesson, Module, ProgressEvent, Question, School,
+from .models import (Assessment, Badge, Concept, ConceptMastery, ContentChunk, ConceptPrerequisite, Lesson, Module, ProgressEvent, Question, School,
                      Streak, Subject, Topic, User)
 from .past_papers import seed_links
 from .predictions import seed_predictions
@@ -75,6 +75,7 @@ LESSONS = {
 }
 
 CHUNKS = [
+    ("accounting", "12", "Credit sales and receivables", "A credit sale is a sale where the customer pays later. How to record a credit sale: at the sale date debit Trade receivables (debtors) and credit Sales (revenue) for the invoice amount, including any VAT collected. When the customer pays, debit Cash or Bank and credit Trade receivables. Revenue is recognised when the goods are delivered, not when the cash arrives. Example: goods sold on credit for Rs. 50,000: Dr Trade receivables 50,000, Cr Sales 50,000. If the customer returns goods: Dr Sales returns, Cr Trade receivables."),
     ("accounting", "12", "Accounting equation", "The accounting equation states Assets = Liabilities + Capital. Every transaction affects at least two items and the equation always remains in balance. Example: the owner invests cash; assets and capital both increase."),
     ("accounting", "12", "Journal entries", "A journal entry records a transaction using double entry: total debits equal total credits. Debit the account that receives value, credit the account that gives value. Example: purchase of goods for cash: Dr Purchases, Cr Cash."),
     ("accounting", "12", "Depreciation", "Depreciation spreads the cost of a non-current asset over its useful life. Straight line: (cost - residual value) / useful life. The expense is debited to depreciation expense and credited to accumulated depreciation, which reduces the asset on the balance sheet and the profit in the income statement."),
@@ -135,6 +136,10 @@ QUESTIONS = {  # subject slug -> list of (concept name, type, content, marks)
 def seed(db: Session) -> None:
     seed_links(db)  # idempotent; also backfills existing databases
     if db.query(Subject).first():
+        have = {(c.subject_slug, c.topic) for c in db.query(ContentChunk)}
+        for slug, grade, topic, text in CHUNKS:  # backfill notes added after the database was first seeded
+            if (slug, topic) not in have:
+                rag.index_chunk(db, subject_slug=slug, grade=grade, topic=topic, text=text)
         db.commit()
         seed_predictions(db)
         return
@@ -222,13 +227,7 @@ def seed_demo_users(db: Session) -> None:
     lessons = db.query(Lesson).order_by(Lesson.id).all()
     concepts = db.query(Concept).order_by(Concept.id).all()
     now = datetime.now(timezone.utc)
-    for name, email, n_lessons, scores, base, streak, minutes in DEMO_CLASSMATES:
-        if db.query(User).filter_by(email=email).first():
-            continue
-        u = User(name=name, email=email, password_hash=hash_secret(DEMO_PASSWORD), role="student", grade="12",
-                 language="en", school_id=school.id)
-        db.add(u)
-        db.flush()
+    def give_progress(u: User, n_lessons: int, scores: list[int], base: float, streak: int, minutes: int) -> None:
         per = max(1, minutes * 60 // max(1, n_lessons + len(scores)))
         for i in range(n_lessons):
             if lessons:
@@ -245,6 +244,19 @@ def seed_demo_users(db: Session) -> None:
                 db.add(ConceptMastery(user_id=u.id, concept_id=c.id, mastery_level=level, attempts=2 + i % 3,
                                       consecutive_correct=3 if level > 0.7 else 0, last_assessed_at=now - timedelta(days=i % 5)))
         db.add(Streak(user_id=u.id, current_streak=streak, longest_streak=max(streak, 4), freezes_available=1))
+
+    for name, email, n_lessons, scores, base, streak, minutes in DEMO_CLASSMATES:
+        if db.query(User).filter_by(email=email).first():
+            continue
+        u = User(name=name, email=email, password_hash=hash_secret(DEMO_PASSWORD), role="student", grade="12",
+                 language="en", school_id=school.id)
+        db.add(u)
+        db.flush()
+        give_progress(u, n_lessons, scores, base, streak, minutes)
+    # the demo student starts with a little activity, so a fresh demo looks lived-in and is not flagged as at risk
+    demo = db.query(User).filter_by(email=DEMO_USERS[0][1]).first()
+    if demo and not db.query(ProgressEvent).filter_by(user_id=demo.id).first():
+        give_progress(demo, 2, [72, 80], 0.6, 3, 60)
     db.commit()
 
 

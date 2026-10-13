@@ -3,7 +3,8 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { api } from "@/lib/api";
 import { useI18n } from "@/components/Shell";
-import { LANGS } from "@/lib/i18n";
+import LangCard from "@/components/LangCard";
+import ParentLinkCard from "@/components/ParentLinkCard";
 import { Avatar, Empty, Icon, Progress, greetingKey, subjectOf } from "@/components/ui";
 
 const ACTIONS = [
@@ -16,7 +17,7 @@ const ACTIONS = [
 const NEXT = { advance: "nextAdvance", review_prerequisites: "nextReview", keep_practising: "nextKeep" } as const;
 
 export default function Dashboard() {
-  const { user, lang, setLang, t } = useI18n();
+  const { user, t } = useI18n();
   const [stats, setStats] = useState<any>(null);
   const [enr, setEnr] = useState<any[] | null>(null);
   const [mastery, setMastery] = useState<any[] | null>(null);
@@ -40,20 +41,7 @@ export default function Dashboard() {
         <p>{t("hiSub")}</p>
       </div>
 
-      <div className="card row between" style={{ padding: "12px 18px", gap: 12 }}>
-        <div style={{ minWidth: 0 }}>
-          <strong style={{ fontSize: ".92rem" }}>{t("langCardTitle")}</strong>
-          <div className="muted" style={{ fontSize: ".78rem" }}>{t("langCardSub")}</div>
-        </div>
-        <div className="lang-cards" role="radiogroup" aria-label={t("language")}>
-          {LANGS.map((l) => (
-            <label key={l.code} className="lang-card">
-              <input type="radio" name="lang" checked={lang === l.code} onChange={() => setLang(l.code)} />
-              {l.native}
-            </label>
-          ))}
-        </div>
-      </div>
+      <LangCard />
 
       {stats && (
         <div className="grid" style={{ gridTemplateColumns: "repeat(auto-fit, minmax(230px, 1fr))" }}>
@@ -136,6 +124,7 @@ export default function Dashboard() {
           </div>
         )}
       </div>
+      {user.role === "student" && <ParentLinkCard />}
     </>
   );
 }

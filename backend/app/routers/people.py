@@ -7,7 +7,7 @@ from sqlalchemy import func
 from sqlalchemy.orm import Session
 
 from ..db import get_db
-from ..models import (Concept, ConceptMastery, Notification, ProgressEvent, Question, Role, Streak, Topic, User, Lesson)
+from ..models import (Concept, ConceptMastery, Notification, ProgressEvent, Question, Role, Streak, Subject, Topic, User, Lesson)
 from ..security import current_user, require_roles
 from ..services import gamification as gm
 from ..services import rag
@@ -37,6 +37,16 @@ def at_risk_reasons(summary: dict) -> list[str]:
     if summary["avg_score"] is not None and summary["avg_score"] < 40:
         reasons.append(f"Average quiz score {summary['avg_score']}% is below 40%")
     return reasons
+
+
+def at_risk_codes(summary: dict) -> list[str]:
+    """Language-neutral reason codes so the UI can translate them: no_lessons | low_score."""
+    codes = []
+    if summary["lessons_completed"] == 0:
+        codes.append("no_lessons")
+    if summary["avg_score"] is not None and summary["avg_score"] < 40:
+        codes.append("low_score")
+    return codes
 
 
 def at_risk(summary: dict) -> bool:
@@ -87,6 +97,7 @@ def teacher_class(user: User = Depends(require_roles(Role.teacher, Role.school_a
     for st in students:
         r = student_summary(db, st)
         r["reasons"] = at_risk_reasons(r)
+        r["reason_codes"] = at_risk_codes(r)
         r["at_risk"] = bool(r["reasons"])
         last = db.query(func.max(ProgressEvent.created_at)).filter(ProgressEvent.user_id == st.id).scalar()
         r["last_active"] = last.isoformat() if last else None
@@ -109,7 +120,12 @@ def class_concept_mastery(user: User = Depends(require_roles(Role.teacher, Role.
     ids = [s.id for s in _school_students(db, user)]
     if not ids:
         return []
-    rows = db.query(Concept.id, Concept.name, Topic.name, func.avg(ConceptMastery.mastery_level), func.count(ConceptMastery.id))         .join(Topic, Concept.topic_id == Topic.id).join(ConceptMastery, ConceptMastery.concept_id == Concept.id)         .filter(ConceptMastery.user_id.in_(ids)).group_by(Concept.id, Concept.name, Topic.name)         .order_by(func.avg(ConceptMastery.mastery_level)).all()
+    rows = (db.query(Concept.id, Concept.name, Topic.name, func.avg(ConceptMastery.mastery_level), func.count(ConceptMastery.id))
+            .join(Topic, Concept.topic_id == Topic.id)
+            .join(ConceptMastery, ConceptMastery.concept_id == Concept.id)
+            .filter(ConceptMastery.user_id.in_(ids))
+            .group_by(Concept.id, Concept.name, Topic.name)
+            .order_by(func.avg(ConceptMastery.mastery_level)).all())
     return [{"concept_id": i, "concept": c, "topic": t, "avg_mastery": round(100 * m), "students": n} for i, c, t, m, n in rows]
 
 
@@ -120,10 +136,12 @@ def teacher_student(student_id: int, user: User = Depends(require_roles(Role.tea
     if not user.school_id or not st or st.role != "student" or st.school_id != user.school_id:
         raise HTTPException(404, "Student not found in your school")
     week = student_summary(db, st)
-    mastery = db.query(Concept.name, ConceptMastery.mastery_level, ConceptMastery.attempts).join(
-        ConceptMastery, ConceptMastery.concept_id == Concept.id).filter(ConceptMastery.user_id == st.id)         .order_by(ConceptMastery.mastery_level).all()
+    mastery = (db.query(Concept.name, ConceptMastery.mastery_level, ConceptMastery.attempts)
+               .join(ConceptMastery, ConceptMastery.concept_id == Concept.id)
+               .filter(ConceptMastery.user_id == st.id)
+               .order_by(ConceptMastery.mastery_level).all())
     return {"student": {"id": st.id, "name": st.name, "grade": st.grade, "language": st.language}, "this_week": week,
-            "reasons": at_risk_reasons(week),
+            "reasons": at_risk_reasons(week), "reason_codes": at_risk_codes(week),
             "mastery": [{"concept": n, "mastery": round(100 * m), "attempts": a} for n, m, a in mastery]}
 
 
@@ -150,6 +168,10 @@ class ChunkIn(BaseModel):
 
 @router.post("/admin/chunks")
 def add_chunk(body: ChunkIn, user: User = Depends(require_roles(Role.admin)), db: Session = Depends(get_db)):
+    if not db.query(Subject).filter_by(slug=body.subject_slug).first() and body.subject_slug != "ol-business-accounting":
+        raise HTTPException(404, "Subject not found")
+    if body.grade not in ("OL", "12", "13") or not body.text.strip() or not body.topic.strip():
+        raise HTTPException(422, "grade must be OL, 12 or 13, and topic and text must not be empty")
     c = rag.index_chunk(db, **body.model_dump())
     db.commit()
     return {"id": c.id}
@@ -168,6 +190,10 @@ class QuestionIn(BaseModel):
 
 @router.post("/admin/questions")
 def add_question(body: QuestionIn, user: User = Depends(require_roles(Role.admin)), db: Session = Depends(get_db)):
+    if not db.get(Subject, body.subject_id):
+        raise HTTPException(404, "Subject not found")
+    if body.question_type not in ("mcq", "true_false", "numeric", "fill_blank", "structured"):
+        raise HTTPException(422, "Unknown question_type")
     q = Question(**body.model_dump())
     db.add(q)
     db.commit()

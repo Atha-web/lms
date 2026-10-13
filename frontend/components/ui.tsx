@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import type { TKey } from "@/lib/i18n";
 
 const PATHS: Record<string, ReactNode> = {
   home: <path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z" />,
@@ -13,6 +14,7 @@ const PATHS: Record<string, ReactNode> = {
   menu: <path d="M4 7h16 M4 12h16 M4 17h16" />,
   logout: <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4 M16 17l5-5-5-5 M21 12H9" />,
   globe: <><circle cx="12" cy="12" r="9" /><path d="M3 12h18 M12 3a14 14 0 0 1 0 18 M12 3a14 14 0 0 0 0 18" /></>,
+  forum: <path d="M21 15a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z M8 9h8 M8 13h5" />,
   send: <path d="M22 2 11 13 M22 2l-7 20-4-9-9-4z" />,
 };
 
@@ -49,6 +51,9 @@ export const SUBJECT: Record<string, { name: string; emoji: string; tint: string
   "business-studies": { name: "Business Studies", emoji: "🏪", tint: "tint-coral", chip: "coral" },
   "ol-business-accounting": { name: "O/L Business & Accounting", emoji: "🌱", tint: "tint-lilac", chip: "lilac" },
 };
+const SUBJECT_KEY: Record<string, TKey> = { accounting: "sAccounting", economics: "sEconomics", "business-studies": "sBusiness", "ol-business-accounting": "sOl" };
+/** Subject name in the learner's language (falls back to the slug for unknown subjects). */
+export const subjectName = (slug: string, t: (k: TKey) => string) => (SUBJECT_KEY[slug] ? t(SUBJECT_KEY[slug]) : slug);
 export const subjectOf = (slug: string) => SUBJECT[slug] ?? { name: slug, emoji: "📘", tint: "", chip: "" };
 
 export function greetingKey(d = new Date()): "goodMorning" | "goodAfternoon" | "goodEvening" {

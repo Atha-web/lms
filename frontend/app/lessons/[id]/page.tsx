@@ -20,11 +20,11 @@ export default function Lesson() {
   async function complete() {
     setRes(await api(`/lessons/${id}/complete`, { method: "POST", json: { time_spent_seconds: Math.round((Date.now() - started.current) / 1000) } }));
   }
-  if (!lesson) return <p className="muted">Opening your lesson…</p>;
+  if (!lesson) return <p className="muted">{t("lOpening")}</p>;
   return (
     <div style={{ maxWidth: 720 }}>
-      <Link href="/courses" className="chip" style={{ textDecoration: "none", marginBottom: 14 }}>← Back to courses</Link>
-      <div className="page-head"><div className="eyebrow">Lesson</div><h1>{lesson.name}</h1>
+      <Link href="/courses" className="chip" style={{ textDecoration: "none", marginBottom: 14 }}>{t("lBack")}</Link>
+      <div className="page-head"><div className="eyebrow">{t("lEyebrow")}</div><h1>{lesson.name}</h1>
         <div className="row">{lesson.languages.map((l: string) => <span key={l} className="chip brand">{l}</span>)}</div></div>
       {!lesson.languages.includes(lang) && <div className="notice"><span>🌐</span><span>{t("lessonNotInLang")}</span></div>}
       <div className="card" style={{ padding: 28 }}>
@@ -32,10 +32,10 @@ export default function Lesson() {
       </div>
       {res ? (
         <div className="card tint-sun" role="status">
-          <h2>Nicely done! 🎉</h2>
-          <p style={{ margin: 0 }}>+{res.xp_awarded} XP · {res.streak}-day streak{res.new_badges.length ? ` · new badge: ${res.new_badges.join(", ")}` : ""}</p>
+          <h2>{t("lDone")}</h2>
+          <p style={{ margin: 0 }}>{t("lResult", { xp: res.xp_awarded, s: res.streak })}{res.new_badges.length ? ` · ${t("lBadge", { b: res.new_badges.join(", ") })}` : ""}</p>
         </div>
-      ) : <button onClick={complete} style={{ padding: "13px 26px" }}>I've finished this lesson ✓</button>}
+      ) : <button onClick={complete} style={{ padding: "13px 26px" }}>{t("lFinish")}</button>}
     </div>
   );
 }

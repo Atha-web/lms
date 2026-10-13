@@ -6,7 +6,7 @@ from sqlalchemy.orm import Session
 
 from ..db import get_db
 from ..models import ProgressEvent, User
-from ..security import current_user
+from ..security import learner
 from ..services import accounting as acc
 from ..services import gamification as gm
 
@@ -26,7 +26,7 @@ class Entry(BaseModel):
 
 
 @router.post("/journal/validate")
-def validate_entry(entry: Entry, user: User = Depends(current_user), db: Session = Depends(get_db)):
+def validate_entry(entry: Entry, user: User = Depends(learner), db: Session = Depends(get_db)):
     result = acc.validate_journal_entry([l.model_dump() for l in entry.lines])
     if not result["valid"]:  # stealth assessment signal
         db.add(ProgressEvent(user_id=user.id, event_type="workbook_error", meta={"errors": result["errors"][:3]}))
@@ -46,12 +46,12 @@ def _ledger(entries: list[Entry]):
 
 
 @router.post("/ledger")
-def ledger(body: Journal, user: User = Depends(current_user)):
+def ledger(body: Journal, user: User = Depends(learner)):
     return _ledger(body.entries)
 
 
 @router.post("/trial-balance")
-def trial_balance(body: Journal, user: User = Depends(current_user), db: Session = Depends(get_db)):
+def trial_balance(body: Journal, user: User = Depends(learner), db: Session = Depends(get_db)):
     tb = acc.trial_balance(_ledger(body.entries))
     if tb["balanced"] and tb["rows"]:
         gm.award_badge(db, user.id, "balanced_books")
@@ -65,7 +65,7 @@ class StatementIn(BaseModel):
 
 
 @router.post("/income-statement")
-def income_statement(body: StatementIn, user: User = Depends(current_user)):
+def income_statement(body: StatementIn, user: User = Depends(learner)):
     for acct, (kind, _) in body.balances.items():
         if kind not in ("income", "cogs", "expense"):
             raise HTTPException(422, f"{acct}: type must be income, cogs or expense")
@@ -81,7 +81,7 @@ class BalanceSheetIn(BaseModel):
 
 
 @router.post("/balance-sheet")
-def balance_sheet(body: BalanceSheetIn, user: User = Depends(current_user)):
+def balance_sheet(body: BalanceSheetIn, user: User = Depends(learner)):
     return acc.balance_sheet(body.assets, body.liabilities, body.capital, body.net_profit, body.drawings)
 
 
@@ -97,5 +97,5 @@ class RatioIn(BaseModel):
 
 
 @router.post("/ratios")
-def ratios(body: RatioIn, user: User = Depends(current_user)):
+def ratios(body: RatioIn, user: User = Depends(learner)):
     return acc.ratios(**body.model_dump())

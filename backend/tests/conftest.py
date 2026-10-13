@@ -9,6 +9,14 @@ from app.main import app
 from app.seed import seed
 
 
+@pytest.fixture(autouse=True)
+def _fresh_rate_limits():
+    from app import ratelimit
+    ratelimit.reset_all()  # the limiter is in-memory and process-wide; every test starts with a clean slate
+    yield
+    ratelimit.reset_all()
+
+
 @pytest.fixture()
 def db_session():
     engine = create_engine("sqlite://", connect_args={"check_same_thread": False}, poolclass=StaticPool)

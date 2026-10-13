@@ -24,6 +24,11 @@ and `frontend/lib/demo.ts`, or set `NEXT_PUBLIC_HIDE_DEMO=1` to hide the login-p
 Tests: `cd backend && .venv/Scripts/python -m pytest -q` (single test: `pytest tests/test_api.py::test_forum`).
 Frontend checks: `npm run build` (type-checks), `npm run lint`.
 
+End-to-end API QA for every role (anonymous, student, teacher, parent, admin; permissions, bad input, path traversal, answer
+secrecy, CORS, all 21 model papers, workbook maths): with the server running and seeded, `cd backend && python -m scripts.qa_all_roles`
+(about 300 checks; it creates throwaway `qa-*@lms-demo.com` users and exits 1 on any failure or HTTP 5xx). Stop the frontend dev server
+before running `npm run build`, or the dev server's compile worker can crash.
+
 Configuration is via `LMS_*` env vars (see `backend/app/config.py`): `LMS_DATABASE_URL` (SQLite by default,
 PostgreSQL in production), `LMS_SECRET_KEY`, `LMS_LLM_PROVIDER` (`gemini` | `anthropic` | `none`) with the matching API key,
 `LMS_OTP_DEV_MODE=false` in production.
@@ -33,6 +38,8 @@ PostgreSQL in production), `LMS_SECRET_KEY`, `LMS_LLM_PROVIDER` (`gemini` | `ant
 | Blueprint feature | Status |
 |---|---|
 | Auth: email/password, roles, parent phone OTP | Done (OTP code is returned in dev mode; no SMS gateway wired) |
+| Login rate limiting, password reset (dev-mode code), parent accounts blocked from learner APIs | Done (no mail/SMS gateway; limiter is in-memory) |
+| Community forum screen, full mock exam (Paper I) on the Practice page | Done |
 | Courses / modules / topics / lessons, en/si/ta content fields | Done (sample content only) |
 | Digital Accounting Workbook (journal validation, ledger, trial balance, income statement, balance sheet, ratios) | Done, deterministic Decimal engine |
 | Past-paper practice, quizzes, timed mocks, deterministic grading | Done on a small original question bank |

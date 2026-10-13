@@ -35,6 +35,7 @@ def record_attempt(db: Session, user_id: int, concept_id: int, correct: bool) ->
         cm = ConceptMastery(user_id=user_id, concept_id=concept_id, mastery_level=0.3,
                             attempts=0, consecutive_correct=0)
         db.add(cm)
+        db.flush()  # a quiz can hold several questions on one concept; make the new row visible to the next lookup
     cm.mastery_level = bkt_update(cm.mastery_level, correct)
     cm.attempts += 1
     cm.consecutive_correct = cm.consecutive_correct + 1 if correct else 0

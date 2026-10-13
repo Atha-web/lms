@@ -49,3 +49,10 @@ def require_roles(*roles: Role):
         return user
 
     return dep
+
+
+def learner(user: User = Depends(current_user)) -> User:
+    """Signed-in user who may use the learning features. Parent accounts only see their children's summaries."""
+    if user.role == Role.parent.value:
+        raise HTTPException(status.HTTP_403_FORBIDDEN, "Learning features are not available to parent accounts")
+    return user

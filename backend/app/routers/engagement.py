@@ -8,7 +8,7 @@ from sqlalchemy.orm import Session
 from ..db import get_db
 from ..models import (Badge, ChatMessage, ChatSession, Concept, ForumPost, ReviewCard, Streak, Subject, User,
                       UserBadge)
-from ..security import current_user
+from ..security import learner
 from ..services import gamification as gm
 from ..services import learning, tutor
 
@@ -16,7 +16,7 @@ router = APIRouter(prefix="/api", tags=["engagement"])
 
 
 @router.get("/me/stats")
-def stats(user: User = Depends(current_user), db: Session = Depends(get_db)):
+def stats(user: User = Depends(learner), db: Session = Depends(get_db)):
     xp = gm.total_xp(db, user.id)
     s = db.get(Streak, user.id)
     badges = db.query(Badge).join(UserBadge, UserBadge.badge_id == Badge.id).filter(UserBadge.user_id == user.id).all()
@@ -26,7 +26,7 @@ def stats(user: User = Depends(current_user), db: Session = Depends(get_db)):
 
 
 @router.get("/leaderboard")
-def leaderboard(user: User = Depends(current_user), db: Session = Depends(get_db)):
+def leaderboard(user: User = Depends(learner), db: Session = Depends(get_db)):
     if user.private_mode:
         return {"private_mode": True, "entries": []}
     return {"private_mode": False, "entries": gm.leaderboard(db, user)}
@@ -40,7 +40,7 @@ class CardIn(BaseModel):
 
 
 @router.post("/cards")
-def create_card(body: CardIn, user: User = Depends(current_user), db: Session = Depends(get_db)):
+def create_card(body: CardIn, user: User = Depends(learner), db: Session = Depends(get_db)):
     card = ReviewCard(user_id=user.id, front_content=body.front, back_content=body.back, concept_id=body.concept_id)
     db.add(card)
     db.commit()
@@ -48,7 +48,7 @@ def create_card(body: CardIn, user: User = Depends(current_user), db: Session = 
 
 
 @router.post("/cards/from-concepts")
-def cards_from_concepts(topic_id: int, user: User = Depends(current_user), db: Session = Depends(get_db)):
+def cards_from_concepts(topic_id: int, user: User = Depends(learner), db: Session = Depends(get_db)):
     made = 0
     for c in db.query(Concept).filter_by(topic_id=topic_id):
         if c.description and not db.query(ReviewCard).filter_by(user_id=user.id, concept_id=c.id).first():
@@ -60,7 +60,7 @@ def cards_from_concepts(topic_id: int, user: User = Depends(current_user), db: S
 
 
 @router.get("/cards/due")
-def due_cards(user: User = Depends(current_user), db: Session = Depends(get_db)):
+def due_cards(user: User = Depends(learner), db: Session = Depends(get_db)):
     now = datetime.now(timezone.utc)
     cards = db.query(ReviewCard).filter(ReviewCard.user_id == user.id, ReviewCard.next_review_at <= now) \
         .order_by(ReviewCard.next_review_at).limit(50).all()
@@ -72,7 +72,7 @@ class ReviewIn(BaseModel):
 
 
 @router.post("/cards/{card_id}/review")
-def review_card(card_id: int, body: ReviewIn, user: User = Depends(current_user), db: Session = Depends(get_db)):
+def review_card(card_id: int, body: ReviewIn, user: User = Depends(learner), db: Session = Depends(get_db)):
     card = db.get(ReviewCard, card_id)
     if not card or card.user_id != user.id:
         raise HTTPException(404, "Card not found")
@@ -91,7 +91,7 @@ class PostIn(BaseModel):
 
 
 @router.get("/forum/{slug}")
-def forum(slug: str, db: Session = Depends(get_db), user: User = Depends(current_user)):
+def forum(slug: str, db: Session = Depends(get_db), user: User = Depends(learner)):
     s = db.query(Subject).filter_by(slug=slug).first()
     if not s:
         raise HTTPException(404, "Subject not found")
@@ -102,7 +102,7 @@ def forum(slug: str, db: Session = Depends(get_db), user: User = Depends(current
 
 
 @router.post("/forum/{slug}")
-def post_forum(slug: str, body: PostIn, user: User = Depends(current_user), db: Session = Depends(get_db)):
+def post_forum(slug: str, body: PostIn, user: User = Depends(learner), db: Session = Depends(get_db)):
     s = db.query(Subject).filter_by(slug=slug).first()
     if not s:
         raise HTTPException(404, "Subject not found")
@@ -123,7 +123,7 @@ class ChatIn(BaseModel):
 
 
 @router.post("/tutor/chat")
-def chat(body: ChatIn, user: User = Depends(current_user), db: Session = Depends(get_db)):
+def chat(body: ChatIn, user: User = Depends(learner), db: Session = Depends(get_db)):
     if user.role == "parent":
         raise HTTPException(403, "The tutor is for students and teachers")
     session = db.get(ChatSession, body.session_id) if body.session_id else None

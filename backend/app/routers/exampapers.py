@@ -4,7 +4,7 @@ from pydantic import BaseModel
 
 from ..exampapers import load_all, public, summary
 from ..models import User
-from ..security import current_user
+from ..security import learner
 
 router = APIRouter(prefix="/api/exam-papers", tags=["exam-papers"])
 
@@ -38,7 +38,7 @@ class GradeIn(BaseModel):
 
 
 @router.post("/{pid}/grade")
-def grade(pid: str, body: GradeIn, user: User = Depends(current_user)):
+def grade(pid: str, body: GradeIn, user: User = Depends(learner)):
     """Grades Paper I multiple-choice items; short items are returned with their model answers for self-marking."""
     p = _paper(pid)
     score = max_score = 0
@@ -60,7 +60,7 @@ def grade(pid: str, body: GradeIn, user: User = Depends(current_user)):
 
 
 @router.get("/{pid}/marking-scheme/{qno}")
-def marking_scheme(pid: str, qno: int, user: User = Depends(current_user)):
+def marking_scheme(pid: str, qno: int, user: User = Depends(learner)):
     p = _paper(pid)
     q = next((x for x in p["paper2"]["questions"] if x["no"] == qno), None)
     if not q:
