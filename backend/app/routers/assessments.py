@@ -1,7 +1,10 @@
+import json
 import random
 from datetime import datetime, timedelta, timezone
+from pathlib import Path
 
 from fastapi import APIRouter, Depends, HTTPException
+from fastapi.responses import FileResponse
 from pydantic import BaseModel
 from sqlalchemy.orm import Session
 
@@ -172,18 +175,44 @@ def create_mock(subject_slug: str, user: User = Depends(current_user), db: Sessi
     return {"assessment_id": a.id, "question_count": len(qs), "time_limit_minutes": 120}
 
 
+PAPER_DIR = Path(__file__).resolve().parent.parent.parent / "storage" / "past_papers"
+
+
+def _stored_files() -> dict[str, list[dict]]:
+    """Catalog page url -> downloaded files (see scripts/download_past_papers.py). Empty if nothing was downloaded."""
+    try:
+        manifest = json.loads((PAPER_DIR / "manifest.json").read_text())
+    except (OSError, ValueError):
+        return {}
+    out: dict[str, list[dict]] = {}
+    for name, page_url in manifest.items():
+        if (PAPER_DIR / name).is_file():
+            out.setdefault(page_url, []).append({"medium": name.rsplit("-", 1)[1].removesuffix(".pdf"),
+                                                 "url": f"/api/past-papers/files/{name}"})
+    return out
+
+
 @router.get("/past-papers")
 def past_paper_links(subject: str | None = None, level: str | None = None, year: int | None = None,
                      kind: str | None = None, db: Session = Depends(get_db)):
-    """Link-out catalog of official past papers (hosted externally; not redistributed here)."""
+    """Past-paper catalog. `files` lists locally stored PDFs per medium; `url` is the original listing page."""
     q = db.query(PastPaperLink)
     for col, val in ((PastPaperLink.subject_slug, subject), (PastPaperLink.level, level),
                      (PastPaperLink.year, year), (PastPaperLink.kind, kind)):
         if val is not None:
             q = q.filter(col == val)
-    return {"notice": "Papers are hosted by a third party; copyright belongs to the Department of Examinations. "
-                      "Links are provided for reference only.",
+    stored = _stored_files()
+    return {"notice": "Copyright belongs to the Department of Examinations (papers) and the National Institute of "
+                      "Education / Educational Publications Department (guides, textbooks). Provided for study use.",
             "items": [{"subject": r.subject_slug, "level": r.level, "year": r.year, "kind": r.kind,
                        "title": r.title, "url": r.url, "media": [m for m in r.media.split(",") if m],
-                       "source": r.source}
+                       "files": sorted(stored.get(r.url, []), key=lambda f: f["medium"]), "source": r.source}
                       for r in q.order_by(PastPaperLink.year.desc(), PastPaperLink.kind).all()]}
+
+
+@router.get("/past-papers/files/{name}")
+def past_paper_file(name: str):
+    path = PAPER_DIR / name
+    if "/" in name or "\\" in name or not name.endswith(".pdf") or not path.is_file():
+        raise HTTPException(404, "File not found")
+    return FileResponse(path, media_type="application/pdf", filename=name)

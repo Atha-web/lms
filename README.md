@@ -32,7 +32,7 @@ PostgreSQL in production), `LMS_SECRET_KEY`, `LMS_LLM_PROVIDER` (`gemini` | `ant
 | Courses / modules / topics / lessons, en/si/ta content fields | Done (sample content only) |
 | Digital Accounting Workbook (journal validation, ledger, trial balance, income statement, balance sheet, ratios) | Done, deterministic Decimal engine |
 | Past-paper practice, quizzes, timed mocks, deterministic grading | Done on a small original question bank |
-| Official past-paper links (govdoc.lk catalog) | Done as link-out only (see below) |
+| Official past-paper links (govdoc.lk catalog) | Done: catalog plus locally downloaded PDFs (see below) |
 | Knowledge graph (recursive-CTE prerequisites), BKT mastery, mastery gating | Done |
 | Spaced repetition (SM-2) | Done |
 | Gamification: XP, levels, streak + weekly freeze, badges, peer-scoped leaderboard with private mode | Done |
@@ -69,10 +69,11 @@ The blueprint's monetization sections (freemium, PayHere, carrier billing, teach
 ## Content and licensing
 
 - Seed lessons, questions and RAG chunks are original sample text. Official NIE competency codes are not filled in.
-- Past papers are **not copied**. `/api/past-papers` serves a catalog of links to govdoc.lk (checked 2026-10-12) for
-  A/L Accounting, Economics and Business Studies and O/L Business & Accounting Studies, plus a link to the O/L
-  English-medium textbook page. Each entry lists which media (Sinhala/Tamil/English) the paper page offers; this
-  varies by year and many years are Sinhala-only. That site is a third-party aggregator whose disclaimer says
-  copyright belongs to the original owners, and the blueprint advises linking rather than redistributing.
+- Past papers, Grade 12/13 teacher guides and the O/L English textbook are cataloged in `/api/past-papers` (govdoc.lk
+  pages, checked 2026-10-12; availability of Sinhala/Tamil/English varies by year). Run
+  `python -m scripts.download_past_papers` from `backend/` to download every PDF into `backend/storage/past_papers/`;
+  the API then serves them from `/api/past-papers/files/{name}` and the Practice page shows download links, falling
+  back to the source page for anything not downloaded. `storage/` is git-ignored: the files are government copyright
+  (Department of Examinations, NIE, EPD), so do not commit or republish them, and they are not used for RAG.
   Textbooks are not ingested into the RAG store. Turning papers into interactive scored questions needs permission
   from the Department of Examinations.

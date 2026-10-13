@@ -205,3 +205,10 @@ def test_syllabus_structure(client):
     r = client.get("/api/syllabus/accounting").json()
     assert {"12", "13"} <= set(r["grades"]) and r["notes"]
     assert client.get("/api/syllabus/notes").status_code == 404
+
+
+def test_past_paper_files(client):
+    items = client.get("/api/past-papers?subject=accounting&kind=paper").json()["items"]
+    assert items and all("files" in i for i in items)
+    assert client.get("/api/past-papers/files/nope.pdf").status_code == 404
+    assert client.get("/api/past-papers/files/..%2Fmanifest.json").status_code == 404

@@ -38,5 +38,5 @@ Frontend (run from `frontend/`): `npm run dev`, `npm run build` (also type-check
 ## Content and licensing constraints
 
 - Seed content is original sample text. Do not paste textbook or past-paper content into the repo: EPD textbooks and DoE past papers are government copyright and not freely reusable.
-- Past papers are served as a link-out catalog (`app/past_papers.py`, `/api/past-papers`) built from govdoc.lk listings. Keep it link-only unless the user confirms permission.
+- Past papers, teacher guides and the O/L textbook are listed in a catalog (`app/past_papers.py`, `/api/past-papers`) built from govdoc.lk listings. At the user's request the PDFs are downloaded by `python -m scripts.download_past_papers` into `backend/storage/past_papers/` (git-ignored) and served from `/api/past-papers/files/{name}`; the catalog falls back to the source page for anything not downloaded. They are government copyright: never commit the PDFs or paste their content into the repo, and do not ingest them into RAG without permission.
 - `syllabus_code` on modules is intentionally empty until curriculum experts map official NIE competency codes.

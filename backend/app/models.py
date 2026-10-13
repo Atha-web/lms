@@ -328,8 +328,8 @@ class Notification(Base):
 
 
 class PastPaperLink(Base):
-    """Link-out catalog of official past papers hosted elsewhere. Papers are NOT copied into the platform:
-    copyright belongs to the Department of Examinations (see CLAUDE.md, content licensing)."""
+    """Catalog of official past papers, teacher guides and textbooks (govdoc.lk pages). PDFs are stored on disk, not in
+    the database or git; copyright belongs to the Department of Examinations / NIE / EPD (see CLAUDE.md)."""
     __tablename__ = "past_paper_links"
     __table_args__ = (UniqueConstraint("url"),)
     id: Mapped[int] = mapped_column(primary_key=True)

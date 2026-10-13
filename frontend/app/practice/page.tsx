@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
-import { api } from "@/lib/api";
+import { api, API_BASE } from "@/lib/api";
 import QuizRunner, { Q, QuizResult } from "@/components/QuizRunner";
 
 export default function Practice() {
@@ -13,7 +13,7 @@ export default function Practice() {
 
   useEffect(() => {
     api(`/assessments?subject=${subject}&type=past_paper`).then(setPapers);
-    api(`/past-papers?subject=${subject}&level=AL&kind=paper`).then(setLinks);
+    api(`/past-papers?subject=${subject}&level=AL`).then(setLinks);
   }, [subject]);
 
   const begin = (r: any) => { setRun({ attemptId: r.attempt_id, questions: r.questions, deadline: r.deadline }); setResult(null); setErr(""); };
@@ -46,9 +46,15 @@ export default function Practice() {
 
       {links && (
         <div className="card">
-          <h2>Official past papers (external links)</h2>
+          <h2>Official past papers and teacher guides</h2>
           <p className="muted">{links.notice}</p>
-          <ul>{links.items.map((i: any) => <li key={i.url}><a href={i.url} target="_blank" rel="noreferrer noopener">{i.year}</a> <span className="muted">({i.media.join(", ")})</span></li>)}</ul>
+          <ul>{links.items.filter((i: any) => i.kind !== "year_archive").map((i: any) => (
+            <li key={i.url}>
+              {i.kind === "paper" ? i.year : i.title}{" "}
+              {i.files.length > 0
+                ? i.files.map((f: any) => <a key={f.url} href={`${API_BASE}${f.url}`} target="_blank" rel="noreferrer noopener" style={{ marginRight: 8 }}>{f.medium.toUpperCase()} PDF</a>)
+                : <a href={i.url} target="_blank" rel="noreferrer noopener">source page</a>}
+            </li>))}</ul>
         </div>
       )}
     </>

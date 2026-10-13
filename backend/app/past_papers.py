@@ -1,6 +1,6 @@
 """Past-paper link catalog for govdoc.lk (checked 2026-10-12). Each paper page was fetched and only pages that
 exist are listed. `media` records which medium buttons (si = Sinhala, ta = Tamil, en = English) the page actually
-offers; availability differs per year and many years are Sinhala-only. The files themselves are not stored here."""
+offers; availability differs per year and many years are Sinhala-only. The PDFs are downloaded separately by scripts/download_past_papers.py into storage/ (git-ignored)."""
 from sqlalchemy.orm import Session
 
 from .models import PastPaperLink
@@ -60,11 +60,11 @@ def catalog() -> list[dict]:
                          title=f"G.C.E. Ordinary Level Exam {label} Business & Accounting Studies Past Papers",
                          url=f"{BASE}/gce-ordinary-level-exam-{suffix}-business-accounting-studies-past-papers"))
     rows.append(dict(subject_slug=OL_SLUG, level="OL", year=0, kind="textbook", media="en",
-                     title="O/L Business & Accounting Studies textbook (English medium), link only",
+                     title="O/L Business & Accounting Studies textbook (English medium)",
                      url=OL_TEXTBOOK))
     for grade, slug, name in TEACHER_GUIDES:
         rows.append(dict(subject_slug=slug, level="AL", year=0, kind="teacher_guide", media="si,ta,en",
-                         title=f"Grade {grade} {name} Teacher Guide (link only)",
+                         title=f"Grade {grade} {name} Teacher Guide",
                          url=f"{BASE}/grade-{grade}-{slug}-teacher-guide"))
     return rows
 
