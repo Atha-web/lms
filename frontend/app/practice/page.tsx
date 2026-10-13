@@ -3,11 +3,14 @@ import { useEffect, useState } from "react";
 import { api, API_BASE } from "@/lib/api";
 import QuizRunner, { Q, QuizResult } from "@/components/QuizRunner";
 import { Empty, PageHead, SUBJECT } from "@/components/ui";
+import { useI18n } from "@/components/Shell";
 
 const TABS = ["accounting", "economics", "business-studies", "ol-business-accounting"];
-const MEDIUM: Record<string, string> = { si: "Sinhala", ta: "Tamil", en: "English" };
+const MEDIUM: Record<string, string> = { si: "සිංහල", ta: "தமிழ்", en: "English" };
 
 export default function Practice() {
+  const { lang, t } = useI18n();
+  const [allLangs, setAllLangs] = useState(false);
   const [subject, setSubject] = useState("accounting");
   const [papers, setPapers] = useState<any[]>([]);
   const [links, setLinks] = useState<any>(null);
@@ -23,11 +26,15 @@ export default function Practice() {
 
   const begin = (r: any) => { setRun({ attemptId: r.attempt_id, questions: r.questions, deadline: r.deadline }); setResult(null); setErr(""); };
   const guard = (p: Promise<any>) => p.then(begin).catch((e) => setErr(e.message));
-  const docs = (links?.items ?? []).filter((i: any) => i.kind !== "year_archive");
+  const all = (links?.items ?? []).filter((i: any) => i.kind !== "year_archive");
+  // Show only the learner's language: keep each document's files in that medium, drop documents with none.
+  const mine = all.map((i: any) => ({ ...i, files: i.files.filter((f: any) => f.medium === lang || (lang === "en" && f.medium.startsWith("grade-"))) })).filter((i: any) => i.files.length > 0);
+  const hidden = all.filter((i: any) => i.files.length > 0).length - mine.length;
+  const docs = allLangs ? all : mine;
 
   return (
     <>
-      <PageHead title="Practice" eyebrow="Test yourself">Short quizzes, sample papers and real past papers. Mistakes are how we learn, so don't worry about the score.</PageHead>
+      <PageHead title={t("practiceTitle")} eyebrow="Test yourself">{t("practiceSub")}</PageHead>
       <div className="seg" role="tablist">
         {TABS.map((t) => <button key={t} role="tab" aria-selected={subject === t} className={subject === t ? "on" : ""}
           onClick={() => { setSubject(t); setRun(null); setResult(null); }}>{SUBJECT[t].emoji} {SUBJECT[t].name}</button>)}
@@ -37,8 +44,8 @@ export default function Practice() {
       {!isOL && (
         <div className="card tint-brand">
           <div className="row between">
-            <div><h2 style={{ margin: 0 }}>Quick quiz</h2><p className="muted" style={{ margin: 0 }}>5 fresh questions, any time you like.</p></div>
-            <button onClick={() => guard(api("/quizzes/generate", { method: "POST", json: { subject_slug: subject, count: 5 } }))}>Start a quiz</button>
+            <div><h2 style={{ margin: 0 }}>{t("quickQuiz")}</h2><p className="muted" style={{ margin: 0 }}>{t("quickQuizSub")}</p></div>
+            <button onClick={() => guard(api("/quizzes/generate", { method: "POST", json: { subject_slug: subject, count: 5 } }))}>{t("startQuiz")}</button>
           </div>
         </div>
       )}
@@ -61,9 +68,9 @@ export default function Practice() {
       )}
 
       <div className="card">
-        <h2>{isOL ? "O/L past papers and textbooks" : "Past papers and teacher guides"} 📄</h2>
+        <h2>{isOL ? t("docsOl") : t("docsAl")} 📄</h2>
         {links && <p className="muted" style={{ fontSize: ".85rem" }}>{links.notice}</p>}
-        {docs.length === 0 && <Empty emoji="📭">No documents listed for this subject yet.</Empty>}
+        {docs.length === 0 && <Empty emoji="📭">{t("noDocsInLang")}</Empty>}
         <div className="table-wrap"><table><tbody>
           {docs.map((i: any) => (
             <tr key={i.url}>
@@ -78,6 +85,12 @@ export default function Practice() {
             </tr>
           ))}
         </tbody></table></div>
+        {(hidden > 0 || allLangs) && (
+          <p className="muted" style={{ fontSize: ".85rem", marginTop: 12, marginBottom: 0 }}>
+            {t("otherLangNote")}{" "}
+            <button className="link" onClick={() => setAllLangs(!allLangs)}>{allLangs ? t("showMyLang") : t("showAllLangs")}</button>
+          </p>
+        )}
       </div>
     </>
   );

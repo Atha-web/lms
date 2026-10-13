@@ -2,11 +2,13 @@
 import { useEffect, useRef, useState } from "react";
 import { api } from "@/lib/api";
 import { PageHead, SUBJECT } from "@/components/ui";
+import { useI18n } from "@/components/Shell";
 
 const TABS = ["accounting", "economics", "business-studies"];
 const label = (p: any) => (p.kind === "forecast" ? `${p.year_forecast} forecast paper` : `Grade ${p.grade} · Term ${p.term}`);
 
 export default function ExamPapers() {
+  const { lang, t } = useI18n();
   const [subject, setSubject] = useState("accounting");
   const [list, setList] = useState<any[]>([]);
   const [paper, setPaper] = useState<any>(null);
@@ -55,6 +57,7 @@ export default function ExamPapers() {
           onClick={() => { setSubject(t); setPaper(null); }}>{SUBJECT[t].emoji} {SUBJECT[t].name}</button>)}
       </div>
       {err && <div className="notice err" role="alert">⚠️ {err}</div>}
+      {lang !== "en" && <div className="notice"><span>🌐</span><span>{t("papersEnglishOnly")}</span></div>}
 
       {forecasts.length > 0 && <><h2>Forecast</h2><div className="grid tight" style={{ marginBottom: 24 }}>{forecasts.map((p) => <PaperRow key={p.id} p={p} />)}</div></>}
       {terms.length > 0 && <><h2>Term tests</h2><div className="grid tight">{terms.map((p) => <PaperRow key={p.id} p={p} />)}</div></>}

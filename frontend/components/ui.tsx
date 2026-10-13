@@ -12,6 +12,7 @@ const PATHS: Record<string, ReactNode> = {
   users: <><circle cx="9" cy="8" r="3.5" /><path d="M2.5 20a6.5 6.5 0 0 1 13 0 M16 4.5a3.5 3.5 0 0 1 0 7 M18 14a6.5 6.5 0 0 1 3.5 6" /></>,
   menu: <path d="M4 7h16 M4 12h16 M4 17h16" />,
   logout: <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4 M16 17l5-5-5-5 M21 12H9" />,
+  globe: <><circle cx="12" cy="12" r="9" /><path d="M3 12h18 M12 3a14 14 0 0 1 0 18 M12 3a14 14 0 0 0 0 18" /></>,
   send: <path d="M22 2 11 13 M22 2l-7 20-4-9-9-4z" />,
 };
 
@@ -50,7 +51,7 @@ export const SUBJECT: Record<string, { name: string; emoji: string; tint: string
 };
 export const subjectOf = (slug: string) => SUBJECT[slug] ?? { name: slug, emoji: "📘", tint: "", chip: "" };
 
-export function greeting(d = new Date()) {
+export function greetingKey(d = new Date()): "goodMorning" | "goodAfternoon" | "goodEvening" {
   const h = d.getHours();
-  return h < 12 ? "Good morning" : h < 17 ? "Good afternoon" : "Good evening";
+  return h < 12 ? "goodMorning" : h < 17 ? "goodAfternoon" : "goodEvening";
 }

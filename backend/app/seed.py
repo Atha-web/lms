@@ -5,9 +5,10 @@ Run: python -m app.seed"""
 from sqlalchemy.orm import Session
 
 from .db import Base, SessionLocal, engine
-from .models import (Assessment, Badge, Concept, ConceptPrerequisite, Lesson, Module, Question, Subject, Topic)
+from .models import (Assessment, Badge, Concept, ConceptPrerequisite, Lesson, Module, Question, Subject, Topic, User)
 from .past_papers import seed_links
 from .predictions import seed_predictions
+from .security import hash_secret
 from .services import gamification, rag
 
 # subject slug -> [(module, grade, [(topic, [(concept, description)])])]
@@ -179,8 +180,26 @@ def seed(db: Session) -> None:
     seed_predictions(db)
 
 
+# Public demo logins, shown on the login page (frontend/lib/demo.ts must match). Local/demo use only: remove or
+# change them, and set NEXT_PUBLIC_HIDE_DEMO=1 in the frontend, before any real deployment.
+DEMO_USERS = [
+    ("Demo Student", "demo.student@lms-demo.com", "student", "12"),
+    ("Demo Teacher", "demo.teacher@lms-demo.com", "teacher", None),
+]
+DEMO_PASSWORD = "Demo@2026"
+
+
+def seed_demo_users(db: Session) -> None:
+    """Idempotent. Not part of seed() so tests and production-style seeding stay free of demo accounts."""
+    for name, email, role, grade in DEMO_USERS:
+        if not db.query(User).filter_by(email=email).first():
+            db.add(User(name=name, email=email, password_hash=hash_secret(DEMO_PASSWORD), role=role, grade=grade, language="en"))
+    db.commit()
+
+
 if __name__ == "__main__":
     Base.metadata.create_all(engine)
     with SessionLocal() as session:
         seed(session)
-    print("Seeded.")
+        seed_demo_users(session)
+    print("Seeded (with demo logins).")

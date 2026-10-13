@@ -3,9 +3,11 @@ import { useParams } from "next/navigation";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { api } from "@/lib/api";
+import { useI18n } from "@/components/Shell";
 
 export default function Lesson() {
   const { id } = useParams<{ id: string }>();
+  const { lang, t } = useI18n();
   const [lesson, setLesson] = useState<any>(null);
   const [res, setRes] = useState<any>(null);
   const started = useRef(0);
@@ -24,8 +26,9 @@ export default function Lesson() {
       <Link href="/courses" className="chip" style={{ textDecoration: "none", marginBottom: 14 }}>← Back to courses</Link>
       <div className="page-head"><div className="eyebrow">Lesson</div><h1>{lesson.name}</h1>
         <div className="row">{lesson.languages.map((l: string) => <span key={l} className="chip brand">{l}</span>)}</div></div>
+      {!lesson.languages.includes(lang) && <div className="notice"><span>🌐</span><span>{t("lessonNotInLang")}</span></div>}
       <div className="card" style={{ padding: 28 }}>
-        <p style={{ whiteSpace: "pre-wrap", fontSize: "1.02rem", lineHeight: 1.8, margin: 0 }}>{lesson.body}</p>
+        <p style={{ whiteSpace: "pre-wrap", fontSize: ".93rem", lineHeight: 1.75, margin: 0 }}>{lesson.body}</p>
       </div>
       {res ? (
         <div className="card tint-sun" role="status">

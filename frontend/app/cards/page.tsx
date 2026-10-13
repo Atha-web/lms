@@ -29,7 +29,7 @@ export default function Cards() {
           <h2>{due[0].front}</h2>
           {flip ? (
             <>
-              <p style={{ fontSize: "1.1rem", maxWidth: "50ch" }}>{due[0].back}</p>
+              <p style={{ fontSize: "1rem", maxWidth: "50ch" }}>{due[0].back}</p>
               <p className="muted" style={{ margin: 0 }}>How did that feel?</p>
               <div className="row" style={{ justifyContent: "center" }}>
                 <button className="secondary" onClick={() => rate(1)}>😅 Again</button>

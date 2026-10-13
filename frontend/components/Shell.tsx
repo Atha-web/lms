@@ -1,20 +1,25 @@
 "use client";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
-import { useEffect, useState, createContext, useContext } from "react";
+import { useCallback, useEffect, useState, createContext, useContext } from "react";
 import { api, auth, User } from "@/lib/api";
 import { Avatar, Icon } from "@/components/ui";
+import LangMenu from "@/components/LangMenu";
+import { asLang, Lang, TKey, translate } from "@/lib/i18n";
 
-const Ctx = createContext<User | null>(null);
-export const useUser = () => useContext(Ctx)!;
+type Ctx = { user: User; lang: Lang; setLang: (l: Lang) => void; t: (key: TKey, vars?: Record<string, string | number>) => string };
+const C = createContext<Ctx | null>(null);
+export const useUser = () => useContext(C)!.user;
+export const useI18n = () => useContext(C)!;
 
-type Item = [href: string, label: string, icon: string];
+type Item = [href: string, key: TKey, icon: string];
 const NAV: Item[] = [
-  ["/dashboard", "Home", "home"], ["/courses", "Learn", "book"], ["/practice", "Practice", "target"], ["/exam-papers", "Model papers", "file"],
-  ["/tutor", "AI Tutor", "chat"], ["/predictions", "Exam forecast", "chart"], ["/workbook", "Workbook", "calc"], ["/cards", "Flashcards", "cards"],
+  ["/dashboard", "navHome", "home"], ["/courses", "navLearn", "book"], ["/practice", "navPractice", "target"], ["/exam-papers", "navPapers", "file"],
+  ["/tutor", "navTutor", "chat"], ["/predictions", "navForecast", "chart"], ["/workbook", "navWorkbook", "calc"], ["/cards", "navCards", "cards"],
 ];
+const TAB_LABEL: Partial<Record<TKey, TKey>> = { navPapers: "tabPapers", navTutor: "tabTutor" };
 const MAIN_TABS = 4; // shown in the mobile tab bar; the rest live under "More"
-const PARENT_NAV: Item[] = [["/parent", "My children", "users"]];
+const PARENT_NAV: Item[] = [["/parent", "navHome", "users"]];
 
 export default function Shell({ children }: { children: React.ReactNode }) {
   const router = useRouter();
@@ -27,7 +32,14 @@ export default function Shell({ children }: { children: React.ReactNode }) {
     api<User>("/auth/me").then(setUser).catch(() => router.replace("/login"));
   }, [router]);
 
-  if (!user) return <p className="muted pad">Getting things ready…</p>;
+  const lang = asLang(user?.language);
+  const t = useCallback((key: TKey, vars?: Record<string, string | number>) => translate(lang, key, vars), [lang]);
+  const setLang = useCallback((l: Lang) => {
+    setUser((u) => (u ? { ...u, language: l } : u)); // switch instantly, then save
+    api("/auth/me", { method: "PATCH", json: { language: l } }).catch(() => {});
+  }, []);
+
+  if (!user) return <p className="muted pad">{translate("en", "loading")}</p>;
   const nav = user.role === "parent" ? PARENT_NAV : NAV;
   const tabs = user.role === "parent" ? nav : nav.slice(0, MAIN_TABS);
   const rest = user.role === "parent" ? [] : nav.slice(MAIN_TABS);
@@ -36,47 +48,50 @@ export default function Shell({ children }: { children: React.ReactNode }) {
   const grade = user.grade === "OL" ? "O/L" : user.grade ? `Grade ${user.grade}` : user.role;
 
   return (
-    <Ctx.Provider value={user}>
+    <C.Provider value={{ user, lang, setLang, t }}>
       <div className="app">
         <aside className="side">
-          <Link href="/" className="logo"><span className="logo-mark">🎓</span>Commerce LMS</Link>
+          <div className="side-head">
+            <Link href="/" className="logo" style={{ padding: 0 }}><span className="logo-mark">🎓</span>Commerce LMS</Link>
+            <LangMenu />
+          </div>
           <nav className="nav" aria-label="Main">
-            {nav.map(([href, label, icon]) => (
-              <Link key={href} href={href} className={active(href)}><Icon name={icon} />{label}</Link>
+            {nav.map(([href, key, icon]) => (
+              <Link key={href} href={href} className={active(href)}><Icon name={icon} />{t(key)}</Link>
             ))}
           </nav>
           <div className="me">
             <Avatar name={user.name} />
             <div className="who"><strong>{user.name}</strong><small className="muted">{grade}</small></div>
-            <button className="secondary sm" onClick={signOut} aria-label="Sign out" title="Sign out"><Icon name="logout" size={16} /></button>
+            <button className="secondary sm" onClick={signOut} aria-label={t("signOut")} title={t("signOut")}><Icon name="logout" size={16} /></button>
           </div>
         </aside>
 
         <div className="content">
           <header className="mobilebar">
             <Link href="/" className="logo" style={{ padding: 0 }}><span className="logo-mark" style={{ width: 34, height: 34 }}>🎓</span>Commerce LMS</Link>
-            <Avatar name={user.name} small />
+            <div className="row" style={{ gap: 8, flexWrap: "nowrap" }}><LangMenu /><Avatar name={user.name} small /></div>
           </header>
           <main>{children}</main>
         </div>
 
         <nav className="tabbar" aria-label="Main">
-          {tabs.map(([href, label, icon]) => (
-            <Link key={href} href={href} className={active(href)}><Icon name={icon} />{label === "Model papers" ? "Papers" : label === "AI Tutor" ? "Tutor" : label}</Link>
+          {tabs.map(([href, key, icon]) => (
+            <Link key={href} href={href} className={active(href)}><Icon name={icon} />{t(TAB_LABEL[key] ?? key)}</Link>
           ))}
-          {rest.length > 0 && <button onClick={() => setMore(true)}><Icon name="menu" />More</button>}
-          {user.role === "parent" && <button onClick={signOut}><Icon name="logout" />Sign out</button>}
+          {rest.length > 0 && <button onClick={() => setMore(true)}><Icon name="menu" />{t("navMore")}</button>}
+          {user.role === "parent" && <button onClick={signOut}><Icon name="logout" />{t("signOut")}</button>}
         </nav>
 
         {more && (
           <div className="sheet-wrap" onClick={() => setMore(false)}>
             <div className="sheet" onClick={(e) => e.stopPropagation()}>
-              {rest.map(([href, label, icon]) => <Link key={href} href={href} onClick={() => setMore(false)}><Icon name={icon} />{label}</Link>)}
-              <button className="item" onClick={signOut}><Icon name="logout" />Sign out</button>
+              {rest.map(([href, key, icon]) => <Link key={href} href={href} onClick={() => setMore(false)}><Icon name={icon} />{t(key)}</Link>)}
+              <button className="item" onClick={signOut}><Icon name="logout" />{t("signOut")}</button>
             </div>
           </div>
         )}
       </div>
-    </Ctx.Provider>
+    </C.Provider>
   );
 }

@@ -8,7 +8,7 @@ Implementation of the blueprint in `SL AL Commerce LMS platform.md`: FastAPI bac
 # backend (Python 3.11+)
 cd backend
 python -m venv .venv && .venv/Scripts/python -m pip install -r requirements.txt   # Windows; use .venv/bin on Linux/macOS
-.venv/Scripts/python -m app.seed                 # demo curriculum + past-paper link catalog (idempotent)
+.venv/Scripts/python -m app.seed                 # demo curriculum, past-paper catalog and demo logins (idempotent)
 .venv/Scripts/python -m uvicorn app.main:app --reload --port 8000
 
 # frontend
@@ -16,6 +16,10 @@ cd frontend
 cp .env.example .env.local
 npm install && npm run dev                       # http://localhost:3000
 ```
+
+Demo logins (created by the seed and shown on the login page): `demo.student@lms-demo.com` and `demo.teacher@lms-demo.com`,
+password `Demo@2026`. They are public on purpose for demos. Before any real deployment change them in `backend/app/seed.py`
+and `frontend/lib/demo.ts`, or set `NEXT_PUBLIC_HIDE_DEMO=1` to hide the login-page box.
 
 Tests: `cd backend && .venv/Scripts/python -m pytest -q` (single test: `pytest tests/test_api.py::test_forum`).
 Frontend checks: `npm run build` (type-checks), `npm run lint`.
