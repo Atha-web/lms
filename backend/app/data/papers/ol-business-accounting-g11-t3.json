@@ -1,0 +1,611 @@
+{
+ "id": "ol-business-accounting-g11-t3",
+ "subject": "ol-business-accounting",
+ "kind": "term",
+ "title": "O/L Business & Accounting - Grade 11 Term 3 model paper",
+ "grade": 11,
+ "term": 3,
+ "year_forecast": null,
+ "duration_minutes": 90,
+ "instructions": "This paper has two parts. Paper I (30 items, 35 marks, about 45 minutes) and Paper II (6 structured questions, answer any 4, 40 marks, about 45 minutes). Total 75 marks. All amounts are in Sri Lankan rupees (Rs.). Names of persons and businesses are fictitious. Questions are original and written for classroom practice; they are not past examination questions.",
+ "blueprint_notes": "Coverage: cumulative Grade 10-11 revision paper at the highest difficulty of the four papers: opportunity cost, factors of production, trade documents and carriage, loans and overdrafts, general insurance, pricing, ICT security and spreadsheets, accounting equation, double entry with discounts, cash book and bank reconciliation, errors and the trial balance with a suspense account, and net profit and capital. Paper I: 25 MCQ (1 mark) and 5 short items (2 marks). Paper II: six 10-mark structured questions, answer any four (two accounting questions and four business-studies questions). These are original practice papers modelled on the general style of O/L papers, not real exam papers; no past-paper wording or figures are used.",
+ "paper1": {
+  "instructions": "Answer all 30 questions. Questions 1-25 are multiple choice: choose the one correct answer from the four options; each carries 1 mark. Questions 26-30 are short-answer or calculation items: write the answer and show brief working; each carries 2 marks (total 35 marks). Calculators may be used.",
+  "questions": [
+   {
+    "no": 1,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Needs, wants, goods and services",
+    "text": "Ruwan has Rs. 5,000. He can buy either a school bag or some story books. He buys the bag. The opportunity cost is",
+    "options": [
+     "Rs. 5,000 spent",
+     "the story books he gave up",
+     "the school bag",
+     "nothing, because he got a bag"
+    ],
+    "answer_index": 1,
+    "explanation": "Opportunity cost is the next best alternative given up."
+   },
+   {
+    "no": 2,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Producers, consumers and factors of production",
+    "text": "Which of the following is capital as a factor of production?",
+    "options": [
+     "The tailor's wages",
+     "The land on which the shop stands",
+     "The tailor's skill in design",
+     "A sewing machine used by a tailor"
+    ],
+    "answer_index": 3,
+    "explanation": "Capital means man-made goods used to produce other goods."
+   },
+   {
+    "no": 3,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Home and foreign trade",
+    "text": "Selling tea to other countries earns the home country",
+    "options": [
+     "foreign exchange",
+     "trade discount",
+     "bank interest",
+     "import duty on its own goods"
+    ],
+    "answer_index": 0,
+    "explanation": "Export earnings bring foreign currency."
+   },
+   {
+    "no": 4,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Wholesale, retail and trade documents",
+    "text": "Why might a manufacturer sell directly to retailers?",
+    "options": [
+     "Because retailers never need credit",
+     "Because wholesalers cannot store goods",
+     "To avoid the wholesaler's margin and keep close to shops",
+     "Because it removes all competition"
+    ],
+    "answer_index": 2,
+    "explanation": "Direct selling cuts out the middleman's margin."
+   },
+   {
+    "no": 5,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Wholesale, retail and trade documents",
+    "text": "A buyer signs the delivery note to show that",
+    "options": [
+     "the goods have been paid for",
+     "the goods were ordered",
+     "the price was reduced",
+     "the goods have been received"
+    ],
+    "answer_index": 3,
+    "explanation": "The signed note is the buyer's proof of delivery."
+   },
+   {
+    "no": 6,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Money and its functions",
+    "text": "A person who keeps savings in a bank instead of spending them now is using money as a",
+    "options": [
+     "store of value",
+     "medium of exchange only",
+     "measure of tax",
+     "source of insurance"
+    ],
+    "answer_index": 0,
+    "explanation": "Money keeps its value for use later."
+   },
+   {
+    "no": 7,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Bank accounts, cheques and digital payments",
+    "text": "A standing order is",
+    "options": [
+     "a cheque that is out of date",
+     "a bank charge",
+     "a fixed regular payment made by the bank on the customer's instruction",
+     "a loan without interest"
+    ],
+    "answer_index": 2,
+    "explanation": "It is used for payments such as rent that repeat."
+   },
+   {
+    "no": 8,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Bank accounts, cheques and digital payments",
+    "text": "An overdraft allows a customer to",
+    "options": [
+     "withdraw only the interest",
+     "withdraw more than the balance up to an agreed limit",
+     "stop paying the bank",
+     "open a savings account without deposit"
+    ],
+    "answer_index": 1,
+    "explanation": "The bank lends the extra amount."
+   },
+   {
+    "no": 9,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Why people insure",
+    "text": "Insuring a lorry against accidents is an example of",
+    "options": [
+     "general (non-life) insurance",
+     "life insurance",
+     "a savings plan",
+     "a trade discount"
+    ],
+    "answer_index": 0,
+    "explanation": "Property and vehicle cover are general insurance."
+   },
+   {
+    "no": 10,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Customer needs and the marketing mix",
+    "text": "A shop buys an item at Rs. 250 and adds 20% to the cost to find its selling price. The selling price is",
+    "options": [
+     "Rs. 270",
+     "Rs. 255",
+     "Rs. 300",
+     "Rs. 350"
+    ],
+    "answer_index": 2,
+    "explanation": "20% of 250 = 50; 250 + 50 = 300."
+   },
+   {
+    "no": 11,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Customer needs and the marketing mix",
+    "text": "Giving the customer help after a sale, such as repairing a product, is called",
+    "options": [
+     "wholesale",
+     "after-sales service",
+     "barter",
+     "drawings"
+    ],
+    "answer_index": 1,
+    "explanation": "It builds customer trust."
+   },
+   {
+    "no": 12,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "The entrepreneur and a simple business idea",
+    "text": "Which of the following is a source of finance that is the owner's own?",
+    "options": [
+     "A bank loan",
+     "Credit from a supplier",
+     "A bank overdraft",
+     "The owner's savings"
+    ],
+    "answer_index": 3,
+    "explanation": "Owner's savings are the owner's own funds."
+   },
+   {
+    "no": 13,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Business communication and ICT in business",
+    "text": "A circular sent from the head office to all branches is an example of",
+    "options": [
+     "informal communication",
+     "non-verbal communication",
+     "formal communication",
+     "feedback"
+    ],
+    "answer_index": 2,
+    "explanation": "Official messages through the organisation are formal."
+   },
+   {
+    "no": 14,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Business communication and ICT in business",
+    "text": "Making backup copies of business files protects the business against",
+    "options": [
+     "high prices",
+     "loss of data",
+     "competition",
+     "power cuts only"
+    ],
+    "answer_index": 1,
+    "explanation": "A backup lets the files be restored if the original is lost."
+   },
+   {
+    "no": 15,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Why we keep accounts and the accounting equation",
+    "text": "Total assets are Rs. 560,000 and capital is Rs. 380,000. The liabilities are",
+    "options": [
+     "Rs. 940,000",
+     "Rs. 380,000",
+     "Rs. 560,000",
+     "Rs. 180,000"
+    ],
+    "answer_index": 3,
+    "explanation": "560,000 - 380,000 = 180,000."
+   },
+   {
+    "no": 16,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "The rules of double entry",
+    "text": "Discount allowed to a debtor is recorded as",
+    "options": [
+     "Debit Discount allowed, Credit Debtor",
+     "Debit Debtor, Credit Discount allowed",
+     "Debit Discount received, Credit Debtor",
+     "Debit Cash, Credit Discount allowed"
+    ],
+    "answer_index": 0,
+    "explanation": "The debtor owes less (credit) and the business has an expense (debit)."
+   },
+   {
+    "no": 17,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "The cash book and petty cash",
+    "text": "A bank column of the cash book shows a credit balance of Rs. 12,000. This means",
+    "options": [
+     "the bank owes nothing",
+     "the business has an overdraft",
+     "the bank has Rs. 12,000 of the business's cash",
+     "the cheques are unpresented"
+    ],
+    "answer_index": 1,
+    "explanation": "A credit balance in the bank column means the account is overdrawn."
+   },
+   {
+    "no": 18,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "The cash book and petty cash",
+    "text": "When the imprest is restored, the petty cashier receives",
+    "options": [
+     "exactly the amount that has been spent",
+     "the whole imprest again",
+     "the closing balance",
+     "half the amount spent"
+    ],
+    "answer_index": 0,
+    "explanation": "Restoring brings the float back to the fixed amount."
+   },
+   {
+    "no": 19,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Bank reconciliation basics",
+    "text": "Starting from the bank statement balance, an unpresented cheque is",
+    "options": [
+     "added",
+     "ignored",
+     "credited to the bank account",
+     "deducted"
+    ],
+    "answer_index": 3,
+    "explanation": "The bank has not yet paid it, so the statement is too high."
+   },
+   {
+    "no": 20,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Bank reconciliation basics",
+    "text": "Bank charges appear on the statement but not in the cash book. The cash book should be adjusted by",
+    "options": [
+     "debiting the bank column",
+     "debiting the cash column",
+     "crediting the bank column",
+     "crediting the sales account"
+    ],
+    "answer_index": 2,
+    "explanation": "The bank balance falls, so the bank column is credited."
+   },
+   {
+    "no": 21,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Bank reconciliation basics",
+    "text": "A cheque received from a customer and banked is returned unpaid by the bank. In the cash book it is",
+    "options": [
+     "debited in the bank column",
+     "ignored",
+     "debited in the cash column",
+     "credited in the bank column"
+    ],
+    "answer_index": 3,
+    "explanation": "The earlier receipt must be reversed."
+   },
+   {
+    "no": 22,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Bank reconciliation basics",
+    "text": "A lodgement of Rs. 15,000 made on the last day is not yet credited by the bank. Starting from the statement balance it is",
+    "options": [
+     "deducted",
+     "ignored",
+     "added",
+     "entered twice"
+    ],
+    "answer_index": 2,
+    "explanation": "The cash book includes it but the statement does not yet."
+   },
+   {
+    "no": 23,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Bank reconciliation basics",
+    "text": "The bank column of a cash book shows Rs. 40,000 (debit). Bank charges of Rs. 500 and a direct credit of Rs. 3,000 appear only on the statement. The adjusted cash book balance is",
+    "options": [
+     "Rs. 42,500",
+     "Rs. 43,500",
+     "Rs. 36,500",
+     "Rs. 37,500"
+    ],
+    "answer_index": 0,
+    "explanation": "40,000 - 500 + 3,000 = 42,500."
+   },
+   {
+    "no": 24,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "The trial balance",
+    "text": "Which one of these is an error of omission?",
+    "options": [
+     "Rent was debited to the electricity account",
+     "A credit sale was not entered in any book",
+     "A debit entry was posted as Rs. 5,400 instead of Rs. 4,500",
+     "Furniture was debited to the purchases account"
+    ],
+    "answer_index": 1,
+    "explanation": "The whole transaction was left out."
+   },
+   {
+    "no": 25,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Simple final accounts of a sole trader",
+    "text": "Net profit is Rs. 120,000 and drawings are Rs. 30,000. The effect on the owner's capital is an increase of",
+    "options": [
+     "Rs. 150,000",
+     "Rs. 120,000",
+     "Rs. 90,000",
+     "Rs. 30,000"
+    ],
+    "answer_index": 2,
+    "explanation": "120,000 - 30,000 = 90,000."
+   },
+   {
+    "no": 26,
+    "type": "short",
+    "marks": 2,
+    "topic": "Bank reconciliation basics",
+    "text": "The bank statement shows Rs. 25,000. Cheques not yet presented total Rs. 6,000 and a lodgement not yet credited is Rs. 9,000. Find the adjusted cash book balance.",
+    "model_answer": "25,000 - 6,000 + 9,000 = Rs. 28,000.",
+    "explanation": "Deduct unpresented cheques and add uncredited lodgements."
+   },
+   {
+    "no": 27,
+    "type": "short",
+    "marks": 2,
+    "topic": "The trial balance",
+    "text": "Rs. 4,000 spent on furniture was debited to the Purchases account. State the type of error and say whether the trial balance still agrees.",
+    "model_answer": "Error of principle; the trial balance still agrees, because the debit and credit amounts are equal.",
+    "explanation": "The entry has the right amount but in the wrong class of account."
+   },
+   {
+    "no": 28,
+    "type": "short",
+    "marks": 2,
+    "topic": "Bank reconciliation basics",
+    "text": "The bank column shows Rs. 8,000 (debit). A direct debit of Rs. 1,200 and interest received of Rs. 300 appear only on the statement. Find the updated cash book balance.",
+    "model_answer": "8,000 - 1,200 + 300 = Rs. 7,100 (debit).",
+    "explanation": "The debit reduces the balance and the interest increases it."
+   },
+   {
+    "no": 29,
+    "type": "short",
+    "marks": 2,
+    "topic": "Simple final accounts of a sole trader",
+    "text": "Sales Rs. 500,000; cost of goods sold Rs. 320,000; expenses Rs. 110,000. Calculate the net profit.",
+    "model_answer": "Gross profit = 500,000 - 320,000 = 180,000. Net profit = 180,000 - 110,000 = Rs. 70,000.",
+    "explanation": "Net profit = gross profit minus expenses."
+   },
+   {
+    "no": 30,
+    "type": "short",
+    "marks": 2,
+    "topic": "Customer needs and the marketing mix",
+    "text": "An article costs Rs. 80 and the shop adds a mark-up of 25% on cost. Find the selling price.",
+    "model_answer": "Mark-up = 25% of 80 = 20. Selling price = 80 + 20 = Rs. 100.",
+    "explanation": "Selling price = cost plus mark-up."
+   }
+  ]
+ },
+ "paper2": {
+  "instructions": "Answer any FOUR of the six questions. Each question carries 10 marks (total 40 marks). Show all workings clearly; marks are awarded for method as well as for the final answer. Names of businesses and persons are fictitious.",
+  "answer_n": 4,
+  "questions": [
+   {
+    "no": 1,
+    "marks": 10,
+    "topic": "Bank reconciliation basics",
+    "text": "The bank column of Thilina's cash book shows a debit balance of Rs. 52,300 on 31 March. The following differences were found when the cash book was compared with the bank statement:\n1. Bank charges Rs. 600 appear only on the statement.\n2. A direct credit of Rs. 9,000 from a customer appears only on the statement.\n3. A standing order for insurance of Rs. 2,100 appears only on the statement.\n4. Cheques issued but not yet presented: Rs. 8,000 and Rs. 4,500.\n5. A lodgement of Rs. 15,000 made on 31 March has not yet been credited by the bank.",
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "text": "Write up the bank column of the cash book to show the correct balance.",
+      "model_answer": "Debit side: Balance b/d 52,300; Direct credit 9,000. Total 61,300.\nCredit side: Bank charges 600; Standing order 2,100; Balance c/d 58,600. Total 61,300.\nMarks: opening balance 1; the three adjustments entered on the correct sides 2; balance c/d 58,600 and totals 1."
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "text": "Prepare a bank reconciliation statement as at 31 March and calculate the balance shown on the bank statement.",
+      "model_answer": "Balance per adjusted cash book | 58,600\nAdd: unpresented cheques (8,000 + 4,500) | 12,500\nLess: lodgement not yet credited | (15,000)\nBalance per bank statement | 56,100\nMarks: starting balance 1; unpresented total 1; lodgement 1; result 56,100 1."
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "text": "State two reasons why the cash book and the bank statement may show different balances.",
+      "model_answer": "Any two: cheques issued but not yet presented; lodgements not yet credited; bank charges or interest not yet recorded in the cash book; direct debits, standing orders or direct credits recorded only by the bank; errors. [1 mark each]"
+     }
+    ]
+   },
+   {
+    "no": 2,
+    "marks": 10,
+    "topic": "The trial balance",
+    "text": "The book-keeper of Thilini's shop listed the balances of her ledger on 30 June as follows.\nAccount | Rs.\nCash | 9,000\nBank | 36,000\nDebtors | 30,000\nVehicle | 150,000\nPurchases | 140,000\nWages | 28,000\nRent | 14,000\nDrawings | 12,000\nCapital | 200,000\nSales | 190,000\nCreditors | 24,000",
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "text": "Total the debit and credit balances and state the difference between them.",
+      "model_answer": "Debit balances: 9,000 + 36,000 + 30,000 + 150,000 + 140,000 + 28,000 + 14,000 + 12,000 = Rs. 419,000. [1.5]\nCredit balances: 200,000 + 190,000 + 24,000 = Rs. 414,000. [1]\nDifference = Rs. 5,000; the debit side is higher. [0.5]"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "text": "The difference was temporarily put into a suspense account. State the entry (account and side) needed to make the trial balance agree.",
+      "model_answer": "Credit Suspense account with Rs. 5,000 so the credit side also totals Rs. 419,000. [2]"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "text": "It was later discovered that Rs. 5,000 received from a debtor had been debited to the Cash account but not credited to the debtor's account. Write the correcting journal entry and state the corrected figure for debtors.",
+      "model_answer": "Debit Suspense Rs. 5,000; Credit Debtors Rs. 5,000. [2] Corrected debtors = 30,000 - 5,000 = Rs. 25,000. [1]"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "text": "State two errors that would NOT be revealed by a trial balance.",
+      "model_answer": "Any two: error of omission; error of commission; error of principle; compensating errors; complete reversal of an entry. [1 mark each]"
+     }
+    ]
+   },
+   {
+    "no": 3,
+    "marks": 10,
+    "topic": "Wholesale, retail and trade documents",
+    "text": "Hemantha's Hardware ordered goods from Island Suppliers. The goods are listed at Rs. 60,000. A trade discount of 10% is given. Island Suppliers also charges Rs. 1,500 for carriage (delivery), which is added to the invoice after the trade discount.",
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "text": "Put the following documents in the correct order from the start to the end of the transaction: invoice, quotation, receipt, purchase order, delivery note, letter of enquiry.",
+      "model_answer": "1. Letter of enquiry; 2. Quotation; 3. Purchase order; 4. Delivery note; 5. Invoice; 6. Receipt. [Full marks for the correct order; deduct 1 mark for each document out of place, minimum 0; 4 marks]"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "text": "Calculate the total amount payable on the invoice.",
+      "model_answer": "Trade discount = 10% of 60,000 = 6,000. [1] Goods after discount = 54,000. [1] Add carriage 1,500; total payable = Rs. 55,500. [1]"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "text": "Explain two reasons why a retailer may choose to buy from a wholesaler rather than direct from the manufacturer.",
+      "model_answer": "Any two with explanation, 1.5 marks each: small quantities can be bought; wholesaler gives credit; one supplier gives many brands; goods are available nearby and quickly; wholesaler stores the goods."
+     }
+    ]
+   },
+   {
+    "no": 4,
+    "marks": 10,
+    "topic": "Bank accounts, cheques and digital payments",
+    "text": "Mrs. Fernando owns a bakery. She needs Rs. 200,000 to buy a new oven and also wants to be able to pay suppliers when her account is low for a few days.",
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "text": "Explain the difference between a bank loan and an overdraft and say which suits each of her needs.",
+      "model_answer": "Loan: a fixed sum is given for a fixed period and repaid with interest; suits the purchase of the oven. [2] Overdraft: permission to withdraw more than the balance up to a limit; interest is charged on the amount used; suits short-term shortages. [2]"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "text": "She borrows Rs. 200,000 at 12% simple interest per year for 6 months. Calculate the interest.",
+      "model_answer": "Interest = 200,000 x 12/100 x 6/12 [1] = Rs. 12,000. [1]"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "text": "Describe how a standing order, an ATM card and a monthly bank statement help a business customer.",
+      "model_answer": "Standing order: pays regular amounts such as rent automatically. [1.5] ATM card: gives cash or balance information outside bank hours. [1.5] Bank statement: shows all transactions and helps to check the cash book. [1]"
+     }
+    ]
+   },
+   {
+    "no": 5,
+    "marks": 10,
+    "topic": "Customer needs and the marketing mix",
+    "text": "Nadee sells hand-made soap. A bar costs her Rs. 120 to make. She adds a mark-up of 25% on cost to find the selling price. She sold 300 bars in a month.",
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "text": "Name four methods of promotion and suggest how Nadee could use each.",
+      "model_answer": "Any four, 1 mark each: advertising (posters, radio); personal selling (visiting shops); sales promotion (free sample or discount); social media or word of mouth (online page); public relations (sponsoring a local event)."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "text": "Calculate the selling price of one bar.",
+      "model_answer": "Mark-up = 25% of 120 = Rs. 30. [1] Selling price = 120 + 30 = Rs. 150. [1]"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "text": "Calculate her total profit from the 300 bars (ignore other costs).",
+      "model_answer": "Profit per bar = Rs. 30; total profit = 300 x 30 = Rs. 9,000. [2] (Sales Rs. 45,000 minus cost Rs. 36,000.)"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "text": "Explain why after-sales service is important for a small business.",
+      "model_answer": "It satisfies customers and keeps them loyal. [1] Satisfied customers recommend the business to others, which brings new sales. [1]"
+     }
+    ]
+   },
+   {
+    "no": 6,
+    "marks": 10,
+    "topic": "Business communication and ICT in business",
+    "text": "Sandun's grocery recorded the following sales to a customer in a spreadsheet.\nItem | Qty | Unit price (Rs.)\nRice (kg) | 4 | 220\nDhal (kg) | 3 | 300\nSugar (kg) | 2 | 250",
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "text": "State the most suitable means of communication (letter, telephone call, e-mail, notice board) in each case and give a reason: (i) a quick reply to a customer about an item; (ii) sending a detailed price list to a supplier abroad; (iii) telling all staff about a holiday.",
+      "model_answer": "(i) Telephone call: immediate reply. (ii) E-mail: fast, cheap and can carry attachments. (iii) Notice board (or circular): reaches all staff. [1 mark each for a suitable method with reason]"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "text": "State three ways of protecting business data on a computer.",
+      "model_answer": "Any three: strong passwords; antivirus software; regular backups; keeping the computer updated; restricting who can open files; locking the office. [1 mark each]"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "text": "Write the formula to find the total for rice (Qty is in column B, Unit price in column C, rice in row 2) and calculate the totals for each item and the grand total.",
+      "model_answer": "Formula: =B2*C2 (copied down). [1] Totals: Rice 4 x 220 = 880; Dhal 3 x 300 = 900; Sugar 2 x 250 = 500. [2] Grand total = 880 + 900 + 500 = Rs. 2,280. [1]"
+     }
+    ]
+   }
+  ]
+ }
+}

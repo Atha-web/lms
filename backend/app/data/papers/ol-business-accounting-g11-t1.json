@@ -1,0 +1,605 @@
+{
+ "id": "ol-business-accounting-g11-t1",
+ "subject": "ol-business-accounting",
+ "kind": "term",
+ "title": "O/L Business & Accounting - Grade 11 Term 1 model paper",
+ "grade": 11,
+ "term": 1,
+ "year_forecast": null,
+ "duration_minutes": 90,
+ "instructions": "This paper has two parts. Paper I (30 items, 35 marks, about 45 minutes) and Paper II (6 structured questions, answer any 4, 40 marks, about 45 minutes). Total 75 marks. All amounts are in Sri Lankan rupees (Rs.). Names of persons and businesses are fictitious. Questions are original and written for classroom practice; they are not past examination questions.",
+ "blueprint_notes": "Coverage: cumulative Grade 10-11 content with emphasis on revision of Grade 10 and the start of Grade 11: scarcity and factors of production, home and foreign trade (trade balance), trade documents and trade discount, money, cheques, insurance premium and compensation, marketing mix and a simple costing, ICT, accounting equation, cash book with contra entries, petty cash, double entry, journal, ledger and the trial balance. Paper I: 25 MCQ (1 mark) and 5 short items (2 marks). Paper II: six 10-mark structured questions, answer any four (two accounting questions and four business-studies questions). These are original practice papers modelled on the general style of O/L papers, not real exam papers; no past-paper wording or figures are used.",
+ "paper1": {
+  "instructions": "Answer all 30 questions. Questions 1-25 are multiple choice: choose the one correct answer from the four options; each carries 1 mark. Questions 26-30 are short-answer or calculation items: write the answer and show brief working; each carries 2 marks (total 35 marks). Calculators may be used.",
+  "questions": [
+   {
+    "no": 1,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Needs, wants, goods and services",
+    "text": "Wants are unlimited but resources are limited. Because of this, people and countries must",
+    "options": [
+     "stop all spending",
+     "choose between alternatives",
+     "produce only needs",
+     "avoid trade completely"
+    ],
+    "answer_index": 1,
+    "explanation": "Scarcity forces choice among alternative uses of limited resources."
+   },
+   {
+    "no": 2,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Needs, wants, goods and services",
+    "text": "Which of the following is a service?",
+    "options": [
+     "A packet of tea",
+     "A school bag",
+     "A bicycle",
+     "A bus journey from Kandy to Colombo"
+    ],
+    "answer_index": 3,
+    "explanation": "A service is an activity; the others are goods."
+   },
+   {
+    "no": 3,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Producers, consumers and factors of production",
+    "text": "Wages are the reward for which factor of production?",
+    "options": [
+     "Labour",
+     "Land",
+     "Capital",
+     "Enterprise"
+    ],
+    "answer_index": 0,
+    "explanation": "Labour earns wages, land earns rent, capital earns interest, enterprise earns profit."
+   },
+   {
+    "no": 4,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Producers, consumers and factors of production",
+    "text": "Which of the following is a primary production activity?",
+    "options": [
+     "Making garments",
+     "Running a bank",
+     "Growing paddy",
+     "Selling goods in a shop"
+    ],
+    "answer_index": 2,
+    "explanation": "Primary production takes goods directly from nature."
+   },
+   {
+    "no": 5,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Home and foreign trade",
+    "text": "Home trade means",
+    "options": [
+     "buying goods only from other countries",
+     "selling goods only to the government",
+     "exchanging goods without any seller",
+     "buying and selling goods within one country"
+    ],
+    "answer_index": 3,
+    "explanation": "Foreign trade crosses borders; home trade stays inside."
+   },
+   {
+    "no": 6,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Home and foreign trade",
+    "text": "A country whose imports are greater than its exports has a",
+    "options": [
+     "trade deficit",
+     "trade surplus",
+     "zero trade",
+     "free trade"
+    ],
+    "answer_index": 0,
+    "explanation": "Imports exceed exports gives a deficit in the balance of trade."
+   },
+   {
+    "no": 7,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Wholesale, retail and trade documents",
+    "text": "A wholesaler helps a manufacturer mainly by",
+    "options": [
+     "selling single items to households",
+     "printing money",
+     "buying large quantities and storing the goods",
+     "paying the retailers' wages"
+    ],
+    "answer_index": 2,
+    "explanation": "Wholesalers buy in bulk, store and break the bulk."
+   },
+   {
+    "no": 8,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Wholesale, retail and trade documents",
+    "text": "A seller sends a credit note to a buyer when",
+    "options": [
+     "the buyer places a new order",
+     "goods are returned or the invoice was overcharged",
+     "cash is deposited in the bank",
+     "the stock is counted"
+    ],
+    "answer_index": 1,
+    "explanation": "A credit note reduces the amount owed by the buyer."
+   },
+   {
+    "no": 9,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Money and its functions",
+    "text": "Money overcomes the difficulty of barter by acting mainly as a",
+    "options": [
+     "medium of exchange",
+     "source of insurance",
+     "trade document",
+     "marketing tool"
+    ],
+    "answer_index": 0,
+    "explanation": "People accept money in exchange for anything."
+   },
+   {
+    "no": 10,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Bank accounts, cheques and digital payments",
+    "text": "A cheque with two parallel lines across its face is a",
+    "options": [
+     "bearer cheque, which anyone can cash",
+     "stale cheque, which is new",
+     "crossed cheque, which must be paid into a bank account",
+     "post-dated cheque, which is refused"
+    ],
+    "answer_index": 2,
+    "explanation": "Crossing means the cheque is paid through a bank account only."
+   },
+   {
+    "no": 11,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Why people insure",
+    "text": "The premium in insurance is",
+    "options": [
+     "the compensation paid for a loss",
+     "the amount paid by the insured to the insurer",
+     "the interest earned by the insured",
+     "a tax on the policy"
+    ],
+    "answer_index": 1,
+    "explanation": "Premium is the price of the insurance cover."
+   },
+   {
+    "no": 12,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Customer needs and the marketing mix",
+    "text": "Placing products in shops that are easy for customers to reach is a decision about",
+    "options": [
+     "price",
+     "promotion",
+     "product",
+     "place"
+    ],
+    "answer_index": 3,
+    "explanation": "Place covers distribution and location."
+   },
+   {
+    "no": 13,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "The entrepreneur and a simple business idea",
+    "text": "Which of the following is a risk borne by an entrepreneur?",
+    "options": [
+     "A guaranteed monthly salary",
+     "Customers must buy",
+     "The business may make a loss",
+     "Profit is fixed"
+    ],
+    "answer_index": 2,
+    "explanation": "Profit is not certain; losses can occur."
+   },
+   {
+    "no": 14,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Business communication and ICT in business",
+    "text": "An advantage of e-mail over an ordinary letter is that",
+    "options": [
+     "no device is needed",
+     "the message reaches the receiver quickly at low cost",
+     "it cannot be copied",
+     "it is always more private"
+    ],
+    "answer_index": 1,
+    "explanation": "E-mail is fast and cheap to send."
+   },
+   {
+    "no": 15,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Why we keep accounts and the accounting equation",
+    "text": "A trader's capital is Rs. 300,000 and his liabilities are Rs. 120,000. What are his total assets?",
+    "options": [
+     "Rs. 180,000",
+     "Rs. 300,000",
+     "Rs. 120,000",
+     "Rs. 420,000"
+    ],
+    "answer_index": 3,
+    "explanation": "Assets = 300,000 + 120,000 = 420,000."
+   },
+   {
+    "no": 16,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Assets, liabilities and capital",
+    "text": "A business receives a bank loan of Rs. 50,000 into its bank account. What is the effect?",
+    "options": [
+     "Assets and liabilities both increase by Rs. 50,000",
+     "Assets and capital both increase",
+     "Liabilities decrease",
+     "There is no effect"
+    ],
+    "answer_index": 0,
+    "explanation": "Bank (asset) goes up and the loan (liability) goes up."
+   },
+   {
+    "no": 17,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Source documents",
+    "text": "Which document is the first written record when a customer buys goods on credit?",
+    "options": [
+     "Cheque",
+     "Sales invoice",
+     "Bank statement",
+     "Trial balance"
+    ],
+    "answer_index": 1,
+    "explanation": "The invoice is the source document for a credit sale."
+   },
+   {
+    "no": 18,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "The cash book and petty cash",
+    "text": "A contra entry in the cash book arises when",
+    "options": [
+     "cash is deposited into the bank",
+     "goods are sold on credit",
+     "wages are unpaid",
+     "capital is reduced"
+    ],
+    "answer_index": 0,
+    "explanation": "Both sides of the entry are in the cash book (cash column and bank column)."
+   },
+   {
+    "no": 19,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "The cash book and petty cash",
+    "text": "A petty cashier has an imprest of Rs. 6,000 and spends Rs. 4,350 in a month. The amount to be reimbursed is",
+    "options": [
+     "Rs. 1,650",
+     "Rs. 6,000",
+     "Rs. 10,350",
+     "Rs. 4,350"
+    ],
+    "answer_index": 3,
+    "explanation": "The exact amount spent is paid back to restore the imprest."
+   },
+   {
+    "no": 20,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "The rules of double entry",
+    "text": "The owner takes Rs. 4,000 cash for private use. The entry is",
+    "options": [
+     "Debit Cash, Credit Drawings",
+     "Debit Capital, Credit Sales",
+     "Debit Drawings, Credit Cash",
+     "Debit Expenses, Credit Capital"
+    ],
+    "answer_index": 2,
+    "explanation": "Drawings reduce the owner's capital and cash decreases."
+   },
+   {
+    "no": 21,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "The journal and the ledger",
+    "text": "Which transaction is first recorded in the journal rather than in the cash book?",
+    "options": [
+     "A cash sale",
+     "Payment of rent by cheque",
+     "Cash deposited in the bank",
+     "Purchase of a machine on credit"
+    ],
+    "answer_index": 3,
+    "explanation": "Credit purchases of non-current assets are not cash book items."
+   },
+   {
+    "no": 22,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "The journal and the ledger",
+    "text": "Goods worth Rs. 2,000 are returned by customer Amal. In Amal's account",
+    "options": [
+     "an entry of Rs. 2,000 is made on the debit side",
+     "no entry is made",
+     "an entry of Rs. 2,000 is made on the credit side",
+     "the account is closed"
+    ],
+    "answer_index": 2,
+    "explanation": "Amal owes less, so his debtor account is credited; Sales Returns is debited."
+   },
+   {
+    "no": 23,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "The trial balance",
+    "text": "Which of the following errors will NOT be shown by the trial balance?",
+    "options": [
+     "Rs. 3,000 rent debited to the Electricity account",
+     "The credit entry of a transaction was omitted",
+     "A debit was posted as Rs. 3,500 and the credit as Rs. 3,050",
+     "An account balance was added wrongly"
+    ],
+    "answer_index": 0,
+    "explanation": "An error of commission affects the right amount on the wrong account, so totals still agree."
+   },
+   {
+    "no": 24,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "The trial balance",
+    "text": "A trial balance is",
+    "options": [
+     "a statement of profit",
+     "a list of ledger balances used to check the arithmetic of double entry",
+     "a record of cash received",
+     "a list of source documents"
+    ],
+    "answer_index": 1,
+    "explanation": "It lists debit and credit balances and tests whether totals agree."
+   },
+   {
+    "no": 25,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Simple final accounts of a sole trader",
+    "text": "Net profit equals gross profit minus",
+    "options": [
+     "drawings",
+     "purchases",
+     "expenses",
+     "cost of sales"
+    ],
+    "answer_index": 2,
+    "explanation": "Expenses such as rent and wages are deducted from gross profit."
+   },
+   {
+    "no": 26,
+    "type": "short",
+    "marks": 2,
+    "topic": "Why we keep accounts and the accounting equation",
+    "text": "Stock worth Rs. 20,000 is bought on credit. State the effect on the accounting equation.",
+    "model_answer": "Assets (stock) increase by Rs. 20,000 and liabilities (creditors) increase by Rs. 20,000. Capital is unchanged.",
+    "explanation": "Both sides of the equation rise by the same amount."
+   },
+   {
+    "no": 27,
+    "type": "short",
+    "marks": 2,
+    "topic": "The cash book and petty cash",
+    "text": "Rs. 12,000 is withdrawn from the bank for use as office cash. State the account debited and the account credited.",
+    "model_answer": "Debit Cash account; credit Bank account (a contra entry in the cash book).",
+    "explanation": "Cash increases and bank decreases."
+   },
+   {
+    "no": 28,
+    "type": "short",
+    "marks": 2,
+    "topic": "The trial balance",
+    "text": "The debit side of a trial balance totals Rs. 256,500 and the credit side totals Rs. 249,300. State the difference and which side is short.",
+    "model_answer": "Difference = 256,500 - 249,300 = Rs. 7,200. The credit side is Rs. 7,200 short (lower).",
+    "explanation": "The side with the smaller total is short."
+   },
+   {
+    "no": 29,
+    "type": "short",
+    "marks": 2,
+    "topic": "The cash book and petty cash",
+    "text": "A petty cashier has an imprest of Rs. 8,000. Payments were Rs. 1,250, Rs. 2,300 and Rs. 950. Find the total spent and the cash left in the box before reimbursement.",
+    "model_answer": "Total spent = 1,250 + 2,300 + 950 = Rs. 4,500. Cash left = 8,000 - 4,500 = Rs. 3,500.",
+    "explanation": "Imprest less payments equals cash on hand."
+   },
+   {
+    "no": 30,
+    "type": "short",
+    "marks": 2,
+    "topic": "Home and foreign trade",
+    "text": "A country's exports in a year were Rs. 18 million and its imports were Rs. 25 million. Calculate the balance of trade.",
+    "model_answer": "Balance of trade = 18 - 25 = Rs. 7 million deficit (imports exceed exports).",
+    "explanation": "Balance of trade = exports minus imports."
+   }
+  ]
+ },
+ "paper2": {
+  "instructions": "Answer any FOUR of the six questions. Each question carries 10 marks (total 40 marks). Show all workings clearly; marks are awarded for method as well as for the final answer. Names of businesses and persons are fictitious.",
+  "answer_n": 4,
+  "questions": [
+   {
+    "no": 1,
+    "marks": 10,
+    "topic": "The trial balance",
+    "text": "Suresh runs a small stationery shop. On 31 March the following balances were taken from his ledger.\nAccount | Rs.\nCash | 18,000\nBank | 42,000\nFurniture | 60,000\nPurchases | 95,000\nSales | 160,000\nRent expense | 12,000\nSalaries | 20,000\nDebtors | 25,000\nCreditors | 17,000\nDrawings | 15,000\nCapital | 110,000",
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "text": "Prepare the trial balance of Suresh as at 31 March.",
+      "model_answer": "Account | Debit (Rs.) | Credit (Rs.)\nCash | 18,000 |\nBank | 42,000 |\nFurniture | 60,000 |\nPurchases | 95,000 |\nSales | | 160,000\nRent expense | 12,000 |\nSalaries | 20,000 |\nDebtors | 25,000 |\nCreditors | | 17,000\nDrawings | 15,000 |\nCapital | | 110,000\nTotal | 287,000 | 287,000\nMarks: accounts correctly listed on the right side 5 (about one mark per two accounts); totals agree 1. Total 6."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "text": "State two errors that a trial balance does not reveal. Give an example of each.",
+      "model_answer": "Any two: error of omission (a sale not entered in any book); error of commission (rent debited to the electricity account); compensating errors (two errors of equal amounts on opposite sides); error of principle (furniture bought debited to the purchases account); reversal of entries. [1 mark each with example]"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "text": "In another trader's books the debit side of the trial balance was Rs. 3,500 short. It was found that wages paid in cash of Rs. 3,500 were credited to the Cash account but not debited to the Wages account. Write the correcting entry.",
+      "model_answer": "Debit Wages account Rs. 3,500. (The credit in the Cash account was already made, so only the missing debit is entered.) [2 marks]"
+     }
+    ]
+   },
+   {
+    "no": 2,
+    "marks": 10,
+    "topic": "The cash book and petty cash",
+    "text": "Kamal keeps a two-column cash book (cash and bank). On 1 March he had cash Rs. 15,000 and a bank balance of Rs. 60,000 (both debit). His transactions were:\n3 March: Cash sales Rs. 24,000.\n5 March: Paid wages in cash Rs. 6,000.\n8 March: Received a cheque for Rs. 20,000 from customer K. Silva and banked it at once.\n12 March: Paid supplier Perera Rs. 18,000 by cheque.\n15 March: Deposited cash Rs. 10,000 into the bank.\n20 March: Withdrew Rs. 5,000 from the bank for use in the office.\n25 March: Paid the electricity bill Rs. 3,500 by cheque.",
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 6,
+      "text": "Write up the two-column cash book for March and balance it.",
+      "model_answer": "Debit side: Cash column | Bank column\nBalance b/d | 15,000 | 60,000\nSales | 24,000 |\nK. Silva | | 20,000\nCash (contra) | | 10,000\nBank (contra) | 5,000 |\nTotal | 44,000 | 90,000\nCredit side: Cash column | Bank column\nWages | 6,000 |\nPerera | | 18,000\nBank (contra) | 10,000 |\nCash (contra) | | 5,000\nElectricity | | 3,500\nBalance c/d | 28,000 | 63,500\nTotal | 44,000 | 90,000\nMarks: opening balances 1; receipts 1.5; payments 1.5; contra entries 1; balances and totals 1. Total 6."
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "text": "Explain what a contra entry is, using an example from the cash book.",
+      "model_answer": "A contra entry is a transaction where both the debit and credit are in the cash book, one in the cash column and the other in the bank column. [1] Example: depositing Rs. 10,000 cash into the bank (debit bank column, credit cash column). [1]"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "text": "State the cash and bank balances on 1 April and the group of assets under which they appear in the statement of financial position.",
+      "model_answer": "Cash Rs. 28,000; Bank Rs. 63,500. [1] Both are current assets. [1]"
+     }
+    ]
+   },
+   {
+    "no": 3,
+    "marks": 10,
+    "topic": "Home and foreign trade",
+    "text": "Lanka Rice Mills sells rice to shops in Sri Lanka and to a buyer in the Maldives. The country also buys wheat flour from abroad.",
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "text": "State three differences between home trade and foreign trade.",
+      "model_answer": "Home trade: within one country; same currency; fewer documents and rules. Foreign trade: between countries; different currencies; customs, shipping and other documents needed. [Any three differences, 1 mark each]"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "text": "In a year Sri Lanka's exports were Rs. 12 million and imports Rs. 15 million (in a small model economy). Calculate the balance of trade and say whether it is a surplus or a deficit.",
+      "model_answer": "Balance of trade = Exports - Imports [1] = 12 - 15 = Rs. (3) million [1] A deficit of Rs. 3 million, because imports are greater than exports. [1]"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "text": "Explain two problems that traders face in foreign trade.",
+      "model_answer": "Any two with explanation, 2 marks each: differences in language and culture; changes in exchange rates; long transport time and cost; customs rules and documents; risk of non-payment by a distant buyer."
+     }
+    ]
+   },
+   {
+    "no": 4,
+    "marks": 10,
+    "topic": "Wholesale, retail and trade documents",
+    "text": "Kalu Traders is a wholesaler. It sold to Mala's Shop: 50 kg of sugar at Rs. 240 per kg, 30 kg of dhal at Rs. 300 per kg and 20 kg of flour at Rs. 200 per kg. A trade discount of 8% was given.",
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "text": "Briefly explain the purpose of the following documents: quotation, purchase order, delivery note and credit note.",
+      "model_answer": "Quotation: the seller's statement of prices and terms for the goods asked about. [1] Purchase order: the buyer's written request to supply goods. [1] Delivery note: sent with the goods; the buyer signs to confirm receipt. [1] Credit note: sent by the seller to reduce the buyer's debt when goods are returned or the invoice was overcharged. [1]"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "text": "Prepare the invoice to Mala's Shop showing the trade discount and the net amount payable.",
+      "model_answer": "Item | Rs.\nSugar 50 kg x 240 | 12,000\nDhal 30 kg x 300 | 9,000\nFlour 20 kg x 200 | 4,000\nTotal list price | 25,000\nLess: trade discount 8% | (2,000)\nNet amount payable | 23,000\nMarks: three item values 1.5; total 0.5; discount 1; net amount 1."
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "text": "Mala returned 5 kg of damaged dhal. Calculate the value of the credit note, allowing for the same 8% trade discount, and the new amount payable.",
+      "model_answer": "Dhal returned: 5 x 300 = 1,500. Less 8% = 120. Credit note value = Rs. 1,380. [1] New amount payable = 23,000 - 1,380 = Rs. 21,620. [1]"
+     }
+    ]
+   },
+   {
+    "no": 5,
+    "marks": 10,
+    "topic": "Why people insure",
+    "text": "Mr. Weerasinghe owns a grocery with stock worth Rs. 800,000. The insurance company charges a premium of Rs. 6 for every Rs. 1,000 insured.",
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "text": "He insures his stock for Rs. 600,000. Calculate the premium.",
+      "model_answer": "Premium = 600,000 / 1,000 x 6 [1] = Rs. 3,600. [1]"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "text": "Suppose instead he insures the stock for its full value of Rs. 800,000, and a fire destroys goods worth Rs. 150,000. How much compensation should he receive? Name the principle.",
+      "model_answer": "Compensation = Rs. 150,000, the actual loss. [2] Principle of indemnity: the insured is paid only for the actual loss and must not make a profit. [1]"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "text": "Explain the principle of insurable interest with an example.",
+      "model_answer": "A person can insure only what he would suffer a financial loss from if it were damaged or lost. [2] Example: Mr. Weerasinghe can insure his own shop but cannot insure a stranger's shop. [1]"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "text": "State two reasons why a business should be insured.",
+      "model_answer": "Any two: to receive compensation and continue business after a loss; to share risk with others; to get peace of mind; some lenders require it. [1 mark each]"
+     }
+    ]
+   },
+   {
+    "no": 6,
+    "marks": 10,
+    "topic": "Customer needs and the marketing mix",
+    "text": "Anusha plans to open a small short-eats stall near a bus stand.",
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "text": "State how she can find out what her customers need. Give two methods.",
+      "model_answer": "She should do simple market research. Any two: talk to bus passengers and shopkeepers; use a short questionnaire; watch what nearby stalls sell and what sells fast; test a small sample. [3 marks: purpose 1, two methods 1 each]"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "text": "Describe one marketing mix decision (product, price, place, promotion) she must make for her stall.",
+      "model_answer": "One decision under each element, 1 mark each: Product - variety, freshness and hygiene of rolls; Price - affordable to commuters and above cost; Place - stall position near the stop; Promotion - sign board, small discount for regular buyers."
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "text": "She makes 100 rolls at an ingredient cost of Rs. 30 each. Other daily costs are Rs. 1,500. She sells all 100 at Rs. 55. Calculate her daily profit.",
+      "model_answer": "Revenue = 100 x 55 = Rs. 5,500. [1] Total cost = (100 x 30) + 1,500 = Rs. 4,500. [1] Profit = 5,500 - 4,500 = Rs. 1,000. [1]"
+     }
+    ]
+   }
+  ]
+ }
+}

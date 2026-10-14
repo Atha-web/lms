@@ -1,0 +1,605 @@
+{
+ "id": "ol-business-accounting-g10-t3",
+ "subject": "ol-business-accounting",
+ "kind": "term",
+ "title": "O/L Business & Accounting - Grade 10 Term 3 model paper",
+ "grade": 10,
+ "term": 3,
+ "year_forecast": null,
+ "duration_minutes": 90,
+ "instructions": "This paper has two parts. Paper I (30 items, 35 marks, about 45 minutes) and Paper II (6 structured questions, answer any 4, 40 marks, about 45 minutes). Total 75 marks. All amounts are in Sri Lankan rupees (Rs.). Names of persons and businesses are fictitious. Questions are original and written for classroom practice; they are not past examination questions.",
+ "blueprint_notes": "Coverage: Grade 10 content only - business basics (needs, wants, factors of production), trade and trade documents, money, banking and insurance, marketing and entrepreneurship basics, business communication, and introductory accounting (accounting equation, source documents, cash book and petty cash, rules of double entry, journal and ledger). Paper I: 25 MCQ (1 mark) and 5 short items (2 marks). Paper II: six 10-mark structured questions, answer any four (two accounting questions and four business-studies questions). These are original practice papers modelled on the general style of O/L papers, not real exam papers; no past-paper wording or figures are used.",
+ "paper1": {
+  "instructions": "Answer all 30 questions. Questions 1-25 are multiple choice: choose the one correct answer from the four options; each carries 1 mark. Questions 26-30 are short-answer or calculation items: write the answer and show brief working; each carries 2 marks (total 35 marks). Calculators may be used.",
+  "questions": [
+   {
+    "no": 1,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Needs, wants, goods and services",
+    "text": "Which of the following is a basic need of a family living in a village?",
+    "options": [
+     "A new smartphone",
+     "Food to eat each day",
+     "A holiday trip abroad",
+     "A gold bracelet"
+    ],
+    "answer_index": 1,
+    "explanation": "Food is needed to live; the other items are wants."
+   },
+   {
+    "no": 2,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Producers, consumers and factors of production",
+    "text": "Which of the following is a factor of production?",
+    "options": [
+     "Discount",
+     "Receipt",
+     "Cheque",
+     "Land"
+    ],
+    "answer_index": 3,
+    "explanation": "The factors of production are land, labour, capital and enterprise."
+   },
+   {
+    "no": 3,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Home and foreign trade",
+    "text": "Sri Lanka sells tea to another country. This activity is called",
+    "options": [
+     "an export",
+     "an import",
+     "home trade",
+     "barter"
+    ],
+    "answer_index": 0,
+    "explanation": "Goods sold to other countries are exports."
+   },
+   {
+    "no": 4,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Wholesale, retail and trade documents",
+    "text": "A retailer mainly",
+    "options": [
+     "buys goods from consumers in large quantities",
+     "grows the goods that are sold",
+     "sells goods in small quantities to final consumers",
+     "gives loans to customers"
+    ],
+    "answer_index": 2,
+    "explanation": "Retailers are the last link in the chain, selling to consumers."
+   },
+   {
+    "no": 5,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Wholesale, retail and trade documents",
+    "text": "Which document shows the goods supplied to a buyer and the amount the buyer must pay?",
+    "options": [
+     "Purchase order",
+     "Quotation",
+     "Receipt",
+     "Invoice"
+    ],
+    "answer_index": 3,
+    "explanation": "The invoice lists goods supplied and the amount due; an order is a request, a quotation is an offer and a receipt is proof of payment."
+   },
+   {
+    "no": 6,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Money and its functions",
+    "text": "Which of the following is a function of money?",
+    "options": [
+     "A medium of exchange",
+     "A raw material",
+     "An insurance cover",
+     "A trade discount"
+    ],
+    "answer_index": 0,
+    "explanation": "Money is accepted in exchange for goods and services."
+   },
+   {
+    "no": 7,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Bank accounts, cheques and digital payments",
+    "text": "Nilmini wants to keep her savings safely, earn interest and withdraw money only now and then. Which account suits her best?",
+    "options": [
+     "Current account",
+     "Loan account",
+     "Savings account",
+     "Insurance policy"
+    ],
+    "answer_index": 2,
+    "explanation": "A savings account earns interest and is meant for saving."
+   },
+   {
+    "no": 8,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Bank accounts, cheques and digital payments",
+    "text": "The person who writes a cheque and orders the bank to pay is called the",
+    "options": [
+     "payee",
+     "drawer",
+     "drawee",
+     "endorser"
+    ],
+    "answer_index": 1,
+    "explanation": "The drawer signs the cheque; the payee receives the money; the drawee is the bank."
+   },
+   {
+    "no": 9,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Why people insure",
+    "text": "Why does a shop owner buy a fire insurance policy?",
+    "options": [
+     "To receive compensation if fire damages the shop",
+     "To make sure a fire never starts",
+     "To earn interest on the premium paid",
+     "To avoid paying for goods bought"
+    ],
+    "answer_index": 0,
+    "explanation": "Insurance does not stop the loss; it pays compensation for it."
+   },
+   {
+    "no": 10,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Customer needs and the marketing mix",
+    "text": "Deciding the selling price of a product belongs to which element of the marketing mix?",
+    "options": [
+     "Place",
+     "Promotion",
+     "Price",
+     "Product"
+    ],
+    "answer_index": 2,
+    "explanation": "Price is one of the four Ps."
+   },
+   {
+    "no": 11,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "The entrepreneur and a simple business idea",
+    "text": "Which statement describes an entrepreneur?",
+    "options": [
+     "A person who works for a fixed salary only",
+     "A person who starts a business, organises resources and bears the risk",
+     "A person who only buys goods for the home",
+     "A person who keeps a bank's records"
+    ],
+    "answer_index": 1,
+    "explanation": "The entrepreneur takes the risk of starting and running a business."
+   },
+   {
+    "no": 12,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Business communication and ICT in business",
+    "text": "Which of the following is an example of written communication?",
+    "options": [
+     "A telephone call",
+     "A face-to-face talk",
+     "A radio announcement",
+     "A letter"
+    ],
+    "answer_index": 3,
+    "explanation": "Letters are written; the others are spoken."
+   },
+   {
+    "no": 13,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Why we keep accounts and the accounting equation",
+    "text": "In the accounting equation, Assets = Liabilities + ?",
+    "options": [
+     "Sales",
+     "Purchases",
+     "Capital",
+     "Discount"
+    ],
+    "answer_index": 2,
+    "explanation": "Assets = Liabilities + Capital (owner's equity)."
+   },
+   {
+    "no": 14,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Why we keep accounts and the accounting equation",
+    "text": "A trader has total assets of Rs. 90,000 and liabilities of Rs. 35,000. What is the capital?",
+    "options": [
+     "Rs. 125,000",
+     "Rs. 55,000",
+     "Rs. 35,000",
+     "Rs. 90,000"
+    ],
+    "answer_index": 1,
+    "explanation": "Capital = 90,000 - 35,000 = 55,000."
+   },
+   {
+    "no": 15,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Assets, liabilities and capital",
+    "text": "Which of the following is a liability of a trader?",
+    "options": [
+     "Money owed by a customer for goods sold on credit",
+     "Cash in the cash box",
+     "Furniture in the shop",
+     "Money owed to a supplier for goods bought on credit"
+    ],
+    "answer_index": 3,
+    "explanation": "A liability is an amount the business owes to others."
+   },
+   {
+    "no": 16,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Source documents",
+    "text": "Which source document is given to a customer who pays cash?",
+    "options": [
+     "Receipt",
+     "Purchase order",
+     "Quotation",
+     "Delivery note"
+    ],
+    "answer_index": 0,
+    "explanation": "A receipt is proof that money was received."
+   },
+   {
+    "no": 17,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "The cash book and petty cash",
+    "text": "A cash book is used to record",
+    "options": [
+     "all credit sales only",
+     "all receipts and payments of cash and bank",
+     "only the assets bought",
+     "only the expenses of the year"
+    ],
+    "answer_index": 1,
+    "explanation": "The cash book is a book of original entry for cash and bank."
+   },
+   {
+    "no": 18,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "The cash book and petty cash",
+    "text": "Under the imprest system, the petty cashier begins each period with",
+    "options": [
+     "a fixed amount of money",
+     "no money at all",
+     "whatever amount is left over",
+     "an amount equal to sales"
+    ],
+    "answer_index": 0,
+    "explanation": "The imprest is a fixed float, topped up to the same amount."
+   },
+   {
+    "no": 19,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "The rules of double entry",
+    "text": "When a business receives cash, the Cash account is",
+    "options": [
+     "credited",
+     "closed",
+     "left unchanged",
+     "debited"
+    ],
+    "answer_index": 3,
+    "explanation": "Cash is an asset; an increase in an asset is a debit."
+   },
+   {
+    "no": 20,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "The rules of double entry",
+    "text": "Goods are bought on credit from Perera. Which entry is correct?",
+    "options": [
+     "Debit Perera, Credit Purchases",
+     "Debit Cash, Credit Purchases",
+     "Debit Purchases, Credit Perera",
+     "Debit Purchases, Credit Cash"
+    ],
+    "answer_index": 2,
+    "explanation": "Purchases is an expense (debit); Perera becomes a creditor (credit)."
+   },
+   {
+    "no": 21,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "The journal and the ledger",
+    "text": "The book in which transactions are first recorded in date order with debit and credit entries and a narration is the",
+    "options": [
+     "ledger",
+     "trial balance",
+     "bank statement",
+     "journal"
+    ],
+    "answer_index": 3,
+    "explanation": "The journal is a book of original entry with narration."
+   },
+   {
+    "no": 22,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "The journal and the ledger",
+    "text": "A ledger account has debit entries of Rs. 50,000 and credit entries of Rs. 32,000. The balance is",
+    "options": [
+     "Rs. 18,000 credit",
+     "Rs. 82,000 debit",
+     "Rs. 18,000 debit",
+     "Rs. 32,000 credit"
+    ],
+    "answer_index": 2,
+    "explanation": "50,000 - 32,000 = 18,000 on the larger (debit) side."
+   },
+   {
+    "no": 23,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Home and foreign trade",
+    "text": "Which is an advantage of foreign trade for a country?",
+    "options": [
+     "It can obtain goods it cannot produce itself",
+     "It removes the need for money",
+     "It makes everyone consume the same goods",
+     "It stops all competition"
+    ],
+    "answer_index": 0,
+    "explanation": "Countries import what they cannot produce or produce cheaply."
+   },
+   {
+    "no": 24,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Bank accounts, cheques and digital payments",
+    "text": "Which is a safe practice when using internet banking?",
+    "options": [
+     "Share the PIN with friends",
+     "Keep the password secret and log out after use",
+     "Write the PIN on the card",
+     "Use one simple password everywhere"
+    ],
+    "answer_index": 1,
+    "explanation": "Passwords and PINs must be kept private."
+   },
+   {
+    "no": 25,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Customer needs and the marketing mix",
+    "text": "A shop gives a free pen with every notebook pack to attract buyers. This is mainly",
+    "options": [
+     "distribution",
+     "costing",
+     "promotion",
+     "banking"
+    ],
+    "answer_index": 2,
+    "explanation": "Gifts and offers are promotion methods."
+   },
+   {
+    "no": 26,
+    "type": "short",
+    "marks": 2,
+    "topic": "Why we keep accounts and the accounting equation",
+    "text": "A trader's assets are Rs. 240,000 and his capital is Rs. 175,000. Find the liabilities.",
+    "model_answer": "Liabilities = Assets - Capital = 240,000 - 175,000 = Rs. 65,000.",
+    "explanation": "Rearrange A = L + C."
+   },
+   {
+    "no": 27,
+    "type": "short",
+    "marks": 2,
+    "topic": "The rules of double entry",
+    "text": "The owner pays Rs. 5,000 rent in cash. State the account debited and the account credited.",
+    "model_answer": "Debit Rent account; credit Cash account.",
+    "explanation": "Rent is an expense (debit); cash, an asset, decreases (credit)."
+   },
+   {
+    "no": 28,
+    "type": "short",
+    "marks": 2,
+    "topic": "The cash book and petty cash",
+    "text": "The cash book shows an opening cash balance of Rs. 12,000. Cash sales received were Rs. 8,500 and expenses paid in cash were Rs. 3,200. Find the closing cash balance.",
+    "model_answer": "12,000 + 8,500 - 3,200 = Rs. 17,300 (debit balance).",
+    "explanation": "Opening balance plus receipts less payments."
+   },
+   {
+    "no": 29,
+    "type": "short",
+    "marks": 2,
+    "topic": "The journal and the ledger",
+    "text": "Write the journal entry for goods bought on credit from Nimal for Rs. 7,500.",
+    "model_answer": "Debit Purchases Rs. 7,500; Credit Nimal Rs. 7,500 (narration: goods bought on credit from Nimal).",
+    "explanation": "Purchases increases; Nimal becomes a creditor."
+   },
+   {
+    "no": 30,
+    "type": "short",
+    "marks": 2,
+    "topic": "Wholesale, retail and trade documents",
+    "text": "The list price of goods is Rs. 20,000 and a trade discount of 15% is given. How much must the buyer pay?",
+    "model_answer": "Trade discount = 15% of 20,000 = Rs. 3,000. Amount payable = 20,000 - 3,000 = Rs. 17,000.",
+    "explanation": "Trade discount is deducted from the list price on the invoice."
+   }
+  ]
+ },
+ "paper2": {
+  "instructions": "Answer any FOUR of the six questions. Each question carries 10 marks (total 40 marks). Show all workings clearly; marks are awarded for method as well as for the final answer. Names of businesses and persons are fictitious.",
+  "answer_n": 4,
+  "questions": [
+   {
+    "no": 1,
+    "marks": 10,
+    "topic": "The journal and the ledger",
+    "text": "Nimal started a small shop. His transactions in the first week of June were:\n1 June: Started the business with cash Rs. 80,000 and furniture Rs. 20,000.\n2 June: Bought goods on credit from Silva Rs. 30,000.\n3 June: Sold goods for cash Rs. 18,000.\n4 June: Paid shop rent in cash Rs. 4,000.\n5 June: Paid Silva Rs. 12,000 in cash.",
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "text": "Write the journal entries (with narrations) for the transactions of 1 June and 2 June.",
+      "model_answer": "1 June: Debit Cash 80,000; Debit Furniture 20,000; Credit Capital 100,000 (narration: business started with cash and furniture). [2 marks]\n2 June: Debit Purchases 30,000; Credit Silva 30,000 (narration: goods bought on credit from Silva). [2 marks]"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "text": "Show the Cash account and Silva's account after posting all five transactions, and balance them.",
+      "model_answer": "Cash account: Debit side: Capital 80,000; Sales 18,000 = 98,000. Credit side: Rent 4,000; Silva 12,000 = 16,000. Balance c/d 82,000 (debit). [2 marks]\nSilva's account: Debit side: Cash 12,000. Credit side: Purchases 30,000. Balance c/d 18,000 (credit). [2 marks]"
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "text": "State the closing balances of the two accounts and say what Silva's balance means to Nimal.",
+      "model_answer": "Cash Rs. 82,000 debit (an asset). Silva Rs. 18,000 credit. Nimal still owes Rs. 18,000 to Silva, so it is a liability (creditor). [2 marks]"
+     }
+    ]
+   },
+   {
+    "no": 2,
+    "marks": 10,
+    "topic": "The cash book and petty cash",
+    "text": "A school uses the imprest system for its petty cash. The imprest is Rs. 5,000. During September the petty cashier paid: tea for visitors Rs. 450; postage Rs. 600; bus fares Rs. 750; stationery Rs. 1,200; cleaning materials Rs. 400.",
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 2,
+      "text": "Explain the imprest system of petty cash.",
+      "model_answer": "A fixed sum (the imprest, Rs. 5,000) is given to the petty cashier at the start. [1 mark] At the end of the period, the exact amount spent is paid back to restore the imprest. [1 mark]"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "text": "Calculate the total amount spent and the cash that should remain in the petty cash box before it is topped up.",
+      "model_answer": "Total spent = 450 + 600 + 750 + 1,200 + 400 = Rs. 3,400. [2 marks]\nCash remaining = 5,000 - 3,400 = Rs. 1,600. [1 mark]"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "text": "Prepare a summary of the payments and state the amount to be reimbursed.",
+      "model_answer": "Expense | Rs.\nTea | 450\nPostage | 600\nBus fares | 750\nStationery | 1,200\nCleaning | 400\nTotal | 3,400\nAmount to be reimbursed = Rs. 3,400 so that the box again holds Rs. 5,000. [Summary 2 marks, reimbursement 1 mark]"
+     },
+     {
+      "label": "(d)",
+      "marks": 2,
+      "text": "State two advantages of using a petty cash system.",
+      "model_answer": "Any two: small payments are handled by one person without disturbing the main cashier; the main cash book is not filled with small items; the fixed float makes control and checking easy; expenses are analysed under headings. [1 mark each]"
+     }
+    ]
+   },
+   {
+    "no": 3,
+    "marks": 10,
+    "topic": "Wholesale, retail and trade documents",
+    "text": "Lanka Wholesale sold goods to Kamala's retail shop. The goods were 40 packets of biscuits at Rs. 120 each and 25 bottles of coconut oil at Rs. 480 each. A trade discount of 10% was allowed.",
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "text": "Name three documents, in the correct order, that pass between the shop and the wholesaler from the time the shop asks for prices until the goods arrive.",
+      "model_answer": "1. Quotation (from the wholesaler, giving prices). 2. Purchase order (from the shop). 3. Delivery note (or invoice) sent with the goods. [1 mark each, in correct order]"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "text": "Prepare the invoice of Lanka Wholesale, showing the trade discount and the net amount payable.",
+      "model_answer": "Item | Rs.\nBiscuits 40 x 120 | 4,800\nCoconut oil 25 x 480 | 12,000\nTotal list price | 16,800\nLess: trade discount 10% | (1,680)\nNet amount payable | 15,120\nMarks: item values 2; total 1; discount and net amount 1."
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "text": "Explain two services that a wholesaler gives to retailers.",
+      "model_answer": "Any two with explanation: sells goods in smaller lots than the factory; gives goods on credit; stores goods so retailers need not hold large stocks; supplies goods of many makers in one place; gives market information. [1.5 marks each]"
+     }
+    ]
+   },
+   {
+    "no": 4,
+    "marks": 10,
+    "topic": "Bank accounts, cheques and digital payments",
+    "text": "Mr. Ranjan runs a hardware shop and wants to use the bank for his business.",
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "text": "State three differences between a savings account and a current account.",
+      "model_answer": "Savings account: used mainly to save; interest is earned; cheque use is limited. Current account: used for daily business payments; usually no interest; many cheques can be written and an overdraft may be given. [Any three differences, 1 mark each]"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "text": "What is a crossed cheque? State one benefit of crossing a cheque.",
+      "model_answer": "A cheque with two parallel lines across the face; it can be paid only into a bank account and not in cash over the counter. [2 marks] Benefit: if it is lost or stolen, a thief cannot easily get cash for it. [1 mark]"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "text": "Name two digital payment methods a customer may use at his shop. State one risk and one safety tip.",
+      "model_answer": "Any two: debit or credit card, mobile banking or app payment, QR code payment, online bank transfer. [2 marks] Risk: fraud or stolen passwords/PINs. [1 mark] Tip: never share the PIN or OTP and use only trusted apps. [1 mark]"
+     }
+    ]
+   },
+   {
+    "no": 5,
+    "marks": 10,
+    "topic": "Why people insure",
+    "text": "Mrs. Devi owns a bakery. She is thinking about insuring her building and stock.",
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "text": "Define the terms: insurance, premium, insured and insurer.",
+      "model_answer": "Insurance: an agreement in which a company promises to pay compensation for a loss in return for a payment. [1] Premium: the amount paid for the insurance. [1] Insured: the person who buys the insurance (Mrs. Devi). [1] Insurer: the company that gives the insurance. [1]"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "text": "Explain how insurance shares risk among many people.",
+      "model_answer": "Many people pay small premiums into a common fund. [1] Only a few suffer a loss in a given year. [1] The fund is used to pay compensation to those few, so the loss of one is shared by all. [1]"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "text": "Name two types of insurance a bakery owner might buy and give one example of a loss each would cover.",
+      "model_answer": "Fire insurance: the building and ovens damaged by fire. [1.5] Accident or goods-in-transit insurance for the delivery van: damage to the van or goods on the road (other valid types accepted). [1.5]"
+     }
+    ]
+   },
+   {
+    "no": 6,
+    "marks": 10,
+    "topic": "Customer needs and the marketing mix",
+    "text": "Sunil wants to start a small fruit-juice stall near a school gate.",
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "text": "Name the four elements of the marketing mix and give an example decision for Sunil's stall for each.",
+      "model_answer": "Product: kinds of juice and cup size. [1] Price: Rs. 60 per cup so students can afford it. [1] Place: next to the school gate where students pass. [1] Promotion: a colourful sign or a free sample day. [1] (accept sensible examples)"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "text": "State three qualities of a successful entrepreneur.",
+      "model_answer": "Any three: hard working, willing to take risks, creative, honest, good at making decisions, good with customers, determined. [1 mark each]"
+     },
+     {
+      "label": "(c)",
+      "marks": 3,
+      "text": "Identify one customer need that Sunil's stall meets and list two things he must obtain before he starts.",
+      "model_answer": "Need: cold, healthy refreshment at a low price. [1] Two items: money (capital), fruit/ingredients, table, cups, blender, permission to trade (any two). [2]"
+     }
+    ]
+   }
+  ]
+ }
+}

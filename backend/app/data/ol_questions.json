@@ -1,0 +1,2793 @@
+{
+ "ol-business-accounting": [
+  {
+   "topic": "Needs, wants, goods and services",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Which of the following is a need for a family in a village?",
+    "options": [
+     "A new smartphone",
+     "A gold necklace",
+     "Clean drinking water",
+     "A cinema ticket"
+    ],
+    "answer": 2,
+    "explanation": "Water is necessary for life, so it is a need. The others are wants because people can live without them."
+   }
+  },
+  {
+   "topic": "Needs, wants, goods and services",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Which of the following is a service?",
+    "options": [
+     "A haircut given by a barber",
+     "A bag of rice",
+     "A school desk",
+     "A bicycle"
+    ],
+    "answer": 0,
+    "explanation": "A haircut is an activity done for you and nothing physical is left to keep, so it is a service. The others are physical goods."
+   }
+  },
+  {
+   "topic": "Needs, wants, goods and services",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "A refrigerator, a television and a motorbike last for many years. What are such goods called?",
+    "options": [
+     "Services",
+     "Perishable goods",
+     "Free goods",
+     "Durable goods"
+    ],
+    "answer": 3,
+    "explanation": "Goods that last a long time and can be used again and again are durable goods."
+   }
+  },
+  {
+   "topic": "Needs, wants, goods and services",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "Ruwan wants a bicycle, but his family has money only for food and school books. This situation shows that",
+    "options": [
+     "wants are not important",
+     "resources are limited, so choices must be made",
+     "food is a service",
+     "bicycles are free goods"
+    ],
+    "answer": 1,
+    "explanation": "People have unlimited wants but limited money, so they must choose and satisfy the most important needs first."
+   }
+  },
+  {
+   "topic": "Needs, wants, goods and services",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "Which pair contains only goods?",
+    "options": [
+     "A bus journey and rice",
+     "Teaching and a haircut",
+     "Banking and a pen",
+     "Rice and a pen"
+    ],
+    "answer": 3,
+    "explanation": "Rice and a pen are physical things you can touch. A bus journey, teaching, a haircut and banking are services."
+   }
+  },
+  {
+   "topic": "Needs, wants, goods and services",
+   "paper": "I",
+   "type": "true_false",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Needs are things a person must have in order to live, such as food and shelter.",
+    "answer": true,
+    "explanation": "Food and shelter are necessary for survival, so they are needs."
+   }
+  },
+  {
+   "topic": "Needs, wants, goods and services",
+   "paper": "I",
+   "type": "true_false",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "A service can be made in advance, stored in a warehouse and sold later like rice.",
+    "answer": false,
+    "explanation": "Services such as a bus ride or a haircut are produced and used at the same time and cannot be stored."
+   }
+  },
+  {
+   "topic": "Needs, wants, goods and services",
+   "paper": "I",
+   "type": "fill_blank",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Things people must have to live, such as food and shelter, are called ______.",
+    "answers": [
+     "needs",
+     "need",
+     "basic needs"
+    ],
+    "explanation": "Food and shelter are necessary for life, so they are called needs."
+   }
+  },
+  {
+   "topic": "Producers, consumers and factors of production",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "What is the payment made to workers for their work called?",
+    "options": [
+     "Wages",
+     "Rent",
+     "Interest",
+     "Profit"
+    ],
+    "answer": 0,
+    "explanation": "Wages (or salary) are the reward for labour. Rent is for land, interest is for capital and profit is for the entrepreneur."
+   }
+  },
+  {
+   "topic": "Producers, consumers and factors of production",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "A farmer pays Rs. 5,000 a month to use another person's field. This payment is called",
+    "options": [
+     "wages",
+     "rent",
+     "interest",
+     "profit"
+    ],
+    "answer": 1,
+    "explanation": "Rent is the reward paid for the use of land."
+   }
+  },
+  {
+   "topic": "Producers, consumers and factors of production",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "A person who buys goods to use them and not to sell again is a",
+    "options": [
+     "wholesaler",
+     "producer",
+     "consumer",
+     "importer"
+    ],
+    "answer": 2,
+    "explanation": "A consumer uses goods or services to satisfy his or her own needs."
+   }
+  },
+  {
+   "topic": "Producers, consumers and factors of production",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "A tractor used to plough a paddy field belongs to which factor of production?",
+    "options": [
+     "Land",
+     "Labour",
+     "Capital",
+     "Entrepreneurship"
+    ],
+    "answer": 2,
+    "explanation": "Machines and tools used to produce other goods are capital."
+   }
+  },
+  {
+   "topic": "Producers, consumers and factors of production",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 3,
+   "marks": 2,
+   "content": {
+    "text": "Which factor of production organises the other factors and takes the risk of the business?",
+    "options": [
+     "Entrepreneurship",
+     "Labour",
+     "Capital",
+     "Land"
+    ],
+    "answer": 0,
+    "explanation": "The entrepreneur brings land, labour and capital together and bears the risk of loss."
+   }
+  },
+  {
+   "topic": "Producers, consumers and factors of production",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 3,
+   "marks": 2,
+   "content": {
+    "text": "Sunil pays a worker Rs. 1,200 a day, rents a shed for Rs. 8,000 a month and pays interest on a bank loan of Rs. 100,000. Which payment is a reward for capital?",
+    "options": [
+     "The rent for the shed",
+     "The daily payment to the worker",
+     "The money Sunil keeps as his own gain",
+     "The interest on the bank loan"
+    ],
+    "answer": 3,
+    "explanation": "Interest is the reward for capital (borrowed money). The worker's pay is wages, the shed rent is for land or buildings, and Sunil's own gain is profit."
+   }
+  },
+  {
+   "topic": "Producers, consumers and factors of production",
+   "paper": "I",
+   "type": "true_false",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Profit is the reward of the entrepreneur.",
+    "answer": true,
+    "explanation": "The entrepreneur takes the risk of the business, and profit is the reward for taking that risk."
+   }
+  },
+  {
+   "topic": "Producers, consumers and factors of production",
+   "paper": "I",
+   "type": "true_false",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "A fisherman who catches fish is a producer.",
+    "answer": true,
+    "explanation": "Anyone who makes goods or provides services for others is a producer, and catching fish produces goods."
+   }
+  },
+  {
+   "topic": "Producers, consumers and factors of production",
+   "paper": "I",
+   "type": "fill_blank",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "The person who combines the factors of production and bears the risk is the ______.",
+    "answers": [
+     "entrepreneur"
+    ],
+    "explanation": "The entrepreneur organises land, labour and capital and bears the risk."
+   }
+  },
+  {
+   "topic": "Home and foreign trade",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "When a Sri Lankan company sells tea to another country, this is called",
+    "options": [
+     "importing",
+     "exporting",
+     "retailing",
+     "banking"
+    ],
+    "answer": 1,
+    "explanation": "Selling goods to other countries is exporting."
+   }
+  },
+  {
+   "topic": "Home and foreign trade",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "A Sri Lankan bakery buys wheat flour from another country. This is an example of",
+    "options": [
+     "export",
+     "home trade",
+     "barter within the village",
+     "import"
+    ],
+    "answer": 3,
+    "explanation": "Buying goods from another country is importing."
+   }
+  },
+  {
+   "topic": "Home and foreign trade",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 3,
+   "marks": 2,
+   "content": {
+    "text": "Why do countries trade with each other?",
+    "options": [
+     "No country can produce everything it needs at a low cost",
+     "Every country makes exactly the same goods",
+     "Trading is the only way to make money",
+     "Countries never have enough people"
+    ],
+    "answer": 0,
+    "explanation": "Countries have different resources and skills, so they buy what they cannot produce or what is cheaper to buy."
+   }
+  },
+  {
+   "topic": "Home and foreign trade",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "A country has a favourable balance of trade when",
+    "options": [
+     "the value of its imports is more than the value of its exports",
+     "the value of its exports is more than the value of its imports",
+     "it has no trade at all",
+     "it only trades inside the country"
+    ],
+    "answer": 1,
+    "explanation": "Exports greater than imports gives a surplus (favourable) balance of trade."
+   }
+  },
+  {
+   "topic": "Home and foreign trade",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 3,
+   "marks": 2,
+   "content": {
+    "text": "Which problem is more common in foreign trade than in home trade?",
+    "options": [
+     "Customers cannot be found at all",
+     "No transport is needed",
+     "Different currencies and exchange rates",
+     "Goods never pay any tax"
+    ],
+    "answer": 2,
+    "explanation": "Foreign trade involves different currencies, longer distances and customs rules."
+   }
+  },
+  {
+   "topic": "Home and foreign trade",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 3,
+   "marks": 2,
+   "content": {
+    "text": "Entrepot trade means",
+    "options": [
+     "selling goods only inside a village",
+     "making goods from raw materials",
+     "importing goods in order to export them again",
+     "buying goods on credit from a shop"
+    ],
+    "answer": 2,
+    "explanation": "In entrepot trade a country imports goods and then re-exports them, often after sorting or packing."
+   }
+  },
+  {
+   "topic": "Home and foreign trade",
+   "paper": "I",
+   "type": "true_false",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Exporting goods earns foreign money for a country.",
+    "answer": true,
+    "explanation": "Buyers in other countries pay in foreign currency, so exports bring foreign money in."
+   }
+  },
+  {
+   "topic": "Home and foreign trade",
+   "paper": "I",
+   "type": "true_false",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "Home trade means goods crossing the borders of the country.",
+    "answer": false,
+    "explanation": "Home trade is trade inside one country; trade across borders is foreign trade."
+   }
+  },
+  {
+   "topic": "Home and foreign trade",
+   "paper": "I",
+   "type": "fill_blank",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Goods bought from other countries are called ______.",
+    "answers": [
+     "imports",
+     "import"
+    ],
+    "explanation": "Goods brought in from abroad are imports."
+   }
+  },
+  {
+   "topic": "Home and foreign trade",
+   "paper": "I",
+   "type": "numeric",
+   "difficulty": 2,
+   "marks": 2,
+   "content": {
+    "text": "A country exports goods worth Rs. 900 million and imports goods worth Rs. 1,150 million. What is the trade deficit in Rs. million?",
+    "answer": 250,
+    "tolerance": 0.01,
+    "explanation": "Deficit = Imports - Exports = 1,150 - 900 = 250 million."
+   }
+  },
+  {
+   "topic": "Wholesale, retail and trade documents",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "A wholesaler normally sells goods to",
+    "options": [
+     "retailers",
+     "farmers only",
+     "foreign governments only",
+     "no one except the producer"
+    ],
+    "answer": 0,
+    "explanation": "Wholesalers buy in large quantities from producers and sell to retailers."
+   }
+  },
+  {
+   "topic": "Wholesale, retail and trade documents",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Which document does a buyer send to a seller to ask for goods?",
+    "options": [
+     "Invoice",
+     "Receipt",
+     "Credit note",
+     "Purchase order"
+    ],
+    "answer": 3,
+    "explanation": "The buyer sends a purchase order; the seller replies with an invoice."
+   }
+  },
+  {
+   "topic": "Wholesale, retail and trade documents",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 3,
+   "marks": 2,
+   "content": {
+    "text": "Kamala returns damaged goods to a supplier. The supplier reduces the amount she owes and sends her a",
+    "options": [
+     "quotation",
+     "credit note",
+     "purchase order",
+     "bank statement"
+    ],
+    "answer": 1,
+    "explanation": "A credit note shows a reduction in the amount owed by the buyer."
+   }
+  },
+  {
+   "topic": "Wholesale, retail and trade documents",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "A shop owner asks a supplier for the price of 100 school bags. The supplier replies with a document stating the price. This document is a",
+    "options": [
+     "receipt",
+     "credit note",
+     "cheque",
+     "quotation"
+    ],
+    "answer": 3,
+    "explanation": "A quotation states the price and terms at which a seller is willing to supply goods."
+   }
+  },
+  {
+   "topic": "Wholesale, retail and trade documents",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "Which is a service given by a retailer?",
+    "options": [
+     "Breaking large bulk quantities into small quantities for consumers",
+     "Making goods from raw materials",
+     "Importing goods in container loads",
+     "Printing banknotes"
+    ],
+    "answer": 0,
+    "explanation": "Retailers buy in bulk and sell in small amounts that suit consumers."
+   }
+  },
+  {
+   "topic": "Wholesale, retail and trade documents",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 3,
+   "marks": 2,
+   "content": {
+    "text": "A trade discount is",
+    "options": [
+     "a reduction allowed for paying within a short time",
+     "a reduction from the list price allowed to a trader who buys for resale",
+     "an extra charge for delivery",
+     "money paid to the bank"
+    ],
+    "answer": 1,
+    "explanation": "Trade discount is deducted from the list price on the invoice. A discount for early payment is a cash discount."
+   }
+  },
+  {
+   "topic": "Wholesale, retail and trade documents",
+   "paper": "I",
+   "type": "true_false",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "A receipt is evidence that money has been received.",
+    "answer": true,
+    "explanation": "A receipt is given to a payer as proof of the payment received."
+   }
+  },
+  {
+   "topic": "Wholesale, retail and trade documents",
+   "paper": "I",
+   "type": "true_false",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "A cash discount is given to encourage the buyer to pay quickly.",
+    "answer": true,
+    "explanation": "A cash discount rewards early payment."
+   }
+  },
+  {
+   "topic": "Wholesale, retail and trade documents",
+   "paper": "I",
+   "type": "fill_blank",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "The document sent by a seller that lists the goods supplied and the amount to be paid is an ______.",
+    "answers": [
+     "invoice",
+     "sales invoice"
+    ],
+    "explanation": "An invoice lists goods, prices and the amount due."
+   }
+  },
+  {
+   "topic": "Wholesale, retail and trade documents",
+   "paper": "I",
+   "type": "numeric",
+   "difficulty": 1,
+   "marks": 2,
+   "content": {
+    "text": "The list price of goods is Rs. 20,000 and a trade discount of 15% is allowed. What is the amount payable on the invoice (Rs.)?",
+    "answer": 17000,
+    "tolerance": 0.01,
+    "explanation": "Discount = 20,000 x 15% = 3,000. Amount payable = 20,000 - 3,000 = 17,000."
+   }
+  },
+  {
+   "topic": "Wholesale, retail and trade documents",
+   "paper": "I",
+   "type": "numeric",
+   "difficulty": 2,
+   "marks": 2,
+   "content": {
+    "text": "A shop buys a packet of tea for Rs. 240 and sells it for Rs. 300. What is the mark-up as a percentage of cost?",
+    "answer": 25,
+    "tolerance": 0.01,
+    "explanation": "Profit = 300 - 240 = 60. Mark-up = 60 / 240 x 100 = 25%."
+   }
+  },
+  {
+   "topic": "Money and its functions",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "In barter a farmer with rice must find someone who wants rice and also has what he needs. Money solves this problem because it is a",
+    "options": [
+     "form of barter",
+     "kind of service",
+     "medium of exchange",
+     "free good"
+    ],
+    "answer": 2,
+    "explanation": "Money is accepted by everyone in return for goods, so one does not need a matching partner."
+   }
+  },
+  {
+   "topic": "Money and its functions",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "A shopkeeper puts price tags in rupees on all goods. Which function of money is this?",
+    "options": [
+     "Standard of deferred payment",
+     "Store of value",
+     "Measure of value (unit of account)",
+     "Means of production"
+    ],
+    "answer": 2,
+    "explanation": "Prices in rupees let us compare the value of different goods, so money is a measure of value."
+   }
+  },
+  {
+   "topic": "Money and its functions",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Nimali saves Rs. 500 every month so that she can buy a school bag next year. Which function of money does this show?",
+    "options": [
+     "Store of value",
+     "Barter",
+     "Measure of value",
+     "Production"
+    ],
+    "answer": 0,
+    "explanation": "Money can be kept and used later, so it stores value."
+   }
+  },
+  {
+   "topic": "Money and its functions",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 3,
+   "marks": 2,
+   "content": {
+    "text": "Which is a quality of good money?",
+    "options": [
+     "It is bulky and heavy",
+     "It is easy to copy",
+     "It spoils quickly",
+     "It is durable and generally acceptable"
+    ],
+    "answer": 3,
+    "explanation": "Money should last, be accepted by everyone and be hard to copy."
+   }
+  },
+  {
+   "topic": "Money and its functions",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Barter means",
+    "options": [
+     "buying goods with a cheque",
+     "exchanging goods for goods without using money",
+     "borrowing from a bank",
+     "paying with a mobile phone"
+    ],
+    "answer": 1,
+    "explanation": "In barter, goods are exchanged directly for other goods."
+   }
+  },
+  {
+   "topic": "Money and its functions",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 3,
+   "marks": 2,
+   "content": {
+    "text": "Sampath borrows Rs. 10,000 to be repaid after six months. Which function of money makes such loans easy?",
+    "options": [
+     "Medium of exchange only",
+     "Barter",
+     "Factor of production",
+     "Standard of deferred payment"
+    ],
+    "answer": 3,
+    "explanation": "Money is accepted as the unit in which debts are fixed and repaid later, so it is a standard of deferred payment."
+   }
+  },
+  {
+   "topic": "Money and its functions",
+   "paper": "I",
+   "type": "true_false",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "In Sri Lanka, bank notes are issued by the Central Bank.",
+    "answer": true,
+    "explanation": "The Central Bank of Sri Lanka issues the currency notes."
+   }
+  },
+  {
+   "topic": "Money and its functions",
+   "paper": "I",
+   "type": "fill_blank",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Exchanging goods for goods without using money is called ______.",
+    "answers": [
+     "barter"
+    ],
+    "explanation": "That system is called barter."
+   }
+  },
+  {
+   "topic": "Money and its functions",
+   "paper": "I",
+   "type": "numeric",
+   "difficulty": 2,
+   "marks": 2,
+   "content": {
+    "text": "Nuwan deposits Rs. 40,000 in a fixed deposit at 8% simple interest per year. How much interest (Rs.) does he earn in 2 years?",
+    "answer": 6400,
+    "tolerance": 0.01,
+    "explanation": "Interest = Principal x Rate x Time = 40,000 x 8/100 x 2 = 6,400."
+   }
+  },
+  {
+   "topic": "Bank accounts, cheques and digital payments",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "A trader writes many cheques every day for business payments. Which account suits him best?",
+    "options": [
+     "Current account",
+     "Fixed deposit account",
+     "Children's savings account",
+     "Loan account"
+    ],
+    "answer": 0,
+    "explanation": "A current account is designed for frequent deposits and cheque payments."
+   }
+  },
+  {
+   "topic": "Bank accounts, cheques and digital payments",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 3,
+   "marks": 2,
+   "content": {
+    "text": "What is a fixed deposit account?",
+    "options": [
+     "An account that gives no interest",
+     "Money kept in the bank for an agreed period at a higher interest rate",
+     "An account used only for cheques",
+     "A loan given to a customer"
+    ],
+    "answer": 1,
+    "explanation": "The money is locked for a fixed time, and the bank pays higher interest in return."
+   }
+  },
+  {
+   "topic": "Bank accounts, cheques and digital payments",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Who is the drawer of a cheque?",
+    "options": [
+     "The person who receives the money",
+     "The bank manager",
+     "The person who writes and signs the cheque",
+     "The person who prints the cheque book"
+    ],
+    "answer": 2,
+    "explanation": "The drawer is the account holder who signs the cheque to pay someone."
+   }
+  },
+  {
+   "topic": "Bank accounts, cheques and digital payments",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "What does a crossing (two parallel lines) on a cheque mean?",
+    "options": [
+     "Anyone can cash it at the counter",
+     "The cheque is cancelled",
+     "The money can only be paid into a bank account",
+     "The cheque has no signature"
+    ],
+    "answer": 2,
+    "explanation": "A crossed cheque must be deposited to an account, which makes it safer."
+   }
+  },
+  {
+   "topic": "Bank accounts, cheques and digital payments",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 3,
+   "marks": 2,
+   "content": {
+    "text": "A bank returns a cheque unpaid because the drawer's account does not have enough money. The cheque is said to be",
+    "options": [
+     "dishonoured",
+     "crossed",
+     "endorsed",
+     "cancelled by the payee"
+    ],
+    "answer": 0,
+    "explanation": "A cheque that the bank refuses to pay is dishonoured."
+   }
+  },
+  {
+   "topic": "Bank accounts, cheques and digital payments",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Which of these is a digital payment method?",
+    "options": [
+     "Handing over coins",
+     "Exchanging rice for vegetables",
+     "Posting cash in an envelope",
+     "Paying with a QR code using a mobile phone"
+    ],
+    "answer": 3,
+    "explanation": "QR code and mobile banking payments are made electronically."
+   }
+  },
+  {
+   "topic": "Bank accounts, cheques and digital payments",
+   "paper": "I",
+   "type": "true_false",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Anyone can cash a crossed cheque over the counter.",
+    "answer": false,
+    "explanation": "A crossed cheque must be paid into a bank account."
+   }
+  },
+  {
+   "topic": "Bank accounts, cheques and digital payments",
+   "paper": "I",
+   "type": "true_false",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "A bank pays interest to a customer on a savings account.",
+    "answer": true,
+    "explanation": "Banks pay interest on savings because they use the deposits to lend money."
+   }
+  },
+  {
+   "topic": "Bank accounts, cheques and digital payments",
+   "paper": "I",
+   "type": "fill_blank",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "A cheque marked with two parallel lines across its face is called a ______ cheque.",
+    "answers": [
+     "crossed"
+    ],
+    "explanation": "Two parallel lines make it a crossed cheque."
+   }
+  },
+  {
+   "topic": "Why people insure",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "What is the main purpose of insurance?",
+    "options": [
+     "To stop accidents from happening",
+     "To protect people from large financial losses by sharing risk",
+     "To earn a high profit for the customer",
+     "To lend money for business"
+    ],
+    "answer": 1,
+    "explanation": "Many people pay small premiums, and the insurer pays those who suffer loss."
+   }
+  },
+  {
+   "topic": "Why people insure",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "The regular payment made to an insurance company is called the",
+    "options": [
+     "claim",
+     "dividend",
+     "interest on loan",
+     "premium"
+    ],
+    "answer": 3,
+    "explanation": "The insured pays a premium in return for the insurance cover."
+   }
+  },
+  {
+   "topic": "Why people insure",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "Which of these is normally NOT insurable?",
+    "options": [
+     "A loss because fewer customers came this month",
+     "A shop's goods against fire",
+     "A lorry against accident",
+     "A house against flood damage"
+    ],
+    "answer": 0,
+    "explanation": "Ordinary business losses from fewer customers cannot be insured, while loss of property from fire, accident or flood can."
+   }
+  },
+  {
+   "topic": "Why people insure",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "A request made to the insurer for payment after a loss is called a",
+    "options": [
+     "premium",
+     "claim",
+     "policy",
+     "quotation"
+    ],
+    "answer": 1,
+    "explanation": "The insured makes a claim to get compensation."
+   }
+  },
+  {
+   "topic": "Why people insure",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 3,
+   "marks": 2,
+   "content": {
+    "text": "Insurable interest means that",
+    "options": [
+     "the person wants to earn interest from the insurer",
+     "anyone may insure any house in the town",
+     "the person insuring stands to lose financially if the thing is damaged or lost",
+     "the insurer wants a high premium"
+    ],
+    "answer": 2,
+    "explanation": "Without a possible financial loss, there is no right to insure; a person cannot insure a neighbour's house."
+   }
+  },
+  {
+   "topic": "Why people insure",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 3,
+   "marks": 2,
+   "content": {
+    "text": "Under the principle of indemnity, after a loss the insured should be",
+    "options": [
+     "made richer than before",
+     "paid double the loss",
+     "put back in the same money position as before the loss",
+     "refused payment"
+    ],
+    "answer": 2,
+    "explanation": "Insurance compensates the loss and does not allow a profit from it."
+   }
+  },
+  {
+   "topic": "Why people insure",
+   "paper": "I",
+   "type": "true_false",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Insurance prevents accidents from happening.",
+    "answer": false,
+    "explanation": "Insurance does not stop accidents; it only pays for the financial loss."
+   }
+  },
+  {
+   "topic": "Why people insure",
+   "paper": "I",
+   "type": "true_false",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "A person can claim more than the real value of the loss under the principle of indemnity.",
+    "answer": false,
+    "explanation": "Indemnity means compensation only up to the actual loss."
+   }
+  },
+  {
+   "topic": "Why people insure",
+   "paper": "I",
+   "type": "true_false",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "Life insurance can pay a sum of money to the family when the insured person dies.",
+    "answer": true,
+    "explanation": "Life policies provide a sum to dependants on death (or to the insured on maturity)."
+   }
+  },
+  {
+   "topic": "Why people insure",
+   "paper": "I",
+   "type": "fill_blank",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "The written contract between the insurer and the insured is called a ______.",
+    "answers": [
+     "policy",
+     "insurance policy"
+    ],
+    "explanation": "The contract document is the policy."
+   }
+  },
+  {
+   "topic": "Customer needs and the marketing mix",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "A biscuit company gives free samples at a school fair. This is part of",
+    "options": [
+     "price",
+     "product design",
+     "production",
+     "promotion"
+    ],
+    "answer": 3,
+    "explanation": "Free samples make people aware of a product, which is promotion."
+   }
+  },
+  {
+   "topic": "Customer needs and the marketing mix",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "Choosing the shops and transport used to bring goods to customers belongs to",
+    "options": [
+     "price",
+     "place",
+     "promotion",
+     "product"
+    ],
+    "answer": 1,
+    "explanation": "Place means how and where goods reach customers."
+   }
+  },
+  {
+   "topic": "Customer needs and the marketing mix",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "What is market research?",
+    "options": [
+     "Making goods in a factory",
+     "Paying workers",
+     "Keeping accounts",
+     "Collecting information about customers' needs and opinions"
+    ],
+    "answer": 3,
+    "explanation": "Market research finds out what customers want so the business can serve them better."
+   }
+  },
+  {
+   "topic": "Customer needs and the marketing mix",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 3,
+   "marks": 2,
+   "content": {
+    "text": "A shop sets its price much higher than all competitors for the same goods. The most likely result is that",
+    "options": [
+     "fewer customers will buy",
+     "more customers will buy",
+     "the goods become free",
+     "competition ends"
+    ],
+    "answer": 0,
+    "explanation": "Customers usually buy from cheaper shops when the goods are the same."
+   }
+  },
+  {
+   "topic": "Customer needs and the marketing mix",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 3,
+   "marks": 2,
+   "content": {
+    "text": "A company sells different phones for students, farmers and office workers. This is an example of",
+    "options": [
+     "barter",
+     "market segmentation",
+     "insurance",
+     "double entry"
+    ],
+    "answer": 1,
+    "explanation": "Dividing customers into groups with similar needs is market segmentation."
+   }
+  },
+  {
+   "topic": "Customer needs and the marketing mix",
+   "paper": "I",
+   "type": "true_false",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Marketing means only advertising.",
+    "answer": false,
+    "explanation": "Marketing includes research, product, price, place and promotion, not only advertising."
+   }
+  },
+  {
+   "topic": "Customer needs and the marketing mix",
+   "paper": "I",
+   "type": "true_false",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "Customer feedback can help a business improve its product.",
+    "answer": true,
+    "explanation": "Feedback shows what customers like or dislike."
+   }
+  },
+  {
+   "topic": "Customer needs and the marketing mix",
+   "paper": "I",
+   "type": "fill_blank",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Product, price, place and ______ make up the marketing mix.",
+    "answers": [
+     "promotion"
+    ],
+    "explanation": "The fourth P is promotion."
+   }
+  },
+  {
+   "topic": "The entrepreneur and a simple business idea",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "An entrepreneur is a person who",
+    "options": [
+     "only works for a monthly salary",
+     "never makes decisions",
+     "starts a business and takes the risk of running it",
+     "only buys goods"
+    ],
+    "answer": 2,
+    "explanation": "Entrepreneurs organise resources and bear the risk for profit."
+   }
+  },
+  {
+   "topic": "The entrepreneur and a simple business idea",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Which quality helps a person to become a successful entrepreneur?",
+    "options": [
+     "Fear of any change",
+     "Dislike of customers",
+     "Willingness to take calculated risks",
+     "Refusing to learn"
+    ],
+    "answer": 2,
+    "explanation": "Successful entrepreneurs accept risks after thinking carefully."
+   }
+  },
+  {
+   "topic": "The entrepreneur and a simple business idea",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 3,
+   "marks": 2,
+   "content": {
+    "text": "A good way to find a business idea is to",
+    "options": [
+     "notice a problem or need that customers have",
+     "copy a bad product exactly",
+     "ignore customers",
+     "wait for luck"
+    ],
+    "answer": 0,
+    "explanation": "Business ideas often come from meeting a real need."
+   }
+  },
+  {
+   "topic": "The entrepreneur and a simple business idea",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "Which of these is a fixed cost for a tea kiosk?",
+    "options": [
+     "Milk bought for tea",
+     "Sugar used each day",
+     "Paper cups used",
+     "Monthly rent for the kiosk"
+    ],
+    "answer": 3,
+    "explanation": "Rent is the same however many cups are sold; the others change with sales."
+   }
+  },
+  {
+   "topic": "The entrepreneur and a simple business idea",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "What is a business plan?",
+    "options": [
+     "A bank loan",
+     "A written document describing the goals, market and costs of a business",
+     "A list of friends",
+     "A tax payment"
+    ],
+    "answer": 1,
+    "explanation": "A business plan sets out what the business will do and how."
+   }
+  },
+  {
+   "topic": "The entrepreneur and a simple business idea",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 3,
+   "marks": 2,
+   "content": {
+    "text": "Sole traders have unlimited liability. This means",
+    "options": [
+     "the business has no debts",
+     "the owner is never responsible",
+     "the liability is shared by shareholders",
+     "the owner's personal property can be used to pay the business debts"
+    ],
+    "answer": 3,
+    "explanation": "Unlimited liability means the owner is responsible for all debts, even beyond the business assets."
+   }
+  },
+  {
+   "topic": "The entrepreneur and a simple business idea",
+   "paper": "I",
+   "type": "true_false",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Entrepreneurs never face any risk.",
+    "answer": false,
+    "explanation": "Every entrepreneur faces the risk that the business may make a loss."
+   }
+  },
+  {
+   "topic": "The entrepreneur and a simple business idea",
+   "paper": "I",
+   "type": "true_false",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "A good business idea should satisfy a need of customers.",
+    "answer": true,
+    "explanation": "A business survives only if customers want what it offers."
+   }
+  },
+  {
+   "topic": "The entrepreneur and a simple business idea",
+   "paper": "I",
+   "type": "fill_blank",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Profit is the reward of the ______.",
+    "answers": [
+     "entrepreneur"
+    ],
+    "explanation": "Profit is the reward for the entrepreneur who takes the risk."
+   }
+  },
+  {
+   "topic": "The entrepreneur and a simple business idea",
+   "paper": "I",
+   "type": "numeric",
+   "difficulty": 3,
+   "marks": 2,
+   "content": {
+    "text": "A small shop has fixed costs of Rs. 12,000 a month. It sells each item for Rs. 50 and the variable cost of each item is Rs. 30. How many items must be sold each month to break even?",
+    "answer": 600,
+    "tolerance": 0.01,
+    "explanation": "Contribution per item = 50 - 30 = 20. Break-even = 12,000 / 20 = 600 items."
+   }
+  },
+  {
+   "topic": "Business communication and ICT in business",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Which of these is written communication?",
+    "options": [
+     "An e-mail",
+     "A telephone call",
+     "A talk at a staff meeting",
+     "A radio announcement"
+    ],
+    "answer": 0,
+    "explanation": "Letters and e-mails are written; the others are spoken."
+   }
+  },
+  {
+   "topic": "Business communication and ICT in business",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "In communication, feedback is",
+    "options": [
+     "the message itself",
+     "the receiver's response to the message",
+     "the language used",
+     "the medium used"
+    ],
+    "answer": 1,
+    "explanation": "Feedback shows whether the message was understood."
+   }
+  },
+  {
+   "topic": "Business communication and ICT in business",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "Which is a barrier to communication?",
+    "options": [
+     "Speaking clearly",
+     "Using simple language",
+     "Using difficult technical words the listener does not know",
+     "Checking understanding"
+    ],
+    "answer": 2,
+    "explanation": "Jargon prevents the receiver from understanding the message."
+   }
+  },
+  {
+   "topic": "Business communication and ICT in business",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "In an e-mail, the 'Cc' field is used to",
+    "options": [
+     "delete the message",
+     "hide the message",
+     "send a copy to another person for information",
+     "send the message to the bank"
+    ],
+    "answer": 2,
+    "explanation": "'Cc' means carbon copy."
+   }
+  },
+  {
+   "topic": "Business communication and ICT in business",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "A shop owner wants to send the same price list to 50 customers quickly and cheaply. Which medium is best?",
+    "options": [
+     "Visiting each customer by bus",
+     "Posting 50 handwritten letters",
+     "Sending a messenger on foot",
+     "E-mail"
+    ],
+    "answer": 3,
+    "explanation": "E-mail reaches many people fast at very low cost."
+   }
+  },
+  {
+   "topic": "Business communication and ICT in business",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "A customer gets an e-mail that looks like it is from a bank and asks for his PIN. What should he do?",
+    "options": [
+     "Send the PIN quickly",
+     "Ignore it and report it to the bank",
+     "Reply with his password",
+     "Forward it to all friends"
+    ],
+    "answer": 1,
+    "explanation": "Banks do not ask for a PIN by e-mail; this is a scam."
+   }
+  },
+  {
+   "topic": "Business communication and ICT in business",
+   "paper": "I",
+   "type": "true_false",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "A telephone call is written communication.",
+    "answer": false,
+    "explanation": "A call is spoken (oral) communication."
+   }
+  },
+  {
+   "topic": "Business communication and ICT in business",
+   "paper": "I",
+   "type": "true_false",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "Backing up files helps to protect a business from data loss.",
+    "answer": true,
+    "explanation": "A copy lets the business recover if files are lost."
+   }
+  },
+  {
+   "topic": "Business communication and ICT in business",
+   "paper": "I",
+   "type": "true_false",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "It is safe to share your password with customers.",
+    "answer": false,
+    "explanation": "Passwords must be kept secret to protect the business data."
+   }
+  },
+  {
+   "topic": "Business communication and ICT in business",
+   "paper": "I",
+   "type": "fill_blank",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Programs that run on a computer, such as a word processor, are called ______.",
+    "answers": [
+     "software"
+    ],
+    "explanation": "Programs are software."
+   }
+  },
+  {
+   "topic": "Business communication and ICT in business",
+   "paper": "I",
+   "type": "fill_blank",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "The person who gets a message is called the ______.",
+    "answers": [
+     "receiver",
+     "recipient"
+    ],
+    "explanation": "The receiver is the person the message is sent to."
+   }
+  },
+  {
+   "topic": "Why we keep accounts and the accounting equation",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Why does a trader keep accounts?",
+    "options": [
+     "To avoid paying wages",
+     "To make customers pay more",
+     "To increase the stock",
+     "To record transactions and find the profit and the financial position"
+    ],
+    "answer": 3,
+    "explanation": "Accounts show what happened in the business and how well it is doing."
+   }
+  },
+  {
+   "topic": "Why we keep accounts and the accounting equation",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Which is the correct accounting equation?",
+    "options": [
+     "Assets = Capital + Liabilities",
+     "Capital = Assets + Liabilities",
+     "Liabilities = Assets + Capital",
+     "Assets = Capital - Liabilities"
+    ],
+    "answer": 0,
+    "explanation": "What a business owns equals what the owner and outsiders have provided."
+   }
+  },
+  {
+   "topic": "Why we keep accounts and the accounting equation",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 3,
+   "marks": 2,
+   "content": {
+    "text": "The business entity concept means that",
+    "options": [
+     "the business and the owner are the same",
+     "the owner's private transactions are kept separate from the business",
+     "a business has no owner",
+     "a business cannot buy goods"
+    ],
+    "answer": 1,
+    "explanation": "The business is treated as separate from its owner."
+   }
+  },
+  {
+   "topic": "Why we keep accounts and the accounting equation",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 3,
+   "marks": 2,
+   "content": {
+    "text": "The owner takes Rs. 2,000 in cash from the business for family use. The effect on the equation is that",
+    "options": [
+     "cash increases and capital decreases",
+     "liabilities increase by Rs. 2,000",
+     "cash and capital both decrease by Rs. 2,000",
+     "stock decreases by Rs. 2,000"
+    ],
+    "answer": 2,
+    "explanation": "Cash goes out, assets fall by 2,000 and capital falls by the same amount as drawings."
+   }
+  },
+  {
+   "topic": "Why we keep accounts and the accounting equation",
+   "paper": "I",
+   "type": "numeric",
+   "difficulty": 1,
+   "marks": 2,
+   "content": {
+    "text": "A business has assets of Rs. 150,000 and liabilities of Rs. 45,000. What is the capital (Rs.)?",
+    "answer": 105000,
+    "tolerance": 0.01,
+    "explanation": "Capital = Assets - Liabilities = 150,000 - 45,000 = 105,000."
+   }
+  },
+  {
+   "topic": "Why we keep accounts and the accounting equation",
+   "paper": "I",
+   "type": "numeric",
+   "difficulty": 2,
+   "marks": 2,
+   "content": {
+    "text": "A trader began the year with capital of Rs. 80,000. During the year he made a profit of Rs. 35,000 and took drawings of Rs. 10,000. What is the closing capital (Rs.)?",
+    "answer": 105000,
+    "tolerance": 0.01,
+    "explanation": "Closing capital = 80,000 + 35,000 - 10,000 = 105,000."
+   }
+  },
+  {
+   "topic": "Why we keep accounts and the accounting equation",
+   "paper": "I",
+   "type": "numeric",
+   "difficulty": 2,
+   "marks": 2,
+   "content": {
+    "text": "A business has total assets of Rs. 90,000 and liabilities of Rs. 30,000. It buys goods on credit for Rs. 12,000. What are the total assets after this purchase (Rs.)?",
+    "answer": 102000,
+    "tolerance": 0.01,
+    "explanation": "Stock (an asset) and creditors (a liability) both rise by 12,000. Assets = 90,000 + 12,000 = 102,000."
+   }
+  },
+  {
+   "topic": "Why we keep accounts and the accounting equation",
+   "paper": "I",
+   "type": "numeric",
+   "difficulty": 3,
+   "marks": 2,
+   "content": {
+    "text": "A trader's capital was Rs. 60,000 at the start and Rs. 95,000 at the end of the year. During the year he put in Rs. 10,000 more and took Rs. 5,000 as drawings. What was the profit (Rs.)?",
+    "answer": 30000,
+    "tolerance": 0.01,
+    "explanation": "Closing capital = opening + additional capital + profit - drawings. 95,000 = 60,000 + 10,000 + profit - 5,000, so profit = 95,000 - 65,000 = 30,000."
+   }
+  },
+  {
+   "topic": "Why we keep accounts and the accounting equation",
+   "paper": "I",
+   "type": "true_false",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "The accounting equation stays in balance after every transaction.",
+    "answer": true,
+    "explanation": "Every transaction changes both sides by equal amounts."
+   }
+  },
+  {
+   "topic": "Why we keep accounts and the accounting equation",
+   "paper": "I",
+   "type": "fill_blank",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Assets = Capital + ______.",
+    "answers": [
+     "liabilities",
+     "liability"
+    ],
+    "explanation": "The equation is Assets = Capital + Liabilities."
+   }
+  },
+  {
+   "topic": "Assets, liabilities and capital",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Which of the following is a current asset?",
+    "options": [
+     "The shop building",
+     "A delivery van",
+     "Stock of goods for sale",
+     "A bank loan"
+    ],
+    "answer": 2,
+    "explanation": "Stock is expected to be sold soon, so it is current. The building and van are non-current; a loan is a liability."
+   }
+  },
+  {
+   "topic": "Assets, liabilities and capital",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Which of the following is a liability of a shop?",
+    "options": [
+     "Money owed to a supplier for goods",
+     "Money owed by customers",
+     "Cash in hand",
+     "Shop furniture"
+    ],
+    "answer": 0,
+    "explanation": "What the business owes to others is a liability; creditors are liabilities."
+   }
+  },
+  {
+   "topic": "Assets, liabilities and capital",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 3,
+   "marks": 2,
+   "content": {
+    "text": "What does capital mean in accounting?",
+    "options": [
+     "The money the business owes to suppliers",
+     "The money customers owe",
+     "The stock of goods",
+     "The amount the business owes to its owner"
+    ],
+    "answer": 3,
+    "explanation": "Capital is the owner's investment, equal to assets less liabilities."
+   }
+  },
+  {
+   "topic": "Assets, liabilities and capital",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 3,
+   "marks": 2,
+   "content": {
+    "text": "A bank loan to be repaid after five years is classified as a",
+    "options": [
+     "current asset",
+     "non-current liability",
+     "current liability",
+     "capital"
+    ],
+    "answer": 1,
+    "explanation": "A debt due after more than one year is a non-current liability."
+   }
+  },
+  {
+   "topic": "Assets, liabilities and capital",
+   "paper": "I",
+   "type": "numeric",
+   "difficulty": 2,
+   "marks": 2,
+   "content": {
+    "text": "A shop has cash Rs. 15,000, stock Rs. 40,000, furniture Rs. 25,000 and debtors Rs. 10,000. It owes creditors Rs. 20,000 and a bank loan Rs. 30,000. What is the capital (Rs.)?",
+    "answer": 40000,
+    "tolerance": 0.01,
+    "explanation": "Assets = 15,000 + 40,000 + 25,000 + 10,000 = 90,000. Liabilities = 20,000 + 30,000 = 50,000. Capital = 90,000 - 50,000 = 40,000."
+   }
+  },
+  {
+   "topic": "Assets, liabilities and capital",
+   "paper": "I",
+   "type": "numeric",
+   "difficulty": 1,
+   "marks": 2,
+   "content": {
+    "text": "A business has cash Rs. 5,500, bank Rs. 22,000, stock Rs. 18,500 and debtors Rs. 9,000. What is the total of its current assets (Rs.)?",
+    "answer": 55000,
+    "tolerance": 0.01,
+    "explanation": "5,500 + 22,000 + 18,500 + 9,000 = 55,000."
+   }
+  },
+  {
+   "topic": "Assets, liabilities and capital",
+   "paper": "I",
+   "type": "numeric",
+   "difficulty": 2,
+   "marks": 2,
+   "content": {
+    "text": "A business has current assets of Rs. 55,000 and current liabilities of Rs. 21,000. What is its working capital (Rs.)?",
+    "answer": 34000,
+    "tolerance": 0.01,
+    "explanation": "Working capital = Current assets - Current liabilities = 55,000 - 21,000 = 34,000."
+   }
+  },
+  {
+   "topic": "Assets, liabilities and capital",
+   "paper": "I",
+   "type": "numeric",
+   "difficulty": 1,
+   "marks": 2,
+   "content": {
+    "text": "The capital of a business is Rs. 120,000 and its liabilities are Rs. 35,000. What are the total assets (Rs.)?",
+    "answer": 155000,
+    "tolerance": 0.01,
+    "explanation": "Assets = Capital + Liabilities = 120,000 + 35,000 = 155,000."
+   }
+  },
+  {
+   "topic": "Assets, liabilities and capital",
+   "paper": "I",
+   "type": "true_false",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Money owed to the business by its customers (debtors) is an asset.",
+    "answer": true,
+    "explanation": "Debtors will pay the business later, so they are an asset."
+   }
+  },
+  {
+   "topic": "Assets, liabilities and capital",
+   "paper": "I",
+   "type": "fill_blank",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Items owned by a business that have value are called ______.",
+    "answers": [
+     "assets",
+     "asset"
+    ],
+    "explanation": "Things a business owns are assets."
+   }
+  },
+  {
+   "topic": "Source documents",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Which document is given to a customer as proof that money has been received?",
+    "options": [
+     "Purchase order",
+     "Quotation",
+     "Credit note",
+     "Receipt"
+    ],
+    "answer": 3,
+    "explanation": "A receipt confirms payment received."
+   }
+  },
+  {
+   "topic": "Source documents",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "Why are source documents kept?",
+    "options": [
+     "They are evidence for the entries made in the books",
+     "They make the shop look bigger",
+     "They reduce the stock",
+     "They replace the ledger"
+    ],
+    "answer": 0,
+    "explanation": "Source documents prove that a transaction took place."
+   }
+  },
+  {
+   "topic": "Source documents",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 3,
+   "marks": 2,
+   "content": {
+    "text": "A credit sale is first recorded in the seller's books using a copy of the",
+    "options": [
+     "bank statement",
+     "sales invoice",
+     "purchase order",
+     "cheque book stub"
+    ],
+    "answer": 1,
+    "explanation": "The seller's copy of the invoice is the source for a credit sale."
+   }
+  },
+  {
+   "topic": "Source documents",
+   "paper": "I",
+   "type": "numeric",
+   "difficulty": 1,
+   "marks": 2,
+   "content": {
+    "text": "An invoice shows 20 items at Rs. 150 each. A trade discount of 10% is allowed. What is the invoice total (Rs.)?",
+    "answer": 2700,
+    "tolerance": 0.01,
+    "explanation": "20 x 150 = 3,000. Discount = 300. Total = 3,000 - 300 = 2,700."
+   }
+  },
+  {
+   "topic": "Source documents",
+   "paper": "I",
+   "type": "numeric",
+   "difficulty": 1,
+   "marks": 2,
+   "content": {
+    "text": "An invoice shows 12 packets of tea at Rs. 450 each, plus a delivery charge of Rs. 300. What is the total to be paid (Rs.)?",
+    "answer": 5700,
+    "tolerance": 0.01,
+    "explanation": "12 x 450 = 5,400. Add delivery 300: 5,400 + 300 = 5,700."
+   }
+  },
+  {
+   "topic": "Source documents",
+   "paper": "I",
+   "type": "numeric",
+   "difficulty": 2,
+   "marks": 2,
+   "content": {
+    "text": "An invoice lists 8 items at Rs. 250 each and 5 items at Rs. 120 each. A 5% trade discount is allowed on the total. What is the amount payable (Rs.)?",
+    "answer": 2470,
+    "tolerance": 0.01,
+    "explanation": "8 x 250 = 2,000 and 5 x 120 = 600, total 2,600. Discount 5% = 130. Payable = 2,600 - 130 = 2,470."
+   }
+  },
+  {
+   "topic": "Source documents",
+   "paper": "I",
+   "type": "true_false",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "A bank statement is sent by the bank and shows the money paid in and paid out of an account.",
+    "answer": true,
+    "explanation": "The statement is the bank's record of the account."
+   }
+  },
+  {
+   "topic": "Source documents",
+   "paper": "I",
+   "type": "fill_blank",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "A written order from a buyer asking for goods is called a purchase ______.",
+    "answers": [
+     "order"
+    ],
+    "explanation": "The buyer sends a purchase order."
+   }
+  },
+  {
+   "topic": "The cash book and petty cash",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "In a two-column cash book, the two money columns are for",
+    "options": [
+     "sales and purchases",
+     "debtors and creditors",
+     "cash and bank",
+     "assets and capital"
+    ],
+    "answer": 2,
+    "explanation": "The two column cash book records both cash and bank transactions."
+   }
+  },
+  {
+   "topic": "The cash book and petty cash",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 3,
+   "marks": 2,
+   "content": {
+    "text": "A contra entry in the cash book is when",
+    "options": [
+     "a debtor pays by cheque",
+     "stock is bought on credit",
+     "both the debit and the credit of a transaction are in the cash book",
+     "an expense is paid by a creditor"
+    ],
+    "answer": 2,
+    "explanation": "For example, depositing cash into the bank debits Bank and credits Cash, both in the cash book."
+   }
+  },
+  {
+   "topic": "The cash book and petty cash",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Petty cash is used for",
+    "options": [
+     "small day-to-day expenses such as stamps and tea",
+     "buying a delivery van",
+     "paying the bank loan",
+     "buying large stocks of goods"
+    ],
+    "answer": 0,
+    "explanation": "Petty cash covers small, frequent payments."
+   }
+  },
+  {
+   "topic": "The cash book and petty cash",
+   "paper": "I",
+   "type": "numeric",
+   "difficulty": 2,
+   "marks": 2,
+   "content": {
+    "text": "Opening cash is Rs. 8,000. Cash received: cash sales Rs. 12,500 and from a debtor Rs. 3,500. Cash paid: wages Rs. 4,000 and purchases Rs. 6,000. What is the closing cash balance (Rs.)?",
+    "answer": 14000,
+    "tolerance": 0.01,
+    "explanation": "Receipts = 8,000 + 12,500 + 3,500 = 24,000. Payments = 4,000 + 6,000 = 10,000. Balance = 24,000 - 10,000 = 14,000."
+   }
+  },
+  {
+   "topic": "The cash book and petty cash",
+   "paper": "I",
+   "type": "numeric",
+   "difficulty": 2,
+   "marks": 2,
+   "content": {
+    "text": "The bank balance at the start was Rs. 25,000. Cheques paid in were Rs. 18,000 and cheques issued were Rs. 20,000. What is the bank balance now (Rs.)?",
+    "answer": 23000,
+    "tolerance": 0.01,
+    "explanation": "25,000 + 18,000 - 20,000 = 23,000."
+   }
+  },
+  {
+   "topic": "The cash book and petty cash",
+   "paper": "I",
+   "type": "numeric",
+   "difficulty": 2,
+   "marks": 2,
+   "content": {
+    "text": "Under the imprest system the petty cash float is Rs. 5,000. During the month the following were paid: stamps Rs. 450, tea Rs. 1,200, bus fares Rs. 650, stationery Rs. 900. How much must be refunded to restore the float (Rs.)?",
+    "answer": 3200,
+    "tolerance": 0.01,
+    "explanation": "Total spent = 450 + 1,200 + 650 + 900 = 3,200. The float is restored by refunding the amount spent, Rs. 3,200."
+   }
+  },
+  {
+   "topic": "The cash book and petty cash",
+   "paper": "I",
+   "type": "numeric",
+   "difficulty": 2,
+   "marks": 2,
+   "content": {
+    "text": "Opening balances: cash Rs. 30,000 and bank Rs. 50,000. The owner deposits Rs. 20,000 of the cash in the bank. What is the bank balance after this (Rs.)?",
+    "answer": 70000,
+    "tolerance": 0.01,
+    "explanation": "A contra entry adds the deposit to Bank: 50,000 + 20,000 = 70,000. (Cash falls to 10,000.)"
+   }
+  },
+  {
+   "topic": "The cash book and petty cash",
+   "paper": "I",
+   "type": "true_false",
+   "difficulty": 3,
+   "marks": 2,
+   "content": {
+    "text": "The cash column of a cash book can never have a credit balance.",
+    "answer": true,
+    "explanation": "A business cannot pay out more cash than it has, so cash is always nil or a debit balance (the bank column can be overdrawn)."
+   }
+  },
+  {
+   "topic": "The cash book and petty cash",
+   "paper": "I",
+   "type": "fill_blank",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "In the ______ system the petty cash float is restored to a fixed amount at the end of each period.",
+    "answers": [
+     "imprest"
+    ],
+    "explanation": "The imprest system keeps a fixed float."
+   }
+  },
+  {
+   "topic": "The rules of double entry",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "The rule of double entry states that",
+    "options": [
+     "all entries are made on the debit side",
+     "only cash is recorded",
+     "entries are made only once",
+     "every transaction is recorded as a debit in one account and a credit in another"
+    ],
+    "answer": 3,
+    "explanation": "Each transaction has two effects, so two accounts are affected."
+   }
+  },
+  {
+   "topic": "The rules of double entry",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "A trader buys furniture for cash. Which entry is correct?",
+    "options": [
+     "Debit Cash, Credit Furniture",
+     "Debit Furniture, Credit Cash",
+     "Debit Furniture, Credit Capital",
+     "Debit Purchases, Credit Cash"
+    ],
+    "answer": 1,
+    "explanation": "Furniture (an asset) increases, so it is debited. Cash decreases, so it is credited."
+   }
+  },
+  {
+   "topic": "The rules of double entry",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 3,
+   "marks": 2,
+   "content": {
+    "text": "The owner takes cash from the business for personal use. Which entry is correct?",
+    "options": [
+     "Debit Cash, Credit Drawings",
+     "Debit Drawings, Credit Capital",
+     "Debit Salaries, Credit Cash",
+     "Debit Drawings, Credit Cash"
+    ],
+    "answer": 3,
+    "explanation": "Drawings are debited and cash (an asset that decreases) is credited."
+   }
+  },
+  {
+   "topic": "The rules of double entry",
+   "paper": "I",
+   "type": "numeric",
+   "difficulty": 1,
+   "marks": 2,
+   "content": {
+    "text": "The debit side of the cash account totals Rs. 45,000 and the credit side totals Rs. 31,500. What is the balance (Rs.)?",
+    "answer": 13500,
+    "tolerance": 0.01,
+    "explanation": "Balance = 45,000 - 31,500 = 13,500 (debit balance)."
+   }
+  },
+  {
+   "topic": "The rules of double entry",
+   "paper": "I",
+   "type": "numeric",
+   "difficulty": 1,
+   "marks": 2,
+   "content": {
+    "text": "Credit sales of Rs. 4,000, Rs. 6,500 and Rs. 2,500 are recorded. What is the total credited to the Sales account (Rs.)?",
+    "answer": 13000,
+    "tolerance": 0.01,
+    "explanation": "4,000 + 6,500 + 2,500 = 13,000."
+   }
+  },
+  {
+   "topic": "The rules of double entry",
+   "paper": "I",
+   "type": "numeric",
+   "difficulty": 3,
+   "marks": 2,
+   "content": {
+    "text": "Perera owes Rs. 15,000. The business sells him goods worth Rs. 8,000 on credit and he pays Rs. 10,000. How much does he now owe (Rs.)?",
+    "answer": 13000,
+    "tolerance": 0.01,
+    "explanation": "15,000 + 8,000 - 10,000 = 13,000."
+   }
+  },
+  {
+   "topic": "The rules of double entry",
+   "paper": "I",
+   "type": "true_false",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "For every debit entry there must be an equal credit entry.",
+    "answer": true,
+    "explanation": "This is the basis of double entry."
+   }
+  },
+  {
+   "topic": "The rules of double entry",
+   "paper": "I",
+   "type": "fill_blank",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "An increase in an asset is recorded on the ______ side of its account.",
+    "answers": [
+     "debit"
+    ],
+    "explanation": "Assets increase on the debit side."
+   }
+  },
+  {
+   "topic": "The journal and the ledger",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "The journal is",
+    "options": [
+     "a book of original entry in which transactions are first recorded",
+     "the final profit statement",
+     "a bank statement",
+     "a list of customers"
+    ],
+    "answer": 0,
+    "explanation": "Transactions are first written in the journal before posting."
+   }
+  },
+  {
+   "topic": "The journal and the ledger",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "A narration in the journal is",
+    "options": [
+     "the amount of profit",
+     "a short explanation of the transaction",
+     "the name of the bank",
+     "the customer's signature"
+    ],
+    "answer": 1,
+    "explanation": "It explains the reason for the entry."
+   }
+  },
+  {
+   "topic": "The journal and the ledger",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "Posting means",
+    "options": [
+     "writing a letter to a customer",
+     "paying a supplier",
+     "transferring entries from the journal to the ledger accounts",
+     "closing the shop"
+    ],
+    "answer": 2,
+    "explanation": "Posting copies the journal entries into the ledger."
+   }
+  },
+  {
+   "topic": "The journal and the ledger",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 3,
+   "marks": 2,
+   "content": {
+    "text": "A trader buys a machine on credit from Silva. Which journal entry is correct?",
+    "options": [
+     "Debit Silva, Credit Machinery",
+     "Debit Purchases, Credit Silva",
+     "Debit Machinery, Credit Silva",
+     "Debit Machinery, Credit Cash"
+    ],
+    "answer": 2,
+    "explanation": "The asset Machinery increases (debit) and the liability to Silva increases (credit)."
+   }
+  },
+  {
+   "topic": "The journal and the ledger",
+   "paper": "I",
+   "type": "numeric",
+   "difficulty": 1,
+   "marks": 2,
+   "content": {
+    "text": "Rent was paid in cash: Rs. 3,000 in January, Rs. 3,000 in February and Rs. 3,500 in March. What is the balance of the rent account (Rs.)?",
+    "answer": 9500,
+    "tolerance": 0.01,
+    "explanation": "3,000 + 3,000 + 3,500 = 9,500 (debit)."
+   }
+  },
+  {
+   "topic": "The journal and the ledger",
+   "paper": "I",
+   "type": "numeric",
+   "difficulty": 1,
+   "marks": 2,
+   "content": {
+    "text": "The purchases account has a balance of Rs. 10,000 brought down. Further purchases of Rs. 7,500 and Rs. 4,200 are made. What is the new balance (Rs.)?",
+    "answer": 21700,
+    "tolerance": 0.01,
+    "explanation": "10,000 + 7,500 + 4,200 = 21,700."
+   }
+  },
+  {
+   "topic": "The journal and the ledger",
+   "paper": "I",
+   "type": "numeric",
+   "difficulty": 2,
+   "marks": 2,
+   "content": {
+    "text": "Kamal's account shows a balance of Rs. 6,000 owing. Goods worth Rs. 9,000 are sold to him on credit. He pays Rs. 5,000 in cash and is allowed a discount of Rs. 500. What is the balance owing (Rs.)?",
+    "answer": 9500,
+    "tolerance": 0.01,
+    "explanation": "6,000 + 9,000 - 5,000 - 500 = 9,500."
+   }
+  },
+  {
+   "topic": "The journal and the ledger",
+   "paper": "I",
+   "type": "numeric",
+   "difficulty": 3,
+   "marks": 2,
+   "content": {
+    "text": "A supplier's account shows Rs. 18,000 owing. Goods worth Rs. 14,000 are bought on credit, Rs. 3,000 of goods are returned and Rs. 20,000 is paid. What is the balance still owing (Rs.)?",
+    "answer": 9000,
+    "tolerance": 0.01,
+    "explanation": "18,000 + 14,000 - 3,000 - 20,000 = 9,000."
+   }
+  },
+  {
+   "topic": "The journal and the ledger",
+   "paper": "I",
+   "type": "true_false",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "Posting means copying entries from the ledger back to the journal.",
+    "answer": false,
+    "explanation": "Posting goes from the journal to the ledger."
+   }
+  },
+  {
+   "topic": "The journal and the ledger",
+   "paper": "I",
+   "type": "fill_blank",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "The ______ is the book of original entry for transactions not recorded in the cash book.",
+    "answers": [
+     "journal"
+    ],
+    "explanation": "Such transactions are first recorded in the journal."
+   }
+  },
+  {
+   "topic": "The trial balance",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "What is the main purpose of a trial balance?",
+    "options": [
+     "To check that total debits equal total credits",
+     "To find the market value of the business",
+     "To calculate tax",
+     "To list customers"
+    ],
+    "answer": 0,
+    "explanation": "Equal totals show that the double entry has been done correctly in terms of amounts."
+   }
+  },
+  {
+   "topic": "The trial balance",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "Which account normally has a credit balance in a trial balance?",
+    "options": [
+     "Purchases",
+     "Rent",
+     "Drawings",
+     "Sales"
+    ],
+    "answer": 3,
+    "explanation": "Sales are income and have credit balances. The others are debits."
+   }
+  },
+  {
+   "topic": "The trial balance",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 3,
+   "marks": 2,
+   "content": {
+    "text": "Which error would NOT be shown by a trial balance?",
+    "options": [
+     "A debit entry with no matching credit",
+     "A transaction not recorded at all",
+     "An account added up wrongly",
+     "A figure posted to the wrong side"
+    ],
+    "answer": 1,
+    "explanation": "If both sides of a transaction are omitted, totals stay equal, so the trial balance still agrees."
+   }
+  },
+  {
+   "topic": "The trial balance",
+   "paper": "I",
+   "type": "numeric",
+   "difficulty": 1,
+   "marks": 2,
+   "content": {
+    "text": "Debit balances in a trial balance are: cash Rs. 12,000, stock Rs. 30,000, furniture Rs. 20,000, purchases Rs. 45,000 and rent Rs. 6,000. What is the total of the debit side (Rs.)?",
+    "answer": 113000,
+    "tolerance": 0.01,
+    "explanation": "12,000 + 30,000 + 20,000 + 45,000 + 6,000 = 113,000."
+   }
+  },
+  {
+   "topic": "The trial balance",
+   "paper": "I",
+   "type": "numeric",
+   "difficulty": 3,
+   "marks": 2,
+   "content": {
+    "text": "The debit total of a trial balance is Rs. 135,000. The credit balances are sales Rs. 48,000 and creditors Rs. 17,000, plus the capital. What is the capital (Rs.)?",
+    "answer": 70000,
+    "tolerance": 0.01,
+    "explanation": "Capital = 135,000 - 48,000 - 17,000 = 70,000."
+   }
+  },
+  {
+   "topic": "The trial balance",
+   "paper": "I",
+   "type": "numeric",
+   "difficulty": 2,
+   "marks": 2,
+   "content": {
+    "text": "The debit column of a trial balance totals Rs. 214,800 and the credit column totals Rs. 213,300. What is the difference (Rs.)?",
+    "answer": 1500,
+    "tolerance": 0.01,
+    "explanation": "214,800 - 213,300 = 1,500."
+   }
+  },
+  {
+   "topic": "The trial balance",
+   "paper": "I",
+   "type": "numeric",
+   "difficulty": 3,
+   "marks": 2,
+   "content": {
+    "text": "Debit balances: cash 7,200; bank 18,300; debtors 9,500; stock 24,000; purchases 61,000; wages 12,000; drawings 8,000. Credit balances: sales 70,000; creditors 15,000 and the capital. What is the capital (Rs.)?",
+    "answer": 55000,
+    "tolerance": 0.01,
+    "explanation": "Debits = 7,200 + 18,300 + 9,500 + 24,000 + 61,000 + 12,000 + 8,000 = 140,000. Capital = 140,000 - 70,000 - 15,000 = 55,000."
+   }
+  },
+  {
+   "topic": "The trial balance",
+   "paper": "I",
+   "type": "true_false",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "If a trial balance agrees, it proves that there are no errors in the books.",
+    "answer": false,
+    "explanation": "Some errors, such as omissions, do not affect the totals."
+   }
+  },
+  {
+   "topic": "The trial balance",
+   "paper": "I",
+   "type": "fill_blank",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "A trial balance is a list of the balances of the ______ accounts.",
+    "answers": [
+     "ledger"
+    ],
+    "explanation": "It lists the balances taken from the ledger."
+   }
+  },
+  {
+   "topic": "Simple final accounts of a sole trader",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Gross profit is calculated in the",
+    "options": [
+     "balance sheet",
+     "cash book",
+     "trial balance",
+     "trading account"
+    ],
+    "answer": 3,
+    "explanation": "Gross profit = Sales - Cost of goods sold, shown in the trading account."
+   }
+  },
+  {
+   "topic": "Simple final accounts of a sole trader",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "Net profit is",
+    "options": [
+     "gross profit less the expenses of the business",
+     "sales plus purchases",
+     "assets less liabilities",
+     "cash less bank"
+    ],
+    "answer": 0,
+    "explanation": "Net profit is what remains of gross profit after all expenses."
+   }
+  },
+  {
+   "topic": "Simple final accounts of a sole trader",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "The balance sheet shows",
+    "options": [
+     "the sales for a year",
+     "the assets, liabilities and capital on a particular date",
+     "the cost of each product",
+     "the customers' names"
+    ],
+    "answer": 1,
+    "explanation": "It is a statement of financial position at one date."
+   }
+  },
+  {
+   "topic": "Simple final accounts of a sole trader",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 3,
+   "marks": 2,
+   "content": {
+    "text": "Which formula gives the cost of goods sold?",
+    "options": [
+     "Opening stock - Purchases + Closing stock",
+     "Sales - Closing stock",
+     "Opening stock + Purchases - Closing stock",
+     "Purchases + Sales"
+    ],
+    "answer": 2,
+    "explanation": "Goods available for sale less what remains unsold is the cost of goods sold."
+   }
+  },
+  {
+   "topic": "Simple final accounts of a sole trader",
+   "paper": "I",
+   "type": "numeric",
+   "difficulty": 1,
+   "marks": 2,
+   "content": {
+    "text": "Sales are Rs. 250,000 and the cost of goods sold is Rs. 170,000. What is the gross profit (Rs.)?",
+    "answer": 80000,
+    "tolerance": 0.01,
+    "explanation": "Gross profit = 250,000 - 170,000 = 80,000."
+   }
+  },
+  {
+   "topic": "Simple final accounts of a sole trader",
+   "paper": "I",
+   "type": "numeric",
+   "difficulty": 2,
+   "marks": 2,
+   "content": {
+    "text": "Opening stock is Rs. 20,000, purchases Rs. 90,000 and closing stock Rs. 25,000. What is the cost of goods sold (Rs.)?",
+    "answer": 85000,
+    "tolerance": 0.01,
+    "explanation": "20,000 + 90,000 - 25,000 = 85,000."
+   }
+  },
+  {
+   "topic": "Simple final accounts of a sole trader",
+   "paper": "I",
+   "type": "numeric",
+   "difficulty": 2,
+   "marks": 2,
+   "content": {
+    "text": "Gross profit is Rs. 64,000. Expenses are rent Rs. 12,000, wages Rs. 18,000 and electricity Rs. 4,500. What is the net profit (Rs.)?",
+    "answer": 29500,
+    "tolerance": 0.01,
+    "explanation": "Expenses = 12,000 + 18,000 + 4,500 = 34,500. Net profit = 64,000 - 34,500 = 29,500."
+   }
+  },
+  {
+   "topic": "Simple final accounts of a sole trader",
+   "paper": "I",
+   "type": "numeric",
+   "difficulty": 2,
+   "marks": 2,
+   "content": {
+    "text": "Opening capital is Rs. 100,000, net profit Rs. 34,500 and drawings Rs. 12,000. What is the closing capital (Rs.)?",
+    "answer": 122500,
+    "tolerance": 0.01,
+    "explanation": "Closing capital = 100,000 + 34,500 - 12,000 = 122,500."
+   }
+  },
+  {
+   "topic": "Simple final accounts of a sole trader",
+   "paper": "I",
+   "type": "numeric",
+   "difficulty": 3,
+   "marks": 2,
+   "content": {
+    "text": "Sales Rs. 300,000; sales returns Rs. 10,000; opening stock Rs. 25,000; purchases Rs. 180,000; purchases returns Rs. 5,000; closing stock Rs. 30,000. What is the gross profit (Rs.)?",
+    "answer": 120000,
+    "tolerance": 0.01,
+    "explanation": "Net sales = 290,000. Net purchases = 175,000. Cost of goods sold = 25,000 + 175,000 - 30,000 = 170,000. Gross profit = 290,000 - 170,000 = 120,000."
+   }
+  },
+  {
+   "topic": "Simple final accounts of a sole trader",
+   "paper": "I",
+   "type": "true_false",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "Drawings are an expense that is deducted in the profit and loss account.",
+    "answer": false,
+    "explanation": "Drawings reduce capital; they are not a business expense."
+   }
+  },
+  {
+   "topic": "Simple final accounts of a sole trader",
+   "paper": "I",
+   "type": "fill_blank",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Net profit is gross profit minus ______.",
+    "answers": [
+     "expenses",
+     "expense"
+    ],
+    "explanation": "Expenses are deducted from gross profit."
+   }
+  },
+  {
+   "topic": "Bank reconciliation basics",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "What is the purpose of a bank reconciliation statement?",
+    "options": [
+     "To calculate the profit",
+     "To record purchases",
+     "To explain the difference between the cash book bank balance and the bank statement balance",
+     "To list the assets"
+    ],
+    "answer": 2,
+    "explanation": "It shows why the two balances differ and proves both are correct."
+   }
+  },
+  {
+   "topic": "Bank reconciliation basics",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "An unpresented cheque is",
+    "options": [
+     "a cheque written by the business that the bank has not yet paid",
+     "a cheque received that was dishonoured",
+     "a cheque lost by the bank",
+     "a cash payment"
+    ],
+    "answer": 0,
+    "explanation": "The bank statement does not yet show the payment, so the balances differ."
+   }
+  },
+  {
+   "topic": "Bank reconciliation basics",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 2,
+   "marks": 1,
+   "content": {
+    "text": "Which item appears on the bank statement but may not yet be in the cash book?",
+    "options": [
+     "An unpresented cheque",
+     "A deposit not yet credited by the bank",
+     "The owner's signature",
+     "Bank charges"
+    ],
+    "answer": 3,
+    "explanation": "The business learns of bank charges from the statement."
+   }
+  },
+  {
+   "topic": "Bank reconciliation basics",
+   "paper": "I",
+   "type": "mcq",
+   "difficulty": 3,
+   "marks": 2,
+   "content": {
+    "text": "A deposit made on the last day of the month is not yet shown on the bank statement. The statement balance is therefore",
+    "options": [
+     "higher than the cash book balance",
+     "lower than the cash book balance",
+     "the same as the cash book balance",
+     "unrelated to the cash book"
+    ],
+    "answer": 1,
+    "explanation": "The cash book already includes the deposit, so the statement balance is lower."
+   }
+  },
+  {
+   "topic": "Bank reconciliation basics",
+   "paper": "I",
+   "type": "numeric",
+   "difficulty": 1,
+   "marks": 2,
+   "content": {
+    "text": "The cash book bank balance is Rs. 42,000 (debit). The bank statement shows bank charges of Rs. 800 not in the cash book. What is the corrected cash book balance (Rs.)?",
+    "answer": 41200,
+    "tolerance": 0.01,
+    "explanation": "42,000 - 800 = 41,200."
+   }
+  },
+  {
+   "topic": "Bank reconciliation basics",
+   "paper": "I",
+   "type": "numeric",
+   "difficulty": 2,
+   "marks": 2,
+   "content": {
+    "text": "The corrected cash book balance is Rs. 35,000. Unpresented cheques total Rs. 6,000 and deposits not yet credited total Rs. 4,000. What is the balance on the bank statement (Rs.)?",
+    "answer": 37000,
+    "tolerance": 0.01,
+    "explanation": "Statement = 35,000 + unpresented 6,000 - uncredited 4,000 = 37,000."
+   }
+  },
+  {
+   "topic": "Bank reconciliation basics",
+   "paper": "I",
+   "type": "numeric",
+   "difficulty": 2,
+   "marks": 2,
+   "content": {
+    "text": "The cash book bank balance is Rs. 18,500. The bank statement shows a direct credit of Rs. 5,000 from a customer not in the cash book. What is the corrected cash book balance (Rs.)?",
+    "answer": 23500,
+    "tolerance": 0.01,
+    "explanation": "18,500 + 5,000 = 23,500."
+   }
+  },
+  {
+   "topic": "Bank reconciliation basics",
+   "paper": "I",
+   "type": "numeric",
+   "difficulty": 3,
+   "marks": 2,
+   "content": {
+    "text": "The cash book balance is Rs. 30,000. The statement shows a customer's cheque of Rs. 4,000 dishonoured, bank charges of Rs. 250 and a standing order of Rs. 1,500, none yet in the cash book. What is the corrected balance (Rs.)?",
+    "answer": 24250,
+    "tolerance": 0.01,
+    "explanation": "30,000 - 4,000 - 250 - 1,500 = 24,250."
+   }
+  },
+  {
+   "topic": "Bank reconciliation basics",
+   "paper": "I",
+   "type": "true_false",
+   "difficulty": 3,
+   "marks": 2,
+   "content": {
+    "text": "Unpresented cheques make the bank statement balance higher than the cash book balance.",
+    "answer": true,
+    "explanation": "The cash book has already deducted them but the bank has not, so the statement balance is higher."
+   }
+  },
+  {
+   "topic": "Bank reconciliation basics",
+   "paper": "I",
+   "type": "fill_blank",
+   "difficulty": 1,
+   "marks": 1,
+   "content": {
+    "text": "Cheques written by a business but not yet paid by the bank are called ______ cheques.",
+    "answers": [
+     "unpresented"
+    ],
+    "explanation": "They have not yet been presented to the bank."
+   }
+  }
+ ]
+}

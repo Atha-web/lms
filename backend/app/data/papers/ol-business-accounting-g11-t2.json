@@ -1,0 +1,599 @@
+{
+ "id": "ol-business-accounting-g11-t2",
+ "subject": "ol-business-accounting",
+ "kind": "term",
+ "title": "O/L Business & Accounting - Grade 11 Term 2 model paper",
+ "grade": 11,
+ "term": 2,
+ "year_forecast": null,
+ "duration_minutes": 90,
+ "instructions": "This paper has two parts. Paper I (30 items, 35 marks, about 45 minutes) and Paper II (6 structured questions, answer any 4, 40 marks, about 45 minutes). Total 75 marks. All amounts are in Sri Lankan rupees (Rs.). Names of persons and businesses are fictitious. Questions are original and written for classroom practice; they are not past examination questions.",
+ "blueprint_notes": "Coverage: cumulative Grade 10-11 content with emphasis on Grade 11 Term 2: simple final accounts of a sole trader (income statement and statement of financial position), journal and ledger with returns and drawings, current and savings accounts, digital payments, wholesale and retail channels, trade and cash discount, principles of insurance, ICT and e-commerce, entrepreneurship and a simple break-even calculation. Paper I: 25 MCQ (1 mark) and 5 short items (2 marks). Paper II: six 10-mark structured questions, answer any four (two accounting questions and four business-studies questions). These are original practice papers modelled on the general style of O/L papers, not real exam papers; no past-paper wording or figures are used.",
+ "paper1": {
+  "instructions": "Answer all 30 questions. Questions 1-25 are multiple choice: choose the one correct answer from the four options; each carries 1 mark. Questions 26-30 are short-answer or calculation items: write the answer and show brief working; each carries 2 marks (total 35 marks). Calculators may be used.",
+  "questions": [
+   {
+    "no": 1,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Producers, consumers and factors of production",
+    "text": "Which of the following is a tertiary (service) activity?",
+    "options": [
+     "Fishing",
+     "Banking",
+     "Making garments",
+     "Mining sand"
+    ],
+    "answer_index": 1,
+    "explanation": "Banking is a service; fishing and mining are primary; garments are secondary."
+   },
+   {
+    "no": 2,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Money and its functions",
+    "text": "A main disadvantage of the barter system is that",
+    "options": [
+     "it uses too much money",
+     "it is controlled by banks",
+     "it needs a cheque book",
+     "it needs a double coincidence of wants"
+    ],
+    "answer_index": 3,
+    "explanation": "Both parties must want what the other has."
+   },
+   {
+    "no": 3,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Wholesale, retail and trade documents",
+    "text": "Which of the following is a service that a retailer gives to consumers?",
+    "options": [
+     "Making goods available in small quantities close to homes",
+     "Buying goods in shiploads",
+     "Growing raw materials",
+     "Printing trade documents for factories"
+    ],
+    "answer_index": 0,
+    "explanation": "Retailers break bulk and sell near customers."
+   },
+   {
+    "no": 4,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Wholesale, retail and trade documents",
+    "text": "A trade discount is",
+    "options": [
+     "a discount for paying the bill early",
+     "interest charged on late payment",
+     "a reduction from the list price given to a trader buyer, shown on the invoice",
+     "a price increase for credit sales"
+    ],
+    "answer_index": 2,
+    "explanation": "Trade discount is deducted on the invoice; cash discount is for early payment."
+   },
+   {
+    "no": 5,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Wholesale, retail and trade documents",
+    "text": "A discount offered by a seller if the buyer pays within 7 days is a",
+    "options": [
+     "trade discount",
+     "bank charge",
+     "delivery cost",
+     "cash discount"
+    ],
+    "answer_index": 3,
+    "explanation": "Cash discount rewards prompt payment."
+   },
+   {
+    "no": 6,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Bank accounts, cheques and digital payments",
+    "text": "A customer writes a cheque for Rs. 25,000 but has only Rs. 10,000 in the account. The bank is likely to",
+    "options": [
+     "dishonour (return) the cheque",
+     "pay it and close the account",
+     "pay Rs. 10,000 only",
+     "pay it from the bank's profit"
+    ],
+    "answer_index": 0,
+    "explanation": "A cheque without enough funds is dishonoured."
+   },
+   {
+    "no": 7,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Bank accounts, cheques and digital payments",
+    "text": "A QR code payment allows a customer to",
+    "options": [
+     "pay without any account",
+     "write a cheque faster",
+     "pay by scanning the code with a phone app",
+     "avoid giving the seller anything"
+    ],
+    "answer_index": 2,
+    "explanation": "The payment is made from the customer's account through an app."
+   },
+   {
+    "no": 8,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Why people insure",
+    "text": "The principle of indemnity means that the insured should",
+    "options": [
+     "be paid double the loss",
+     "be paid only for the actual loss, and not make a profit from the claim",
+     "be paid even if there is no loss",
+     "never pay a premium"
+    ],
+    "answer_index": 1,
+    "explanation": "Indemnity restores the insured to the position before the loss."
+   },
+   {
+    "no": 9,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Why people insure",
+    "text": "Insurable interest means that a person can insure property only if",
+    "options": [
+     "he would suffer a financial loss if it were damaged",
+     "he has seen the property",
+     "he is a relative of the owner",
+     "the property is very costly"
+    ],
+    "answer_index": 0,
+    "explanation": "Without a possible loss there is no insurable interest."
+   },
+   {
+    "no": 10,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Customer needs and the marketing mix",
+    "text": "Market research helps an entrepreneur to",
+    "options": [
+     "avoid paying costs",
+     "fix a higher price than competitors",
+     "find out what customers need",
+     "produce goods without testing"
+    ],
+    "answer_index": 2,
+    "explanation": "Market research collects information about customers and competitors."
+   },
+   {
+    "no": 11,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Customer needs and the marketing mix",
+    "text": "Which of the following is a method of promotion?",
+    "options": [
+     "Setting a low price",
+     "Radio advertising",
+     "Choosing the shop location",
+     "Improving product quality"
+    ],
+    "answer_index": 1,
+    "explanation": "Advertising is a promotion tool; the others belong to price, place and product."
+   },
+   {
+    "no": 12,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "The entrepreneur and a simple business idea",
+    "text": "The profit of an entrepreneur is mainly a reward for",
+    "options": [
+     "lending money",
+     "providing land",
+     "working for wages",
+     "taking risk and organising the business"
+    ],
+    "answer_index": 3,
+    "explanation": "Enterprise earns profit."
+   },
+   {
+    "no": 13,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Business communication and ICT in business",
+    "text": "In the communication process, feedback is",
+    "options": [
+     "the message sent",
+     "the medium used",
+     "the receiver's response to the message",
+     "the sender's name"
+    ],
+    "answer_index": 2,
+    "explanation": "Feedback tells the sender whether the message was understood."
+   },
+   {
+    "no": 14,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Business communication and ICT in business",
+    "text": "A spreadsheet is most suitable for",
+    "options": [
+     "sending voice messages",
+     "calculating monthly sales totals for a shop",
+     "printing banners only",
+     "making telephone calls"
+    ],
+    "answer_index": 1,
+    "explanation": "Spreadsheets handle numbers and formulas."
+   },
+   {
+    "no": 15,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Why we keep accounts and the accounting equation",
+    "text": "A trader buys office equipment for Rs. 15,000 in cash. The effect on the accounting equation is that",
+    "options": [
+     "total assets increase by 15,000",
+     "liabilities increase by 15,000",
+     "capital decreases by 15,000",
+     "one asset increases and another asset decreases; total assets are unchanged"
+    ],
+    "answer_index": 3,
+    "explanation": "Equipment goes up and cash goes down by the same amount."
+   },
+   {
+    "no": 16,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Assets, liabilities and capital",
+    "text": "Opening capital is Rs. 400,000, profit for the year is Rs. 90,000 and drawings are Rs. 25,000. The closing capital is",
+    "options": [
+     "Rs. 465,000",
+     "Rs. 515,000",
+     "Rs. 335,000",
+     "Rs. 490,000"
+    ],
+    "answer_index": 0,
+    "explanation": "400,000 + 90,000 - 25,000 = 465,000."
+   },
+   {
+    "no": 17,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "The rules of double entry",
+    "text": "Interest of Rs. 800 is received in cash. The entry is",
+    "options": [
+     "Debit Interest income, Credit Cash",
+     "Debit Cash, Credit Interest income",
+     "Debit Cash, Credit Capital",
+     "Debit Drawings, Credit Cash"
+    ],
+    "answer_index": 1,
+    "explanation": "Cash increases (debit) and income is recorded (credit)."
+   },
+   {
+    "no": 18,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "The journal and the ledger",
+    "text": "The narration in a journal entry is",
+    "options": [
+     "a short explanation of the transaction",
+     "the total of the debits",
+     "the signature of the owner",
+     "the balance of the account"
+    ],
+    "answer_index": 0,
+    "explanation": "The narration explains why the entry was made."
+   },
+   {
+    "no": 19,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "The journal and the ledger",
+    "text": "A creditor's account shows credits of Rs. 60,000 and debits of Rs. 24,000. The balance is",
+    "options": [
+     "Rs. 36,000 debit",
+     "Rs. 84,000 credit",
+     "Rs. 24,000 credit",
+     "Rs. 36,000 credit"
+    ],
+    "answer_index": 3,
+    "explanation": "60,000 - 24,000 = 36,000 on the credit side."
+   },
+   {
+    "no": 20,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "The trial balance",
+    "text": "Which account balance appears on the credit side of a trial balance?",
+    "options": [
+     "Drawings",
+     "Purchases",
+     "Capital",
+     "Rent paid"
+    ],
+    "answer_index": 2,
+    "explanation": "Capital, sales and creditors carry credit balances."
+   },
+   {
+    "no": 21,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "The trial balance",
+    "text": "Drawings are shown in the trial balance on the",
+    "options": [
+     "credit side",
+     "either side, as chosen",
+     "neither side",
+     "debit side"
+    ],
+    "answer_index": 3,
+    "explanation": "Drawings have a debit balance because they reduce capital."
+   },
+   {
+    "no": 22,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Simple final accounts of a sole trader",
+    "text": "Cost of goods sold equals opening stock plus purchases minus",
+    "options": [
+     "sales",
+     "expenses",
+     "closing stock",
+     "drawings"
+    ],
+    "answer_index": 2,
+    "explanation": "Closing stock is unsold and is left out of the cost."
+   },
+   {
+    "no": 23,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Simple final accounts of a sole trader",
+    "text": "Opening stock is Rs. 25,000, purchases Rs. 160,000 and closing stock Rs. 30,000. The cost of goods sold is",
+    "options": [
+     "Rs. 155,000",
+     "Rs. 165,000",
+     "Rs. 215,000",
+     "Rs. 185,000"
+    ],
+    "answer_index": 0,
+    "explanation": "25,000 + 160,000 - 30,000 = 155,000."
+   },
+   {
+    "no": 24,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Simple final accounts of a sole trader",
+    "text": "Gross profit is Rs. 85,000 and expenses are Rs. 52,000. The net profit is",
+    "options": [
+     "Rs. 137,000",
+     "Rs. 33,000",
+     "Rs. 85,000",
+     "Rs. 52,000"
+    ],
+    "answer_index": 1,
+    "explanation": "85,000 - 52,000 = 33,000."
+   },
+   {
+    "no": 25,
+    "type": "mcq",
+    "marks": 1,
+    "topic": "Simple final accounts of a sole trader",
+    "text": "Which of the following appears in the statement of financial position?",
+    "options": [
+     "Wages paid",
+     "Sales",
+     "Closing stock",
+     "Purchases"
+    ],
+    "answer_index": 2,
+    "explanation": "Closing stock is a current asset; the others go in the income statement."
+   },
+   {
+    "no": 26,
+    "type": "short",
+    "marks": 2,
+    "topic": "Simple final accounts of a sole trader",
+    "text": "Sales are Rs. 350,000 and the cost of goods sold is Rs. 210,000. Calculate the gross profit and the gross profit as a percentage of sales.",
+    "model_answer": "Gross profit = 350,000 - 210,000 = Rs. 140,000. Percentage = 140,000 / 350,000 x 100 = 40%.",
+    "explanation": "Gross profit = sales minus cost of goods sold."
+   },
+   {
+    "no": 27,
+    "type": "short",
+    "marks": 2,
+    "topic": "Assets, liabilities and capital",
+    "text": "Opening capital Rs. 180,000; net profit Rs. 60,000; drawings Rs. 24,000. Calculate the closing capital.",
+    "model_answer": "180,000 + 60,000 - 24,000 = Rs. 216,000.",
+    "explanation": "Profit adds to capital; drawings reduce it."
+   },
+   {
+    "no": 28,
+    "type": "short",
+    "marks": 2,
+    "topic": "The rules of double entry",
+    "text": "Rent of Rs. 6,000 is paid by cheque. State the account debited and the account credited.",
+    "model_answer": "Debit Rent account; credit Bank account.",
+    "explanation": "Rent is an expense; the bank balance falls."
+   },
+   {
+    "no": 29,
+    "type": "short",
+    "marks": 2,
+    "topic": "The trial balance",
+    "text": "State on which side of the trial balance Drawings appear and give the reason.",
+    "model_answer": "Debit side. Drawings reduce the owner's capital, so they carry a debit balance.",
+    "explanation": "Drawings are a reduction in the owner's equity."
+   },
+   {
+    "no": 30,
+    "type": "short",
+    "marks": 2,
+    "topic": "Why people insure",
+    "text": "The premium is Rs. 5 for every Rs. 1,000 insured. Calculate the premium for an insured value of Rs. 480,000.",
+    "model_answer": "480,000 / 1,000 x 5 = 480 x 5 = Rs. 2,400.",
+    "explanation": "Divide the sum insured by 1,000 and multiply by the rate."
+   }
+  ]
+ },
+ "paper2": {
+  "instructions": "Answer any FOUR of the six questions. Each question carries 10 marks (total 40 marks). Show all workings clearly; marks are awarded for method as well as for the final answer. Names of businesses and persons are fictitious.",
+  "answer_n": 4,
+  "questions": [
+   {
+    "no": 1,
+    "marks": 10,
+    "topic": "Simple final accounts of a sole trader",
+    "text": "Chandra runs a general store. For the year ended 31 December the following information was extracted from her books.\nItem | Rs.\nSales | 480,000\nOpening stock | 40,000\nPurchases | 300,000\nRent | 24,000\nSalaries | 60,000\nElectricity | 12,000\nClosing stock | 50,000\nCapital at 1 January | 250,000\nDrawings | 30,000\nFurniture | 120,000\nShop equipment | 85,000\nDebtors | 45,000\nBank | 44,000\nCash | 5,000\nCreditors | 35,000",
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "text": "Prepare the trading section of the income statement and calculate the gross profit.",
+      "model_answer": "Sales | 480,000\nLess: Cost of goods sold: Opening stock 40,000 + Purchases 300,000 = 340,000; less closing stock 50,000 | (290,000)\nGross profit | 190,000\nMarks: cost of goods sold 2; gross profit 1."
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "text": "Calculate the net profit.",
+      "model_answer": "Gross profit | 190,000\nLess expenses: Rent 24,000 + Salaries 60,000 + Electricity 12,000 | (96,000)\nNet profit | 94,000\nMarks: expenses total 2; net profit 1."
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "text": "Prepare the statement of financial position as at 31 December.",
+      "model_answer": "Assets: Furniture 120,000; Shop equipment 85,000 (non-current assets 205,000). Current assets: Stock 50,000; Debtors 45,000; Bank 44,000; Cash 5,000 = 144,000. Total assets 349,000.\nCapital: opening 250,000 + net profit 94,000 - drawings 30,000 = 314,000. Current liability: Creditors 35,000. Total capital and liabilities 349,000.\nMarks: non-current assets 1; current assets 1; capital calculation 1; liabilities and agreement of totals 1."
+     }
+    ]
+   },
+   {
+    "no": 2,
+    "marks": 10,
+    "topic": "The journal and the ledger",
+    "text": "Dilani runs a boutique. Some of her transactions were:\n1. Bought equipment on credit from Wije Traders for Rs. 45,000.\n2. The owner took goods worth Rs. 6,000 for home use.\n3. Sold goods on credit to Kanthi for Rs. 28,000.\n4. Kanthi returned goods worth Rs. 3,000.\n5. Paid Wije Traders Rs. 20,000 by cheque.",
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 5,
+      "text": "Write the journal entries for the five transactions (narrations are not required).",
+      "model_answer": "1. Debit Equipment 45,000; Credit Wije Traders 45,000.\n2. Debit Drawings 6,000; Credit Purchases (or Stock) 6,000.\n3. Debit Kanthi 28,000; Credit Sales 28,000.\n4. Debit Sales returns 3,000; Credit Kanthi 3,000.\n5. Debit Wije Traders 20,000; Credit Bank 20,000.\n[1 mark each]"
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "text": "Show the accounts of Kanthi and Wije Traders after posting, and balance them.",
+      "model_answer": "Kanthi: Debit Sales 28,000; Credit Sales returns 3,000; Balance c/d 25,000 (debit). [2]\nWije Traders: Debit Bank 20,000; Balance c/d 25,000; Credit Equipment 45,000 (balance 25,000 credit). [2]"
+     },
+     {
+      "label": "(c)",
+      "marks": 1,
+      "text": "State where the two closing balances will appear in the statement of financial position.",
+      "model_answer": "Kanthi (Rs. 25,000 debit) is a debtor under current assets; Wije Traders (Rs. 25,000 credit) is a creditor under current liabilities. [1]"
+     }
+    ]
+   },
+   {
+    "no": 3,
+    "marks": 10,
+    "topic": "Bank accounts, cheques and digital payments",
+    "text": "Nimali, a trader, has both a savings account and a current account.",
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "text": "State three differences between a current account and a savings account.",
+      "model_answer": "Current account: for daily business use; many cheques and withdrawals; no or little interest; an overdraft may be allowed. Savings account: for saving; interest paid; limited cheque use. [Any three differences, 1 mark each]"
+     },
+     {
+      "label": "(b)",
+      "marks": 2,
+      "text": "State two reasons why a bank may dishonour a customer's cheque.",
+      "model_answer": "Any two: not enough money in the account; signature differs; the amount in words and figures differ; the cheque is out of date (stale) or altered; payment was stopped. [1 mark each]"
+     },
+     {
+      "label": "(c)",
+      "marks": 5,
+      "text": "Explain two advantages and two risks of using digital payments in a shop. State one safeguard.",
+      "model_answer": "Advantages (any two, 1 mark each): fast; no handling of cash; safer from theft; records are kept. Risks (any two, 1 mark each): fraud or hacking; mistakes in sending money; failure of the network. Safeguard: keep PINs and passwords secret and use only trusted apps. [1]"
+     }
+    ]
+   },
+   {
+    "no": 4,
+    "marks": 10,
+    "topic": "Business communication and ICT in business",
+    "text": "A village shop owner wants to use ICT to improve his business.",
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 4,
+      "text": "Name four ICT tools or devices and state one use of each in the shop.",
+      "model_answer": "Any four, 1 mark each: mobile phone - orders and calls; computer - records of stock and sales; spreadsheet - totals and profit calculations; printer - invoices and receipts; barcode scanner - quick billing; social media - advertising; e-mail - messages to suppliers."
+     },
+     {
+      "label": "(b)",
+      "marks": 4,
+      "text": "Explain two advantages and two disadvantages of selling goods online (e-commerce).",
+      "model_answer": "Advantages (any two, 1 mark each): reaches customers in many places; open at all times; lower shop rent. Disadvantages (any two, 1 mark each): customers cannot see goods; delivery costs and delays; risk of fraud; needs internet and skills."
+     },
+     {
+      "label": "(c)",
+      "marks": 2,
+      "text": "State two barriers to communication in a business and give a solution for one of them.",
+      "model_answer": "Any two barriers: noise, poor handwriting, language difference, wrong medium, technical failure. [1] Solution example: use simple language or confirm by a written message. [1]"
+     }
+    ]
+   },
+   {
+    "no": 5,
+    "marks": 10,
+    "topic": "Wholesale, retail and trade documents",
+    "text": "Silva Wholesale supplies goods to Priya's Shop. An invoice shows goods listed at Rs. 40,000. A trade discount of 10% is allowed. A further cash discount of 5% (on the amount after trade discount) is allowed if the bill is paid within 7 days.",
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "text": "Explain the chain of distribution from the manufacturer to the consumer when a wholesaler and a retailer are used.",
+      "model_answer": "Manufacturer sells in large quantities to the wholesaler. [1] The wholesaler breaks bulk and sells smaller lots to the retailer. [1] The retailer sells to the final consumer. [1]"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "text": "State three services given by a wholesaler to retailers.",
+      "model_answer": "Any three: stores goods; gives credit; sells in smaller lots; supplies many brands; gives market information; delivers goods. [1 mark each]"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "text": "Calculate the trade discount and the amount Priya pays if she settles within 7 days.",
+      "model_answer": "Trade discount = 10% of 40,000 = Rs. 4,000. Amount after trade discount = 36,000. [2]\nCash discount = 5% of 36,000 = Rs. 1,800. Amount paid = 36,000 - 1,800 = Rs. 34,200. [2]"
+     }
+    ]
+   },
+   {
+    "no": 6,
+    "marks": 10,
+    "topic": "The entrepreneur and a simple business idea",
+    "text": "Ruwan plans to start a business selling school bags. Each bag costs him Rs. 1,800 and he will sell it for Rs. 2,300. His fixed costs (shop rent and a helper) are Rs. 20,000 per month.",
+    "parts": [
+     {
+      "label": "(a)",
+      "marks": 3,
+      "text": "State three risks and one reward of being an entrepreneur.",
+      "model_answer": "Risks (any three): losing money invested; lack of demand; rising costs; competition; no fixed income. [2] Reward: profit and being one's own boss. [1]"
+     },
+     {
+      "label": "(b)",
+      "marks": 3,
+      "text": "Name three items that a simple business plan should contain.",
+      "model_answer": "Any three: business idea and product; target customers; capital needed and sources; costs and expected sales; location; plans for marketing. [1 mark each]"
+     },
+     {
+      "label": "(c)",
+      "marks": 4,
+      "text": "Calculate how many bags Ruwan must sell each month just to cover his fixed costs, and the profit if he sells 100 bags.",
+      "model_answer": "Profit per bag = 2,300 - 1,800 = Rs. 500. [1] Bags to cover fixed costs = 20,000 / 500 = 40 bags. [1] Profit on 100 bags = 100 x 500 - 20,000 = 50,000 - 20,000 [1] = Rs. 30,000. [1]"
+     }
+    ]
+   }
+  ]
+ }
+}
