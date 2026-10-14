@@ -5,6 +5,7 @@ import { useEffect, useRef, useState } from "react";
 import { api } from "@/lib/api";
 import { useI18n } from "@/components/Shell";
 import { Icon } from "@/components/ui";
+import LessonBody from "@/components/LessonBody";
 
 export default function Lesson() {
   const { id } = useParams<{ id: string }>();
@@ -29,7 +30,7 @@ export default function Lesson() {
         <div className="row">{lesson.languages.map((l: string) => <span key={l} className="chip brand">{l}</span>)}</div></div>
       {!lesson.languages.includes(lang) && <div className="notice"><span><Icon name="globe" size={15} /></span><span>{t("lessonNotInLang")}</span></div>}
       <div className="card" style={{ padding: 28 }}>
-        <p style={{ whiteSpace: "pre-wrap", fontSize: ".93rem", lineHeight: 1.75, margin: 0 }}>{lesson.body}</p>
+        <LessonBody text={lesson.body} />
       </div>
       {res ? (
         <div className="card tint-sun" role="status">

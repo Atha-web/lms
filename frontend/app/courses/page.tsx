@@ -12,6 +12,7 @@ export default function Courses() {
   const [mods, setMods] = useState<any[]>([]);
   const [topic, setTopic] = useState<any>(null);
   const [msg, setMsg] = useState("");
+  const [grade, setGrade] = useState("");
 
   useEffect(() => { api("/subjects").then((s) => { setSubjects(s); if (s[0]) setSel(s[0].slug); }); }, []);
   useEffect(() => { if (sel) api(`/subjects/${sel}/modules`).then(setMods); }, [sel]);
@@ -38,8 +39,14 @@ export default function Courses() {
         </div>
       )}
 
+      {[...new Set(mods.map((m) => m.grade))].length > 1 && (
+        <div className="chips" style={{ margin: "4px 0 12px" }}>
+          <button className={`chip${grade === "" ? " brand" : ""}`} onClick={() => setGrade("")}>{t("nAll")}</button>
+          {[...new Set(mods.map((m) => m.grade))].map((g: any) => <button key={g} className={`chip${grade === g ? " brand" : ""}`} onClick={() => setGrade(g)}>{g === "OL" ? "O/L" : t("tcGrade", { g })}</button>)}
+        </div>
+      )}
       <div className="grid">
-        {mods.map((m) => (
+        {mods.filter((m) => !grade || m.grade === grade).map((m) => (
           <div className="card" key={m.id}>
             <span className="chip">{t("tcGrade", { g: m.grade })}</span>
             <h3 style={{ margin: "10px 0" }}>{m.name}</h3>
@@ -60,7 +67,7 @@ export default function Courses() {
           <div className="stack">
             {topic.lessons.map((l: any) => (
               <Link key={l.id} href={`/lessons/${l.id}`} className="card lift" style={{ display: "flex", justifyContent: "space-between", gap: 12, margin: 0, textDecoration: "none", color: "var(--fg)", padding: "14px 18px" }}>
-                <strong>{l.name}</strong><span className="chip">⏱ {t("cMin", { n: l.duration_minutes })}</span>
+                <strong>{l.name}</strong><span className="chip"><Icon name="clock" size={13} /> {t("cMin", { n: l.duration_minutes })}</span>
               </Link>
             ))}
           </div>
