@@ -157,7 +157,7 @@ def generate_quiz(body: QuizIn, user: User = Depends(learner), db: Session = Dep
             .filter(Attempt.user_id == user.id)}
     # unseen questions first, then concept-linked ones (they feed mastery tracking) and weakest concepts, plus some
     # randomness so quizzes do not repeat
-    pool.sort(key=lambda x: (x.id in seen) * 1.0 + mastery.get(x.concept_id, 0.3) + rng.random() * 0.5 - (0.4 if x.concept_id else 0))
+    pool.sort(key=lambda x: (x.id in seen) * 1.0 + mastery.get(x.concept_id, 0.3) + rng.random() * 0.5 - (0.6 if x.concept_id else 0))
     chosen = pool[:max(1, min(body.count, 20))]
     a = Assessment(title=f"{subject.name} quiz", subject_id=subject.id, assessment_type="quiz",
                    question_ids=[c.id for c in chosen])
