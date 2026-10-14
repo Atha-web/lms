@@ -450,3 +450,26 @@ def test_learn_lists_only_topics_with_lessons(client):
             assert m["topics"], m["name"]
             for t in m["topics"]:
                 assert client.get(f"/api/topics/{t['id']}", headers=h).json()["lessons"], (slug, t["name"])
+
+
+def test_account_tasks_generate_check_and_reveal(client):
+    h, _ = register(client, "tasks@example.com")
+    cat = client.get("/api/tasks", headers=h).json()
+    assert {c["level"] for c in cat} == {"OL", "AL"} and len(cat) >= 10
+    assert any(c["band"] for c in cat if c["level"] == "AL")
+    for c in cat:
+        new = client.post("/api/tasks/new", headers=h, json={"kind": c["kind"]}).json()
+        task, seed = new["task"], new["seed"]
+        assert task["scenario"] and task["parts"] and "answer" not in str(task)
+        assert all(cell.get("i", True) is True for p in task["parts"] for r in p["rows"] for cell in r["cells"])  # inputs carry no expected values
+        wrong = client.post("/api/tasks/check", headers=h, json={"kind": c["kind"], "seed": seed, "answers": {}}).json()
+        assert wrong["max_score"] == task["marks"] and not wrong["all_correct"]
+        sol = client.post("/api/tasks/reveal", headers=h, json={"kind": c["kind"], "seed": seed}).json()
+        answers = {f"p{i}": {k: str(v) for k, v in part["values"].items()} for i, part in enumerate(sol["parts"])}
+        right = client.post("/api/tasks/check", headers=h, json={"kind": c["kind"], "seed": seed, "answers": answers}).json()
+        assert right["all_correct"] and right["score"] == right["max_score"]
+    # the same seed gives the same task, a different seed different numbers
+    a = client.post("/api/tasks/new", headers=h, json={"kind": "final-accounts", "seed": 5}).json()
+    assert a == client.post("/api/tasks/new", headers=h, json={"kind": "final-accounts", "seed": 5}).json()
+    assert a["task"]["scenario"] != client.post("/api/tasks/new", headers=h, json={"kind": "final-accounts", "seed": 6}).json()["task"]["scenario"]
+    assert client.post("/api/tasks/new", headers=h, json={"kind": "nope"}).status_code == 404

@@ -16,14 +16,14 @@ export const useI18n = () => useContext(C)!;
 type Item = [href: string, key: TKey, icon: string];
 const NAV: Item[] = [
   ["/dashboard", "navHome", "home"], ["/courses", "navLearn", "book"], ["/practice", "navPractice", "target"], ["/exam-papers", "navPapers", "file"],
-  ["/tutor", "navTutor", "chat"], ["/notes", "navNotes", "note"], ["/community", "navCommunity", "forum"], ["/predictions", "navForecast", "chart"], ["/workbook", "navWorkbook", "calc"], ["/cards", "navCards", "cards"],
+  ["/tutor", "navTutor", "chat"], ["/notes", "navNotes", "note"], ["/community", "navCommunity", "forum"], ["/predictions", "navForecast", "chart"], ["/workbook", "navWorkbook", "calc"], ["/tasks", "navTasks", "layers"], ["/cards", "navCards", "cards"],
 ];
 const TAB_LABEL: Partial<Record<TKey, TKey>> = { navPapers: "tabPapers", navTutor: "tabTutor" };
 const MAIN_TABS = 4; // shown in the mobile tab bar; the rest live under "More"
 const PARENT_NAV: Item[] = [["/parent", "navChildren", "users"]];
 const TEACHER_NAV: Item[] = [
   ["/teacher", "navClass", "users"], ["/courses", "navLearn", "book"], ["/exam-papers", "navPapers", "file"], ["/tutor", "navTutor", "chat"],
-  ["/notes", "navNotes", "note"], ["/community", "navCommunity", "forum"], ["/predictions", "navForecast", "chart"], ["/practice", "navPractice", "target"],
+  ["/notes", "navNotes", "note"], ["/community", "navCommunity", "forum"], ["/predictions", "navForecast", "chart"], ["/practice", "navPractice", "target"], ["/tasks", "navTasks", "layers"],
 ];
 
 export default function Shell({ children }: { children: React.ReactNode }) {

@@ -54,7 +54,14 @@ export function QuizResult({ result }: { result: any }) {
   return (
     <div className="card tint-brand">
       <div className="hero">
-        <div className="score-ring" style={{ background: `conic-gradient(var(--brand) ${pct * 3.6}deg, var(--card) 0)` }}><span>{pct}%</span></div>
+        <div className="score-ring" role="img" aria-label={`${pct}%`}>
+          <svg viewBox="0 0 120 120" aria-hidden>
+            <circle cx="60" cy="60" r="50" fill="none" stroke="var(--card)" strokeWidth="14" />
+            <circle cx="60" cy="60" r="50" fill="none" stroke="var(--brand)" strokeWidth="14" strokeLinecap="round" pathLength="100"
+              strokeDasharray={`${Math.max(0, Math.min(100, pct))} 100`} transform="rotate(-90 60 60)" />
+          </svg>
+          <span>{pct}%</span>
+        </div>
         <div>
           <h2 style={{ marginBottom: 4 }}>{msg}</h2>
           <p style={{ margin: 0 }}>{t("qScored", { a: result.score, b: result.max_score })}</p>
