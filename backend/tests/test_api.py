@@ -42,6 +42,9 @@ def test_past_paper_grading_and_answer_secrecy(client):
             answers[q["id"]] = 1600 if "difference" in q["text"] else 20000 if "depreciation" in q["text"] else 2
     res = client.post(f"/api/attempts/{started['attempt_id']}/submit", headers=h, json={"answers": answers}).json()
     assert res["max_score"] == 16 and res["score"] > 0 and res["xp_awarded"] >= 0
+    reviewed = [r for r in res["results"] if not r["correct"] and r.get("review")]
+    assert reviewed and all(r["review"]["correct_answer"] and r["review"]["why"] for r in reviewed)
+    assert all("review" not in r for r in res["results"] if r["correct"])
     assert client.post(f"/api/attempts/{started['attempt_id']}/submit", headers=h,
                        json={"answers": {}}).status_code == 409
     # everything is free: the same paper can be retaken
@@ -178,9 +181,15 @@ def test_predictions_forecast_and_practice(client):
     assert st and "model_answer" not in st[0]
     assert "model_answer" in client.get(f"/api/predictions/structured/{st[0]['id']}/model-answer", headers=h).json()
     assert client.post("/api/predictions/economics/practice", headers=h, json={"topic": "Nope"}).status_code == 404
-    # predicted questions must not leak into ordinary quizzes
+    # ordinary quizzes draw on the whole bank (seed, forecast and model-paper items) but never on structured ones
     quiz = client.post("/api/quizzes/generate", headers=h, json={"subject_slug": "accounting", "count": 20}).json()
-    assert all(q["id"] <= 8 for q in quiz["questions"])
+    assert len(quiz["questions"]) == 20 and all(q["type"] != "structured" for q in quiz["questions"])
+    assert all("answer" not in q and "explanation" not in q for q in quiz["questions"])
+    # a second quiz prefers questions not seen before
+    first = {q["id"] for q in quiz["questions"]}
+    client.post(f"/api/attempts/{quiz['attempt_id']}/submit", headers=h, json={"answers": {}})
+    second = client.post("/api/quizzes/generate", headers=h, json={"subject_slug": "accounting", "count": 20}).json()
+    assert not first & {q["id"] for q in second["questions"]}
 
 
 def test_predicted_questions_are_well_formed_and_correct_on_submission(client):
@@ -347,3 +356,18 @@ def test_password_reset_flow(client):
     reuse = client.post("/api/auth/password-reset/confirm", json={"email": "forgot@example.com", "code": code, "new_password": "Another-1234"})
     assert reuse.status_code == 400  # a code works once
     ratelimit.reset_all()
+
+
+def test_notes_crud_search_and_privacy(client):
+    h, _ = register(client)
+    n = client.post("/api/notes", headers=h, json={"title": "Depreciation", "body": "Straight line = (cost - residual) / life", "subject_slug": "accounting"}).json()
+    assert n["id"] and client.get("/api/notes", headers=h).json()[0]["title"] == "Depreciation"
+    assert client.get("/api/notes?q=residual", headers=h).json() and not client.get("/api/notes?q=zzz", headers=h).json()
+    up = client.put(f"/api/notes/{n['id']}", headers=h, json={"title": "Dep", "body": "x", "pinned": True}).json()
+    assert up["title"] == "Dep" and up["pinned"]
+    h2, _ = register(client, "other@example.com")  # another learner cannot see, change or delete it
+    assert client.get("/api/notes", headers=h2).json() == []
+    assert client.put(f"/api/notes/{n['id']}", headers=h2, json={"title": "x"}).status_code == 404
+    assert client.delete(f"/api/notes/{n['id']}", headers=h2).status_code == 404
+    assert client.delete(f"/api/notes/{n['id']}", headers=h).status_code == 200 and client.get("/api/notes", headers=h).json() == []
+    assert client.get("/api/notes").status_code == 401

@@ -9,9 +9,9 @@ from pydantic import BaseModel
 from sqlalchemy.orm import Session
 
 from ..db import get_db
-from ..models import Answer, Assessment, Attempt, PastPaperLink, Question, ProgressEvent, Subject, User
+from ..models import Answer, Assessment, Attempt, Concept, PastPaperLink, Question, ProgressEvent, Subject, User
 from ..security import learner
-from ..services import accounting, gamification as gm, learning
+from ..services import accounting, gamification as gm, learning, review
 
 router = APIRouter(prefix="/api", tags=["assessments"])
 
@@ -107,7 +107,14 @@ def submit(attempt_id: int, body: SubmitIn, user: User = Depends(learner), db: S
                       is_correct=ok and not late, marks_awarded=marks, feedback=fb))
         if q.concept_id and submitted is not None and q.question_type != "structured":
             learning.record_attempt(db, user.id, q.concept_id, ok)
-        results.append({"question_id": qid, "correct": ok and not late, "marks": marks, "feedback": fb})
+        your, correct = review.shown_answers(q.question_type, q.content_json, submitted)
+        item = {"question_id": qid, "correct": ok and not late, "marks": marks, "max_marks": q.marks, "feedback": fb,
+                "question": q.content_json.get("text", ""), "type": q.question_type, "topic": q.topic,
+                "your_answer": your, "correct_answer": correct}
+        if not ok:
+            concept = db.get(Concept, q.concept_id) if q.concept_id else None
+            item["review"] = review.build(q.question_type, q.content_json, submitted, q.topic, concept.name if concept else None)
+        results.append(item)
     attempt.score, attempt.max_score, attempt.completed_at = got, total, now
     pct = 100 * got / total if total else 0
     db.add(ProgressEvent(user_id=user.id, event_type="quiz_attempt", score=pct,
@@ -137,7 +144,7 @@ def generate_quiz(body: QuizIn, user: User = Depends(learner), db: Session = Dep
     subject = db.query(Subject).filter_by(slug=body.subject_slug).first()
     if not subject:
         raise HTTPException(404, "Subject not found")
-    q = db.query(Question).filter(Question.subject_id == subject.id, Question.source != "predicted")
+    q = db.query(Question).filter(Question.subject_id == subject.id)
     if body.types:
         q = q.filter(Question.question_type.in_(body.types))
     pool = q.filter(Question.question_type != "structured").all()
@@ -146,7 +153,11 @@ def generate_quiz(body: QuizIn, user: User = Depends(learner), db: Session = Dep
     from ..models import ConceptMastery
     mastery = {m.concept_id: m.mastery_level for m in db.query(ConceptMastery).filter_by(user_id=user.id)}
     rng = random.Random()
-    pool.sort(key=lambda x: mastery.get(x.concept_id, 0.3) + rng.random() * 0.3)  # weakest first, some diversity
+    seen = {qid for (qid,) in db.query(Answer.question_id).join(Attempt, Attempt.id == Answer.attempt_id)
+            .filter(Attempt.user_id == user.id)}
+    # unseen questions first, then concept-linked ones (they feed mastery tracking) and weakest concepts, plus some
+    # randomness so quizzes do not repeat
+    pool.sort(key=lambda x: (x.id in seen) * 1.0 + mastery.get(x.concept_id, 0.3) + rng.random() * 0.5 - (0.4 if x.concept_id else 0))
     chosen = pool[:max(1, min(body.count, 20))]
     a = Assessment(title=f"{subject.name} quiz", subject_id=subject.id, assessment_type="quiz",
                    question_ids=[c.id for c in chosen])
@@ -164,8 +175,7 @@ def create_mock(subject_slug: str, user: User = Depends(learner), db: Session = 
     subject = db.query(Subject).filter_by(slug=subject_slug).first()
     if not subject:
         raise HTTPException(404, "Subject not found")
-    qs = db.query(Question).filter(Question.subject_id == subject.id, Question.question_type == "mcq",
-                                   Question.source != "predicted").all()
+    qs = db.query(Question).filter(Question.subject_id == subject.id, Question.question_type == "mcq").all()
     random.shuffle(qs)
     qs = qs[:50]
     a = Assessment(title=f"{subject.name} mock Paper I", subject_id=subject.id, assessment_type="mock",

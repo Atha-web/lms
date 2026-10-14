@@ -38,6 +38,11 @@ const PATHS: Record<string, ReactNode> = {
   sparkles: <path d="M12 3l1.900 5.100L19 10l-5.100 1.900L12 17l-1.900-5.100L5 10l5.100-1.900z M19 3v4 M21 5h-4" />,
   flask: <path d="M9 3h6 M10 3v6L4.500 19a2 2 0 0 0 1.800 3h11.400a2 2 0 0 0 1.800-3L14 9V3 M7 15h10" />,
   bot: <><rect x="4" y="8" width="16" height="12" rx="2" /><path d="M12 8V4 M9 13h.01 M15 13h.01 M2 14v2 M22 14v2" /></>,
+  clock: <><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></>,
+  note: <path d="M4 3h12l4 4v14H4z M16 3v4h4 M8 11h8 M8 15h8 M8 19h5" />,
+  pin: <path d="M12 17v5 M8 3h8l-1 7 3 3H6l3-3z" />,
+  trash: <path d="M4 7h16 M9 7V4h6v3 M6 7l1 13h10l1-13 M10 11v5 M14 11v5" />,
+  plus: <path d="M12 5v14 M5 12h14" />,
   user: <><circle cx="12" cy="8" r="4" /><path d="M4 21a8 8 0 0 1 16 0" /></>,
 };
 

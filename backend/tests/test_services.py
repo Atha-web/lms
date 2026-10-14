@@ -97,3 +97,34 @@ def test_router_and_low_confidence(db_session):
         assert out.agent == "accounting" and "Depreciation" in out.answer or "depreciation" in out.answer
         weak = tutor.answer(db, "zzzz qqqq", "accounting", "12", "en")
         assert weak.confidence < 0.2 and "not confident" in weak.answer
+
+
+def test_tutor_visuals():
+    from app.services import visuals
+    assert visuals.pick("Explain price elasticity of demand")["kind"] == "chart"
+    assert len(visuals.pick("What causes an increase in demand?")["lines"]) == 3
+    swot = visuals.pick("What is a SWOT analysis?")
+    assert swot["kind"] == "boxes" and len(swot["boxes"]) == 4
+    ta = visuals.pick("Record a credit sale of Rs 25,000")
+    assert ta["kind"] == "taccounts" and ta["accounts"][0]["debit"][0]["amount"] == "25,000.00"
+    assert "illustrative" not in ta["caption"]
+    assert "illustrative" in visuals.pick("How do I record a credit sale?")["caption"]
+    assert visuals.pick("Hello there") is None
+
+
+def test_review_explains_wrong_answers_with_a_different_example():
+    import random
+    from app.services import review
+    c = {"text": "A machine costs Rs. 120,000, residual value Rs. 20,000, life 5 years. Annual straight-line depreciation?",
+         "answer": 20000, "explanation": "(120,000 - 20,000) / 5 = 20,000."}
+    for seed in range(40):
+        r = review.build("numeric", c, "100000", "Accounting", "Adjusting entries", random.Random(seed))
+        assert r["correct_answer"] == "20,000" and r["your_answer"] == "100000" and r["how"]
+        assert r["example"]["title"] and r["example"]["steps"] and r["example"]["answer"]
+        assert not set(review._numbers(r["example"]["problem"])) & {120000.0, 20000.0}
+    assert "wrong way round" in review.build("numeric", {"text": "ratio", "answer": 2, "explanation": "x"}, "0.5", None, None)["why"]
+    mcq = {"text": "q", "options": ["a", "b", "c"], "answer": 1, "explanation": "Because b."}
+    r = review.build("mcq", mcq, 0, None, "Journal entry")
+    assert "You chose" in r["why"] and r["correct_answer"] == "b" and r["example"]
+    assert review.build("mcq", mcq, None, None, None)["your_answer"] is None
+    assert review.build("structured", {"text": "t"}, "x", None, None) is None

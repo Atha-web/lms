@@ -1,4 +1,5 @@
 "use client";
+import RichText from "@/components/RichText";
 import { useEffect, useRef, useState } from "react";
 import { api } from "@/lib/api";
 import { Icon, PageHead, SUBJECT, subjectName } from "@/components/ui";
@@ -80,12 +81,18 @@ export default function ExamPapers() {
               const r = res(q.no);
               return (
                 <div key={q.no} className="q">
-                  <div className="q-text"><span className="q-num">{q.no}</span>{q.text} <small className="muted">({q.marks}) · {q.topic}</small></div>
+                  <div className="q-text"><span className="q-num">{q.no}</span><span style={{ minWidth: 0, flex: 1 }}><RichText text={q.text} /> <small className="muted">({q.marks}) · {q.topic}</small></span></div>
                   {q.type === "mcq" && q.options.map((o: string, k: number) => (
                     <label key={k} className={`choice ${r && k === r.answer_index ? "ok" : r && answers[q.no] === k ? "bad" : ""}`}>
                       <input type="radio" name={`p1-${q.no}`} disabled={!!result} onChange={() => setAnswers((a) => ({ ...a, [q.no]: k }))} />{o}
                     </label>
                   ))}
+                  {r && q.type === "mcq" && (
+                    <div className="res-meta">
+                      <span className={`chip ${r.correct ? "ok" : "bad"}`}>{t("rvYour")}: {answers[q.no] !== undefined ? q.options[answers[q.no]] : t("rvNone")}</span>
+                      {!r.correct && <span className="chip ok">{t("rvCorrect")}: {q.options[r.answer_index]}</span>}
+                    </div>
+                  )}
                   {q.type === "short" && <input style={{ width: "100%" }} placeholder={t("mWrite")} disabled={!!result} onChange={(e) => setAnswers((a) => ({ ...a, [q.no]: e.target.value }))} />}
                   {r && r.explanation && <p className="muted" style={{ marginTop: 6, fontSize: ".88rem" }}><Icon name="bulb" size={15} /> {r.explanation}</p>}
                   {r && r.type === "short" && <div className="notice" style={{ whiteSpace: "pre-wrap", marginTop: 8 }}><span><Icon name="checkc" size={15} /></span><span><strong>{t("mModelAns")}</strong><br />{r.model_answer}</span></div>}
@@ -101,9 +108,9 @@ export default function ExamPapers() {
             {paper.paper2.questions.map((q: any) => (
               <div key={q.no} className="q">
                 <h3><span className="q-num">{q.no}</span>{t("mQuestion", { n: q.no })} <small className="muted">({t("qMarks", { n: q.marks })}) · {q.topic}</small></h3>
-                {q.text && <p style={{ whiteSpace: "pre-wrap", background: "var(--bg-soft)", padding: 14, borderRadius: 12 }}>{q.text}</p>}
+                {q.text && <div style={{ background: "var(--bg-soft)", padding: 14, borderRadius: 12, margin: "0 0 12px" }}><RichText text={q.text} /></div>}
                 {q.parts.map((x: any) => (
-                  <p key={x.label} style={{ whiteSpace: "pre-wrap" }}><strong>{x.label}</strong> {x.text} <small className="muted">({x.marks})</small></p>
+                  <div key={x.label} style={{ margin: "0 0 12px" }}><strong>{x.label}</strong> <RichText text={x.text} /> <small className="muted">({x.marks})</small></div>
                 ))}
                 {schemes[q.no]
                   ? schemes[q.no].parts.map((x: any) => (

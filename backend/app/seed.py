@@ -10,6 +10,7 @@ from .db import Base, SessionLocal, engine
 from .models import (Assessment, Badge, Concept, ConceptMastery, ContentChunk, ConceptPrerequisite, Lesson, Module, ProgressEvent, Question, School,
                      Streak, Subject, Topic, User)
 from .past_papers import seed_links
+from .curriculum import seed_curriculum
 from .predictions import seed_predictions
 from .security import hash_secret
 from .services import gamification, rag
@@ -142,6 +143,7 @@ def seed(db: Session) -> None:
                 rag.index_chunk(db, subject_slug=slug, grade=grade, topic=topic, text=text)
         db.commit()
         seed_predictions(db)
+        seed_curriculum(db)
         return
     concepts: dict[str, Concept] = {}
     subjects: dict[str, Subject] = {}
@@ -186,6 +188,7 @@ def seed(db: Session) -> None:
                           assessment_type="past_paper", time_limit_minutes=60, question_ids=ids))
     db.commit()
     seed_predictions(db)
+    seed_curriculum(db)
 
 
 # Public demo logins, shown on the login page (frontend/lib/demo.ts must match). Local/demo use only: remove or

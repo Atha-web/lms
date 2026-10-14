@@ -355,3 +355,16 @@ class TopicForecast(Base):
     trend: Mapped[str] = mapped_column(String(10))  # rising | steady | falling
     band: Mapped[str] = mapped_column(String(15))
     last_in_paper2: Mapped[int | None] = mapped_column(Integer, nullable=True)
+
+
+class Note(Base):
+    """A learner's private notepad entry (never shared; deleted with the user)."""
+    __tablename__ = "notes"
+    id: Mapped[int] = mapped_column(primary_key=True)
+    user_id: Mapped[int] = mapped_column(ForeignKey("users.id"), index=True)
+    title: Mapped[str] = mapped_column(String(200), default="")
+    body: Mapped[str] = mapped_column(Text, default="")
+    subject_slug: Mapped[str | None] = mapped_column(String(40), nullable=True)
+    pinned: Mapped[bool] = mapped_column(Boolean, default=False)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
+    updated_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow, onupdate=utcnow)

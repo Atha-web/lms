@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { api, API_BASE } from "@/lib/api";
 import QuizRunner, { Q, QuizResult } from "@/components/QuizRunner";
 import { Icon, Empty, PageHead, SUBJECT, subjectName } from "@/components/ui";
@@ -17,6 +17,8 @@ export default function Practice() {
   const [run, setRun] = useState<{ attemptId: number; questions: Q[]; deadline?: string | null } | null>(null);
   const [result, setResult] = useState<any>(null);
   const [err, setErr] = useState("");
+  const [starting, setStarting] = useState(false);
+  const runRef = useRef<HTMLDivElement>(null);
   const isOL = subject === "ol-business-accounting";
 
   useEffect(() => {
@@ -24,8 +26,11 @@ export default function Practice() {
     api(`/past-papers?subject=${subject}&level=${isOL ? "OL" : "AL"}`).then(setLinks);
   }, [subject, isOL]);
 
-  const begin = (r: any) => { setRun({ attemptId: r.attempt_id, questions: r.questions, deadline: r.deadline }); setResult(null); setErr(""); };
-  const guard = (p: Promise<any>) => p.then(begin).catch((e) => setErr(e.message));
+  const begin = (r: any) => {
+    setRun({ attemptId: r.attempt_id, questions: r.questions, deadline: r.deadline }); setResult(null); setErr("");
+    setTimeout(() => runRef.current?.scrollIntoView({ behavior: "smooth", block: "start" }), 80); // the paper opens below the cards
+  };
+  const guard = (p: Promise<any>) => { setStarting(true); setErr(""); return p.then(begin).catch((e) => setErr(e.message)).finally(() => setStarting(false)); };
   /** A mock exam is created first, then started like any assessment so that it gets a deadline. */
   const startMock = () => guard(api(`/mock-exams?subject_slug=${subject}`, { method: "POST" }).then((m) => api(`/assessments/${m.assessment_id}/start`, { method: "POST", json: { timed: true } })));
   const all = (links?.items ?? []).filter((i: any) => i.kind !== "year_archive");
@@ -48,19 +53,19 @@ export default function Practice() {
           <div className="card tint-brand" style={{ margin: 0 }}>
             <div className="row between">
               <div><h2 style={{ margin: 0 }}>{t("quickQuiz")}</h2><p className="muted" style={{ margin: 0 }}>{t("quickQuizSub")}</p></div>
-              <button onClick={() => guard(api("/quizzes/generate", { method: "POST", json: { subject_slug: subject, count: 5 } }))}>{t("startQuiz")}</button>
+              <button disabled={starting} onClick={() => guard(api("/quizzes/generate", { method: "POST", json: { subject_slug: subject, count: 5 } }))}>{starting ? t("pStarting") : t("startQuiz")}</button>
             </div>
           </div>
           <div className="card tint-sky" style={{ margin: 0 }}>
             <div className="row between">
               <div><h2 style={{ margin: 0 }}>{t("mockTitle")}</h2><p className="muted" style={{ margin: 0 }}>{t("mockSub")}</p></div>
-              <button onClick={startMock}>{t("mockStart")}</button>
+              <button disabled={starting} onClick={startMock}>{starting ? t("pStarting") : t("mockStart")}</button>
             </div>
           </div>
         </div>
       )}
 
-      {run && <div style={{ marginTop: 18 }}><QuizRunner attemptId={run.attemptId} questions={run.questions} deadline={run.deadline} onDone={(r) => { setResult(r); setRun(null); }} /></div>}
+      {run && <div ref={runRef} style={{ marginTop: 18, scrollMarginTop: 16 }}><QuizRunner attemptId={run.attemptId} questions={run.questions} deadline={run.deadline} onDone={(r) => { setResult(r); setRun(null); }} /></div>}
       {result && <QuizResult result={result} />}
 
       {papers.length > 0 && (
@@ -70,7 +75,7 @@ export default function Practice() {
             {papers.map((p) => (
               <div key={p.id} className="row between">
                 <span><strong>{p.title}</strong> <span className="muted">· {t("pNQ", { n: p.question_count })}</span></span>
-                <button className="secondary sm" onClick={() => guard(api(`/assessments/${p.id}/start`, { method: "POST", json: { timed: true } }))}>{t("pStart")}</button>
+                <button className="secondary sm" disabled={starting} onClick={() => guard(api(`/assessments/${p.id}/start`, { method: "POST", json: { timed: true } }))}>{t("pStart")}</button>
               </div>
             ))}
           </div>

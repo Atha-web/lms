@@ -10,6 +10,8 @@ Monorepo: `backend/` (FastAPI, SQLAlchemy 2, SQLite by default, PostgreSQL via `
 
 ## Commands
 
+Database: `python -m scripts.db init|seed|reset --yes|stats|check|backup|schema` (see the script's docstring). `db/schema.postgresql.sql` and `db/schema.sqlite.sql` are generated DDL (`scripts.db schema`); regenerate them after changing `models.py`. There are no Alembic migrations yet.
+
 Backend (run from `backend/`, venv at `.venv`; on Windows use `.venv/Scripts/python`):
 - Install: `python -m venv .venv && .venv/Scripts/python -m pip install -r requirements.txt`
 - Seed demo data (idempotent): `python -m app.seed`
@@ -39,9 +41,15 @@ The learner's language (`en`/`si`/`ta`) is `User.language` (set at student sign-
   - `learning.py`: BKT, SM-2, mastery gating (3 consecutive correct), prerequisite chain via a recursive CTE (works on SQLite and PostgreSQL).
   - `gamification.py`: XP is awarded only for evidence of learning (first lesson completion, quiz score), never for time spent.
   - `rag.py`: metadata-filtered retrieval with a hashed bag-of-words embedder (offline default; swap for a multilingual embedder and pgvector in production). Requires lexical overlap so hash collisions cannot create false confidence.
+  - `visuals.py`: deterministic diagram specs the tutor attaches to answers (supply/demand curves, elasticity, T-accounts with the amount from the question, SWOT, 4Ps, Porter, PESTLE, accounting equation, trial balance, accounting cycle); picked by keywords, so it works offline. The frontend draws them in `components/TutorVisual.tsx`. To add one, add a spec builder and a trigger in `pick()`.
+  - `review.py`: for each wrong or unanswered non-structured question, `POST /attempts/{id}/submit` returns a `review` block (your answer, correct answer, why it is wrong, how to work it, and a similar worked example). Numeric examples come from generators that redraw until they share no figures with the question; conceptual topics use fixed scenarios matched by topic/concept keywords (`TOPIC_RULES`). Shown by `Review` in `components/QuizRunner.tsx`.
   - `tutor.py` plus `llm.py`: keyword/intent router, per-domain agents with the blueprint temperatures, a synthesizer, and a refusal when retrieval confidence is low. `llm.generate` returns `None` with no provider or on error, and callers must fall back deterministically so the app works offline.
 - The platform is intentionally not monetized: no plans, payments, premium tiers or usage limits. Do not add them, and ignore the blueprint's monetization sections. Answers and explanations are stripped from questions until submission (`public_question`).
 - Tests use an in-memory SQLite engine with `StaticPool` and `dependency_overrides[get_db]` (`tests/conftest.py`); every test starts from freshly seeded data.
+
+## Question bank and notepad
+
+Quizzes and mock exams draw on one bank of about 715 questions: 15 hand-written seed items, the 200 original forecast practice items, and the ~500 distinct multiple-choice items of the original model papers (`predictions.seed_paper_mcqs`, source `model_paper`, backfilled by `python -m app.seed`). Quizzes prefer questions the learner has not seen. Wrong answers get a review block with a try-it-yourself example (`services/review.py`). `notes` (`routers/notes.py`, `/notes` page) is a private per-learner notepad; the tutor can save an answer to it.
 
 ## Forecasts
 

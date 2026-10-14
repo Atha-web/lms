@@ -6,7 +6,7 @@ from dataclasses import dataclass
 from pydantic import BaseModel
 from sqlalchemy.orm import Session
 
-from . import llm, rag
+from . import llm, rag, visuals
 
 
 class AgentOutput(BaseModel):
@@ -14,6 +14,7 @@ class AgentOutput(BaseModel):
     answer: str
     confidence: float  # 0-1
     sources: list[str] = []
+    visual: dict | None = None  # optional diagram spec, see visuals.py
 
 
 @dataclass(frozen=True)
@@ -107,4 +108,6 @@ def answer(db: Session, message: str, subject_hint: str | None, grade: str | Non
                  .get(subject_hint, "accounting")]
     if not names:
         names = ["accounting"]
-    return synthesize([run_agent(db, AGENTS[n], message, grade, language) for n in names], grade)
+    out = synthesize([run_agent(db, AGENTS[n], message, grade, language) for n in names], grade)
+    out.visual = visuals.pick(message)
+    return out
