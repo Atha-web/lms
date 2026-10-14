@@ -138,5 +138,14 @@ def apply_translations(db: Session) -> int:
                 if lesson.content_json.get(lang) != t["body"] or lesson.content_json.get(f"name_{lang}") != t["title"]:
                     lesson.content_json = {**lesson.content_json, lang: t["body"], f"name_{lang}": t["title"]}
                     changed += 1
+    stems = {f.stem for f in files()}
+    for (stem, lang), slot in tr.items():  # translations of lessons that are not in a curriculum file (e.g. the seed lessons)
+        if stem in stems:
+            continue
+        for title, t in slot["lessons"].items():
+            for lesson in db.query(Lesson).filter(Lesson.name == title):
+                if lesson.content_json.get(lang) != t["body"] or lesson.content_json.get(f"name_{lang}") != t["title"]:
+                    lesson.content_json = {**lesson.content_json, lang: t["body"], f"name_{lang}": t["title"]}
+                    changed += 1
     db.commit()
     return changed

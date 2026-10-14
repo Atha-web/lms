@@ -23,15 +23,23 @@ def subjects(db: Session = Depends(get_db)):
 
 @router.get("/subjects/{slug}/modules")
 def modules(slug: str, grade: str | None = None, lang: str = "en", db: Session = Depends(get_db)):
+    """Modules with their topics. Topics that have no lesson yet are left out, so learners never open an empty topic."""
     subject = db.query(Subject).filter_by(slug=slug).first()
     if not subject:
         raise HTTPException(404, "Subject not found")
     q = db.query(Module).filter_by(subject_id=subject.id)
     if grade:
         q = q.filter_by(grade=grade)
-    return [{"id": m.id, "name": name_for(lang, m.name), "order": m.order, "grade": m.grade, "syllabus_code": m.syllabus_code,
-             "topics": [{"id": t.id, "name": name_for(lang, t.name), "difficulty_level": t.difficulty_level} for t in m.topics]}
-            for m in q.order_by(Module.order).all()]
+    with_lessons = {tid for (tid,) in db.query(Lesson.topic_id).distinct()}
+    out = []
+    for m in q.order_by(Module.order).all():
+        topics = [t for t in m.topics if t.id in with_lessons]
+        if topics:
+            out.append({"id": m.id, "name": name_for(lang, m.name), "order": m.order, "grade": m.grade,
+                        "syllabus_code": m.syllabus_code,
+                        "topics": [{"id": t.id, "name": name_for(lang, t.name), "difficulty_level": t.difficulty_level}
+                                   for t in topics]})
+    return out
 
 
 def _lesson_name(l: Lesson, lang: str) -> str:

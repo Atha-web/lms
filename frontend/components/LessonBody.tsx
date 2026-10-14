@@ -1,11 +1,10 @@
 "use client";
 import type { ReactNode } from "react";
-import { useI18n } from "@/components/Shell";
 import RichText from "@/components/RichText";
+import WorkedExample from "@/components/WorkedExample";
 
 /** Renders lesson text: "## " headings, "- " bullets, "> " worked-example lines, blank-line separated paragraphs. */
 export default function LessonBody({ text }: { text: string }) {
-  const { t } = useI18n();
   const lines = text.replace(/\r\n/g, "\n").split("\n");
   const out: ReactNode[] = [];
   let i = 0;
@@ -23,12 +22,7 @@ export default function LessonBody({ text }: { text: string }) {
     if (line.startsWith(">")) {
       const rows: string[] = [];
       while (i < lines.length && lines[i].startsWith(">")) rows.push(lines[i++].replace(/^>\s?/, ""));
-      out.push(
-        <div key={key++} className="lb-ex">
-          <strong>{t("lExample")}</strong>
-          {rows.some((r) => r.includes("|")) ? <RichText text={rows.join("\n")} /> : rows.map((r, j) => (r.trim() ? <p key={j}>{r}</p> : null))}
-        </div>,
-      );
+      out.push(<WorkedExample key={key++} rows={rows} />);
       continue;
     }
     const para: string[] = [];

@@ -410,3 +410,32 @@ def test_ol_has_the_same_features(client):
     # the tutor answers an O/L learner from the O/L notes
     r = client.post("/api/tutor/chat", headers=h, json={"message": "What is the difference between needs and wants?"}).json()
     assert r["sources"] and any("eeds" in s for s in r["sources"])
+
+
+def test_lessons_are_served_in_the_learners_language(client):
+    mods = client.get("/api/subjects/accounting/modules?lang=si").json()
+    en_mods = client.get("/api/subjects/accounting/modules").json()
+    assert any(0x0D80 <= ord(c) <= 0x0DFF for m in mods for c in m["name"])
+    assert any(a["name"] != b["name"] for a, b in zip(mods, en_mods))  # translated module names
+    for lang, lo, hi in (("si", 0x0D80, 0x0DFF), ("ta", 0x0B80, 0x0BFF)):
+        h, _ = register(client, f"{lang}@example.com", language=lang)
+        topic_id = next(t["id"] for m in en_mods for t in m["topics"] if t["name"] == "The trial balance")
+        topic = client.get(f"/api/topics/{topic_id}", headers=h).json()
+        lesson = client.get(f"/api/lessons/{topic['lessons'][0]['id']}", headers=h).json()
+        assert lang in lesson["languages"] and "en" in lesson["languages"]
+        assert any(lo <= ord(c) <= hi for c in lesson["name"]) and any(lo <= ord(c) <= hi for c in lesson["body"])
+        assert "\n## " in "\n" + lesson["body"]  # markup survived translation
+    h, _ = register(client, "en@example.com", language="en")
+    en = client.get(f"/api/lessons/{topic['lessons'][0]['id']}", headers=h).json()
+    assert en["name"].isascii()
+
+
+def test_learn_lists_only_topics_with_lessons(client):
+    h, _ = register(client, "learn@example.com")
+    for slug in ("accounting", "economics", "business-studies", "ol-business-accounting"):
+        mods = client.get(f"/api/subjects/{slug}/modules").json()
+        assert mods
+        for m in mods:
+            assert m["topics"], m["name"]
+            for t in m["topics"]:
+                assert client.get(f"/api/topics/{t['id']}", headers=h).json()["lessons"], (slug, t["name"])

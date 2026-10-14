@@ -336,3 +336,28 @@ h2 > svg, strong > svg, .chip > svg, button > svg, .seg button > svg { vertical-
 .lesson-link.done { background: var(--ok-soft); } .lesson-link.done svg { color: var(--ok); }
 .btn-link { display: inline-flex; align-items: center; gap: 6px; padding: 10px 18px; border-radius: 999px; background: var(--brand); color: var(--on-brand); text-decoration: none; font-weight: 600; font-size: .86rem; }
 .btn-link.secondary { background: var(--card); color: var(--brand-deep); border: 1.5px solid var(--line); }
+
+/* worked examples: text / visual toggle and the step flow */
+.lb-ex-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-bottom: 6px; }
+.lb-ex-head strong { margin: 0; }
+.lv-toggle { display: inline-flex; background: var(--card); border: 1.5px solid var(--line); border-radius: 999px; padding: 2px; }
+.lv-toggle button { padding: 4px 11px; font-size: .74rem; background: transparent; color: var(--muted); border-radius: 999px; font-weight: 600; display: inline-flex; gap: 4px; align-items: center; }
+.lv-toggle button.on { background: var(--brand); color: var(--on-brand); }
+.lv-flow { list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-direction: column; }
+.lv-flow li { display: flex; gap: 10px; position: relative; padding-bottom: 10px; animation: lv-in .3s ease both; }
+.lv-flow li:not(:last-child)::before { content: ""; position: absolute; left: 13px; top: 28px; bottom: 0; width: 2px; background: var(--brand); opacity: .35; }
+.lv-badge { flex: none; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: var(--brand); color: var(--on-brand); font-size: .78rem; font-weight: 700; z-index: 1; }
+.lv-scenario .lv-badge { background: var(--sun-soft); color: var(--brand-deep); border: 1.5px solid var(--brand); } .lv-result .lv-badge { background: var(--ok); }
+.lv-card { flex: 1; min-width: 0; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 9px 12px; font-size: .86rem; line-height: 1.55; }
+.lv-card p { margin: 0; } .lv-card small { display: block; font-size: .68rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); margin-bottom: 2px; }
+.lv-result .lv-card { background: var(--ok-soft); border-color: var(--ok); }
+.lv-n { display: inline-block; padding: 0 6px; border-radius: 6px; background: var(--brand-soft); color: var(--brand-deep); font-weight: 600; white-space: nowrap; }
+.lv-n.res { background: var(--brand); color: var(--on-brand); }
+.lv-journal { display: flex; gap: 10px; align-items: stretch; flex-wrap: wrap; } .lv-journal > div { flex: 1 1 140px; border-radius: 10px; padding: 8px 10px; background: var(--bg-soft); }
+.lv-journal > div:first-child { border-top: 3px solid var(--brand); } .lv-journal > div:last-child { border-top: 3px solid var(--ok); }
+.lv-journal span { align-self: center; color: var(--brand); font-weight: 700; } .lv-journal p { margin: 2px 0; }
+.lv-bt { font-weight: 600; margin-bottom: 6px !important; } .lv-bars { display: flex; flex-direction: column; gap: 6px; }
+.lv-bar { display: grid; grid-template-columns: minmax(70px, 38%) 1fr auto; gap: 8px; align-items: center; font-size: .8rem; }
+.lv-bl { overflow-wrap: anywhere; } .lv-track { height: 12px; border-radius: 6px; background: var(--bg-soft); overflow: hidden; } .lv-track i { display: block; height: 100%; background: linear-gradient(90deg, #5bbcf0, var(--brand)); border-radius: 6px; }
+@keyframes lv-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@media (max-width: 520px) { .lv-bar { grid-template-columns: 1fr auto; } .lv-bar .lv-track { grid-column: 1 / -1; order: 3; } }

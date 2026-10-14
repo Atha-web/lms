@@ -10,7 +10,8 @@ import { LANGS } from "@/lib/i18n";
 
 export default function Lesson() {
   const { id } = useParams<{ id: string }>();
-  return <LessonView key={id} id={id} />; // a new lesson id remounts the view, which resets its state
+  const { lang } = useI18n();
+  return <LessonView key={`${id}-${lang}`} id={id} />; // a new lesson or language remounts the view, which refetches it
 }
 
 function LessonView({ id }: { id: string }) {
