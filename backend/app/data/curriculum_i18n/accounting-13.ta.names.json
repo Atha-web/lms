@@ -1,0 +1,33 @@
+{
+ "names": {
+  "Partnership accounts": "கூட்டாண்மைக் கணக்குகள்",
+  "Company accounts": "நிறுவனக் கணக்குகள்",
+  "Share capital and equity transactions": "பங்கு மூலதனமும் உரிமை மூலதனக் கொடுக்கல் வாங்கல்களும்",
+  "Company financial statements": "நிறுவன நிதி அறிக்கைகள்",
+  "Non-profit organisations": "இலாப நோக்கற்ற அமைப்புகள்",
+  "Receipts and payments, subscriptions, income and expenditure": "பெறுவனவு செலுத்தல்கள், சந்தாக்கள், வருமானம் மற்றும் செலவினம்",
+  "Statement of cash flows": "பணப்புழக்க அறிக்கை",
+  "Statement of cash flows (indirect method)": "பணப்புழக்க அறிக்கை (மறைமுக முறை)",
+  "Inventory valuation": "சரக்கிருப்பு மதிப்பீடு",
+  "Cost formulas: FIFO and weighted average": "செலவுச் சூத்திரங்கள்: FIFO மற்றும் நிறையிட்ட சராசரி",
+  "Net realisable value": "தேறிய உணரத்தக்க மதிப்பு",
+  "Hire purchase and leases": "வாடகைக் கொள்வனவும் குத்தகைகளும்",
+  "Hire purchase and leases (basic)": "வாடகைக் கொள்வனவும் குத்தகைகளும் (அடிப்படை)",
+  "Manufacturing accounts": "உற்பத்திக் கணக்குகள்",
+  "Ratio and financial statement analysis": "விகிதங்களும் நிதி அறிக்கைப் பகுப்பாய்வும்",
+  "Liquidity and profitability ratios": "திரவத்தன்மை மற்றும் இலாபகரத்தன்மை விகிதங்கள்",
+  "Efficiency, gearing and limitations": "திறன், கடன் கட்டமைப்பு மற்றும் வரம்புகள்",
+  "Cost accounting": "செலவுக் கணக்கியல்",
+  "Cost classification": "செலவு வகைப்பாடு",
+  "Materials and labour costs": "பொருட்கள் மற்றும் கூலிச் செலவுகள்",
+  "Overheads and absorption": "மேலதிகச் செலவுகளும் உள்வாங்கலும்",
+  "Marginal costing and cost-volume-profit analysis": "எல்லைச் செலவீடும் செலவு-கனஅளவு-இலாப பகுப்பாய்வும்",
+  "Marginal costing": "எல்லைச் செலவீடு",
+  "Cost-volume-profit analysis": "செலவு-கனஅளவு-இலாப பகுப்பாய்வு",
+  "Capital investment appraisal": "மூலதன முதலீட்டு மதிப்பீடு",
+  "Payback and accounting rate of return": "மீளளிப்புக் காலமும் கணக்கியல் வருவாய் வீதமும்",
+  "Net present value and internal rate of return": "தேறிய நிகழ்கால மதிப்பும் உள்ளக வருவாய் வீதமும்",
+  "Working capital management": "நடைமுறை மூலதன முகாமைத்துவம்",
+  "Accounting standards overview": "கணக்கியல் நியமங்களின் கண்ணோட்டம்"
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "names": {
+  "Partnership accounts": "හවුල් ව්‍යාපාර ගිණුම්",
+  "Company accounts": "සමාගම් ගිණුම්",
+  "Share capital and equity transactions": "කොටස් ප්‍රාග්ධනය සහ හිමිකම් ගනුදෙනු",
+  "Company financial statements": "සමාගම් මූල්‍ය ප්‍රකාශ",
+  "Non-profit organisations": "ලාභ නොලබන සංවිධාන",
+  "Receipts and payments, subscriptions, income and expenditure": "ලැබීම් සහ ගෙවීම්, සාමාජික මුදල්, ආදායම් සහ වියදම්",
+  "Statement of cash flows": "මුදල් ප්‍රවාහ ප්‍රකාශය",
+  "Statement of cash flows (indirect method)": "මුදල් ප්‍රවාහ ප්‍රකාශය (වක්‍ර ක්‍රමය)",
+  "Inventory valuation": "තොග අගය කිරීම",
+  "Cost formulas: FIFO and weighted average": "පිරිවැය සූත්‍ර: FIFO සහ භාරිත සාමාන්‍යය",
+  "Net realisable value": "ශුද්ධ උපලබ්ධ අගය",
+  "Hire purchase and leases": "කුලී-මිලදී ගැනීම් සහ බදු ගිවිසුම්",
+  "Hire purchase and leases (basic)": "කුලී-මිලදී ගැනීම් සහ බදු ගිවිසුම් (මූලික)",
+  "Manufacturing accounts": "නිෂ්පාදන ගිණුම්",
+  "Ratio and financial statement analysis": "අනුපාත සහ මූල්‍ය ප්‍රකාශ විශ්ලේෂණය",
+  "Liquidity and profitability ratios": "ද්‍රවශීලතා සහ ලාභදායිතා අනුපාත",
+  "Efficiency, gearing and limitations": "කාර්යක්ෂමතාව, ණය අනුපාතය සහ සීමා",
+  "Cost accounting": "පිරිවැය ගිණුම්කරණය",
+  "Cost classification": "පිරිවැය වර්ගීකරණය",
+  "Materials and labour costs": "ද්‍රව්‍ය සහ ශ්‍රම පිරිවැය",
+  "Overheads and absorption": "පොදු වියදම් සහ අවශෝෂණය",
+  "Marginal costing and cost-volume-profit analysis": "ආන්තික පිරිවැය සහ පිරිවැය-පරිමාව-ලාභ විශ්ලේෂණය",
+  "Marginal costing": "ආන්තික පිරිවැය",
+  "Cost-volume-profit analysis": "පිරිවැය-පරිමාව-ලාභ විශ්ලේෂණය",
+  "Capital investment appraisal": "ප්‍රාග්ධන ආයෝජන තක්සේරුව",
+  "Payback and accounting rate of return": "ආපසු ගෙවීමේ කාලය සහ ගිණුම්කරණ ප්‍රතිලාභ අනුපාතය",
+  "Net present value and internal rate of return": "ශුද්ධ වත්මන් අගය සහ අභ්‍යන්තර ප්‍රතිලාභ අනුපාතය",
+  "Working capital management": "සක්‍රීය ප්‍රාග්ධන කළමනාකරණය",
+  "Accounting standards overview": "ගිණුම්කරණ සම්මත පිළිබඳ දළ විශ්ලේෂණය"
+ }
+}
