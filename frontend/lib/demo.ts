@@ -6,3 +6,5 @@ export const DEMO_LOGINS = [
   { role: "Student", icon: "cap", email: "demo.student@lms-demo.com" },
   { role: "Teacher", icon: "school", email: "demo.teacher@lms-demo.com" },
 ] as const;
+/** The demo parent signs in with a phone number and a one-time code (shown on screen while the server is in demo mode). */
+export const DEMO_PARENT = { phone: "+94770000001", icon: "users" } as const;

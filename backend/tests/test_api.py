@@ -120,8 +120,19 @@ def test_parent_otp_and_dashboard(client):
     assert client.post("/api/auth/otp/verify", json={"phone": "+94771234567", "code": "000000x"}).status_code == 401
     tok = client.post("/api/auth/otp/verify", json={"phone": "+94771234567", "code": code}).json()["access_token"]
     ph = {"Authorization": f"Bearer {tok}"}
+    assert client.get("/api/parent/children", headers=ph).json()[0]["today"] == {
+        "date": client.get("/api/parent/children", headers=ph).json()[0]["today"]["date"], "lessons": [], "quizzes": []}
+    topic_id = client.get("/api/subjects/accounting/modules").json()[0]["topics"][0]["id"]
+    lesson = client.get(f"/api/topics/{topic_id}", headers=h).json()["lessons"][0]
+    client.post(f"/api/lessons/{lesson['id']}/complete", headers=h, json={"time_spent_seconds": 60})
+    client.post(f"/api/lessons/{lesson['id']}/complete", headers=h, json={})  # a repeat is listed once
+    quiz = client.post("/api/quizzes/generate", headers=h, json={"subject_slug": "accounting", "count": 3}).json()
+    client.post(f"/api/attempts/{quiz['attempt_id']}/submit", headers=h, json={"answers": {}})
     kids = client.get("/api/parent/children", headers=ph).json()
     assert kids[0]["student_id"] == student["id"]
+    today = kids[0]["today"]
+    assert [l["name"] for l in today["lessons"]] == [lesson["name"]]
+    assert len(today["quizzes"]) == 1 and today["quizzes"][0]["pct"] == 0 and today["quizzes"][0]["max_score"] > 0
     assert client.post("/api/tutor/chat", headers=ph, json={"message": "hi"}).status_code == 403
     assert client.get("/api/parent/children", headers=h).status_code == 403
 

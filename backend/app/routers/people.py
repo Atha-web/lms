@@ -7,8 +7,10 @@ from sqlalchemy import func
 from sqlalchemy.orm import Session
 
 from ..db import get_db
-from ..models import (Concept, ConceptMastery, Notification, ProgressEvent, Question, Role, Streak, Subject, Topic, User, Lesson)
+from ..models import (Assessment, Attempt, Concept, ConceptMastery, Module, Notification, ProgressEvent, Question, Role, Streak,
+                      Subject, Topic, User, Lesson)
 from ..security import current_user, require_roles
+from .courses import _lesson_name
 from ..services import gamification as gm
 from ..services import rag
 
@@ -54,9 +56,47 @@ def at_risk(summary: dict) -> bool:
 
 
 # ---------------- parent ----------------
+LK = timezone(timedelta(hours=5, minutes=30))  # Sri Lanka time; there is no daylight saving
+
+
+def _aware(dt: datetime) -> datetime:
+    return dt if dt.tzinfo else dt.replace(tzinfo=timezone.utc)
+
+
+def today_activity(db: Session, student: User, lang: str) -> dict:
+    """The lessons the student finished and the quiz scores they got today (Sri Lanka time)."""
+    now = datetime.now(LK)
+    start = now.replace(hour=0, minute=0, second=0, microsecond=0)
+    recent = datetime.now(timezone.utc) - timedelta(days=2)
+    lessons, seen = [], set()
+    events = db.query(ProgressEvent).filter(ProgressEvent.user_id == student.id, ProgressEvent.event_type == "lesson_completed",
+                                            ProgressEvent.created_at >= recent).order_by(ProgressEvent.created_at).all()
+    for e in events:
+        at = _aware(e.created_at).astimezone(LK)
+        if at < start or not e.lesson_id or e.lesson_id in seen:
+            continue
+        seen.add(e.lesson_id)
+        lesson = db.get(Lesson, e.lesson_id)
+        subject = db.query(Subject).join(Module, Module.subject_id == Subject.id).join(Topic, Topic.module_id == Module.id)             .filter(Topic.id == lesson.topic_id).first() if lesson else None
+        if lesson:
+            lessons.append({"name": _lesson_name(lesson, lang), "subject": subject.slug if subject else None, "at": at.strftime("%H:%M")})
+    quizzes = []
+    attempts = db.query(Attempt).filter(Attempt.user_id == student.id, Attempt.completed_at.isnot(None),
+                                        Attempt.completed_at >= recent).order_by(Attempt.completed_at).all()
+    for a in attempts:
+        at = _aware(a.completed_at).astimezone(LK)
+        if at < start:
+            continue
+        title = db.get(Assessment, a.assessment_id).title
+        quizzes.append({"title": title, "score": a.score, "max_score": a.max_score,
+                        "pct": round(100 * a.score / a.max_score) if a.max_score else 0, "at": at.strftime("%H:%M")})
+    return {"date": start.date().isoformat(), "lessons": lessons, "quizzes": quizzes}
+
+
 @router.get("/parent/children")
 def children(user: User = Depends(require_roles(Role.parent)), db: Session = Depends(get_db)):
-    return [student_summary(db, c) for c in db.query(User).filter_by(parent_id=user.id)]
+    return [{**student_summary(db, c), "today": today_activity(db, c, user.language)}
+            for c in db.query(User).filter_by(parent_id=user.id)]
 
 
 @router.post("/parent/weekly-summaries")

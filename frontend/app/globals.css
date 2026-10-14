@@ -361,3 +361,9 @@ h2 > svg, strong > svg, .chip > svg, button > svg, .seg button > svg { vertical-
 .lv-bl { overflow-wrap: anywhere; } .lv-track { height: 12px; border-radius: 6px; background: var(--bg-soft); overflow: hidden; } .lv-track i { display: block; height: 100%; background: linear-gradient(90deg, #5bbcf0, var(--brand)); border-radius: 6px; }
 @keyframes lv-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 @media (max-width: 520px) { .lv-bar { grid-template-columns: 1fr auto; } .lv-bar .lv-track { grid-column: 1 / -1; order: 3; } }
+
+/* parent: today's activity */
+.today { border-top: 1px solid var(--line); margin-top: 14px; }
+.today-list { list-style: none; margin: 4px 0 10px; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.today-list li { display: flex; align-items: center; gap: 8px; padding: 8px 10px; border-radius: 10px; background: var(--bg-soft); font-size: .84rem; }
+.today-list li > span:not(.chip) { flex: 1; min-width: 0; overflow-wrap: anywhere; } .today-list li svg { color: var(--ok); flex: none; } .today-list li small { white-space: nowrap; }

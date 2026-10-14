@@ -198,6 +198,7 @@ DEMO_USERS = [
     ("Demo Teacher", "demo.teacher@lms-demo.com", "teacher", None),
 ]
 DEMO_PASSWORD = "Demo@2026"
+DEMO_PARENT = ("Demo Parent", "+94770000001")  # signs in with a phone code, linked to the demo student
 
 
 DEMO_SCHOOL = "Demo College"
@@ -227,6 +228,12 @@ def seed_demo_users(db: Session) -> None:
             db.add(u)
         u.school_id = school.id
     db.flush()
+    parent = db.query(User).filter_by(phone=DEMO_PARENT[1]).first()
+    if not parent:
+        parent = User(name=DEMO_PARENT[0], phone=DEMO_PARENT[1], role="parent", language="en")
+        db.add(parent)
+        db.flush()
+    db.query(User).filter_by(email=DEMO_USERS[0][1]).update({"parent_id": parent.id})
     lessons = db.query(Lesson).order_by(Lesson.id).all()
     concepts = db.query(Concept).order_by(Concept.id).all()
     now = datetime.now(timezone.utc)

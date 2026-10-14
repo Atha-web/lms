@@ -4,7 +4,7 @@ import { useState } from "react";
 import { api, auth } from "@/lib/api";
 import { Icon } from "@/components/ui";
 import { LANGS, translate, TKey } from "@/lib/i18n";
-import { DEMO_LOGINS, DEMO_PASSWORD, SHOW_DEMO } from "@/lib/demo";
+import { DEMO_LOGINS, DEMO_PARENT, DEMO_PASSWORD, SHOW_DEMO } from "@/lib/demo";
 import { hasStoredLang, setStoredLang, useStoredLang } from "@/lib/useStoredLang";
 import { LangMenuView } from "@/components/LangMenu";
 
@@ -98,6 +98,14 @@ export default function Login() {
                     <button type="button" className="sm" onClick={() => { go("login"); setF({ ...f, email: d.email, password: DEMO_PASSWORD }); }}>{t("aUse")}</button>
                   </div>
                 ))}
+                <div className="row between" style={{ flexWrap: "nowrap", gap: 10 }}>
+                  <div style={{ minWidth: 0, fontSize: ".82rem", lineHeight: 1.4 }}>
+                    <div style={{ fontWeight: 600 }}><Icon name={DEMO_PARENT.icon} size={15} /> {t("aParent")}</div>
+                    <div>{t("aPhone")}: <code>{DEMO_PARENT.phone}</code></div>
+                    <div className="muted">{t("aDemoParentHint")}</div>
+                  </div>
+                  <button type="button" className="sm" onClick={() => { go("parent"); setF({ ...f, phone: DEMO_PARENT.phone }); }}>{t("aUse")}</button>
+                </div>
               </div>
             </div>
           )}

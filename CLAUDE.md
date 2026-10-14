@@ -26,7 +26,7 @@ Frontend (run from `frontend/`): `npm run dev`, `npm run build` (also type-check
 
 ## Roles in the UI
 
-Students see the learner menu; teachers get their own menu and a Class dashboard (`/teacher`, backed by `/api/teacher/class`, `/teacher/concept-mastery`, `/teacher/student/{id}` and `/teacher/content-analytics`, all limited to the teacher's own school); parents see `/parent`. `python -m app.seed` also creates a demo school with a demo teacher, a demo student and six classmates with varied progress (`seed_demo_users`), which is not part of `seed()` so tests stay clean.
+Students see the learner menu; teachers get their own menu and a Class dashboard (`/teacher`, backed by `/api/teacher/class`, `/teacher/concept-mastery`, `/teacher/student/{id}` and `/teacher/content-analytics`, all limited to the teacher's own school); parents see `/parent`. `python -m app.seed` also creates a demo parent (phone `+94770000001`, signs in with a one-time code that the login page shows while `LMS_OTP_DEV_MODE=true`) linked to the demo student, and a demo school with a demo teacher, a demo student and six classmates with varied progress (`seed_demo_users`), which is not part of `seed()` so tests stay clean.
 
 ## Frontend language
 
