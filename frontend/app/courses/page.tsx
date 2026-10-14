@@ -6,7 +6,7 @@ import { useI18n } from "@/components/Shell";
 import { Icon, Empty, PageHead, Progress, subjectName, subjectOf } from "@/components/ui";
 
 export default function Courses() {
-  const { t, user } = useI18n();
+  const { t, user, lang } = useI18n();
   const [subjects, setSubjects] = useState<any[]>([]);
   const [enrolled, setEnrolled] = useState<any[]>([]);
   const [sel, setSel] = useState<string>("");
@@ -22,9 +22,9 @@ export default function Courses() {
   useEffect(() => { api("/subjects").then((s) => { setSubjects(s); const own = user.grade === "OL" ? s.find((x: any) => x.slug === "ol-business-accounting") : null; if (own || s[0]) setSel((own ?? s[0]).slug); }); loadEnrolled(); }, [loadEnrolled, user.grade]);
   useEffect(() => {
     if (!sel) return;
-    api(`/subjects/${sel}/modules`).then(setMods);
+    api(`/subjects/${sel}/modules?lang=${lang}`).then(setMods);
     api(`/subjects/${sel}/progress`).then(setProg).catch(() => setProg({}));
-  }, [sel]);
+  }, [sel, lang]);
 
   const mine = enrolled.find((e) => e.subject === sel);
   const s = subjectOf(sel);

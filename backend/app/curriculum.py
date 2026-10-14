@@ -56,6 +56,7 @@ def seed_curriculum(db: Session) -> int:
                     db.flush()
                     added += 1
     db.commit()
+    apply_translations(db)
     index_lessons(db)
     return added
 
@@ -78,3 +79,64 @@ def index_lessons(db: Session) -> int:
             added += 1
     db.commit()
     return added
+
+
+# ---------------------------------------------------------------------------------------------------
+# Sinhala and Tamil translations: app/data/curriculum_i18n/<stem>.<lang>[.<part>].json
+#   {"lessons": {"<English lesson title>": {"title": "...", "body": "..."}}, "names": {"<English module/topic>": "..."}}
+# <stem> is the English file name without .json (e.g. accounting-12); a translation may be split into parts.
+# ---------------------------------------------------------------------------------------------------
+I18N = Path(__file__).parent / "data" / "curriculum_i18n"
+LANGS = ("si", "ta")
+
+
+def load_translations() -> dict[tuple[str, str], dict]:
+    """(stem, lang) -> {"lessons": {...}, "names": {...}}, merged over all part files."""
+    out: dict[tuple[str, str], dict] = {}
+    for f in sorted(I18N.glob("*.json")):
+        stem, lang, *_ = f.name[:-5].split(".")
+        if lang not in LANGS:
+            continue
+        spec = json.loads(f.read_text(encoding="utf-8"))
+        slot = out.setdefault((stem, lang), {"lessons": {}, "names": {}})
+        slot["lessons"].update(spec.get("lessons", {}))
+        slot["names"].update(spec.get("names", {}))
+    return out
+
+
+_names_cache: dict[str, dict[str, str]] | None = None
+
+
+def name_for(lang: str, english: str) -> str:
+    """Module/topic name in the learner's language (falls back to English)."""
+    global _names_cache
+    if _names_cache is None:
+        _names_cache = {l: {} for l in LANGS}
+        for (_, lang_), spec in load_translations().items():
+            _names_cache[lang_].update(spec["names"])
+    return _names_cache.get(lang, {}).get(english, english)
+
+
+def apply_translations(db: Session) -> int:
+    """Stores each translated lesson body and title next to the English one. Idempotent. Returns lessons updated."""
+    changed = 0
+    tr = load_translations()
+    for f in files():
+        spec = json.loads(f.read_text(encoding="utf-8"))
+        subject = db.query(Subject).filter_by(slug=spec["subject"]).first()
+        if not subject:
+            continue
+        for lang in LANGS:
+            slot = tr.get((f.stem, lang))
+            if not slot:
+                continue
+            for title, t in slot["lessons"].items():
+                lesson = db.query(Lesson).join(Topic, Topic.id == Lesson.topic_id).join(Module, Module.id == Topic.module_id) \
+                    .filter(Module.subject_id == subject.id, Lesson.name == title).first()
+                if not lesson:
+                    continue
+                if lesson.content_json.get(lang) != t["body"] or lesson.content_json.get(f"name_{lang}") != t["title"]:
+                    lesson.content_json = {**lesson.content_json, lang: t["body"], f"name_{lang}": t["title"]}
+                    changed += 1
+    db.commit()
+    return changed

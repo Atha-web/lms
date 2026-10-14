@@ -4,6 +4,7 @@ from sqlalchemy.orm import Session
 
 from ..db import get_db
 from ..models import (Concept, ConceptMastery, Enrollment, Lesson, Module, ProgressEvent, Subject, Topic, User)
+from ..curriculum import name_for
 from ..security import learner
 from ..services import gamification as gm
 from ..services import learning
@@ -21,16 +22,20 @@ def subjects(db: Session = Depends(get_db)):
 
 
 @router.get("/subjects/{slug}/modules")
-def modules(slug: str, grade: str | None = None, db: Session = Depends(get_db)):
+def modules(slug: str, grade: str | None = None, lang: str = "en", db: Session = Depends(get_db)):
     subject = db.query(Subject).filter_by(slug=slug).first()
     if not subject:
         raise HTTPException(404, "Subject not found")
     q = db.query(Module).filter_by(subject_id=subject.id)
     if grade:
         q = q.filter_by(grade=grade)
-    return [{"id": m.id, "name": m.name, "order": m.order, "grade": m.grade, "syllabus_code": m.syllabus_code,
-             "topics": [{"id": t.id, "name": t.name, "difficulty_level": t.difficulty_level} for t in m.topics]}
+    return [{"id": m.id, "name": name_for(lang, m.name), "order": m.order, "grade": m.grade, "syllabus_code": m.syllabus_code,
+             "topics": [{"id": t.id, "name": name_for(lang, t.name), "difficulty_level": t.difficulty_level} for t in m.topics]}
             for m in q.order_by(Module.order).all()]
+
+
+def _lesson_name(l: Lesson, lang: str) -> str:
+    return l.content_json.get(f"name_{lang}") or l.name
 
 
 def _done_ids(db: Session, user: User) -> set[int]:
@@ -45,8 +50,8 @@ def topic(topic_id: int, user: User = Depends(learner), db: Session = Depends(ge
     if not t:
         raise HTTPException(404, "Topic not found")
     done = _done_ids(db, user)
-    return {"id": t.id, "name": t.name,
-            "lessons": [{"id": l.id, "name": l.name, "content_type": l.content_type,
+    return {"id": t.id, "name": name_for(user.language, t.name),
+            "lessons": [{"id": l.id, "name": _lesson_name(l, user.language), "content_type": l.content_type,
                          "duration_minutes": l.duration_minutes, "completed": l.id in done} for l in t.lessons],
             "concepts": [{"id": c.id, "name": c.name} for c in t.concepts]}
 
@@ -66,14 +71,14 @@ def subject_progress(slug: str, user: User = Depends(learner), db: Session = Dep
     return out
 
 
-def _next_lesson(db: Session, l: Lesson) -> dict | None:
+def _next_lesson(db: Session, l: Lesson, lang: str) -> dict | None:
     """The lesson after this one in the subject's teaching order (module, topic, lesson)."""
     t = db.get(Topic, l.topic_id)
     m = db.get(Module, t.module_id)
-    rows = db.query(Lesson.id, Lesson.name).join(Topic).join(Module).filter(Module.subject_id == m.subject_id)         .order_by(Module.order, Module.id, Topic.order, Topic.id, Lesson.order, Lesson.id).all()
-    ids = [r[0] for r in rows]
+    rows = db.query(Lesson).join(Topic).join(Module).filter(Module.subject_id == m.subject_id)         .order_by(Module.order, Module.id, Topic.order, Topic.id, Lesson.order, Lesson.id).all()
+    ids = [r.id for r in rows]
     i = ids.index(l.id)
-    return {"id": rows[i + 1][0], "name": rows[i + 1][1]} if i + 1 < len(rows) else None
+    return {"id": rows[i + 1].id, "name": _lesson_name(rows[i + 1], lang)} if i + 1 < len(rows) else None
 
 
 @router.get("/lessons/{lesson_id}")
@@ -81,9 +86,10 @@ def lesson(lesson_id: int, user: User = Depends(learner), db: Session = Depends(
     l = db.get(Lesson, lesson_id)
     if not l:
         raise HTTPException(404, "Lesson not found")
-    return {"id": l.id, "name": l.name, "content_type": l.content_type, "duration_minutes": l.duration_minutes,
-            "body": _localized(l.content_json, user.language), "languages": sorted(l.content_json),
-            "completed": l.id in _done_ids(db, user), "next": _next_lesson(db, l)}
+    return {"id": l.id, "name": _lesson_name(l, user.language), "content_type": l.content_type,
+            "duration_minutes": l.duration_minutes, "body": _localized(l.content_json, user.language),
+            "languages": sorted(k for k in l.content_json if k in ("en", "si", "ta")),
+            "completed": l.id in _done_ids(db, user), "next": _next_lesson(db, l, user.language)}
 
 
 class EnrollIn(BaseModel):

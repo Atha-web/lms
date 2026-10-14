@@ -6,6 +6,7 @@ import { api } from "@/lib/api";
 import { useI18n } from "@/components/Shell";
 import { Icon } from "@/components/ui";
 import LessonBody from "@/components/LessonBody";
+import { LANGS } from "@/lib/i18n";
 
 export default function Lesson() {
   const { id } = useParams<{ id: string }>();
@@ -43,7 +44,7 @@ function LessonView({ id }: { id: string }) {
       <Link href="/courses" className="chip" style={{ textDecoration: "none", marginBottom: 14 }}>{t("lBack")}</Link>
       <div className="page-head"><div className="eyebrow">{t("lEyebrow")}</div><h1>{lesson.name}</h1>
         <div className="row">
-          {lesson.languages.map((l: string) => <span key={l} className="chip brand">{l}</span>)}
+          {lesson.languages.map((l: string) => <span key={l} className="chip brand">{LANGS.find((x) => x.code === l)?.native ?? l}</span>)}
           {done && <span className="chip ok"><Icon name="check" size={13} /> {t("lCompleted")}</span>}
         </div></div>
       {!lesson.languages.includes(lang) && <div className="notice"><span><Icon name="globe" size={16} /></span><span>{t("lessonNotInLang")}</span></div>}
