@@ -43,7 +43,8 @@ def problems(p: dict, vocab: set[str] | None = None) -> list[str]:
         if not q["text"].strip():
             out.append(f"{pid} P1 {q['no']}: empty text")
         if q["type"] == "mcq":
-            if len(q.get("options", [])) != 5 or not 0 <= q.get("answer_index", -1) < len(q.get("options", [])):
+            allowed = (4, 5) if str(p.get("subject", "")).startswith("ol-") else (5,)
+            if len(q.get("options", [])) not in allowed or not 0 <= q.get("answer_index", -1) < len(q.get("options", [])):
                 out.append(f"{pid} P1 {q['no']}: bad options/answer_index")
         elif not q.get("model_answer", "").strip():
             out.append(f"{pid} P1 {q['no']}: short item without model_answer")

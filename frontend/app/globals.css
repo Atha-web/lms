@@ -324,3 +324,15 @@ h2 > svg, strong > svg, .chip > svg, button > svg, .seg button > svg { vertical-
 .rt-table .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .rt-table tbody tr:last-child td { border-bottom: 0; } .rt-table .rt-total td { font-weight: 700; border-top: 2px solid var(--brand); background: var(--bg-soft); }
 .q-text { display: flex; gap: 8px; align-items: flex-start; } .q-text .q-num { flex: none; }
+
+/* courses: topic accordion */
+.topic-btn { width: 100%; justify-content: space-between; text-align: left; }
+.topic-btn .arrow { transition: transform .15s; } .topic-btn.open { background: var(--brand-soft); border-color: var(--brand); } .topic-btn.open .arrow { transform: rotate(90deg); }
+.topic-lessons { display: flex; flex-direction: column; gap: 6px; margin: 8px 0 4px; padding-left: 10px; border-left: 3px solid var(--brand-soft); }
+.lesson-link { display: flex; align-items: center; gap: 8px; padding: 9px 12px; border-radius: 10px; background: var(--bg-soft); color: var(--fg); text-decoration: none; font-size: .85rem; }
+.lesson-link:hover { background: var(--brand-soft); } .lesson-link span { flex: 1; min-width: 0; } .lesson-link small { white-space: nowrap; }
+
+.topic-name { flex: 1; display: flex; align-items: center; gap: 6px; min-width: 0; text-align: left; } .topic-count { color: var(--muted); font-weight: 500; margin-right: 6px; }
+.lesson-link.done { background: var(--ok-soft); } .lesson-link.done svg { color: var(--ok); }
+.btn-link { display: inline-flex; align-items: center; gap: 6px; padding: 10px 18px; border-radius: 999px; background: var(--brand); color: var(--on-brand); text-decoration: none; font-weight: 600; font-size: .86rem; }
+.btn-link.secondary { background: var(--card); color: var(--brand-deep); border: 1.5px solid var(--line); }

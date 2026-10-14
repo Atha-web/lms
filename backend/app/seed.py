@@ -142,8 +142,8 @@ def seed(db: Session) -> None:
             if (slug, topic) not in have:
                 rag.index_chunk(db, subject_slug=slug, grade=grade, topic=topic, text=text)
         db.commit()
-        seed_predictions(db)
         seed_curriculum(db)
+        seed_predictions(db)
         return
     concepts: dict[str, Concept] = {}
     subjects: dict[str, Subject] = {}
@@ -187,8 +187,8 @@ def seed(db: Session) -> None:
         db.add(Assessment(title=f"{subjects[slug].name} sample practice paper", subject_id=subjects[slug].id,
                           assessment_type="past_paper", time_limit_minutes=60, question_ids=ids))
     db.commit()
-    seed_predictions(db)
     seed_curriculum(db)
+    seed_predictions(db)
 
 
 # Public demo logins, shown on the login page (frontend/lib/demo.ts must match). Local/demo use only: remove or

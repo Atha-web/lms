@@ -7,10 +7,11 @@ import TutorVisual, { Visual } from "@/components/TutorVisual";
 
 type Msg = { role: "user" | "bot"; text: string; meta?: string; visual?: Visual | null; question?: string; saved?: boolean };
 // The tutor's syllabus notes are in English, so the starter questions stay in English in every language.
+const OL_IDEAS = ["What is the difference between needs and wants?", "How do I write a cash book?", "Why do people buy insurance?", "How do I prepare a trial balance?"];
 const IDEAS = ["How do I record a credit sale?", "Explain price elasticity of demand", "What is a SWOT analysis?", "Why must a trial balance agree?"];
 
 export default function Tutor() {
-  const { t } = useI18n();
+  const { t, user } = useI18n();
   const [msgs, setMsgs] = useState<Msg[]>([]);
   const [input, setInput] = useState("");
   const [session, setSession] = useState<number | null>(null);
@@ -50,7 +51,7 @@ export default function Tutor() {
           <div className="empty">
             <span className="big"><Icon name="chat" size={30} /></span>{t("uHello")}
             <div className="chips" style={{ justifyContent: "center", marginTop: 16 }}>
-              {IDEAS.map((x) => <button key={x} onClick={() => ask(x)}>{x}</button>)}
+              {(user.grade === "OL" ? OL_IDEAS : IDEAS).map((x) => <button key={x} onClick={() => ask(x)}>{x}</button>)}
             </div>
           </div>
         )}

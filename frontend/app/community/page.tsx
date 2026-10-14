@@ -4,13 +4,13 @@ import { api } from "@/lib/api";
 import { useI18n } from "@/components/Shell";
 import { Icon, Avatar, Empty, PageHead, SUBJECT, subjectName } from "@/components/ui";
 
-const TABS = ["accounting", "economics", "business-studies"];
+const TABS = ["accounting", "economics", "business-studies", "ol-business-accounting"];
 
 type Post = { id: number; title: string | null; body: string; author: string; parent_post_id: number | null; created_at: string };
 
 export default function Community() {
-  const { lang, t } = useI18n();
-  const [subject, setSubject] = useState("accounting");
+  const { lang, t, user } = useI18n();
+  const [subject, setSubject] = useState(user.grade === "OL" ? "ol-business-accounting" : "accounting");
   const [posts, setPosts] = useState<Post[] | null>(null);
   const [title, setTitle] = useState("");
   const [body, setBody] = useState("");

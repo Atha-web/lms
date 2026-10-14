@@ -8,6 +8,11 @@ from app.exampapers import PAPER_DIR, problems
 ROOT = Path(__file__).resolve().parent.parent
 vocab = {s: set(json.loads((ROOT / "analysis" / f"{s}.json").read_text(encoding="utf-8"))["vocabulary"])
          for s in ("accounting", "business-studies", "economics")}
+from app.curriculum import files  # noqa: E402
+
+for f in files():  # O/L papers use the lesson topic names as their vocabulary
+    spec = json.loads(f.read_text(encoding="utf-8"))
+    vocab.setdefault(spec["subject"], set()).update(t["name"] for m in spec["modules"] for t in m["topics"])
 bad = []
 for f in sorted(PAPER_DIR.glob("*.json")):
     p = json.loads(f.read_text(encoding="utf-8"))

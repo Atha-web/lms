@@ -9,9 +9,9 @@ const TABS = ["accounting", "economics", "business-studies", "ol-business-accoun
 const MEDIUM: Record<string, string> = { si: "සිංහල", ta: "தமிழ்", en: "English" };
 
 export default function Practice() {
-  const { lang, t } = useI18n();
+  const { lang, t, user } = useI18n();
   const [allLangs, setAllLangs] = useState(false);
-  const [subject, setSubject] = useState("accounting");
+  const [subject, setSubject] = useState(user.grade === "OL" ? "ol-business-accounting" : "accounting");
   const [papers, setPapers] = useState<any[]>([]);
   const [links, setLinks] = useState<any>(null);
   const [run, setRun] = useState<{ attemptId: number; questions: Q[]; deadline?: string | null } | null>(null);
@@ -48,7 +48,7 @@ export default function Practice() {
       </div>
       {err && <div className="notice err" role="alert"><Icon name="alert" size={15} /> {err}</div>}
 
-      {!isOL && (
+      {(
         <div className="grid" style={{ gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))" }}>
           <div className="card tint-brand" style={{ margin: 0 }}>
             <div className="row between">
@@ -58,7 +58,7 @@ export default function Practice() {
           </div>
           <div className="card tint-sky" style={{ margin: 0 }}>
             <div className="row between">
-              <div><h2 style={{ margin: 0 }}>{t("mockTitle")}</h2><p className="muted" style={{ margin: 0 }}>{t("mockSub")}</p></div>
+              <div><h2 style={{ margin: 0 }}>{t("mockTitle")}</h2><p className="muted" style={{ margin: 0 }}>{isOL ? t("mockSubOl") : t("mockSub")}</p></div>
               <button disabled={starting} onClick={startMock}>{starting ? t("pStarting") : t("mockStart")}</button>
             </div>
           </div>

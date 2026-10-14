@@ -5,11 +5,11 @@ import { api } from "@/lib/api";
 import { Icon, PageHead, SUBJECT, subjectName } from "@/components/ui";
 import { useI18n } from "@/components/Shell";
 
-const TABS = ["accounting", "economics", "business-studies"];
+const TABS = ["accounting", "economics", "business-studies", "ol-business-accounting"];
 
 export default function ExamPapers() {
-  const { lang, t } = useI18n();
-  const [subject, setSubject] = useState("accounting");
+  const { lang, t, user } = useI18n();
+  const [subject, setSubject] = useState(user.grade === "OL" ? "ol-business-accounting" : "accounting");
   const [list, setList] = useState<any[]>([]);
   const [paper, setPaper] = useState<any>(null);
   const [answers, setAnswers] = useState<Record<string, number | string>>({});

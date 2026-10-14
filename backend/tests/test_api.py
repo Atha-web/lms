@@ -229,7 +229,11 @@ def test_exam_papers_valid_secret_and_graded(client):
     from app.exampapers import load_all, problems
     root = Path(__file__).resolve().parent.parent
     for p in load_all().values():
-        vocab = set(json.loads((root / "analysis" / f"{p['subject']}.json").read_text(encoding="utf-8"))["vocabulary"])
+        if p["subject"].startswith("ol-"):  # O/L papers use the lesson topic names
+            from app.curriculum import files
+            vocab = {t["name"] for f in files() for m in json.loads(f.read_text(encoding="utf-8"))["modules"] for t in m["topics"]}
+        else:
+            vocab = set(json.loads((root / "analysis" / f"{p['subject']}.json").read_text(encoding="utf-8"))["vocabulary"])
         assert problems(p, vocab) == [], p["id"]
     items = client.get("/api/exam-papers").json()["items"]
     if not items:
@@ -371,3 +375,38 @@ def test_notes_crud_search_and_privacy(client):
     assert client.delete(f"/api/notes/{n['id']}", headers=h2).status_code == 404
     assert client.delete(f"/api/notes/{n['id']}", headers=h).status_code == 200 and client.get("/api/notes", headers=h).json() == []
     assert client.get("/api/notes").status_code == 401
+
+
+def test_lesson_completion_state_progress_and_next(client):
+    h, _ = register(client, "done@example.com")
+    topic_id = client.get("/api/subjects/accounting/modules").json()[0]["topics"][0]["id"]
+    lessons = client.get(f"/api/topics/{topic_id}", headers=h).json()["lessons"]
+    lid = lessons[0]["id"]
+    assert lessons[0]["completed"] is False
+    first = client.get(f"/api/lessons/{lid}", headers=h).json()
+    assert first["completed"] is False and first["next"] and first["next"]["id"] != lid
+    r = client.post(f"/api/lessons/{lid}/complete", headers=h, json={"time_spent_seconds": 30}).json()
+    assert r["first_time"] is True and r["xp_awarded"] > 0
+    assert client.get(f"/api/lessons/{lid}", headers=h).json()["completed"] is True
+    assert client.get(f"/api/topics/{topic_id}", headers=h).json()["lessons"][0]["completed"] is True
+    prog = client.get("/api/subjects/accounting/progress", headers=h).json()
+    assert prog[str(topic_id)]["done"] == 1 and prog[str(topic_id)]["total"] >= 1
+    assert any(e["subject"] == "accounting" and e["lessons_completed"] == 1 for e in client.get("/api/enrollments", headers=h).json())
+    again = client.post(f"/api/lessons/{lid}/complete", headers=h, json={}).json()
+    assert again["first_time"] is False and again["xp_awarded"] == 0
+
+
+def test_ol_has_the_same_features(client):
+    h, _ = register(client, "ol@example.com", grade="OL")
+    slug = "ol-business-accounting"
+    assert slug in [s["slug"] for s in client.get("/api/subjects").json()]
+    assert client.get(f"/api/subjects/{slug}/modules").json()
+    quiz = client.post("/api/quizzes/generate", headers=h, json={"subject_slug": slug, "count": 10}).json()
+    assert len(quiz["questions"]) == 10 and all("answer" not in q for q in quiz["questions"])
+    mock = client.post(f"/api/mock-exams?subject_slug={slug}", headers=h).json()
+    assert mock["time_limit_minutes"] == 60 and 0 < mock["question_count"] <= 40
+    papers = client.get(f"/api/exam-papers?subject={slug}").json()["items"]
+    assert len(papers) == 4 and all(p["subject"] == slug for p in papers)
+    # the tutor answers an O/L learner from the O/L notes
+    r = client.post("/api/tutor/chat", headers=h, json={"message": "What is the difference between needs and wants?"}).json()
+    assert r["sources"] and any("eeds" in s for s in r["sources"])

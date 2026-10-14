@@ -171,18 +171,19 @@ def generate_quiz(body: QuizIn, user: User = Depends(learner), db: Session = Dep
 
 @router.post("/mock-exams")
 def create_mock(subject_slug: str, user: User = Depends(learner), db: Session = Depends(get_db)):
-    """A/L format: Paper I = 50 MCQs / 2h. Uses as many MCQs as the bank holds (up to 50)."""
+    """Paper I mock: A/L = up to 50 MCQs in 2h; O/L = up to 40 MCQs in 1h. Uses as many MCQs as the bank holds."""
     subject = db.query(Subject).filter_by(slug=subject_slug).first()
     if not subject:
         raise HTTPException(404, "Subject not found")
+    limit, minutes = (40, 60) if subject_slug.startswith("ol-") else (50, 120)
     qs = db.query(Question).filter(Question.subject_id == subject.id, Question.question_type == "mcq").all()
     random.shuffle(qs)
-    qs = qs[:50]
+    qs = qs[:limit]
     a = Assessment(title=f"{subject.name} mock Paper I", subject_id=subject.id, assessment_type="mock",
-                   time_limit_minutes=120, question_ids=[q.id for q in qs])
+                   time_limit_minutes=minutes, question_ids=[q.id for q in qs])
     db.add(a)
     db.commit()
-    return {"assessment_id": a.id, "question_count": len(qs), "time_limit_minutes": 120}
+    return {"assessment_id": a.id, "question_count": len(qs), "time_limit_minutes": minutes}
 
 
 PAPER_DIR = Path(__file__).resolve().parent.parent.parent / "storage" / "past_papers"

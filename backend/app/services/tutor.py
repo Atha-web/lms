@@ -1,7 +1,7 @@
 """Multi-agent tutor (spoke-and-wheel). Agents are split by reasoning domain, run in parallel-capable
 fashion, exchange short 3-4 field Pydantic messages, and a Synthesizer merges them. The Content agent is
 a retrieval service, not an LLM."""
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 
 from pydantic import BaseModel
 from sqlalchemy.orm import Session
@@ -108,6 +108,9 @@ def answer(db: Session, message: str, subject_hint: str | None, grade: str | Non
                  .get(subject_hint, "accounting")]
     if not names:
         names = ["accounting"]
-    out = synthesize([run_agent(db, AGENTS[n], message, grade, language) for n in names], grade)
+    specs = [AGENTS[n] for n in names]
+    if grade == "OL" or subject_hint == "ol-business-accounting":  # Grade 10-11 learners are answered from the O/L notes
+        specs = [replace(sp, subject_slug="ol-business-accounting") for sp in specs]
+    out = synthesize([run_agent(db, sp, message, grade, language) for sp in specs], grade)
     out.visual = visuals.pick(message)
     return out

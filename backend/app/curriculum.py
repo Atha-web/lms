@@ -9,7 +9,8 @@ from pathlib import Path
 
 from sqlalchemy.orm import Session
 
-from .models import Lesson, Module, Subject, Topic
+from .models import ContentChunk, Lesson, Module, Subject, Topic
+from .services import rag
 
 DATA = Path(__file__).parent / "data" / "curriculum"
 SUBJECT_NAMES = {"accounting": "Accounting", "economics": "Economics", "business-studies": "Business Studies",
@@ -54,5 +55,26 @@ def seed_curriculum(db: Session) -> int:
                                   duration_minutes=lspec.get("minutes", 15)))
                     db.flush()
                     added += 1
+    db.commit()
+    index_lessons(db)
+    return added
+
+
+def index_lessons(db: Session) -> int:
+    """Makes every lesson searchable by the tutor: one chunk per section, matched by lesson title (idempotent)."""
+    have = {(c.subject_slug, c.topic) for c in db.query(ContentChunk.subject_slug, ContentChunk.topic)}
+    added = 0
+    rows = db.query(Lesson, Module, Subject).join(Topic, Topic.id == Lesson.topic_id) \
+        .join(Module, Module.id == Topic.module_id).join(Subject, Subject.id == Module.subject_id).all()
+    for lesson, module, subject in rows:
+        title = f"{lesson.name}"
+        if (subject.slug, title) in have or not lesson.content_json.get("en"):
+            continue
+        body = lesson.content_json["en"]
+        sections = [x.strip() for x in ("\n" + body).split("\n## ") if x.strip()]
+        for sec in sections:
+            text = " ".join(line.lstrip("-> ").strip() for line in sec.splitlines() if line.strip())
+            rag.index_chunk(db, subject_slug=subject.slug, grade=module.grade, topic=title, text=text[:1500])
+            added += 1
     db.commit()
     return added

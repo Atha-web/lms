@@ -33,15 +33,47 @@ def modules(slug: str, grade: str | None = None, db: Session = Depends(get_db)):
             for m in q.order_by(Module.order).all()]
 
 
+def _done_ids(db: Session, user: User) -> set[int]:
+    """Lessons this learner has completed (the progress log is append-only, so repeats are harmless)."""
+    return {lid for (lid,) in db.query(ProgressEvent.lesson_id).filter_by(user_id=user.id, event_type="lesson_completed")
+            if lid}
+
+
 @router.get("/topics/{topic_id}")
 def topic(topic_id: int, user: User = Depends(learner), db: Session = Depends(get_db)):
     t = db.get(Topic, topic_id)
     if not t:
         raise HTTPException(404, "Topic not found")
+    done = _done_ids(db, user)
     return {"id": t.id, "name": t.name,
             "lessons": [{"id": l.id, "name": l.name, "content_type": l.content_type,
-                         "duration_minutes": l.duration_minutes} for l in t.lessons],
+                         "duration_minutes": l.duration_minutes, "completed": l.id in done} for l in t.lessons],
             "concepts": [{"id": c.id, "name": c.name} for c in t.concepts]}
+
+
+@router.get("/subjects/{slug}/progress")
+def subject_progress(slug: str, user: User = Depends(learner), db: Session = Depends(get_db)):
+    """Per topic: how many lessons there are and how many this learner has completed."""
+    subject = db.query(Subject).filter_by(slug=slug).first()
+    if not subject:
+        raise HTTPException(404, "Subject not found")
+    done = _done_ids(db, user)
+    out: dict[int, dict] = {}
+    for lid, tid in db.query(Lesson.id, Lesson.topic_id).join(Topic).join(Module).filter(Module.subject_id == subject.id):
+        row = out.setdefault(tid, {"total": 0, "done": 0})
+        row["total"] += 1
+        row["done"] += lid in done
+    return out
+
+
+def _next_lesson(db: Session, l: Lesson) -> dict | None:
+    """The lesson after this one in the subject's teaching order (module, topic, lesson)."""
+    t = db.get(Topic, l.topic_id)
+    m = db.get(Module, t.module_id)
+    rows = db.query(Lesson.id, Lesson.name).join(Topic).join(Module).filter(Module.subject_id == m.subject_id)         .order_by(Module.order, Module.id, Topic.order, Topic.id, Lesson.order, Lesson.id).all()
+    ids = [r[0] for r in rows]
+    i = ids.index(l.id)
+    return {"id": rows[i + 1][0], "name": rows[i + 1][1]} if i + 1 < len(rows) else None
 
 
 @router.get("/lessons/{lesson_id}")
@@ -50,7 +82,8 @@ def lesson(lesson_id: int, user: User = Depends(learner), db: Session = Depends(
     if not l:
         raise HTTPException(404, "Lesson not found")
     return {"id": l.id, "name": l.name, "content_type": l.content_type, "duration_minutes": l.duration_minutes,
-            "body": _localized(l.content_json, user.language), "languages": sorted(l.content_json)}
+            "body": _localized(l.content_json, user.language), "languages": sorted(l.content_json),
+            "completed": l.id in _done_ids(db, user), "next": _next_lesson(db, l)}
 
 
 class EnrollIn(BaseModel):
@@ -102,8 +135,11 @@ def complete_lesson(lesson_id: int, body: CompleteIn, user: User = Depends(learn
     badges = []
     if first and (b := gm.award_badge(db, user.id, "first_lesson")):
         badges.append(b.code)
+    subject_id = db.query(Module.subject_id).join(Topic, Topic.module_id == Module.id).join(Lesson, Lesson.topic_id == Topic.id)         .filter(Lesson.id == lesson_id).scalar()
+    if subject_id and not db.query(Enrollment).filter_by(user_id=user.id, subject_id=subject_id).first():
+        db.add(Enrollment(user_id=user.id, subject_id=subject_id))  # finishing a lesson joins its subject
     db.commit()
-    return {"xp_awarded": xp, "streak": streak.current_streak, "new_badges": badges}
+    return {"xp_awarded": xp, "streak": streak.current_streak, "new_badges": badges, "first_time": first}
 
 
 # ---------------- knowledge graph / mastery ----------------
